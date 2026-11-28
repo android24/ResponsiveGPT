@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "0fd71521fcd0877fcbc972a896ac87db5aa34d39",
+  "archive_filename": "responsivegpt-evidence.tar.zst",
+  "local_archive_directory": ".evidence-archives/20261128-pre-refactor-v1",
+  "archive_sha256": "e53e1efcc9db5cbdeabff74eb7541a5539303e5af56fa7bc737855eca35ee9cb",
+  "archive_bytes": 3088309610,
+  "member_manifest": "members.sha256.gz",
+  "member_manifest_sha256": "ab3946b4243acaaf5146112137658334b7c533085f3d8f8778d05a5c027965bb",
+  "member_count": 166767,
+  "uncompressed_file_bytes": 26423105583,
+  "source_counts": {
+    "staged": 126740,
+    "local_only": 39980,
+    "baseline": 47
+  },
+  "source_bytes": {
+    "staged": 23782848780,
+    "local_only": 2639891260,
+    "baseline": 365543
+  },
+  "published_from_index": 656,
+  "published_roles": {
+    "evidence-guide": 57,
+    "verification-script": 327,
+    "registry-evidence": 256,
+    "version-manifest": 58,
+    "acceptance": 14
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "baseline_commit": "0fd71521fcd0877fcbc972a896ac87db5aa34d39",
+  "evidence_commit": "bb885d7778c5de05793df341060ae67685c0c464",
+  "environment": "CPython 3.12.4; clean source export plus original versioned evidence files; project environment on the archive host",
+  "main_archive_sha256": "e53e1efcc9db5cbdeabff74eb7541a5539303e5af56fa7bc737855eca35ee9cb",
+  "archive_files_independently_restored_and_verified": 166767,
+  "original_files_rechecked": 166767,
+  "local_gate_receipt": "validation/restored-gate.json",
+  "gate_receipt_sha256": "395882101fbfe75de552dd3627ab70ecc928ab6ad97305c0ad2e3b5e489d395f",
+  "gate": {
+    "validation_status": "PASS",
+    "registry_integrity": "PASS",
+    "criteria_count": 49,
+    "stage_status": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS",
+      "G6": "IN_PROGRESS",
+      "G7": "NOT_STARTED",
+      "G8": "NOT_STARTED"
+    },
+    "next_stage": "G6",
+    "formal_protocol_frozen": false,
+    "scientific_claims": {
+      "C1": "NOT_EVALUATED",
+      "C2": "NOT_EVALUATED",
+      "C3": "NOT_EVALUATED",
+      "C4": "NOT_EVALUATED",
+      "C5": "NOT_EVALUATED"
+    },
+    "errors": [],
+    "gate_errors": [],
+    "scope": "Dependency and evidence integrity only; content requires substantive review"
+  },
+  "r4_method_sha256": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "restore_conflict_check": "conflicting existing file preserved; extraction stopped before adding files",
+  "wrong_archive_check": "rejected before extraction",
+  "docs_only_regression": {
+    "run": 638,
+    "failures": 2,
+    "errors": 10,
+    "skipped": 1,
+    "success": false,
+    "blocked_socket_attempts": 0,
+    "real_network_calls": 0,
+    "source_file_count": 295,
+    "local_result": "validation/docs-only-regression/result.json",
+    "result_sha256": "e2599dd8419ec73f1de0d9f900fe9633fb24a006167f7d6e5e92bc0d03bfd7e1",
+    "local_test_log": "validation/docs-only-regression/tests.log",
+    "test_log_sha256": "4e48b8159b77822ad84b4d3acb9fbc68eb8196cf88df0b4a22214f837ca32d6f"
+  },
+  "docs_only_diagnosis": "Historical offline tests also read the DiLu seed, pinned upstream reference sources and three evaluation summary CSVs under data/.",
+  "companion_archive_sha256": "c4ff877a84741f5822e7209e542348c8f3d6f5ab8af47019e25b7165542633b8",
+  "companion_files_restored_and_verified": 16,
+  "final_regression": {
+    "run": 638,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "success": true,
+    "blocked_socket_attempts": 0,
+    "real_network_calls": 0,
+    "source_file_count": 295,
+    "local_result": "validation/complete-regression/result.json",
+    "result_sha256": "c5d15d419500d76580e5f9b4dacf7ee2a53e2680efb13228373e5fd18f187017",
+    "local_test_log": "validation/complete-regression/tests.log",
+    "test_log_sha256": "c4a46274d193cf658e1ad4467bb835ad25925f8623a5e1e7c156e9ff4426d194"
+  },
+  "source_hashes_match_baseline_regression": true
+}

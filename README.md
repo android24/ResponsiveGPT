@@ -22,15 +22,13 @@ python -B scripts/run_g6_cloud_development.py --help
 PYTHONPATH=src python -B -m unittest discover -s tests -p 'test_g6_transport_observer.py'
 ```
 
-Full G6 validation also reads the local acceptance registry, holdout and
-exposure inputs, and sealed historical evidence. Restore the version-matched
-`docs/plans/`, `docs/verification/` and `docs/audits/` trees from the original
-evidence workspace at their repository-relative paths before using the
-acceptance commands below. Historical report links refer to that workspace.
-The R4 writer contract itself needs the original
-`docs/verification/20261126_g6_window_writer_shadow_v1/runs/ledger-verified/binding.json`.
-Its digest is recorded in the writer manifest. Treat historical batch
-authorizations as consumed. Verify the restored evidence with the gate checker.
+The acceptance registry, verification scripts and evidence indexes are versioned.
+Full G6 validation also reads the sealed holdout and exposure inputs, raw evidence
+and the R4 writer's original binding. Follow the
+[evidence archive and recovery guide](docs/archives/20261128-pre-refactor-v1/README.md)
+to restore these files at their original paths and verify their SHA-256 digests
+before running the acceptance commands below. Historical batch authorizations
+have been consumed.
 
 ## Current Status
 

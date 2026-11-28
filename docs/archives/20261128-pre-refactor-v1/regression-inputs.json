@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "0fd71521fcd0877fcbc972a896ac87db5aa34d39",
+  "archive_filename": "regression-inputs.tar.zst",
+  "local_archive_directory": ".evidence-archives/20261128-pre-refactor-v1",
+  "archive_sha256": "c4ff877a84741f5822e7209e542348c8f3d6f5ab8af47019e25b7165542633b8",
+  "archive_bytes": 349776,
+  "member_manifest": "regression-inputs.sha256.gz",
+  "member_manifest_sha256": "223b4eeb17879e7affcf64fd31618afc7d202ce1f6fab421e7b5a9504bfb2ff5",
+  "member_count": 16,
+  "uncompressed_file_bytes": 1119032
+}
