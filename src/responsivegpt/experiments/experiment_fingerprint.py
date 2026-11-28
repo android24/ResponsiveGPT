@@ -2,17 +2,20 @@ import csv
 import hashlib
 import importlib.metadata
 import json
-import os
 import platform
-import random
+from dataclasses import asdict
 from functools import lru_cache
 from pathlib import Path
+from .selection_manifest import SelectionConfig, census_candidates
 
 
-METHOD_VERSION = "responsivegpt_bsse_v17"
+METHOD_VERSION = "responsivegpt_replay_w4_v35"
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
 METHOD_GLOBS = [
+    "config/dilu_native_substitution_v1.json",
+    "config/action_backbone_*.json",
+    "src/responsivegpt/application/dilu_upstream_prompts.json",
     "src/responsivegpt/application/**/*.py",
     "src/responsivegpt/domain/**/*.py",
     "src/responsivegpt/rag/**/*.py",
@@ -29,18 +32,43 @@ METHOD_GLOBS = [
     "src/responsivegpt/experiments/experiment_matrix.py",
     "src/responsivegpt/experiments/io_utils.py",
     "src/responsivegpt/experiments/job_spec.py",
+    "src/responsivegpt/experiments/selection_manifest.py",
+    "src/responsivegpt/experiments/aggregation_identity.py",
     "src/responsivegpt/experiments/run_matrix.py",
     "src/responsivegpt/experiments/stratified_sampler.py",
+    "src/responsivegpt/experiments/train_simple_risk_model.py",
+    "src/responsivegpt/experiments/train_grouped_risk_model.py",
+    "src/responsivegpt/experiments/prepare_baseline_features.py",
+    "src/responsivegpt/experiments/baseline_supervision.py",
+    "src/responsivegpt/experiments/fetch_dilu_reference.py",
+    "src/responsivegpt/experiments/verify_dilu_reference.py",
+    "src/responsivegpt/experiments/verify_dilu_legacy.py",
+    "src/responsivegpt/experiments/run_dilu_native.py",
+    "src/responsivegpt/experiments/import_dilu_seed.py",
+    "src/responsivegpt/experiments/export_dilu_memory.py",
+    "src/responsivegpt/experiments/build_dilu_memory.py",
+    "src/responsivegpt/experiments/run_dilu_closed_loop.py",
+    "src/responsivegpt/experiments/prepare_action_annotations.py",
+    "src/responsivegpt/experiments/export_action_predictions.py",
+    "src/responsivegpt/experiments/action_pilot.py",
+    "src/responsivegpt/experiments/backbone_profiles.py",
+    "src/responsivegpt/experiments/probe_action_backbone.py",
+    "src/responsivegpt/experiments/annotation_progress.py",
 ]
 
 
-@lru_cache(maxsize=None)
 def _file_sha256(path: str | Path) -> str:
     path = Path(path)
     if not path.exists() or not path.is_file():
         return ""
+    stat = path.stat()
+    return _cached_file_sha256(str(path.resolve()), stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size)
+
+
+@lru_cache(maxsize=8192)
+def _cached_file_sha256(path: str, mtime_ns: int, ctime_ns: int, size: int) -> str:
     digest = hashlib.sha256()
-    with path.open("rb") as stream:
+    with Path(path).open("rb") as stream:
         for chunk in iter(lambda: stream.read(1024 * 1024), b""):
             digest.update(chunk)
     return digest.hexdigest()
@@ -68,6 +96,7 @@ def _json_file_canonical_sha256(path: str | Path) -> str:
 
 
 def _model_environment() -> dict[str, str]:
+    from ..infrastructure.account_config import load_private_env
     defaults = {
         "PRIMARY_MODEL": "gpt-5.2",
         "FALLBACK_MODEL": "gpt-4.1",
@@ -79,20 +108,12 @@ def _model_environment() -> dict[str, str]:
         "LLM_MAX_COMPLETION_TOKENS": "2048",
         "LLM_TIMEOUT_S": "120",
         "LLM_MAX_RETRIES": "1",
+        "LLM_TRANSPORT": "openai_chat",
+        "ANTHROPIC_BASE_URL": "",
     }
-    values = dict(defaults)
-    env_path = PROJECT_ROOT / ".env"
-    if env_path.exists():
-        for line in env_path.read_text(encoding="utf-8").splitlines():
-            if "=" not in line or line.lstrip().startswith("#"):
-                continue
-            key, value = line.split("=", 1)
-            if key.strip() in defaults:
-                values[key.strip()] = value.strip()
-    for key in defaults:
-        if os.environ.get(key):
-            values[key] = os.environ[key]
-    return values
+    env = load_private_env(PROJECT_ROOT / ".env", PROJECT_ROOT / "config/accounts.local.json")
+    # Match the runtime's account precedence while excluding every secret key.
+    return {key: env.get(key, value) for key, value in defaults.items()}
 
 
 def _project_path(value: str | Path) -> Path:
@@ -121,30 +142,11 @@ def _resolve_sequence_path(root: Path, ref: str) -> Path:
 
 def _selected_sequence_rows(rows: list[dict], job: dict) -> list[dict]:
     extra_args = job.get("extra_args", {}) or {}
-    start_index = int(extra_args.get("start_index", 0) or 0)
-    end_index = int(extra_args.get("end_index", -1) or -1)
-    shard_id = int(extra_args.get("shard_id", -1) or -1)
-    num_shards = int(extra_args.get("num_shards", 0) or 0)
-    episode_order_seed = int(extra_args.get("episode_order_seed", 0) or 0)
-    limit = int(job.get("limit", 0) or 0)
-    shard_enabled = shard_id >= 0 and num_shards > 0
-
-    selected = []
-    for index, row in enumerate(rows):
-        if index < start_index or (end_index >= 0 and index >= end_index):
-            continue
-        if shard_enabled and (index % num_shards) != shard_id:
-            continue
-        selected.append(row)
-    if episode_order_seed:
-        random.Random(episode_order_seed).shuffle(selected)
-
+    cfg = SelectionConfig.from_mapping({**extra_args, "limit":job.get("limit",0)})
     profile_protocol_enabled = bool(
         int(extra_args.get("profile_protocol_enabled", 0) or 0)
     )
-    if limit > 0 and not profile_protocol_enabled:
-        selected = selected[:limit]
-    return selected
+    return [rows[i] for i in cfg.indices(len(rows),apply_limit=not profile_protocol_enabled)]
 
 
 def _sequence_hashes(job: dict) -> dict[str, str]:
@@ -209,7 +211,7 @@ def _method_source_hashes() -> dict[str, str]:
 
 def _runtime_dependencies() -> dict:
     packages = {}
-    for name in ("openai", "requests", "pandas", "matplotlib", "httpx"):
+    for name in ("openai", "requests", "pandas", "matplotlib", "httpx", "tiktoken"):
         try:
             packages[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
@@ -226,13 +228,19 @@ def _runtime_dependencies() -> dict:
 
 
 def build_job_fingerprint(job: dict) -> dict:
+    from ..application.baselines import model_artifact_sha256
     model_environment = _model_environment()
     extra_args = job.get("extra_args", {}) or {}
     profiles_dir = extra_args.get(
         "profiles_dir", "src/responsivegpt/data/profiles"
     )
+    model_path = extra_args.get("baseline_model_path", "")
+    selection = SelectionConfig.from_mapping({**extra_args,"limit":job.get("limit",0)})
     payload = {
         "method_version": METHOD_VERSION,
+        "selection_config": asdict(selection),
+        "adaptation_census_sha256": {str(p):_file_sha256(p) for p in census_candidates(job.get("summary_csv",""),job.get("dataset","")) if p.is_file()}
+            if extra_args.get("profile_protocol_enabled") else {},
         "job": {
             key: value
             for key, value in job.items()
@@ -246,6 +254,9 @@ def build_job_fingerprint(job: dict) -> dict:
             / f"{job.get('profile_name', '')}.json"
         ),
         "kb_sha256": _kb_hashes(model_environment),
+        "baseline_model_sha256": model_artifact_sha256(_project_path(model_path)) if model_path else "",
+        "dilu_memory_sha256": _file_sha256(_project_path(extra_args["dilu_memory_path"]))
+        if extra_args.get("dilu_memory_path") else "",
         "model_environment": model_environment,
         "runtime_dependencies": _runtime_dependencies(),
         "sequence_sha256": _sequence_hashes(job),

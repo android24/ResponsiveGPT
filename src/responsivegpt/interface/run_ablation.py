@@ -3,14 +3,22 @@ import os
 import json
 
 from .experiment_builder import build_experiment_context
+from .experiment_builder import apply_baseline_protocol
+from ..application.baselines import BASELINE_VARIANTS
 from .runner_core import run_interaction_experiment
+from ..experiments.selection_manifest import selection_config
 
 
 def main():
     parser = argparse.ArgumentParser(description="Unified multi-scenario ablation runner")
 
     parser.add_argument("--dataset", type=str, required=True, choices=["highd", "round", "ind"])
-    parser.add_argument("--mode", type=str, required=True, choices=["batch", "episode"])
+    parser.add_argument("--action_output", type=int, choices=[0, 1], default=0,
+                        help="Opt-in native discrete-action benchmark for the full method; not alarm-to-action mapping.")
+    parser.add_argument("--action_decision_interval_frames", type=int, default=25,
+                        help="Source-frame cadence for the opt-in controlled action benchmark.")
+    parser.add_argument("--mode", type=str, required=True, choices=["batch", "episode"],
+                        help="episode: source-frame replay; batch: retrospective event-summary diagnostic only.")
 
     parser.add_argument("--summary_csv", type=str, required=True)
     parser.add_argument(
@@ -74,6 +82,12 @@ def main():
     parser.add_argument("--planning_max_history", type=int, default=12)
     parser.add_argument("--planning_quality_horizon", type=int, default=10)
     parser.add_argument("--max_planning_calls", type=int, default=0, help="Maximum planning calls per run. 0 disables the cap.")
+    parser.add_argument("--max_reflection_api_attempts", type=int, default=0)
+    parser.add_argument("--max_reflection_tokens", type=int, default=0)
+    parser.add_argument("--dilu_memory_path", default="")
+    parser.add_argument("--dilu_few_shot_num", type=int, default=3)
+    parser.add_argument("--dilu_decision_interval_frames", type=int, default=25)
+    parser.add_argument("--dilu_frame_rate_hz", type=float, default=25.0)
     parser.add_argument(
         "--max_planning_api_attempts",
         type=int,
@@ -205,6 +219,25 @@ def main():
     )
 
     parser.add_argument("--model_role", type=str, default="primary", choices=["primary", "fallback", "cheap"])
+    parser.add_argument(
+        "--baseline_variant",
+        type=str,
+        default="responsivegpt_full",
+        choices=sorted(BASELINE_VARIANTS),
+        help=(
+            "Method identity. Non-LLM variants force no RAG, no planning, "
+            "and no profile learner so the comparator is auditable."
+        ),
+    )
+    parser.add_argument(
+        "--baseline_model_path",
+        type=str,
+        default="",
+        help=(
+            "Required only by simple_risk_model. It must be a saved model "
+            "trained on a recording-disjoint split."
+        ),
+    )
     parser.add_argument("--tag", type=str, default="ablation")
     parser.add_argument("--experiment_fingerprint", type=str, default="")
     parser.add_argument("--method_version", type=str, default="")
@@ -212,6 +245,8 @@ def main():
     parser.add_argument("--episode_order_seed", type=int, default=0)
     parser.add_argument("--driver_type", type=str, default="")
     parser.add_argument("--feedback", type=str, default="优先安全，避免明显危险操作")
+    parser.add_argument('--user_id',type=str,default='',help='Visible simulated subject identity; missing identity isolates caches by run.')
+    parser.add_argument('--feedback_events_jsonl',type=str,default='',help='Versioned controlled feedback schedule; source-clock visibility only, no preference commits.')
     parser.add_argument(
         "--feedback_once_per_episode",
         type=int,
@@ -263,7 +298,7 @@ def main():
         type=str,
         default="all",
         choices=["all", "critical"],
-        help="Frame evaluation mode. 'critical' keeps boundary and top-risk frames for sparse full-pool passes.",
+        help="'all' evaluates source frames. 'critical' is retrospective top-risk selection, not online evaluation.",
     )
     parser.add_argument(
         "--critical_top_k",
@@ -312,8 +347,19 @@ def main():
     parser.add_argument("--ttc_threshold", type=float, default=3.0)
     parser.add_argument("--distance_threshold", type=float, default=2.0)
     parser.add_argument("--drac_threshold", type=float, default=8.0)
+    parser.add_argument('--source_frame_rate_hz',type=float,default=None)
+    parser.add_argument('--aggregation_partition_json',default='')
 
     args = parser.parse_args()
+    if not 0<=args.history_window<=64 or not 0<=args.planning_max_history<=64:raise ValueError('Selected-route history exceeds the frozen 64-frame bound')
+    args.rag_top_k=min(args.rag_top_k,4)
+    if args.feedback_events_jsonl:
+        if not args.user_id or args.feedback or args.use_profile_learner or args.use_trigger or args.mode!='episode':
+            raise ValueError('Timed feedback visibility currently requires episode mode, explicit user_id, empty legacy feedback, and disabled legacy learner/triggers')
+    if args.source_frame_rate_hz is not None:
+        import math
+        if not math.isfinite(args.source_frame_rate_hz) or args.source_frame_rate_hz<=0:raise ValueError('source_frame_rate_hz must be finite and positive')
+    selection_config(args)
     args.dry_run = bool(args.dry_run)
     args.inspect_only = bool(args.inspect_only)
     args.reuse_last_decision = bool(args.reuse_last_decision)
@@ -334,6 +380,8 @@ def main():
         raise ValueError("--max_reactive_api_attempts must be >= 0.")
     if args.max_reactive_tokens < 0:
         raise ValueError("--max_reactive_tokens must be >= 0.")
+    if args.max_reflection_api_attempts < 0 or args.max_reflection_tokens < 0:
+        raise ValueError("Reflection budgets must be >= 0")
     if args.max_planning_api_attempts < 0:
         raise ValueError("--max_planning_api_attempts must be >= 0.")
     if args.max_planning_tokens < 0:
@@ -355,21 +403,27 @@ def main():
     if args.use_retriever == 0:
         args.rag_mode = "none"
 
+    apply_baseline_protocol(args)
+    if args.baseline_variant == "simple_risk_model" and not args.baseline_model_path:
+        raise ValueError(
+            "--baseline_model_path is required for --baseline_variant "
+            "simple_risk_model"
+        )
+
     ctx = build_experiment_context(args)
 
-    summary = run_interaction_experiment(args, ctx)
-
-    runtime_profile_path = ctx["runtime_profile_path"]
-    final_profile_path = ctx["final_profile_path"]
-
-    if os.path.exists(runtime_profile_path):
-        with open(runtime_profile_path, "r", encoding="utf-8") as f:
-            final_profile = json.load(f)
-        with open(final_profile_path, "w", encoding="utf-8") as f:
-            json.dump(final_profile, f, ensure_ascii=False, indent=2)
-
-    print("\nRun saved to:", ctx["logger"].run_dir)
-    print(json.dumps(summary, ensure_ascii=False, indent=2))
+    try:
+        summary = run_interaction_experiment(args, ctx)
+        runtime_profile_path = ctx["runtime_profile_path"]
+        final_profile_path = ctx["final_profile_path"]
+        if os.path.exists(runtime_profile_path):
+            from ..infrastructure.atomic_io import atomic_json
+            with open(runtime_profile_path, "r", encoding="utf-8") as f:
+                final_profile = json.load(f)
+            atomic_json(final_profile_path,final_profile)
+        print("\nRun saved to:", ctx["logger"].run_dir)
+        print(json.dumps(summary, ensure_ascii=False, indent=2))
+    finally:ctx['logger'].close()
 
 
 if __name__ == "__main__":

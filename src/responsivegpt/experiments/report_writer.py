@@ -2,6 +2,8 @@ from pathlib import Path
 
 
 def _fmt(value):
+    import math
+    if value is None or isinstance(value,float) and not math.isfinite(value):return 'unknown'
     if isinstance(value, float):
         return f"{value:.4f}"
     return "" if value is None else str(value)
@@ -21,6 +23,8 @@ def write_report(
     significance_table: list[dict] | None = None,
     weighted_primary_table: list[dict] | None = None,
     weighted_significance_table: list[dict] | None = None,
+    strong_baseline_table: list[dict] | None = None,
+    strong_baseline_significance: list[dict] | None = None,
     planning_significance_table: list[dict] | None = None,
     memory_budget_significance_table: list[dict] | None = None,
     rag_evidence_summary: list[dict] | None = None,
@@ -70,6 +74,7 @@ def write_report(
                 "/".join(str(value) for value in (
                     row.get("mode"),
                     row.get("profile_name"),
+                    row.get("baseline_variant", "responsivegpt_full"),
                     row.get("use_profile_learner"),
                     row.get("planning_variant"),
                     row.get("llm_policy_family"),
@@ -136,6 +141,7 @@ def write_report(
                 "/".join(str(value) for value in (
                     row.get("mode"),
                     row.get("profile_name"),
+                    row.get("baseline_variant", "responsivegpt_full"),
                     row.get("use_profile_learner"),
                     row.get("planning_variant"),
                     row.get("llm_policy_family"),
@@ -147,6 +153,51 @@ def write_report(
                 row.get("avg_underreaction_rate"),
                 row.get("grounded_decision_rate"),
                 row.get("hallucinated_citation_rate"),
+            ]
+            lines.append("| " + " | ".join(_fmt(v) for v in values) + " |")
+
+    if strong_baseline_table:
+        lines.extend([
+            "",
+            "## Strong Baseline Comparison",
+            "",
+            "DiLu action replay does not predict risk labels. Its blank classification scores are not zeros. "
+            "It cannot establish closed-loop safety or personalized-feedback superiority; "
+            "action evaluation requires a separately validated common rubric.",
+            "",
+            "| dataset | method | profile | f1 | underreaction | overreaction | reactive tokens | planning tokens |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        ])
+        for row in strong_baseline_table:
+            values = [
+                row.get("dataset"),
+                row.get("baseline_variant"),
+                row.get("profile_name"),
+                row.get("f1"),
+                row.get("avg_underreaction_rate"),
+                row.get("avg_overreaction_rate"),
+                row.get("reactive_total_tokens"),
+                row.get("planning_total_tokens"),
+            ]
+            lines.append("| " + " | ".join(_fmt(v) for v in values) + " |")
+
+    if strong_baseline_significance:
+        lines.extend([
+            "",
+            "## Strong Baseline Paired Effects",
+            "",
+            "| baseline | ResponsiveGPT treatment | metric | delta | CI | paired coverage | inference valid |",
+            "| --- | --- | --- | --- | --- | --- |",
+        ])
+        for row in strong_baseline_significance:
+            values = [
+                row.get("baseline_variant"),
+                row.get("treatment_variant"),
+                row.get("metric"),
+                row.get("mean_delta"),
+                f"[{_fmt(row.get('bootstrap_ci_low'))}, {_fmt(row.get('bootstrap_ci_high'))}]",
+                row.get("paired_weight_coverage"),
+                row.get("inference_valid"),
             ]
             lines.append("| " + " | ".join(_fmt(v) for v in values) + " |")
 

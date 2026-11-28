@@ -1,4 +1,26 @@
+NATIVE_DECISION_SOURCES = frozenset({"llm", "llm_cache_hit"})
+
+
 def compute_rag_metrics(frame_records):
+    """Keep legacy frame rates, but do not treat held outputs as new generations."""
+    result = _frame_metrics(frame_records)
+    native = [r for r in frame_records if r.get("decision_source") in NATIVE_DECISION_SOURCES]
+    reused = [r for r in frame_records if r.get("decision_source") == "reused_last_decision"]
+    for name, rows in (("native_decisions", native), ("reused_decision_frames", reused)):
+        result[name] = {
+            "count": len(rows),
+            "cited_count": sum(bool((r.get("output_grounding", r.get("grounding")) or {})
+                                     .get("used_evidence_ids")) for r in rows),
+            "raw_invalid_count": sum(bool((r.get("grounding") or {}).get("hallucinated_evidence_ids"))
+                                     for r in rows),
+            "rates": _frame_metrics(rows) if rows else None,
+        }
+    result["other_or_unclassified_frame_count"] = len(frame_records) - len(native) - len(reused)
+    result["citation_scope"] = "evidence_id_membership_only_not_semantic_or_legal_validity"
+    return result
+
+
+def _frame_metrics(frame_records):
     total = len(frame_records)
     if total == 0:
         return {

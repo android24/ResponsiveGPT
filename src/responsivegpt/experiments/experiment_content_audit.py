@@ -44,6 +44,9 @@ APPROVED_ROLES = {
     "paper_dense_sparse_planning_calibration_v2": "dense_sparse_calibration",
     "paper_final_system_fullframe_showcase_v1": "final_system_fullframe_showcase",
     "paper_mode_comparison_token_saver_v2": "mode_comparison",
+    "paper_strong_baselines_v1": "strong_baselines",
+    "paper_action_comparison_v1": "action_comparison",
+    "paper_dilu_embedding_hypothesis_v1": "dilu_embedding_comparison",
 }
 
 SKIP_CONFIG_NAMES = {"datasets"}
@@ -108,6 +111,9 @@ def _audit_approved_role(role: str, fields: dict, issues: list[str]) -> None:
     profile_protocol_values = set(str(fields.get("profile_protocol_values", "")).split(",")) if fields.get("profile_protocol_values") else set()
     adaptation_episodes = set(str(fields.get("adaptation_episodes", "")).split(",")) if fields.get("adaptation_episodes") else set()
     adaptation_allocations = set(str(fields.get("adaptation_allocations", "")).split(",")) if fields.get("adaptation_allocations") else set()
+    baseline_variants = set(
+        str(fields.get("baseline_variants", "")).split(",")
+    ) if fields.get("baseline_variants") else set()
 
     if role in {"main_matrix", "planning_ablation", "rag_budget_matched"}:
         if not _has_all(datasets, CORE_DATASETS):
@@ -311,6 +317,39 @@ def _audit_approved_role(role: str, fields: dict, issues: list[str]) -> None:
         if limits != {"0"}:
             issues.append("full-pool census base should use limit=0")
 
+    if role == "strong_baselines":
+        if not _has_all(datasets, CORE_DATASETS):
+            issues.append("strong-baseline matrix must cover all core datasets")
+        if not _has_all(profiles, CORE_PROFILES):
+            issues.append("strong-baseline matrix must cover all driver profiles")
+        if limits != {"0"}:
+            issues.append("strong-baseline matrix should use limit=0")
+        required = {
+            "responsivegpt_full",
+            "rule_only",
+            "trigger_only",
+            "dilu_style_memory",
+            "simple_risk_model",
+        }
+        if not required.issubset(baseline_variants):
+            issues.append("strong-baseline matrix is missing a required method")
+        if "event_triggered" not in llm_policies:
+            issues.append("strong-baseline matrix must retain the full method's event-triggered policy")
+
+    if role == "action_comparison":
+        if datasets != set(CORE_DATASETS) or profiles != set(CORE_PROFILES):
+            issues.append("action comparison must cover the three datasets and driver profiles")
+        if limits != {"0"} or baseline_variants != {"responsivegpt_full", "dilu_style_memory"}:
+            issues.append("action comparison requires full and DiLu on all selected episodes")
+
+    if role == "dilu_embedding_comparison":
+        if datasets != set(CORE_DATASETS) or profiles != set(CORE_PROFILES):
+            issues.append("embedding comparison must cover the three datasets and profiles")
+        if limits != {"0"} or baseline_variants != {
+            "dilu_style_zero_shot", "dilu_style_nomic_embed_text", "dilu_style_ada002_hypothesis"
+        }:
+            issues.append("embedding comparison requires exactly zero-shot, Nomic and Ada002 hypothesis")
+
 
 def audit_config(path: Path) -> dict:
     if path.stem in SKIP_CONFIG_NAMES:
@@ -357,6 +396,7 @@ def audit_config(path: Path) -> dict:
     planning_modes = {job.planning_mode for job in jobs}
     llm_policies = {job.llm_policy for job in jobs}
     llm_policy_variants = {job.llm_policy_variant for job in jobs}
+    baseline_variants = {job.baseline_variant for job in jobs}
     limits = {job.limit for job in jobs}
     modes = {job.mode for job in jobs}
     profile_learner_values = {
@@ -401,6 +441,65 @@ def audit_config(path: Path) -> dict:
         issues.append("one or more jobs do not use the approved fixed-window cornercase dataset paths")
     if balanced_sample_paths:
         issues.append("uses balanced paper_samples, which is not part of the current main benchmark")
+    if role in {"strong_baselines", "action_comparison", "dilu_embedding_comparison"}:
+        from ..application.baselines import SimpleRiskModel, recording_id_from_metadata, is_dilu_method
+        from ..application.dilu_baseline import load_baseline_memory
+        from ..interface.adapters.adapter_factory import build_event_adapter
+        checked = set()
+        checked_dilu = set()
+        for job in jobs:
+            memory_key = (job.dataset, job.baseline_variant, job.extra_args.get("dilu_memory_path", ""),
+                          job.extra_args.get("dilu_few_shot_num", 3))
+            if is_dilu_method(job.baseline_variant) and memory_key not in checked_dilu:
+                checked_dilu.add(memory_key)
+                try:
+                    shots = int(job.extra_args.get("dilu_few_shot_num", 3))
+                    memory = load_baseline_memory(job.baseline_variant,
+                                                  job.extra_args.get("dilu_memory_path", ""), shots)
+                    if memory is None and job.baseline_variant != "dilu_style_zero_shot":
+                        raise ValueError("formal memory baseline requires nonempty few-shot examples")
+                    if memory is not None:
+                        adapter = build_event_adapter(job.dataset, job.summary_csv)
+                        memory.validate_evaluation_recordings(
+                            [recording_id_from_metadata(adapter.row_metadata(row)) for row in adapter.iter_rows()],
+                            dataset=job.dataset,
+                        )
+                except (ValueError, KeyError, OSError) as exc:
+                    issues.append(f"DiLu seed memory not ready for {job.dataset}/{job.baseline_variant}: {exc}")
+            if job.baseline_variant == "responsivegpt_full" and (
+                not job.use_planning_thread or not int(job.extra_args.get("planning_peek", 1))
+            ):
+                issues.append("full method requires coupled planning (planning_peek=1)")
+            if job.baseline_variant == "simple_risk_model" and job.dataset not in checked:
+                checked.add(job.dataset)
+                try:
+                    model = SimpleRiskModel.load(job.extra_args.get("baseline_model_path", ""))
+                    if "physical_proxy" in model.training_metadata.get("label_sources", []):
+                        raise ValueError("physical_proxy model is diagnostic only, not a formal supervised artifact")
+                    model.validate_formal_supervision()
+                    adapter = build_event_adapter(job.dataset, job.summary_csv)
+                    model.validate_evaluation_recordings(
+                        [recording_id_from_metadata(adapter.row_metadata(row)) for row in adapter.iter_rows()],
+                        dataset=job.dataset,
+                    )
+                except (ValueError, KeyError, OSError) as exc:
+                    issues.append(f"supervised artifact not ready for {job.dataset}: {exc}")
+
+    if role in {"action_comparison", "dilu_embedding_comparison"}:
+        intervals = set()
+        for job in jobs:
+            extra = job.extra_args or {}
+            if extra.get("frame_selection") != "all":
+                issues.append("action comparison requires all adapter-usable frames")
+            if job.baseline_variant == "responsivegpt_full":
+                if str(extra.get("action_output", 0)) != "1":
+                    issues.append("full comparator must produce native actions")
+                interval = int(extra.get("action_decision_interval_frames", 25))
+            else:
+                interval = int(extra.get("dilu_decision_interval_frames", 25))
+            intervals.add(interval)
+        if len(intervals) != 1 or min(intervals, default=0) <= 0:
+            issues.append("action comparators require matched positive source-frame cadence")
 
     fields = {
         "config_path": str(path),
@@ -415,6 +514,7 @@ def audit_config(path: Path) -> dict:
         "modes": _as_sorted(modes),
         "llm_policies": _as_sorted(llm_policies),
         "llm_policy_variants": _as_sorted(llm_policy_variants),
+        "baseline_variants": _as_sorted(baseline_variants),
         "limits": _as_sorted(limits),
         "profile_learner_values": _as_sorted(profile_learner_values),
         "profile_protocol_values": _as_sorted(profile_protocol_values),
@@ -444,6 +544,8 @@ def audit_config(path: Path) -> dict:
 
     status = "pass" if not issues else "fail"
     recommendation = "keep" if status == "pass" else "delete_or_move_out_of_active_configs"
+    if role in {"strong_baselines", "action_comparison"} and issues:
+        recommendation = "fix_protocol_or_prepare_models_then_reaudit"
     fields.update({
         "status": status,
         "issue_count": len(issues),
@@ -521,6 +623,7 @@ def make_plan_coverage_rows(config_rows: list[dict], data_rows: list[dict]) -> l
     profile_learning = _row_by_role(config_rows, "profile_learning_ablation")
     robustness = _row_by_role(config_rows, "robustness_repeats")
     adaptation_budget = _row_by_role(config_rows, "profile_adaptation_budget_curve")
+    strong_baselines = _row_by_role(config_rows, "strong_baselines")
 
     rows = [
         {
@@ -555,6 +658,34 @@ def make_plan_coverage_rows(config_rows: list[dict], data_rows: list[dict]) -> l
             "evidence": (
                 f"jobs={main.get('job_count')}; datasets={main.get('datasets')}; "
                 f"profiles={main.get('profiles')}; rag={main.get('rag_variants')}"
+            ),
+        },
+        {
+            "audit_item": "strong_baseline_matrix_ready",
+            "status": _pass_fail(
+                strong_baselines.get("status") == "pass"
+                and int(strong_baselines.get("job_count") or 0) == 45
+                and int(strong_baselines.get("covers_all_core_datasets") or 0) == 1
+                and int(strong_baselines.get("covers_all_driver_profiles") or 0) == 1
+                and {
+                    "responsivegpt_full",
+                    "rule_only",
+                    "trigger_only",
+                    "dilu_style_memory",
+                    "simple_risk_model",
+                }.issubset(
+                    set(
+                        str(
+                            strong_baselines.get("baseline_variants") or ""
+                        ).split(",")
+                    )
+                )
+            ),
+            "evidence": (
+                f"jobs={strong_baselines.get('job_count')}; "
+                f"datasets={strong_baselines.get('datasets')}; "
+                f"profiles={strong_baselines.get('profiles')}; "
+                f"methods={strong_baselines.get('baseline_variants')}"
             ),
         },
         {
@@ -754,6 +885,7 @@ def run_audit(config_dir: str, out_dir: str, episode_audit_dir: str) -> dict:
         "modes",
         "llm_policies",
         "llm_policy_variants",
+        "baseline_variants",
         "limits",
         "profile_learner_values",
         "profile_protocol_values",

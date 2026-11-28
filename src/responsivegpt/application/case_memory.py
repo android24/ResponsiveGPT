@@ -1,6 +1,7 @@
 import json
 import math
 from dataclasses import dataclass, field
+from .baselines import recording_id_from_metadata
 
 
 def _safe_float(value, default: float = 0.0) -> float:
@@ -36,6 +37,8 @@ class CaseMemoryMatch:
                 "max_physical_risk_index"
             ),
             "dominant_action": self.summary.get("dominant_action"),
+            "risk_action": self.summary.get("risk_action"),
+            "reflection": self.summary.get("reflection"),
             "planning_strategy": self.summary.get("planning_strategy"),
             "profile_name": self.summary.get("profile_name"),
         }
@@ -54,6 +57,10 @@ class CausalCaseMemory:
     novelty_frames: int = 0
     used_frames: int = 0
     similarity_sum: float = 0.0
+    prompt_frames: int = 0
+    rule_changed_frames: int = 0
+    exclude_same_recording: bool = False
+    read_only: bool = False
 
     def retrieve(self, query: dict, current_event_index: int) -> dict:
         if not self.enabled:
@@ -66,6 +73,15 @@ class CausalCaseMemory:
             if int(
                 record.get("memory_order", record.get("event_index", -1))
             ) < int(current_event_index)
+            and (
+                not self.exclude_same_recording
+                or (
+                    query.get("recording_id") is not None
+                    and record.get("recording_id") is not None
+                    and (record.get("dataset"), record["recording_id"])
+                    != (query.get("dataset"), query["recording_id"])
+                )
+            )
         ]
         scored = [
             CaseMemoryMatch(
@@ -85,7 +101,6 @@ class CausalCaseMemory:
 
         if matches:
             self.hits += 1
-            self.used_frames += 1
             self.similarity_sum += matches[0].similarity
         else:
             self.misses += 1
@@ -100,7 +115,23 @@ class CausalCaseMemory:
             "best_similarity": round(best_similarity, 4),
             "matches": [item.to_prompt_hint() for item in matches],
             "leakage_guard": "only_prior_events_no_ground_truth_labels",
+            "exclude_same_recording": self.exclude_same_recording,
         }
+
+    def record_usage(self, *, prompt_injected=False, accepted=False, rule_changed=False):
+        self.prompt_frames += int(prompt_injected)
+        self.used_frames += int(accepted)
+        self.rule_changed_frames += int(rule_changed)
+
+    def export_counters(self):
+        return {key: getattr(self, key) for key in (
+            "queries", "hits", "misses", "novelty_frames", "used_frames",
+            "similarity_sum", "prompt_frames", "rule_changed_frames",
+        )}
+
+    def import_counters(self, state):
+        for key in self.export_counters():
+            setattr(self, key, state.get(key, 0))
 
     def add_episode(
         self,
@@ -115,6 +146,8 @@ class CausalCaseMemory:
         planning_records: list[dict],
         risk_phase_counts: dict,
     ) -> dict | None:
+        if self.read_only:
+            raise PermissionError('Frozen evaluation user memory is read-only')
         if not self.enabled:
             return None
         record = build_case_memory_record(
@@ -139,6 +172,9 @@ class CausalCaseMemory:
             "hits": self.hits,
             "misses": self.misses,
             "used_frames": self.used_frames,
+            "prompt_frames": self.prompt_frames,
+            "rule_changed_frames": self.rule_changed_frames,
+            "exclude_same_recording": self.exclude_same_recording,
             "novelty_frames": self.novelty_frames,
             "hit_rate": self.hits / self.queries if self.queries else 0.0,
             "novelty_rate": (
@@ -213,6 +249,7 @@ def build_case_memory_query(
             int(memory_order) if memory_order is not None else int(event_index)
         ),
         "dataset": dataset,
+        "recording_id": recording_id_from_metadata(metadata),
         "event_type": metadata.get("eventType") or metadata.get("event_type") or "",
         "pair_type": metadata.get("pair_type") or "",
         "dominant_risk_phase": risk_phase,
@@ -258,6 +295,11 @@ def build_case_memory_record(
         if isinstance(decision, dict)
     ]
     dominant_action = _dominant_value(actions)
+    risk_actions = [
+        str(decision.get("recommended_action") or "")
+        for metric, decision in zip(frame_safety_metrics, decisions)
+        if _safe_float(getattr(metric, "physical_risk_index", None)) >= 0.65
+    ]
     strategies = []
     for item in planning_records:
         planning = item.get("planning") if isinstance(item, dict) else {}
@@ -275,6 +317,7 @@ def build_case_memory_record(
             int(memory_order) if memory_order is not None else int(event_index)
         ),
         "dataset": dataset,
+        "recording_id": recording_id_from_metadata(metadata),
         "event_type": metadata.get("eventType") or metadata.get("event_type") or "",
         "pair_type": metadata.get("pair_type") or "",
         "profile_name": profile_name,
@@ -288,6 +331,7 @@ def build_case_memory_record(
         "avg_ego_speed_mps": _avg_scene_value(decisions, "ego_speed_mps"),
         "avg_headway_m": _avg_scene_value(decisions, "headway_m"),
         "dominant_action": _compact_text(dominant_action),
+        "risk_action": _compact_text(_dominant_value(risk_actions)),
         "planning_strategy": _compact_text(_dominant_value(strategies)),
         "risk_phase_counts": dict(risk_phase_counts or {}),
         "leakage_guard": "no_dataset_risk_label_no_episode_prediction",
@@ -300,14 +344,17 @@ def case_memory_hint_text(memory_result: dict, max_chars: int = 900) -> str:
         return ""
     payload = {
         "causal_case_memory": {
-            "matches": memory_result.get("matches", []),
+            "matches": list(memory_result.get("matches", [])),
             "leakage_guard": memory_result.get("leakage_guard"),
         }
     }
-    text = json.dumps(payload, ensure_ascii=False, sort_keys=True)
-    if len(text) > max_chars:
-        text = text[:max_chars] + "..."
-    return text
+    matches = payload["causal_case_memory"]["matches"]
+    while matches:
+        text = json.dumps(payload, ensure_ascii=False, sort_keys=True)
+        if len(text) <= max_chars:
+            return text
+        matches.pop()
+    return ""
 
 
 def _dominant_value(values):

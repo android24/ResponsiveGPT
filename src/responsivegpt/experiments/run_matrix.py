@@ -17,7 +17,7 @@ from .experiment_fingerprint import (
     build_job_fingerprint,
     fingerprint_is_compatible,
 )
-from .io_utils import append_jsonl, ensure_dir, load_json, read_jsonl
+from .io_utils import append_jsonl, ensure_dir, load_json, read_jsonl, write_json
 from .validate_runs import validate_run_dir
 
 
@@ -168,6 +168,8 @@ def _job_command(
         job.sequence_root,
         "--profile_name",
         job.profile_name,
+        "--baseline_variant",
+        job.baseline_variant,
         "--use_retriever",
         str(job.use_retriever),
         "--rag_mode",
@@ -295,7 +297,7 @@ def _run_job_streaming(cmd: list[str], stdout_path: Path, stderr_path: Path, tim
             return proc.returncode if proc.returncode is not None else -9, True
 
 
-def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) -> Path:
+def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False, job_validator=None) -> Path:
     config = load_config(config_path)
     jobs = expand_jobs(config)
     fingerprints = {
@@ -304,6 +306,8 @@ def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) 
     }
     defaults = dict(config.get("defaults", {}) or {})
     job_timeout_s = int(defaults.get("job_timeout_s", 0) or 0)
+    stop_on_failure = bool(defaults.get("stop_on_failure", False))
+    stop_on_quality_failure = bool(defaults.get("stop_on_quality_failure", False))
 
     experiment_dir = ensure_dir(Path("runs") / "experiments" / str(config["name"]))
     stdout_dir = ensure_dir(experiment_dir / "stdout")
@@ -326,6 +330,7 @@ def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) 
         else set()
     )
 
+    attempted, stopped_reason = [], None
     for idx, job in enumerate(jobs, 1):
         fingerprint = fingerprints[job.job_id]
         resume_run_dir = ensure_dir(
@@ -345,6 +350,7 @@ def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) 
             continue
 
         print(f"[RUN] {idx}/{len(jobs)} {job.job_id}")
+        attempted.append(job.job_id)
         append_jsonl(status_path, {
             "timestamp": datetime.now().isoformat(timespec="seconds"),
             "job_id": job.job_id,
@@ -392,6 +398,15 @@ def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) 
         if returncode == 0 and run_dir:
             validation = validate_run_dir(run_dir, job.to_dict())
             valid = bool(validation.get("execution_valid", validation.get("valid")))
+            if valid and job_validator is not None:
+                try:
+                    findings = job_validator(run_dir, job.to_dict())
+                except Exception as exc:
+                    findings = [f"technical_validator_error: {type(exc).__name__}: {exc}"]
+                validation["technical_acceptance_failures"] = findings
+                if findings:
+                    validation["quality_gate_pass"] = False
+                    validation["quality_failures"] = list(validation.get("quality_failures") or []) + findings
 
         status = "completed" if returncode == 0 else "failed"
         append_jsonl(status_path, {
@@ -425,6 +440,19 @@ def run_matrix(config_path: str, *, resume: bool = True, dry_run: bool = False) 
         else:
             print(f"[OK] {job.job_id} -> {run_dir}")
 
+        if ((stop_on_failure and (returncode != 0 or not valid))
+                or (stop_on_quality_failure and validation.get("quality_gate_pass") is False)):
+            stopped_reason = {"job_id": job.job_id, "returncode": returncode,
+                              "execution_valid": valid, "quality_gate_pass": validation.get("quality_gate_pass")}
+            print(f"[STOP] Pilot gate failed at {job.job_id}; remaining jobs were not started.")
+            break
+
+    write_json(experiment_dir / "matrix_execution.json", {
+        "expected_jobs": len(jobs), "dry_run": dry_run, "attempted_job_ids": attempted,
+        "previously_completed_job_ids": sorted(completed), "stop_reason": stopped_reason,
+        "unstarted_job_ids": [job.job_id for job in jobs if job.job_id not in set(attempted) | completed],
+    })
+
     if not dry_run:
         aggregate_experiment(experiment_dir)
 
@@ -444,6 +472,8 @@ def main():
         dry_run=args.dry_run,
     )
     print(f"Experiment output: {experiment_dir}")
+    if load_json(experiment_dir / "matrix_execution.json").get("stop_reason"):
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

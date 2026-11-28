@@ -1,0 +1,8 @@
+{
+  "schema_version": "responsivegpt_cloud_backbone_v1",
+  "family": "claude",
+  "model": "claude-sonnet-5-5",
+  "transport": "anthropic_messages",
+  "generation": {"thinking_type": "between_tools", "effort": "medium"},
+  "reported_model_ids": ["claude-sonnet-5-5"]
+}

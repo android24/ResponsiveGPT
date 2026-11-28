@@ -7,7 +7,7 @@ from pathlib import Path
 from .io_utils import write_json
 
 
-ANALYSIS_VERSION = "responsivegpt_analysis_v4"
+ANALYSIS_VERSION = "responsivegpt_analysis_v5_metrics_v2"
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 ANALYSIS_FILES = (
     "src/responsivegpt/experiments/aggregate_runs.py",
@@ -18,6 +18,12 @@ ANALYSIS_FILES = (
     "src/responsivegpt/experiments/statistical_tests.py",
     "src/responsivegpt/experiments/validate_runs.py",
     "src/responsivegpt/experiments/weighted_estimator.py",
+    "src/responsivegpt/experiments/aggregate_shards.py",
+    "src/responsivegpt/experiments/aggregation_identity.py",
+    "src/responsivegpt/experiments/analysis_destination.py",
+    "src/responsivegpt/evaluation/metric_observation.py",
+    "src/responsivegpt/evaluation/evaluation_clock.py",
+    "src/responsivegpt/evaluation/request_latency.py",
 )
 
 
@@ -50,10 +56,13 @@ def _runtime_environment() -> dict:
 def write_analysis_provenance(
     experiment_dir: str | Path,
     statuses: list[dict],
+    *,
+    input_dir: str | Path | None = None,
 ) -> dict:
     experiment_dir = Path(experiment_dir)
     if not experiment_dir.is_absolute():
         experiment_dir = PROJECT_ROOT / experiment_dir
+    source_dir=Path(input_dir) if input_dir is not None else experiment_dir
     analysis_hashes = {
         path: _file_sha256(PROJECT_ROOT / path)
         for path in ANALYSIS_FILES
@@ -80,6 +89,8 @@ def write_analysis_provenance(
                 "experiment_fingerprint", ""
             ),
             "summary_sha256": _file_sha256(run_dir / "summary.json"),
+            "request_ledger_sha256":_file_sha256(run_dir/'requests.sqlite'),
+            "selection_manifest_sha256":_file_sha256(run_dir/'selection_manifest.json'),
             "episode_summary_sha256": _file_sha256(
                 run_dir / "episode_summary.jsonl"
             ),
@@ -88,27 +99,31 @@ def write_analysis_provenance(
             ),
         })
     output_hashes = {}
-    for path in sorted(experiment_dir.iterdir()):
+    for path in sorted(experiment_dir.rglob('*')):
         if (
             path.is_file()
             and path.name != "analysis_provenance.json"
             and path.suffix in {".csv", ".json", ".md"}
         ):
-            output_hashes[path.name] = _file_sha256(path)
+            output_hashes[str(path.relative_to(experiment_dir))] = _file_sha256(path)
     payload = {
         "analysis_version": ANALYSIS_VERSION,
+        "input_dir":str(source_dir.resolve()),
+        "output_dir":str(experiment_dir.resolve()),
+        "metric_version": "responsivegpt_metrics_v2_clock_missingness",
+        "latency_quantile": "nearest_rank over unique measured ended local requests; success/failure included, unknown/censored coverage separate",
         "analysis_source_sha256": analysis_hashes,
         "config_snapshot_sha256": _file_sha256(
-            experiment_dir / "config.snapshot.json"
+            source_dir / "config.snapshot.json"
         ),
         "job_manifest_sha256": _file_sha256(
-            experiment_dir / "job_manifest.jsonl"
+            source_dir / "job_manifest.jsonl"
         ),
         "job_fingerprints_sha256": _file_sha256(
-            experiment_dir / "job_fingerprints.json"
+            source_dir / "job_fingerprints.json"
         ),
         "experiment_identity_sha256": _file_sha256(
-            experiment_dir / "experiment_identity.json"
+            source_dir / "experiment_identity.json"
         ),
         "requirements_sha256": _file_sha256(
             PROJECT_ROOT / "requirements.txt"

@@ -1,6 +1,8 @@
 import argparse
 import csv
+import json
 from pathlib import Path
+from ..application.online_inputs import RISK_INPUT_PROTOCOL
 
 from .io_utils import load_json, read_jsonl, write_csv
 from .make_paper_tables import (
@@ -12,6 +14,7 @@ from .make_paper_tables import (
     make_profile_learning_ablation_table,
     make_budget_match_audit,
     make_weighted_primary_table,
+    make_strong_baseline_table,
 )
 from .rag_evidence_audit import make_rag_evidence_tables
 from .report_writer import write_report
@@ -22,6 +25,7 @@ from .statistical_tests import (
     make_significance_tables,
     make_profile_learning_significance_tables,
     make_weighted_significance_tables,
+    make_strong_baseline_significance_tables,
 )
 from .validate_runs import (
     matrix_completion_status,
@@ -97,6 +101,8 @@ def _load_fresh_cached_rag_evidence(
 
 
 AGGREGATE_FIELDS = [
+    "metric_version","method_version","qualification_version","technical_complete","evaluation_valid","claim_supported","result_readiness",
+    "aggregation_identity_json","aggregation_identity_hash","metric_observations_json","run_id","dry_run","inspect_only","pilot",
     "job_id",
     "valid",
     "execution_valid",
@@ -106,7 +112,17 @@ AGGREGATE_FIELDS = [
     "run_dir",
     "dataset",
     "mode",
+    "input_protocol",
+    "current_frame_input_eligible",
+    "input_selection_scope",
     "profile_name",
+    "baseline_variant",
+    "output_contract",
+    "dilu_upstream_commit",
+    "dilu_memory_sha256",
+    "dilu_decision_count",
+    "dilu_action_flip_rate_per_decision",
+    "dilu_embedding_total_tokens",
     "use_profile_learner",
     "profile_protocol_enabled",
     "profile_protocol_pilot_limited",
@@ -198,6 +214,9 @@ AGGREGATE_FIELDS = [
     "avg_overreaction_rate",
     "avg_reaction_success_rate",
     "avg_reaction_delay_frames",
+    "avg_reaction_delay_source_frames",
+    "avg_reaction_delay_steps",
+    "avg_reaction_delay_s",
     "avg_decision_flip_rate",
     "avg_planning_precision",
     "avg_decision_intervention_rate",
@@ -216,6 +235,8 @@ AGGREGATE_FIELDS = [
     "non_llm_frame_rate",
     "reactive_total_tokens",
     "planning_total_tokens",
+    "reflection_total_tokens",
+    "all_context_total_tokens",
     "reactive_latency_ms_p50",
     "reactive_latency_ms_p95",
     "planning_latency_ms_p50",
@@ -244,6 +265,12 @@ AGGREGATE_FIELDS = [
     "output_invalid_citation_frame_rate",
     "citation_precision",
     "avg_evidence_per_frame",
+    "native_rag_decision_count",
+    "native_evidence_usage_rate",
+    "native_raw_invalid_citation_rate",
+    "native_output_invalid_citation_rate",
+    "reused_rag_frame_count",
+    "reused_raw_invalid_citation_count",
 ]
 
 
@@ -265,7 +292,16 @@ def _mean(values):
     return sum(values) / len(values) if values else None
 
 
+def _has_current_frame_inputs(row: dict) -> bool:
+    return (str(row.get("current_frame_input_eligible", "")).lower() in {"true", "1"}
+            and row.get("input_protocol") == RISK_INPUT_PROTOCOL)
+
+
 def _is_formal_performance_row(row: dict) -> bool:
+    if row.get("qualification_version"):
+        return str(row.get("evaluation_valid","")).lower() in {"true","1"} and str(row.get("technical_complete","")).lower() in {"true","1"} and row.get("result_readiness")=="PRIMARY_READY"
+    if not _has_current_frame_inputs(row):
+        return False
     enabled = str(
         row.get("profile_protocol_enabled", "")
     ).strip().lower() in {"1", "true"}
@@ -285,6 +321,8 @@ def _row_from_status(status: dict) -> dict | None:
         return None
 
     summary = load_json(summary_path)
+    config_path=Path(run_dir)/'config.json'
+    config=load_json(config_path) if config_path.is_file() else {}
     job = status.get("job", {}) or {}
     extra_args = job.get("extra_args", {}) or {}
     validation = validate_run_dir(run_dir, job)
@@ -295,7 +333,23 @@ def _row_from_status(status: dict) -> dict | None:
         return None
     decision_metrics = _decision_episode_metrics(Path(run_dir))
 
+    observations={}
+    for section in ('global_safety','global_alignment','global_behavior','global_planning'):
+        observations.update((summary.get(section) or {}).get('metric_observations') or {})
+    identity=summary.get('aggregation_identity') or config.get('aggregation_identity')
     return {
+        'metric_version':summary.get('metric_version','legacy_metrics_unversioned'),
+        'method_version':summary.get('method_version') or (config.get('run_identity') or {}).get('method_version','legacy_method_unversioned'),
+        'qualification_version':summary.get('qualification_version'),
+        'technical_complete':summary.get('technical_complete'),
+        'evaluation_valid':summary.get('evaluation_valid'),'claim_supported':summary.get('claim_supported'),
+        'result_readiness':summary.get('result_readiness'),
+        'aggregation_identity_json':json.dumps(identity,sort_keys=True) if identity else None,
+        'aggregation_identity_hash':(identity or {}).get('sha256'),
+        'metric_observations_json':json.dumps(observations,sort_keys=True),
+        'run_id':config.get('run_id'),
+        'dry_run':summary.get('dry_run',False),'inspect_only':summary.get('inspect_only',False),
+        'pilot':bool((summary.get('profile_protocol') or {}).get('pilot_limited')) or bool((config.get('selection_config') or {}).get('limit')),
         "job_id": status.get("job_id"),
         "valid": execution_valid,
         "execution_valid": execution_valid,
@@ -307,7 +361,20 @@ def _row_from_status(status: dict) -> dict | None:
         "run_dir": run_dir,
         "dataset": job.get("dataset", summary.get("dataset")),
         "mode": job.get("mode", summary.get("mode", "")),
+        "input_protocol": _get_nested(summary, "input_policy", "protocol"),
+        "current_frame_input_eligible": _get_nested(summary, "input_policy", "current_frame_input_eligible"),
+        "input_selection_scope": _get_nested(summary, "input_policy", "selection_scope"),
         "profile_name": job.get("profile_name", summary.get("profile_name")),
+        "baseline_variant": job.get(
+            "baseline_variant",
+            summary.get("baseline_variant", "responsivegpt_full"),
+        ),
+        "output_contract": "discrete_actions_only" if summary.get("dilu") else "risk_feedback",
+        "dilu_upstream_commit": (summary.get("dilu") or {}).get("upstream_commit", ""),
+        "dilu_memory_sha256": (summary.get("dilu") or {}).get("memory_sha256", ""),
+        "dilu_decision_count": (summary.get("dilu") or {}).get("decision_count"),
+        "dilu_action_flip_rate_per_decision": (summary.get("dilu") or {}).get("action_flip_rate_per_decision"),
+        "dilu_embedding_total_tokens": (summary.get("dilu") or {}).get("embedding_total_tokens"),
         "use_profile_learner": extra_args.get(
             "use_profile_learner",
             (summary.get("ablation") or {}).get(
@@ -490,6 +557,9 @@ def _row_from_status(status: dict) -> dict | None:
             summary, "global_behavior", "avg_reaction_success_rate"
         ),
         "avg_reaction_delay_frames": _get_nested(summary, "global_behavior", "avg_reaction_delay_frames"),
+        "avg_reaction_delay_source_frames": _get_nested(summary, "global_behavior", "avg_reaction_delay_source_frames"),
+        "avg_reaction_delay_steps": _get_nested(summary, "global_behavior", "avg_reaction_delay_steps"),
+        "avg_reaction_delay_s": _get_nested(summary, "global_behavior", "avg_reaction_delay_s"),
         "avg_decision_flip_rate": _get_nested(summary, "global_behavior", "avg_decision_flip_rate"),
         "avg_planning_precision": _get_nested(
             summary, "global_planning", "avg_planning_precision"
@@ -558,6 +628,8 @@ def _row_from_status(status: dict) -> dict | None:
         "planning_total_tokens": _get_nested(
             summary, "token_time_efficiency", "planning_total_tokens"
         ),
+        "reflection_total_tokens": _get_nested(summary, "token_time_efficiency", "reflection_total_tokens"),
+        "all_context_total_tokens": _get_nested(summary, "token_time_efficiency", "all_context_total_tokens"),
         "reactive_latency_ms_p50": _get_nested(
             summary, "token_time_efficiency", "reactive_latency_ms_p50"
         ),
@@ -632,6 +704,20 @@ def _row_from_status(status: dict) -> dict | None:
             summary, "global_rag", "citation_precision"
         ),
         "avg_evidence_per_frame": _get_nested(summary, "global_rag", "avg_evidence_per_frame"),
+        "native_rag_decision_count": _get_nested(summary, "global_rag", "native_decisions", "count"),
+        "native_evidence_usage_rate": _get_nested(
+            summary, "global_rag", "native_decisions", "rates", "evidence_usage_rate"
+        ),
+        "native_raw_invalid_citation_rate": _get_nested(
+            summary, "global_rag", "native_decisions", "rates", "raw_invalid_citation_attempt_rate"
+        ),
+        "native_output_invalid_citation_rate": _get_nested(
+            summary, "global_rag", "native_decisions", "rates", "output_invalid_citation_frame_rate"
+        ),
+        "reused_rag_frame_count": _get_nested(summary, "global_rag", "reused_decision_frames", "count"),
+        "reused_raw_invalid_citation_count": _get_nested(
+            summary, "global_rag", "reused_decision_frames", "raw_invalid_count"
+        ),
     }
 
 
@@ -640,70 +726,62 @@ def aggregate_experiment(
     *,
     rebuild_aggregate: bool = False,
     rebuild_weighted: bool = False,
+    output_dir: str | Path | None = None,
 ) -> list[dict]:
     experiment_dir = Path(experiment_dir)
-    validate_experiment_dir(experiment_dir)
-    completion = matrix_completion_status(experiment_dir)
+    from .analysis_destination import new_analysis_directory
+    destination = new_analysis_directory("aggregate", output_dir)
+    validate_experiment_dir(experiment_dir, output_dir=destination)
+    completion = matrix_completion_status(experiment_dir, output_dir=destination)
 
     usable_statuses = latest_usable_completed_statuses(experiment_dir)
-    rows = [] if rebuild_aggregate else _load_fresh_cached_aggregate_rows(
-        experiment_dir
-    )
-    if rows:
-        print("[INFO] Reusing cached aggregate summary.")
-    else:
-        for status in usable_statuses:
-            row = _row_from_status(status)
-            if row is not None:
-                rows.append(row)
-        write_csv(
-            experiment_dir / "aggregate_summary.csv",
-            rows,
-            fieldnames=AGGREGATE_FIELDS,
-        )
+    # Metric v2 always reads raw runs; historical derived tables are inputs only
+    # to explicit legacy tools and cannot be silently reused or overwritten.
+    rows = []
+    for status in usable_statuses:
+        row = _row_from_status(status)
+        if row is not None:
+            rows.append(row)
+    write_csv(destination / "aggregate_summary.csv", rows, fieldnames=AGGREGATE_FIELDS)
     formal_rows = [
         row for row in rows if _is_formal_performance_row(row)
     ]
 
-    rag_table = make_rag_ablation_table(formal_rows, experiment_dir)
+    rag_table = make_rag_ablation_table(formal_rows, destination)
     cross_dataset_table = make_cross_dataset_table(
-        formal_rows, experiment_dir
+        formal_rows, destination
     )
     profile_table = make_profile_adaptation_table(
-        formal_rows, experiment_dir
+        formal_rows, destination
     )
     profile_learning_table = make_profile_learning_ablation_table(
-        formal_rows, experiment_dir
+        formal_rows, destination
     )
     budget_match_audit = make_budget_match_audit(
-        formal_rows, experiment_dir
+        formal_rows, destination
     )
     mode_table = make_mode_comparison_table(
-        formal_rows, experiment_dir
+        rows, destination
     )
     significance_table = make_significance_tables(
-        formal_rows, experiment_dir
+        formal_rows, destination
     )
     weighted_rows = []
     weighted_observation_path = (
-        experiment_dir / "weighted_episode_observations.csv"
+        destination / "weighted" / "weighted_episode_observations.csv"
     )
-    if completion.get("primary_matrix_ready", False):
-        if not rebuild_weighted:
-            weighted_rows = _load_cached_weighted_rows(experiment_dir)
-            if weighted_rows:
-                print("[INFO] Reusing cached design-weighted estimates.")
-        if not weighted_rows:
-            try:
-                weighted_rows, _ = build_weighted_estimates(experiment_dir)
-            except FileNotFoundError as exc:
-                print(f"[INFO] Design-weighted estimates unavailable: {exc}")
+    input_policy_ready = bool(rows) and all(_has_current_frame_inputs(row) for row in rows)
+    if completion.get("primary_matrix_ready", False) and input_policy_ready:
+        try:
+            weighted_rows, _ = build_weighted_estimates(experiment_dir, output_dir=destination / "weighted")
+        except FileNotFoundError as exc:
+            print(f"[INFO] Design-weighted estimates unavailable: {exc}")
     else:
-        clear_weighted_outputs(experiment_dir)
+        clear_weighted_outputs(destination)
         print(
             "[WARN] Primary matrix is not ready; weighted tables and "
             "significance claims are suppressed. "
-            f"completion={completion}"
+            f"completion={completion}, current_frame_input_ready={input_policy_ready}"
         )
     weighted_observation_rows = (
         _read_csv_rows(weighted_observation_path)
@@ -711,58 +789,66 @@ def aggregate_experiment(
         else []
     )
     weighted_primary_table = make_weighted_primary_table(
-        weighted_rows, experiment_dir
+        weighted_rows, destination
+    )
+    strong_baseline_table = make_strong_baseline_table(
+        formal_rows, destination
     )
     profile_adaptation_budget_curve = (
         make_profile_adaptation_budget_curve(
-            formal_rows, weighted_rows, experiment_dir
+            formal_rows, weighted_rows, destination
         )
     )
     profile_adaptation_budget_significance = (
         make_profile_adaptation_budget_significance(
             weighted_rows,
-            experiment_dir,
+            destination,
             observation_rows=weighted_observation_rows,
         )
         if completion.get("primary_matrix_ready", False)
         else make_profile_adaptation_budget_significance(
-            [], experiment_dir
+            [], destination
         )
     )
     weighted_significance_table = make_weighted_significance_tables(
         weighted_rows,
-        experiment_dir,
+        destination,
+        observation_rows=weighted_observation_rows,
+    )
+    strong_baseline_significance = make_strong_baseline_significance_tables(
+        weighted_rows,
+        destination,
         observation_rows=weighted_observation_rows,
     )
     planning_significance_table = make_planning_significance_tables(
         weighted_rows,
-        experiment_dir,
+        destination,
         observation_rows=weighted_observation_rows,
     )
     memory_budget_significance_table = (
         make_memory_budget_significance_tables(
             weighted_rows,
-            experiment_dir,
+            destination,
             observation_rows=weighted_observation_rows,
         )
     )
     profile_learning_significance = (
         make_profile_learning_significance_tables(
             weighted_rows,
-            experiment_dir,
+            destination,
             observation_rows=weighted_observation_rows,
         )
     )
-    cached_rag_evidence = _load_fresh_cached_rag_evidence(experiment_dir)
+    cached_rag_evidence = _load_fresh_cached_rag_evidence(destination)
     if cached_rag_evidence is not None:
         print("[INFO] Reusing cached RAG evidence audit.")
         rag_evidence_summary, rag_top_evidence = cached_rag_evidence
     else:
         rag_evidence_summary, rag_top_evidence = make_rag_evidence_tables(
-            formal_rows, experiment_dir
+            formal_rows, destination
         )
     write_report(
-        experiment_dir,
+        destination,
         rows,
         rag_table,
         cross_dataset_table=cross_dataset_table,
@@ -776,6 +862,8 @@ def aggregate_experiment(
         significance_table=significance_table,
         weighted_primary_table=weighted_primary_table,
         weighted_significance_table=weighted_significance_table,
+        strong_baseline_table=strong_baseline_table,
+        strong_baseline_significance=strong_baseline_significance,
         planning_significance_table=planning_significance_table,
         memory_budget_significance_table=memory_budget_significance_table,
         rag_evidence_summary=rag_evidence_summary,
@@ -787,16 +875,18 @@ def aggregate_experiment(
     try:
         from .paper_figure_plotter import build_paper_figures
 
-        build_paper_figures(experiment_dir)
+        build_paper_figures(destination)
     except Exception as exc:
         print(f"[WARN] Paper figure generation failed: {exc}")
-    write_analysis_provenance(experiment_dir, usable_statuses)
+    write_analysis_provenance(destination, usable_statuses, input_dir=experiment_dir)
+    print(f"Analysis written to {destination}")
     return rows
 
 
 def main():
     parser = argparse.ArgumentParser(description="Aggregate ResponsiveGPT experiment matrix outputs.")
     parser.add_argument("--experiment_dir", required=True)
+    parser.add_argument("--output_dir", default=None, help="A new local directory; input products are read-only.")
     parser.add_argument(
         "--rebuild_aggregate",
         action="store_true",
@@ -818,6 +908,7 @@ def main():
         args.experiment_dir,
         rebuild_aggregate=args.rebuild_aggregate,
         rebuild_weighted=args.rebuild_weighted,
+        output_dir=args.output_dir,
     )
     print(f"Aggregated {len(rows)} completed runs.")
 

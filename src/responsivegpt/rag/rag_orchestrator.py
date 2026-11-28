@@ -2,6 +2,7 @@ from .rag_query_builder import build_rag_query
 from .evidence_reranker import rerank_evidence
 from .evidence_pack import build_evidence_pack
 from ..infrastructure.json_disk_cache import JsonDiskCache
+import json
 
 
 class RAGOrchestrator:
@@ -33,7 +34,14 @@ class RAGOrchestrator:
         feedback: str = "",
         planning_hint: str = "",
         profile=None,
+        cache_context=None,
+        effective_snapshot=None,
     ) -> dict:
+        if effective_snapshot is not None:
+            if (cache_context or {}).get('user_id') != effective_snapshot.user_id:
+                raise ValueError('RAG snapshot owner mismatch')
+            cache_context=effective_snapshot.bind_cache_context(cache_context)
+            profile=effective_snapshot.legacy_projection()
         if self.rag_mode == "none" or self.retriever is None:
             return self._empty_result(dataset, scene, metadata)
 
@@ -47,6 +55,8 @@ class RAGOrchestrator:
             planning_hint=planning_hint,
             rag_mode=self.rag_mode,
         )
+        if effective_snapshot is not None:
+            rag_query['query_text'] += '\n[Effective Preference Snapshot]\n' + json.dumps(effective_snapshot.to_dict(), ensure_ascii=False, sort_keys=True)
         cache_key = self._cache_key(
             dataset=dataset,
             rag_query=rag_query,
@@ -57,10 +67,16 @@ class RAGOrchestrator:
             feedback=feedback,
             planning_hint=planning_hint,
             profile=profile,
+            cache_context=cache_context,
         )
         self.last_cache_hit = False
-        cached = self.cache.get(cache_key)
+        cacheable = bool(getattr(self.retriever,"retrieval_fingerprint",None))
+        cached = self.cache.get(cache_key) if cacheable else None
+        ledger=getattr(getattr(self.retriever,'embedder',None),'request_ledger',None)
         if isinstance(cached, dict):
+            if ledger is not None:
+                ledger.cache_use('retrieval','retrieval',cache_key,{'request_sources':self.cache.last_metadata.get('request_sources',[]),
+                    'retrieval_fingerprint':getattr(self.retriever,'retrieval_fingerprint',None)})
             self.last_cache_hit = True
             cached["cache"] = {
                 "hit": True,
@@ -90,18 +106,21 @@ class RAGOrchestrator:
                 "type": "rag_evidence",
             },
         }
-        self.cache.set(
-            cache_key,
-            result,
-            metadata={
-                "cache_version": "rag_evidence_v1",
-                "dataset": dataset,
-                "rag_mode": self.rag_mode,
-                "budget": self.budget,
-                "top_k": self.top_k,
-                "query_chars": len(rag_query.get("query_text", "") or ""),
-            },
-        )
+        if cacheable:
+            ledger=getattr(getattr(self.retriever,'embedder',None),'request_ledger',None)
+            self.cache.set(
+                cache_key,
+                result,
+                metadata={
+                    "cache_version": "rag_evidence_v5_exact_vector_origins",
+                    "dataset": dataset,
+                    "rag_mode": self.rag_mode,
+                    "budget": self.budget,
+                    "top_k": self.top_k,
+                    "query_chars": len(rag_query.get("query_text", "") or ""),
+                    "request_sources":list(getattr(self.retriever,'last_request_sources',[])),
+                },
+            )
         return result
 
     def _cache_key(
@@ -116,6 +135,7 @@ class RAGOrchestrator:
         feedback: str = "",
         planning_hint: str = "",
         profile=None,
+        cache_context=None,
     ) -> str:
         safety_payload = {}
         if frame_safety is not None:
@@ -132,7 +152,8 @@ class RAGOrchestrator:
                 ),
             }
         return JsonDiskCache.stable_hash({
-            "cache_version": "rag_evidence_v1",
+            "private_context":cache_context or {},
+            "cache_version": "rag_evidence_v4_private_scope",
             "retrieval_fingerprint": getattr(
                 self.retriever, "retrieval_fingerprint", ""
             ),
@@ -142,7 +163,7 @@ class RAGOrchestrator:
             "top_k": self.top_k,
             "query_text": rag_query.get("query_text", ""),
             "driver_type": driver_type,
-            "profile_signature": self._profile_signature(profile),
+            "profile_signature": (profile if isinstance(profile, dict) else vars(profile) if hasattr(profile, "__dict__") else self._profile_signature(profile)),
             "feedback": feedback,
             "planning_hint": planning_hint,
             "metadata": metadata or {},
@@ -202,6 +223,7 @@ class RAGOrchestrator:
                 scene=scene,
                 profile=profile,
                 top_k=top_k,
+                query_text=query_text,
             )
 
         # 兼容旧的 retrieve(scene, profile)

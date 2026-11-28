@@ -1,0 +1,11 @@
+{
+  "targets_by_slot": {
+    "env_recheck": {
+      "env-recheck": {
+        "following_margin_s": 2.731927,
+        "comfort_jerk_mps3": 0.913512,
+        "progress_speed_mps": 23.48129
+      }
+    }
+  }
+}

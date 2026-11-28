@@ -3,6 +3,7 @@ import math
 from typing import Dict, List, Iterator, Optional, Tuple
 from ...domain.models import SceneState
 from .base_sequence_adapter import BaseSequenceAdapter
+from .traffic_observation import traffic_observation
 
 
 def _to_float(v, default=None):
@@ -295,6 +296,8 @@ class HighDClipSequenceAdapter(BaseSequenceAdapter):
 
                 event_type=event_type,
                 frame_index=frame,
+                source_time_s=_first_float(ego,['source_time_s','timestamp_s']),
+                frame_rate_hz=_first_float(ego,['frame_rate_hz']),
                 duration_s=None,
 
                 min_ttc_raw=raw_ttc,
@@ -302,6 +305,7 @@ class HighDClipSequenceAdapter(BaseSequenceAdapter):
                 min_dhw_raw=raw_dhw if raw_dhw is not None else euclidean_distance,
 
                 lane_change_direction=lane_change_direction,
+                traffic_observation=traffic_observation(frame_rows, ego),
             )
 
     def sequence_metadata(self) -> dict:

@@ -1,0 +1,13 @@
+{
+  "schema_version": "action_backbone_profile_v1",
+  "family": "claude",
+  "model": "claude-sonnet-4-5-20250929",
+  "transport": "anthropic_messages",
+  "thinking_mode": "disabled",
+  "api_host": "api.jiekou.ai",
+  "base_url": "https://api.jiekou.ai/openai",
+  "anthropic_base_url": "https://api.jiekou.ai/anthropic",
+  "memory_path": "data/baselines/dilu/seed_memory.json",
+  "memory_sha256": "b232b749871f006028e5c9e197522501da4e5202bd009fa675e8989f7afb8e6e",
+  "embedding_model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+}

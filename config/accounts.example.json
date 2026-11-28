@@ -15,6 +15,14 @@
   "local": {
     "OLLAMA_BASE_URL": "http://localhost:11434",
     "OLLAMA_EMBED_MODEL": "nomic-embed-text",
-    "KB_DIR": "src/responsivegpt/data/kb"
+    "KB_DIR": "src/responsivegpt/data/kb",
+    "CLAUDE_MODEL": "claude-sonnet-5-5",
+    "CLAUDE_PROFILE": "config/cloud_backbones_v1/claude_sonnet55.json",
+    "ANTHROPIC_BASE_URL": "https://api.jiekou.ai/anthropic",
+    "QWEN_MODEL": "qwen/qwen3.8-27b",
+    "QWEN_PROFILE": "config/cloud_backbones_v1/qwen38_27b.json",
+    "DEEPSEEK_MODEL": "deepseek/deepseek-v4-pro",
+    "DEEPSEEK_PROFILE": "config/cloud_backbones_v1/deepseek_v4pro.json",
+    "OLLAMA_EMBED_DIGEST": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
   }
 }

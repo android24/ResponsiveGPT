@@ -1,0 +1,123 @@
+{
+  "name": "action_native_acceptance_v1",
+  "dataset_registry_path": "../datasets.json",
+  "datasets": {
+    "highd": {
+      "summary_csv": "data/eval_samples/core_v1/highd_core_sample_seed20260613.csv",
+      "sequence_root": "data/highD/clips_multi_fixed_window"
+    },
+    "ind": {
+      "summary_csv": "data/eval_samples/core_v1/ind_core_sample_seed20260613.csv",
+      "sequence_root": "data/inD/output_ind_risk_v4"
+    },
+    "round": {
+      "summary_csv": "data/eval_samples/core_v1/round_core_sample_seed20260613.csv",
+      "sequence_root": "data/rounD/output_high_risk"
+    }
+  },
+  "defaults": {
+    "mode": "episode",
+    "limit": 2,
+    "job_timeout_s": 1800,
+    "model_role": "cheap",
+    "feedback": "Prioritize safety, legal compliance, and interaction smoothness while avoiding clearly dangerous operations.",
+    "llm_stride": 30,
+    "llm_risk_threshold": 0.45,
+    "extra_args": {
+      "reuse_last_decision": 1,
+      "use_trigger": 1,
+      "use_profile_learner": 1,
+      "history_window": 10,
+      "rag_budget": "reactive_low",
+      "rag_top_k": 8,
+      "trace_detail": 0,
+      "frame_selection": "all",
+      "llm_max_stale_frames": 30,
+      "llm_risk_delta_threshold": 0.15,
+      "llm_error_cooldown_frames": 30,
+      "rag_evidence_debounce_frames": 10,
+      "rag_evidence_signature_top_k": 3,
+      "grounding_refresh_debounce_frames": 10,
+      "use_case_memory": 1,
+      "case_memory_top_k": 3,
+      "case_memory_min_similarity": 0.72,
+      "case_memory_novelty_threshold": 0.45,
+      "case_memory_include_in_prompt": 1,
+      "use_budget_governor": 1,
+      "budget_governor_warn_ratio": 0.8,
+      "budget_governor_critical_ratio": 0.95,
+      "planning_interval": 100,
+      "planning_min_gap": 100,
+      "planning_risk_threshold": 0.6,
+      "planning_max_history": 8,
+      "planning_peek": 1,
+      "max_reactive_api_attempts": 32,
+      "max_reactive_tokens": 120000,
+      "max_planning_api_attempts": 8,
+      "max_planning_tokens": 40000,
+      "repeat_seed": 20261018,
+      "disable_llm_cache": 1,
+      "disable_planning_cache": 1
+    },
+    "stop_on_failure": true,
+    "stop_on_quality_failure": true
+  },
+  "matrix": {
+    "datasets": [
+      "highd",
+      "ind",
+      "round"
+    ],
+    "profiles": [
+      "balanced"
+    ],
+    "baselines": [
+      {
+        "name": "responsivegpt_full",
+        "baseline_variant": "responsivegpt_full",
+        "extra_args": {
+          "action_output": 1,
+          "action_decision_interval_frames": 25
+        }
+      },
+      {
+        "name": "dilu_style_frozen_action_replay",
+        "baseline_variant": "dilu_style_memory",
+        "extra_args": {
+          "dilu_memory_path": "data/baselines/dilu/seed_memory.json",
+          "dilu_few_shot_num": 3,
+          "dilu_decision_interval_frames": 25,
+          "dilu_frame_rate_hz": 25
+        }
+      }
+    ],
+    "rag_variants": [
+      {
+        "name": "full_rag_grounded",
+        "use_retriever": 1,
+        "rag_mode": "full",
+        "require_grounded_decision": 1
+      }
+    ],
+    "planning": [
+      {
+        "name": "planning_on_coupled",
+        "use_planning_thread": 1,
+        "planning_mode": "interval_risk"
+      }
+    ],
+    "llm_policies": [
+      {
+        "name": "event_triggered_compact",
+        "llm_policy": "event_triggered",
+        "llm_stride": 30,
+        "llm_risk_threshold": 0.45
+      }
+    ]
+  },
+  "comparison_scope": "Bounded six-job technical acceptance only. Requires explicit paid execution authorization; human labels and paper conclusions remain separate.",
+  "acceptance": {
+    "chat_model": "gpt-4o-mini",
+    "api_host": "api.jiekou.ai"
+  }
+}

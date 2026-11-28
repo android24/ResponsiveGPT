@@ -1,0 +1,20 @@
+{
+  "schema_version": "dilu_native_model_substitution_v1",
+  "upstream_commit": "74c4aa96a8f5816731d5eb5cc1d93add30674287",
+  "label": "DiLu-adapted (GPT-4.1-mini + Nomic, native Chroma, reviewed seed5838 training memory)",
+  "reason": "Original chat and embedding models are unavailable through the selected provider; the user explicitly selected model substitution.",
+  "official_reproduction": false,
+  "api_host": "api.jiekou.ai",
+  "driver_model": "gpt-4.1-mini",
+  "reflection_model": "gpt-4.1-mini",
+  "memory_path": "data/baselines/dilu/seed_memory_train5838_20261023.json",
+  "memory_sha256": "82160babd6716f5d0d86ac1eca5ead87ecdb351f7aae9ea51fc4e8307c641c20",
+  "embedding": {
+    "provider": "ollama",
+    "model": "nomic-embed-text",
+    "dimension": 768,
+    "metric": "squared_l2",
+    "identity_status": "rebuilt_explicitly",
+    "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+  }
+}

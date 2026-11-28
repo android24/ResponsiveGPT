@@ -320,12 +320,16 @@ def _paired_observation_rows(
             treatment[1],
         ))
         cells.add(cell)
+    def independent_cluster(cell, cluster):
+        dataset = cell[cell_fields.index("dataset")] if "dataset" in cell_fields else ""
+        return (str(dataset), cluster)
+
     expected_clusters = {
-        (cell, cluster)
+        independent_cluster(cell, cluster)
         for cell, cluster, _ in expected_keys
     }
     matched_clusters = {
-        (cell, cluster)
+        independent_cluster(cell, cluster)
         for cell, cluster, _ in matched_keys
     }
     if not episode_pairs:
@@ -388,7 +392,7 @@ def _paired_observation_rows(
             numerator = (baseline_num, treatment_num)[index]
             denominator = (baseline_den, treatment_den)[index]
             weight = (
-                cluster_weights.get((cell, cluster), 1.0)
+                cluster_weights.get(independent_cluster(cell, cluster), 1.0)
                 if cluster_weights else 1.0
             )
             state = by_cell.setdefault(cell, [0.0, 0.0])
@@ -406,9 +410,10 @@ def _paired_observation_rows(
     rng = random.Random(seed)
     boot = []
     cluster_ids = sorted({
-        (row[0], row[1])
+        independent_cluster(row[0], row[1])
         for row in episode_pairs
     })
+    inference_valid = inference_valid and len(cluster_ids) >= 2 and rounds >= 2
     if inference_valid:
         for _ in range(rounds):
             weights = {
@@ -423,12 +428,11 @@ def _paired_observation_rows(
         ci_high = boot[int(0.975 * (rounds - 1))]
     else:
         ci_low = ci_high = None
-    diffs = [
-        treatment_num / treatment_den - baseline_num / baseline_den
-        for baseline_num, baseline_den, treatment_num, treatment_den
-        in cluster_values.values()
-        if baseline_den > 0 and treatment_den > 0
-    ]
+    cluster_diffs = {}
+    for (cell, cluster), (bn, bd, tn, td) in cluster_values.items():
+        if bd > 0 and td > 0:
+            cluster_diffs.setdefault(independent_cluster(cell, cluster), []).append(tn / td - bn / bd)
+    diffs = [_mean(values) for values in cluster_diffs.values()]
     positive = sum(value > 0 for value in diffs)
     negative = sum(value < 0 for value in diffs)
     ties = sum(value == 0 for value in diffs)
@@ -444,7 +448,7 @@ def _paired_observation_rows(
         "inference_valid": inference_valid,
         "primary_inference": "episode_paired_cluster_bootstrap_ci",
         "num_pairs": len(episode_pairs),
-        "num_clusters": len(cluster_values),
+        "num_clusters": len(cluster_ids),
         "expected_clusters": len(expected_clusters),
         "matched_clusters": len(matched_clusters),
         "baseline_weight_coverage": baseline_coverage,
@@ -475,7 +479,8 @@ def _paired_observation_rows(
         "wilcoxon_p_holm": None,
         "auxiliary_test_note": (
             "Episodes are paired exactly before recording-cluster "
-            "aggregation. Sign and Wilcoxon tests are unweighted "
+            "aggregation. A dataset/recording shares one bootstrap weight "
+            "across all profiles and conditions. Sign and Wilcoxon tests are unweighted "
             "cluster-level sensitivity analyses; the cluster-bootstrap "
             "CI is primary."
         ),
@@ -823,6 +828,91 @@ def make_weighted_significance_tables(
     _apply_holm(out, "wilcoxon_p", "wilcoxon_p_holm")
     write_csv(
         output_dir / "weighted_significance_vs_no_rag.csv",
+        out,
+        fieldnames=SIGNIFICANCE_FIELDS,
+    )
+    return out
+
+
+def make_strong_baseline_significance_tables(
+    weighted_rows: list[dict],
+    output_dir: str | Path,
+    *,
+    reference_variant: str = "responsivegpt_full",
+    observation_rows: list[dict] | None = None,
+) -> list[dict]:
+    """Paired, design-weighted effects of ResponsiveGPT versus methods.
+
+    Method identity is the treatment dimension.  We intentionally exclude
+    RAG/planning/profile-module settings from the pairing cell because those
+    settings define the compared methods themselves; dataset, profile, sample
+    protocol, and exact episode/recording remain paired.
+    """
+    output_dir = Path(output_dir)
+    metrics = [
+        "underreaction_rate",
+        "overreaction_rate",
+        "reaction_success_rate",
+        "decision_flip_rate",
+        "unnecessary_intervention_rate",
+        "missed_intervention_rate",
+        "safety_action_appropriateness",
+        "offline_profile_utility",
+    ]
+    lower_is_better = {
+        "underreaction_rate",
+        "overreaction_rate",
+        "decision_flip_rate",
+        "unnecessary_intervention_rate",
+        "missed_intervention_rate",
+    }
+    variants = {
+        str(row.get("baseline_variant") or "responsivegpt_full")
+        for row in weighted_rows
+        if (
+            row.get("estimate_valid") is True
+            or str(row.get("estimate_valid", "")).lower() in {"true", "1"}
+        )
+    }
+    if not observation_rows or reference_variant not in variants:
+        write_csv(
+            output_dir / "strong_baseline_weighted_effects.csv",
+            [],
+            fieldnames=SIGNIFICANCE_FIELDS,
+        )
+        return []
+
+    out = []
+    for baseline in sorted(variants - {reference_variant}):
+        for metric in metrics:
+            row = _paired_observation_rows(
+                observation_rows,
+                variant_field="baseline_variant",
+                baseline_variant=baseline,
+                treatment_variant=reference_variant,
+                metric=metric,
+                lower_is_better=metric in lower_is_better,
+                cell_fields=(
+                    "dataset",
+                    "mode",
+                    "profile_name",
+                    "profile_adaptation_episodes",
+                    "profile_adaptation_pool_episodes",
+                    "frame_selection",
+                    "critical_top_k",
+                ),
+                estimator=(
+                    "strong_baseline_paired_episode_recording_cluster_"
+                    "design_weighted"
+                ),
+            )
+            if row is not None:
+                out.append(row)
+
+    _apply_holm(out, "sign_test_p", "sign_test_p_holm")
+    _apply_holm(out, "wilcoxon_p", "wilcoxon_p_holm")
+    write_csv(
+        output_dir / "strong_baseline_weighted_effects.csv",
         out,
         fieldnames=SIGNIFICANCE_FIELDS,
     )

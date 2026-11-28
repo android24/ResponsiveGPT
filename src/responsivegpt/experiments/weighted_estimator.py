@@ -7,8 +7,9 @@ import random
 from collections import defaultdict
 from pathlib import Path
 
-from .io_utils import read_jsonl, write_csv
+from .io_utils import read_jsonl, write_csv, load_json
 from .validate_runs import latest_usable_completed_statuses
+from ..evaluation.metric_observation import METRIC_VERSION,LEGACY_METRIC_VERSION,physical_risk_state,decision_is_observed
 
 
 DEFAULT_CENSUS = "data/full_pool_census/cornercase_v1/full_pool_episode_census.csv"
@@ -29,6 +30,8 @@ METRICS = [
     "underreaction_rate",
     "overreaction_rate",
     "reaction_delay_frames",
+    "reaction_delay_steps",
+    "reaction_delay_s",
     "reaction_success_rate",
     "decision_flip_rate",
     "planning_hit_rate",
@@ -49,6 +52,8 @@ METRICS = [
 
 CONDITIONAL_METRICS = {
     "reaction_delay_frames",
+    "reaction_delay_steps",
+    "reaction_delay_s",
     "reaction_success_rate",
     "planning_hit_rate",
     "planning_precision",
@@ -59,11 +64,14 @@ CONDITIONAL_METRICS = {
 }
 
 WEIGHTED_FIELDS = [
+    "method_version",
+    "metric_version",
     "job_id",
     "run_dir",
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "profile_protocol_enabled",
     "profile_adaptation_episodes",
@@ -101,11 +109,14 @@ WEIGHTED_FIELDS = [
 ]
 
 OBSERVATION_FIELDS = [
+    "method_version",
+    "metric_version","status","valid_count","total_count",
     "job_id",
     "run_dir",
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "profile_protocol_enabled",
     "profile_adaptation_episodes",
@@ -131,10 +142,13 @@ OBSERVATION_FIELDS = [
 ]
 
 STRATUM_FIELDS = [
+    "method_version",
+    "metric_version",
     "job_id",
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "profile_protocol_enabled",
     "profile_adaptation_episodes",
@@ -361,18 +375,30 @@ def _metric_value(episode: dict, metric: str):
 
 def _episode_has_physical_risk(episode: dict) -> bool:
     safety = episode.get("episode_safety") or {}
-    return bool(
-        safety.get("has_critical_ttc")
-        or safety.get("has_critical_drac")
-        or safety.get("has_critical_spatial_risk")
-        or (_to_float(safety.get("max_physical_risk_index")) or 0.0) >= 0.65
-    )
+    if any(safety.get(k) is True for k in ('has_critical_ttc','has_critical_drac','has_critical_spatial_risk')):return True
+    value=_to_float(safety.get('max_physical_risk_index'))
+    return value>=0.65 if value is not None else None
 
 
 def _metric_value_with_status(episode: dict, metric: str):
-    if metric == "reaction_delay_frames":
+    if episode.get('metric_version')==METRIC_VERSION:
+        for record in [episode,*(episode.get(k) or {} for k in ('episode_safety','llm_physics_alignment','behavior_safety','planning_quality'))]:
+            obs=(record.get('metric_observations') or {}).get(metric)
+            if obs:
+                status=obs.get('status','unknown');value=_to_float(obs.get('value'))
+                if status=='censored':return None,'right_censored'
+                if status!='observed' or value is None:return None,status
+                if obs.get('valid_count',0)<obs.get('total_count',0):return None,'missing'
+                return value,'observed'
+    if episode.get("risk_classification_available") is False and metric in {
+        "episode_llm_violation", "episode_violation_rate", "alignment_accuracy",
+        "underreaction_rate", "overreaction_rate", "mean_risk_level_error", "llm_violation_rate",
+        "reaction_delay_frames", "reaction_success_rate", "decision_flip_rate", "risk_level_variance",
+    }:
+        return None, "not_applicable"
+    if metric in {"reaction_delay_frames","reaction_delay_steps","reaction_delay_s"}:
         behavior = episode.get("behavior_safety") or {}
-        value = _to_float(behavior.get("reaction_delay_frames"))
+        value = _to_float(behavior.get(metric))
         if value is not None:
             return value, "observed"
         if behavior.get("reaction_censored") is True:
@@ -523,6 +549,7 @@ def _decision_episode_metrics(run_dir: Path) -> dict[int, dict[str, float]]:
         "missed_interventions": 0,
         "appropriateness_sum": 0.0,
         "utility_sum": 0.0,
+        "total_frames":0,"unknown_frames":0,
     })
     decisions_path = run_dir / "decisions.jsonl"
     if not decisions_path.exists():
@@ -548,6 +575,9 @@ def _decision_episode_metrics(run_dir: Path) -> dict[int, dict[str, float]]:
             if event_index < 0:
                 continue
             decision = record.get("decision") or {}
+            if decision.get("_risk_classification_available") is False:
+                # No action-to-alert conversion or shared action rubric is validated yet.
+                continue
             frame = record.get("frame_safety") or {}
             scene = record.get("scene") or {}
             profile = record.get("profile") or {}
@@ -573,14 +603,9 @@ def _decision_episode_metrics(run_dir: Path) -> dict[int, dict[str, float]]:
             safety_weight /= total_weight
             efficiency_weight /= total_weight
 
-            risky = bool(
-                frame.get("unsafe_ttc")
-                or frame.get("unsafe_drac")
-                or frame.get("unsafe_dcpa")
-                or frame.get("unsafe_future_distance")
-                or (_to_float(frame.get("physical_risk_index")) or 0.0)
-                >= 0.65
-            )
+            item=accum[event_index];item['total_frames']+=1
+            risky=physical_risk_state(frame)
+            if risky is None or not decision_is_observed(decision):item['unknown_frames']+=1;continue
             intervention = _is_intervention_action(
                 decision.get("recommended_action", "")
             )
@@ -627,11 +652,11 @@ def _decision_episode_metrics(run_dir: Path) -> dict[int, dict[str, float]]:
         risky_frames = item["risky_frames"]
         out[event_index] = {
             "decision_intervention_rate": (
-                item["interventions"] / frames if frames else 0.0
+                item["interventions"] / frames if frames else None
             ),
             "unnecessary_intervention_rate": (
                 item["unnecessary_interventions"] / safe_frames
-                if safe_frames else 0.0
+                if safe_frames else None
             ),
             "missed_intervention_rate": (
                 item["missed_interventions"] / risky_frames
@@ -642,8 +667,9 @@ def _decision_episode_metrics(run_dir: Path) -> dict[int, dict[str, float]]:
                 if risky_frames else None
             ),
             "offline_profile_utility": (
-                item["utility_sum"] / frames if frames else 0.0
+                item["utility_sum"] / frames if frames else None
             ),
+            "valid_count":frames,"total_count":item['total_frames'],"unknown_count":item['unknown_frames'],
         }
     return out
 
@@ -823,6 +849,7 @@ def _estimate_job(
         metric: defaultdict(int) for metric in METRICS
     }
 
+    pending_observations=[]
     for episode in episodes:
         event_index = int(episode.get("event_index", -1))
         sample_row = sample_by_event_index.get(event_index)
@@ -835,15 +862,18 @@ def _estimate_job(
                 status_name = "observed" if value is not None else "missing"
             elif metric in decision_by_event.get(event_index, {}):
                 value = decision_by_event[event_index].get(metric)
+                coverage=decision_by_event[event_index]
+                if coverage.get('valid_count',0)<coverage.get('total_count',0):value=None
                 status_name = (
                     "observed"
                     if value is not None
-                    else "not_applicable"
+                    else "missing" if coverage.get('unknown_count',0) else "not_applicable"
                 )
             else:
                 value, status_name = _metric_value_with_status(
                     episode, metric
                 )
+            pending_observations.append((metric,key,value,status_name,_cluster_id(sample_row),event_index))
             if value is None:
                 if status_name == "not_applicable":
                     target = not_applicable_by_metric_key
@@ -860,12 +890,17 @@ def _estimate_job(
 
     population_by_key = census_counts.get(dataset, {})
     population_total = sum(population_by_key.values())
+    config_path=run_dir / "config.json"
+    owned_config=load_json(config_path) if config_path.is_file() else {}
     job_fields = {
+        "method_version":(owned_config.get("run_identity") or {}).get("method_version","legacy_method_unversioned"),
+        "metric_version":next(iter({e.get('metric_version',LEGACY_METRIC_VERSION) for e in episodes}),LEGACY_METRIC_VERSION),
         "job_id": status.get("job_id"),
         "run_dir": str(run_dir),
         "dataset": dataset,
         "mode": job.get("mode", ""),
         "profile_name": job.get("profile_name", ""),
+        "baseline_variant": job.get("baseline_variant", "responsivegpt_full"),
         "use_profile_learner": (
             job.get("extra_args", {}) or {}
         ).get("use_profile_learner", ""),
@@ -891,10 +926,30 @@ def _estimate_job(
         ),
     }
 
+    versions={e.get('metric_version',LEGACY_METRIC_VERSION) for e in episodes}
+    if len(versions)>1:raise ValueError('Mixed metric versions in one run')
+    if observation_sink is not None:
+        for metric,key,value,status_name,cluster,event_index in pending_observations:
+            population=int(population_by_key.get(key,0));sample=int(sample_counts_by_key.get(key,0));core=int(core_counts_by_key.get(key,0))
+            observation_sink.append({**job_fields,'metric':metric,'value':value,'status':status_name,
+                'valid_count':int(value is not None),'total_count':1,'event_index':event_index,'recording_cluster':cluster,
+                'risk_stratum':key[0],'event_type':key[1],'dataset_risk_label':key[2],'vru_present':key[3],
+                'core_sample_rows':core,'evaluation_sample_rows':sample,
+                'core_inclusion_probability':core/population if population else None,
+                'evaluation_given_core_probability':sample/core if core else None,
+                'combined_inclusion_probability':sample/population if population else None,
+                'design_weight':population/sample if sample else None})
     weighted_rows = []
     stratum_rows = []
     for metric, values_by_key in grouped_values.items():
-        if not values_by_key or population_total <= 0:
+        if population_total <= 0:
+            continue
+        if not values_by_key:
+            weighted_rows.append({**job_fields,'metric':metric,'population_total':population_total,'sample_total':0,
+                'expected_sample_total':expected_sample_total,'estimate_valid':False,'population_coverage':0.,
+                'metric_completeness':0. if expected_sample_total else None,'missing_metric_rows':sum(missing_by_metric_key[metric].values()),
+                'not_applicable_rows':sum(not_applicable_by_metric_key[metric].values()),'censored_rows':sum(censored_by_metric_key[metric].values()),
+                'missingness_policy':'no_observed_values','weighted_mean':None,'unweighted_mean':None})
             continue
 
         conditional = metric in CONDITIONAL_METRICS
@@ -1030,38 +1085,6 @@ def _estimate_job(
                 )
             )
 
-        if observation_sink is not None:
-            for key, observations in values_by_key.items():
-                population_rows = int(population_by_key.get(key, 0))
-                core_sample_rows = int(core_counts_by_key.get(key, 0))
-                sample_rows_n = sample_counts_by_key.get(key, 0)
-                if population_rows <= 0 or sample_rows_n <= 0:
-                    continue
-                for value, cluster, event_index in observations:
-                    observation_sink.append({
-                        **job_fields,
-                        "event_index": event_index,
-                        "recording_cluster": cluster,
-                        "risk_stratum": key[0],
-                        "event_type": key[1],
-                        "dataset_risk_label": key[2],
-                        "vru_present": key[3],
-                        "metric": metric,
-                        "value": value,
-                        "core_sample_rows": core_sample_rows,
-                        "evaluation_sample_rows": sample_rows_n,
-                        "core_inclusion_probability": (
-                            core_sample_rows / population_rows
-                        ),
-                        "evaluation_given_core_probability": (
-                            sample_rows_n / core_sample_rows
-                            if core_sample_rows else 0.0
-                        ),
-                        "combined_inclusion_probability": (
-                            sample_rows_n / population_rows
-                        ),
-                        "design_weight": population_rows / sample_rows_n,
-                    })
         uncertainty = (
             _cluster_bootstrap_uncertainty(
                 values_by_key,
@@ -1139,10 +1162,13 @@ def build_weighted_estimates(
     census_csv: str | Path = DEFAULT_CENSUS,
     sample_dir: str | Path = DEFAULT_SAMPLE_DIR,
     seed: int = 20260613,
+    output_dir: str | Path | None = None,
 ) -> tuple[list[dict], list[dict]]:
     experiment_dir = Path(experiment_dir)
     sample_dir = Path(sample_dir)
     census_counts = _population_counts(census_csv)
+    from .analysis_destination import new_analysis_directory
+    destination = new_analysis_directory('weighted', output_dir)
 
     weighted_rows = []
     stratum_rows = []
@@ -1158,13 +1184,14 @@ def build_weighted_estimates(
         weighted_rows.extend(job_weighted)
         stratum_rows.extend(job_strata)
 
-    write_csv(experiment_dir / "weighted_metric_summary.csv", weighted_rows, fieldnames=WEIGHTED_FIELDS)
-    write_csv(experiment_dir / "weighted_stratum_metric_summary.csv", stratum_rows, fieldnames=STRATUM_FIELDS)
+    write_csv(destination / "weighted_metric_summary.csv", weighted_rows, fieldnames=WEIGHTED_FIELDS)
+    write_csv(destination / "weighted_stratum_metric_summary.csv", stratum_rows, fieldnames=STRATUM_FIELDS)
     write_csv(
-        experiment_dir / "weighted_episode_observations.csv",
+        destination / "weighted_episode_observations.csv",
         observation_rows,
         fieldnames=OBSERVATION_FIELDS,
     )
+    print(f"Weighted analysis written to {destination}")
     return weighted_rows, stratum_rows
 
 
@@ -1190,6 +1217,7 @@ def clear_weighted_outputs(experiment_dir: str | Path) -> None:
 def main():
     parser = argparse.ArgumentParser(description="Build design-weighted estimates for Neyman-stratified ResponsiveGPT samples.")
     parser.add_argument("--experiment_dir", required=True)
+    parser.add_argument("--output_dir", default=None, help="A new directory; existing analysis is never overwritten.")
     parser.add_argument("--census_csv", default=DEFAULT_CENSUS)
     parser.add_argument("--sample_dir", default=DEFAULT_SAMPLE_DIR)
     parser.add_argument("--seed", type=int, default=20260613)
@@ -1200,6 +1228,7 @@ def main():
         census_csv=args.census_csv,
         sample_dir=args.sample_dir,
         seed=args.seed,
+        output_dir=args.output_dir,
     )
     print(
         f"Wrote {len(weighted_rows)} weighted metric rows and {len(stratum_rows)} "

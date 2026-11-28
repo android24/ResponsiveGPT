@@ -9,13 +9,16 @@ from typing import Any
 class JsonDiskCache:
     """Small JSON-on-disk cache for deterministic experiment artifacts."""
 
-    def __init__(self, cache_dir: str | None, *, enabled: bool = True):
+    def __init__(self, cache_dir: str | None, *, enabled: bool = True, budget=None):
+        self.budget=budget
         self.cache_dir = Path(cache_dir).expanduser() if cache_dir else None
+        if budget and self.cache_dir and not self.cache_dir.resolve().is_relative_to(budget.root):raise ValueError('Cache directory must be run-owned')
         self.enabled = bool(enabled and self.cache_dir)
         self.hits = 0
         self.misses = 0
         self.writes = 0
         self.errors = 0
+        self.last_metadata={}
         if self.enabled:
             self.cache_dir.mkdir(parents=True, exist_ok=True)
 
@@ -36,6 +39,7 @@ class JsonDiskCache:
         return self.cache_dir / f"{key}.json"
 
     def get(self, key: str) -> Any | None:
+        self.last_metadata={}
         if not self.enabled:
             return None
         path = self.path_for_key(key)
@@ -46,6 +50,8 @@ class JsonDiskCache:
             with path.open("r", encoding="utf-8") as stream:
                 obj = json.load(stream)
             self.hits += 1
+            self.last_metadata=obj.get('metadata') or {}
+            if self.budget:self.budget.touch_file(path)
             return deepcopy(obj.get("value"))
         except Exception:
             self.errors += 1
@@ -56,24 +62,18 @@ class JsonDiskCache:
         if not self.enabled:
             return
         path = self.path_for_key(key)
-        temp_path = path.with_suffix(".json.tmp")
         payload = {
             "key": key,
             "metadata": metadata or {},
             "value": value,
         }
         try:
-            with temp_path.open("w", encoding="utf-8") as stream:
-                json.dump(payload, stream, ensure_ascii=False, indent=2)
-            os.replace(temp_path, path)
+            from .atomic_io import atomic_json
+            atomic_json(path,payload)
+            if self.budget:self.budget.touch_file(path)
             self.writes += 1
         except Exception:
             self.errors += 1
-            try:
-                if temp_path.exists():
-                    temp_path.unlink()
-            except Exception:
-                pass
 
     def stats(self) -> dict:
         return {

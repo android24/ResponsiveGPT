@@ -1,8 +1,10 @@
 import csv
+import math
 from typing import Dict, Iterator, List, Optional
 
 from ...domain.models import SceneState
 from .base_sequence_adapter import BaseSequenceAdapter
+from .traffic_observation import traffic_observation
 
 
 def _to_float(v, default=None):
@@ -123,9 +125,21 @@ class RoundClipSequenceAdapter(BaseSequenceAdapter):
             other_vx = _to_float(target.get("xVelocity"))
             other_vy = _to_float(target.get("yVelocity"))
 
+            observation = traffic_observation(
+                frame_rows, next((r for r in frame_rows if _to_bool(r.get("is_ego"))), None),
+                mirrored_row=target,
+            )
+            ego_x, ego_y = observation["ego"]["x"], observation["ego"]["y"]
+            ego_vx, ego_vy = observation["ego"]["vx"], observation["ego"]["vy"]
+            # Fixed clip padding may extend beyond the ego track's actual visibility.
+            # No observed ego/target means no valid decision frame, never zero-valued kinematics.
+            if any(v is None or not math.isfinite(v) for v in
+                   (ego_x, ego_y, ego_vx, ego_vy, other_x, other_y, other_vx, other_vy)):
+                continue
+
             yield SceneState(
                 scene_type="rounD",
-                ego_speed_mps=_to_float(target.get("ego_speed_mps"), 0.0),
+                ego_speed_mps=math.hypot(ego_vx, ego_vy),
                 headway_m=_to_float(target.get("distance_to_ego"), 0.0),
                 lane_change=False,
 
@@ -149,11 +163,14 @@ class RoundClipSequenceAdapter(BaseSequenceAdapter):
 
                 event_type=pair_type,
                 frame_index=_to_int(target.get("frame")),
+                source_time_s=_to_float(target.get('source_time_s',target.get('timestamp_s'))),
+                frame_rate_hz=_to_float(target.get('frame_rate_hz')),
                 duration_s=None,
 
                 min_ttc_raw=_to_float(target.get("event_min_ttc")),
                 min_thw_raw=None,
                 min_dhw_raw=_to_float(target.get("event_min_distance")),
+                traffic_observation=observation,
             )
 
     def sequence_metadata(self) -> dict:

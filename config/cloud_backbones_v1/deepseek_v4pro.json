@@ -1,0 +1,8 @@
+{
+  "schema_version": "responsivegpt_cloud_backbone_v1",
+  "family": "deepseek",
+  "model": "deepseek/deepseek-v4-pro",
+  "transport": "openai_chat",
+  "generation": {"thinking_type": "disabled", "temperature": 0.4},
+  "reported_model_ids": ["deepseek/deepseek-v4-pro", "deepseek-v4-pro", "DeepSeek-V4-Pro"]
+}

@@ -3,19 +3,19 @@ from copy import deepcopy
 
 def _deep_update(base: dict, override: dict):
     """
-    递归 merge dict（只覆盖 override 中出现的字段）
+    递归补充缺省；已存在的值具有长期状态优先级。
     """
     for k, v in override.items():
         if isinstance(v, dict) and isinstance(base.get(k), dict):
             _deep_update(base[k], v)
         else:
-            base[k] = v
+            base.setdefault(k, deepcopy(v))
     return base
 
 
 def materialize_profile_for_scene(profile: dict, scene) -> dict:
     """
-    根据 scene_type / event_type / pair_type 生成当前帧使用的 profile
+    根据 scene_type / event_type / pair_type 生成只补缺省的当前帧画像（scene_defaults_fill_missing_v1）
 
     优先级：
     base_profile
@@ -42,13 +42,13 @@ def materialize_profile_for_scene(profile: dict, scene) -> dict:
 
         for k, v in bias.items():
             if isinstance(v, dict):
-                # 分层覆盖
+                # 分层默认
                 if k in p:
                     _deep_update(p[k], v)
             else:
                 # 默认认为属于 global
                 p.setdefault("global", {})
-                p["global"][k] = v
+                p["global"].setdefault(k, deepcopy(v))
 
     # ----------------------------
     # 2️⃣ 应用 scene_preferences（更细粒度）

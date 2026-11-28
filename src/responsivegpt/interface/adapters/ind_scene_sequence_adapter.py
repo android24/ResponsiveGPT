@@ -4,6 +4,7 @@ from typing import Dict, Iterator, List, Optional
 
 from ...domain.models import SceneState
 from .base_sequence_adapter import BaseSequenceAdapter
+from .traffic_observation import traffic_observation
 
 
 def _to_float(v, default=None):
@@ -184,11 +185,14 @@ class InDSceneSequenceAdapter(BaseSequenceAdapter):
 
                 event_type=f"{ego_cls}_{tgt_cls}",
                 frame_index=frame,
+                source_time_s=_first_float(ego_row,['source_time_s','timestamp_s']),
+                frame_rate_hz=_first_float(ego_row,['frame_rate_hz']),
                 duration_s=None,
 
                 min_ttc_raw=raw_ttc,
                 min_thw_raw=None,
                 min_dhw_raw=raw_dist,
+                traffic_observation=traffic_observation(frame_rows, ego_row),
             )
 
     def sequence_metadata(self) -> dict:

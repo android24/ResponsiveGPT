@@ -3,11 +3,12 @@ import os
 from collections import defaultdict
 
 
-def load_jsonl(path):
+def load_jsonl(path, *, project=None):
     data = []
     with open(path, "r", encoding="utf-8") as f:
         for line in f:
-            data.append(json.loads(line))
+            row = json.loads(line)
+            data.append(project(row) if project else row)
     return data
 
 
@@ -18,7 +19,23 @@ class TriggerAnalyzer:
         self.frame_path = os.path.join(run_dir, "decisions.jsonl")
         self.episode_path = os.path.join(run_dir, "episode_summary.jsonl")
 
-        self.frames = load_jsonl(self.frame_path)
+        # Plotting needs only these scalars. Re-loading every prompt, evidence
+        # pack and profile after the full runner would duplicate its raw data.
+        self.frames = load_jsonl(
+            self.frame_path,
+            project=lambda r: {
+                "metadata": {"event_id": (r.get("metadata") or {}).get("event_id")},
+                "scene": {"frame_index": (r.get("scene") or {}).get("frame_index")},
+                "step_metrics": {
+                    k: (r.get("step_metrics") or {}).get(k)
+                    for k in ("ttc_s", "is_violation")
+                },
+                "triggers": [
+                    {"trigger_type": t.get("trigger_type", "unknown")}
+                    for t in r.get("triggers", [])
+                ],
+            },
+        )
 
     # --------------------------------------------------
     # 1️⃣ Trigger 分布
@@ -143,7 +160,9 @@ class TriggerAnalyzer:
 
         # Trigger 分布
         dist = self.analyze_trigger_distribution()
-        with open(os.path.join(self.run_dir, "trigger_distribution.csv"), "w", newline="") as f:
+        with open(
+            os.path.join(self.run_dir, "trigger_distribution.csv"), "w", newline=""
+        ) as f:
             writer = csv.writer(f)
             writer.writerow(["trigger_type", "count"])
             for k, v in dist.items():

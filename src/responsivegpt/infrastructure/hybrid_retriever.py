@@ -29,9 +29,17 @@ class HybridRetriever:
         self.kb = kb
         self.embedder = embedder
         self._doc_embeddings = {}   # doc_id -> embedding
+        self._doc_sources = {}
+        self.last_request_sources = []
+        self.cache_budget=getattr(embedder,'cache_budget',None)
         self.retrieval_fingerprint = self._build_retrieval_fingerprint()
 
     def _build_retrieval_fingerprint(self) -> str:
+        identity_method=getattr(self.embedder,"embedding_identity",None)
+        identity=identity_method() if callable(identity_method) else None
+        if not isinstance(identity,dict) or not identity:
+            # No safe persistent evidence-cache identity for opaque embedders.
+            return ""
         docs_payload = []
         for doc in getattr(self.kb, "docs", []) or []:
             docs_payload.append({
@@ -56,12 +64,8 @@ class HybridRetriever:
                 "jurisdiction": doc.jurisdiction,
             })
         payload = {
-            "retriever": "HybridRetriever_v1",
-            "embedder": {
-                "class": self.embedder.__class__.__name__,
-                "model": getattr(self.embedder, "model", None),
-                "base_url": getattr(self.embedder, "base_url", None),
-            },
+            "retriever": "HybridRetriever_v4_exact_vector_origins",
+            "embedder": identity,
             "docs": docs_payload,
         }
         text = json.dumps(
@@ -77,7 +81,19 @@ class HybridRetriever:
         if doc.id not in self._doc_embeddings:
             text = f"{doc.title}\n{doc.text}"
             self._doc_embeddings[doc.id] = self.embedder.embed(text)
+            source=getattr(self.embedder,'last_source',None)
+            self._doc_sources[doc.id] = dict(source) if isinstance(source,dict) else {}
+        if self.cache_budget:
+            def drop(doc_id=doc.id):
+                self._doc_embeddings.pop(doc_id,None);self._doc_sources.pop(doc_id,None)
+            self.cache_budget.touch(('knowledge_doc',id(self),doc.id),drop)
+        self._remember_source(self._doc_sources.get(doc.id))
         return self._doc_embeddings[doc.id]
+
+    def _remember_source(self,source):
+        # Only vectors used by this retrieval, including memoized KB vectors.
+        if isinstance(source,dict) and source and source not in self.last_request_sources:
+            self.last_request_sources.append(dict(source))
 
     def _metadata_score(
         self,
@@ -122,6 +138,7 @@ class HybridRetriever:
             return []
 
         q_emb = self.embedder.embed(semantic_text)
+        self._remember_source(getattr(self.embedder,'last_source',None))
         ranked = []
 
         for doc in docs:
@@ -151,6 +168,14 @@ class HybridRetriever:
     
     def normalize_scene(self, scene: SceneState):
         event = str(getattr(scene, "event_type", None) or "").lower()
+        observation = getattr(scene, "traffic_observation", None) or {}
+        actor_classes = {
+            str(actor.get("class", "")).strip().lower()
+            for actor in [observation.get("ego") or {}, *observation.get("vehicles", [])]
+        }
+        pedestrian = "pedestrian" in event or (not event and "pedestrian" in actor_classes)
+        cyclist = ("bicycle" in event or "cyclist" in event
+                   or (not event and bool(actor_classes & {"bicycle", "cyclist"})))
         dataset_raw = getattr(scene, "scene_type", None) or "custom"
         dataset_key = str(dataset_raw).lower()
 
@@ -175,10 +200,10 @@ class HybridRetriever:
                 event_type = "highway_interaction"
 
         elif dataset == "inD":
-            if "pedestrian" in event:
+            if pedestrian:
                 pair_type = "vehicle_pedestrian"
                 event_type = "car_pedestrian"
-            elif "bicycle" in event or "cyclist" in event:
+            elif cyclist:
                 pair_type = "vehicle_cyclist"
                 event_type = "car_bicycle"
             else:
@@ -186,9 +211,9 @@ class HybridRetriever:
                 event_type = "intersection_vehicle"
 
         elif dataset == "rounD":
-            if "pedestrian" in event:
+            if pedestrian:
                 pair_type = "vehicle_pedestrian"
-            elif "bicycle" in event or "cyclist" in event or getattr(scene, "vrus_present", False):
+            elif cyclist:
                 pair_type = "vehicle_cyclist"
             else:
                 pair_type = "vehicle_vehicle"
@@ -202,7 +227,7 @@ class HybridRetriever:
     def build_query(
         self,
         scene: SceneState,
-        profile: DriverProfile,
+        profile: dict | DriverProfile,
     ) -> dict:
         scene_type, event_type, pair_type = self.normalize_scene(scene)
         profile_obj = profile or {}
@@ -239,11 +264,12 @@ class HybridRetriever:
     def retrieve(
         self,
         scene: SceneState,
-        profile: DriverProfile,
+        profile: dict | DriverProfile,
         law_top_k: int = 3,
         case_top_k: int = 3,
         scenario_top_k: int = 3,
     ) -> EvidenceBundle:
+        self.last_request_sources=[]
         q = self.build_query(scene, profile)
 
         laws = self.kb.filter_docs(
@@ -299,13 +325,17 @@ class HybridRetriever:
     def retrieve_docs_for_rag(
         self,
         scene: SceneState,
-        profile: DriverProfile,
+        profile: dict | DriverProfile,
         top_k: int = 12,
+        query_text: Optional[str] = None,
     ) -> list[dict]:
         """
         RAG v1 专用接口，返回法规、案例、场景、策略、安全五类证据。
         """
+        self.last_request_sources=[]
         q = self.build_query(scene, profile)
+        if query_text is not None:
+            q["semantic_text"] = query_text
         per_type_k = max(2, math.ceil(max(1, top_k) / len(RAG_DOC_TYPES)))
         docs = []
 

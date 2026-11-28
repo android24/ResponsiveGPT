@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>ResponsiveGPT 独立场景评审</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202923;background:#f5f7f6;font:14px/1.5 system-ui,sans-serif;letter-spacing:0}button,input,textarea,select{font:inherit}button,input,textarea,select{border:1px solid #b8c5bd;border-radius:4px;background:white;color:inherit}button{padding:7px 13px;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #16734a;outline-offset:2px}header{background:#fff;border-bottom:1px solid #ccd6cf;padding:16px 24px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}h1{font-size:18px;margin:0}#mode{font-size:12px;color:#895d18}#progress{margin-left:auto;font-variant-numeric:tabular-nums}#message{margin:0;padding:9px 24px;min-height:39px;border-bottom:1px solid #dce3df;color:#81521b;overflow-wrap:anywhere}.files{padding:14px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:#edf3ef}.files label{display:grid;gap:4px;min-width:0}input[type=file]{max-width:100%;font-size:12px;padding:5px}.identity{display:flex;gap:14px;padding:12px 24px;align-items:center;flex-wrap:wrap;border-bottom:1px solid #ccd6cf}.identity label{display:flex;align-items:center;gap:8px}.identity input[type=text]{padding:6px;max-width:200px}.identity small{color:#596a60}.layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:640px}.scene{min-width:0;padding:20px 24px}.scene-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}#taskTitle{font-weight:600}#scene{display:block;width:100%;height:400px;border:1px solid #ced8d1;background:#fff}.legend{display:flex;gap:16px;flex-wrap:wrap;color:#526156;font-size:12px;padding:8px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.ego{background:#16734a}.vehicle{background:#3e79ac}.vru{background:#b24662}.table-wrap{overflow:auto;max-height:260px}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:right;padding:6px 9px;border-bottom:1px solid #dce3df;white-space:nowrap}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{position:sticky;top:0;background:#edf3ef}aside{background:#fff;border-left:1px solid #ccd6cf;padding:20px;min-width:0}fieldset{border:0;margin:0 0 20px;padding:0}legend{font-weight:600;margin-bottom:8px}fieldset label{display:block;margin:9px 0}textarea{width:100%;min-height:100px;resize:vertical;padding:8px}.field-label{font-weight:600;display:block;margin:18px 0 7px}.notes{font-size:12px;color:#5f6a63}.nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:20px}.nav input{width:72px;padding:6px}#export{background:#16734a;color:#fff;border-color:#16734a}.export-line{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap}details{margin:0 24px 20px;padding-top:12px;border-top:1px solid #ced8d1}pre{font:13px/1.7 system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;max-height:360px;overflow:auto}#reviewState{color:#596a60;font-size:12px}.preferences{font-size:12px;color:#5f6a63}.hide{display:none}@media(max-width:820px){header,.files,.identity{padding-left:16px;padding-right:16px}.layout{grid-template-columns:1fr}.scene{padding:16px}aside{border-left:0;border-top:1px solid #ccd6cf;padding:16px}#scene{height:300px}#progress{margin-left:0}.identity label{width:100%}.identity input[type=text]{max-width:230px}.files label{width:100%}details{margin:0 16px 20px}}
+</style>
+<header><h1>ResponsiveGPT 场景评审</h1><span id="mode"></span><span id="progress">未载入任务</span></header>
+<p id="message" role="status" aria-live="polite">未载入任务包</p>
+<section class="files"><label>冻结任务包<input id="packetFile" type="file" accept=".json"></label><label>本评审的已有记录<input id="reviewFile" type="file" accept=".json" disabled></label></section>
+<section class="identity"><label>评审姓名<input id="annotator" type="text" autocomplete="off"></label><label><input id="blinded" type="checkbox">未接触比较方法的预测或解释</label><small id="rubricLabel"></small></section>
+<main class="layout"><section class="scene"><div class="scene-head"><span id="taskTitle">当前观察</span><span id="profile"></span></div><canvas id="scene" aria-label="当前帧车辆位置与一秒速度向量"></canvas><div class="legend"><span><i class="dot ego"></i>自车</span><span><i class="dot vehicle"></i>其他车辆</span><span><i class="dot vru"></i>行人或骑行者</span><span>位置 m · 速度箭头 1 s · 车道拓扑与路权未知</span></div><div class="table-wrap"><table><thead><tr><th>对象</th><th>类型</th><th>x / m</th><th>y / m</th><th>vx / m/s</th><th>vy / m/s</th></tr></thead><tbody id="actors"></tbody></table></div></section>
+<aside><fieldset id="actions"><legend>可接受的下一步动作</legend></fieldset><fieldset><legend>当前帧安全关键交互</legend><label><input type="radio" name="risk" value="1">符合已审核定义（1）</label><label><input type="radio" name="risk" value="0">不符合已审核定义（0）</label></fieldset><label><input id="unratable" type="checkbox">信息不足，保留待定</label><label class="field-label" for="rationale">可见观察依据或缺失信息</label><textarea id="rationale"></textarea><p class="preferences">驾驶偏好不能改变安全底线；同一物理帧的风险标签不随偏好改变。</p><div class="nav"><button id="previous" title="上一题" aria-label="上一题" disabled>←</button><input id="jump" type="number" min="1" value="1" aria-label="题号" disabled><button id="next" title="下一题" aria-label="下一题" disabled>→</button><button id="record" disabled>记录</button></div><p id="reviewState">未判定</p><div class="export-line"><button id="export" disabled>导出评审</button><button id="restore" disabled>恢复本人草稿</button></div></aside></main>
+<details><summary>标注规则</summary><pre id="rubric"></pre></details>
+<script>
+"use strict";
+const CONFIG=__REVIEW_CONFIG__;
+const $=id=>document.getElementById(id);
+const labels={0:"向左变道",1:"保持目标速度",2:"向右变道",3:"提高目标速度",4:"降低目标速度"};
+const profileNames={aggressive:"激进偏好",balanced:"均衡偏好",conservative:"保守偏好"};
+let packet=null,index=0,rows={},drafts={},owner="";
+const message=text=>{$("message").textContent=text;};
+const schema=()=>CONFIG.rubric_status==="human_approved"?"action_review_v1":"action_calibration_review_v1";
+const storageKey=()=>"responsivegpt-review:"+CONFIG.packet_sha256+":"+owner;
+async function digest(bytes){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",bytes)),v=>v.toString(16).padStart(2,"0")).join("");}
+function blank(id){return {task_id:id,acceptable_actions:null,risk_label:null,rationale:""};}
+function current(){return packet?.tasks[index];}
+function complete(row){return Array.isArray(row?.acceptable_actions)&&row.acceptable_actions.length>0&&[0,1].includes(row.risk_label)&&typeof row.rationale==="string"&&row.rationale.trim().length>0;}
+function physical(task){return JSON.stringify([task.recording_id,task.event_index,task.frame_index]);}
+function validRow(row,task){return row&&row.task_id===task.task_id&&(row.acceptable_actions===null&&row.risk_label===null&&!row.rationale||complete(row)&&new Set(row.acceptable_actions).size===row.acceptable_actions.length&&row.acceptable_actions.every(a=>Number.isInteger(a)&&task.observation.available_actions.includes(a)));}
+function snapshot(){return {schema_version:schema(),bundle_sha256:CONFIG.bundle_sha256,packet_sha256:CONFIG.packet_sha256,rubric_id:CONFIG.rubric_id,annotator:owner,blinded_to_predictions:$("blinded").checked,tasks:packet.tasks.map(task=>rows[task.task_id]||blank(task.task_id)),drafts};}
+function saveLocal(){if(!owner||!packet)return;try{localStorage.setItem(storageKey(),JSON.stringify(snapshot()));}catch{message("浏览器草稿存储不可用；请导出本人记录。");}}
+function count(){const n=Object.values(rows).filter(complete).length;$("progress").textContent=packet?`${CONFIG.dataset} · ${n} / ${packet.tasks.length} 已完成`:"未载入任务";}
+function commit(){
+ if(!current())return true;
+ const task=current(),actions=Array.from(document.querySelectorAll("[name=action]:checked"),input=>Number(input.value));
+ const risk=document.querySelector("[name=risk]:checked");
+ const draft={acceptable_actions:actions,risk_label:risk?Number(risk.value):null,rationale:$("rationale").value,unratable:$("unratable").checked};
+ drafts[task.task_id]=draft;
+ const row={task_id:task.task_id,acceptable_actions:actions,risk_label:draft.risk_label,rationale:draft.rationale.trim()};
+ if(!draft.unratable&&complete(row)){
+  for(const other of packet.tasks){const previous=rows[other.task_id];if(other.task_id!==task.task_id&&physical(other)===physical(task)&&complete(previous)&&previous.risk_label!==row.risk_label){message("同一物理帧的风险标签与另一偏好下的已有记录不一致；本题保留待定。");rows[task.task_id]=blank(task.task_id);count();saveLocal();return false;}}
+  rows[task.task_id]=row;$("reviewState").textContent="本题已记录";
+ }else{rows[task.task_id]=blank(task.task_id);$("reviewState").textContent=draft.unratable?"信息不足 · 待定":"未完整判定 · 草稿";}
+ count();saveLocal();return true;
+}
+function draw(){
+ const canvas=$("scene"),rect=canvas.getBoundingClientRect(),ratio=devicePixelRatio||1;
+ canvas.width=Math.max(1,Math.round(rect.width*ratio));canvas.height=Math.max(1,Math.round(rect.height*ratio));
+ const ctx=canvas.getContext("2d");ctx.scale(ratio,ratio);const w=rect.width,h=rect.height;
+ ctx.fillStyle="#fff";ctx.fillRect(0,0,w,h);ctx.font="12px system-ui";ctx.fillStyle="#63766a";
+ if(!current()){ctx.fillText("当前观察",20,30);return;}
+ const obs=current().observation,actors=[obs.ego,...obs.vehicles];
+ const points=actors.flatMap(a=>[[a.x,a.y],[a.x+a.vx,a.y+a.vy]]);
+ let xmin=Math.min(...points.map(p=>p[0])),xmax=Math.max(...points.map(p=>p[0])),ymin=Math.min(...points.map(p=>p[1])),ymax=Math.max(...points.map(p=>p[1]));
+ const span=Math.max(xmax-xmin,ymax-ymin,20),padding=Math.max(span*.08,3);xmin-=padding;xmax+=padding;ymin-=padding;ymax+=padding;
+ const scale=Math.min((w-70)/(xmax-xmin),(h-60)/(ymax-ymin)),cx=(xmin+xmax)/2,cy=(ymin+ymax)/2;
+ const point=(x,y)=>[w/2+(x-cx)*scale,h/2-(y-cy)*scale];
+ ctx.strokeStyle="#e8eeea";ctx.lineWidth=1;
+ for(let i=0;i<=4;i++){const x=35+(w-70)*i/4;ctx.beginPath();ctx.moveTo(x,25);ctx.lineTo(x,h-28);ctx.stroke();const value=cx+(x-w/2)/scale;ctx.fillText(value.toFixed(0),x-10,h-10);}
+ ctx.fillText("x / m",w-48,18);ctx.fillText("y / m",8,18);
+ actors.forEach((actor,i)=>{const p=point(actor.x,actor.y),q=point(actor.x+actor.vx,actor.y+actor.vy),vru=/pedestrian|bicycl|cyclist/i.test(actor.class);const color=i===0?"#16734a":vru?"#b24662":"#3e79ac";
+  ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=i===0?2:1.2;ctx.beginPath();ctx.moveTo(...p);ctx.lineTo(...q);ctx.stroke();
+  const angle=Math.atan2(q[1]-p[1],q[0]-p[0]);if(Math.hypot(q[0]-p[0],q[1]-p[1])>4){ctx.beginPath();ctx.moveTo(...q);ctx.lineTo(q[0]-6*Math.cos(angle-.45),q[1]-6*Math.sin(angle-.45));ctx.lineTo(q[0]-6*Math.cos(angle+.45),q[1]-6*Math.sin(angle+.45));ctx.closePath();ctx.fill();}
+  if(i===0){ctx.fillRect(p[0]-5,p[1]-5,10,10);ctx.fillText("Ego",p[0]+9,p[1]-8);}else{ctx.beginPath();ctx.arc(p[0],p[1],4,0,2*Math.PI);ctx.fill();}
+ });
+}
+function render(){
+ const task=current();if(!task){draw();return;}
+ $("taskTitle").textContent=`当前帧 ${task.frame_index} · 第 ${index+1} 题`;$("profile").textContent=profileNames[task.profile]||task.profile;
+ $("jump").value=index+1;$("jump").max=packet.tasks.length;$("previous").disabled=index===0;$("next").disabled=index===packet.tasks.length-1;
+ const field=$("actions");field.replaceChildren();const legend=document.createElement("legend");legend.textContent="可接受的下一步动作";field.append(legend);
+ const draft=drafts[task.task_id]||rows[task.task_id]||blank(task.task_id);
+ for(const action of task.observation.available_actions){const label=document.createElement("label"),input=document.createElement("input");input.type="checkbox";input.name="action";input.value=action;input.checked=(draft.acceptable_actions||[]).includes(action);label.append(input,document.createTextNode(` ${labels[action]} (${action})`));field.append(label);}
+ for(const input of document.querySelectorAll("[name=risk]"))input.checked=draft.risk_label!==null&&Number(input.value)===draft.risk_label;
+ for(const input of document.querySelectorAll("[name=action],[name=risk]"))input.disabled=!owner;
+ for(const id of ["unratable","rationale","record","export","restore"])$(id).disabled=!owner;
+ $("rationale").value=draft.rationale||"";$("unratable").checked=!!draft.unratable;
+ $("reviewState").textContent=complete(rows[task.task_id])?"本题已记录":draft.unratable?"信息不足 · 待定":"未判定";
+ const body=$("actors");body.replaceChildren();[task.observation.ego,...task.observation.vehicles].forEach((actor,i)=>{const tr=document.createElement("tr");for(const value of [i===0?"自车":actor.id,actor.class,...["x","y","vx","vy"].map(key=>actor[key].toFixed(2))]){const td=document.createElement("td");td.textContent=value;tr.append(td);}body.append(tr);});count();draw();
+}
+function restoreReview(review){
+ if(!packet||!owner)throw Error("先载入任务包并填写本人的评审姓名。");
+ if(review.schema_version!==schema()||review.bundle_sha256!==CONFIG.bundle_sha256||review.packet_sha256!==CONFIG.packet_sha256||review.rubric_id!==CONFIG.rubric_id||review.annotator!==owner||review.blinded_to_predictions!==true)throw Error("记录的评审身份、规则或任务包不匹配。");
+ const mapping=new Map(packet.tasks.map(t=>[t.task_id,t])),nextRows={},physicalRisk=new Map();
+ if(review.tasks.length!==packet.tasks.length)throw Error("记录缺少任务。");
+ for(const row of review.tasks){const task=mapping.get(row.task_id);if(!task||nextRows[row.task_id]||!validRow(row,task))throw Error("记录包含未知、重复或无效任务。");if(complete(row)){const key=physical(task);if(physicalRisk.has(key)&&physicalRisk.get(key)!==row.risk_label)throw Error("同一物理帧存在不同风险标签。");physicalRisk.set(key,row.risk_label);}nextRows[row.task_id]=row;}
+ rows=nextRows;drafts=review.drafts||{};$("blinded").checked=true;render();message("已载入本人评审记录。");
+}
+$("packetFile").onchange=async event=>{try{const file=event.target.files[0];if(!file)return;const bytes=await file.arrayBuffer();if(await digest(bytes)!==CONFIG.packet_sha256)throw Error("任务包哈希不匹配，未载入。");const data=JSON.parse(new TextDecoder().decode(bytes));if(data.schema_version!=="blinded_action_review_packet_v1"||data.bundle_sha256!==CONFIG.bundle_sha256||!data.tasks.length)throw Error("无效的冻结任务包。");packet=data;index=0;rows={};drafts={};for(const id of ["jump","record","export","restore","reviewFile"])$(id).disabled=false;render();message(CONFIG.rubric_status==="human_approved"?"已载入冻结观察。":"规则尚未获得专家审核；本包仅作校准，不能进入正式标签发布。");}catch(error){message(error.message);}};
+$("annotator").onchange=()=>{const next=$("annotator").value.trim();if(next!==owner){owner=next;rows={};drafts={};$("blinded").checked=false;render();message("评审身份已变更，当前页面记录已清空。");}};
+$("reviewFile").onchange=async event=>{try{const file=event.target.files[0];if(file)restoreReview(JSON.parse(await file.text()));}catch(error){message(error.message);}};
+$("previous").onclick=()=>{commit();index=Math.max(0,index-1);render();};$("next").onclick=()=>{commit();index=Math.min(packet.tasks.length-1,index+1);render();};
+$("jump").onchange=()=>{commit();index=Math.max(0,Math.min(packet.tasks.length-1,(Number($("jump").value)||1)-1));render();};
+$("record").onclick=()=>{if(commit())message("当前记录已保留；待定任务不计作负例。");};
+$("restore").onclick=()=>{try{if(!owner)throw Error("请填写本人评审姓名。");const saved=localStorage.getItem(storageKey());if(!saved)throw Error("没有此评审身份的本地草稿。");restoreReview(JSON.parse(saved));}catch(error){message(error.message);}};
+$("export").onclick=()=>{try{commit();if(!owner||!$("blinded").checked)throw Error("需要本人评审姓名和明确的盲审声明。");const value=snapshot(),blob=new Blob([JSON.stringify(value,null,2)],{type:"application/json"}),link=document.createElement("a");link.href=URL.createObjectURL(blob);link.download=`${CONFIG.dataset}_${owner.replace(/[^a-zA-Z0-9_-]/g,"_").slice(0,40)}_review.json`;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);saveLocal();message(schema()==="action_review_v1"?"已导出评审；未完成任务仍需继续判断。":"已导出校准记录，不能作为正式人工标签。");}catch(error){message(error.message);}};
+$("mode").textContent=CONFIG.rubric_status==="human_approved"?"独立评审":"校准 · 规则待审核";$("rubricLabel").textContent="规则编号："+CONFIG.rubric_id;$("rubric").textContent=CONFIG.rubric_text;
+new ResizeObserver(draw).observe($("scene"));draw();
+</script>
+</html>

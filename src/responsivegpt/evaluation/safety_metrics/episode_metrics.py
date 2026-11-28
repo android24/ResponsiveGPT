@@ -1,89 +1,61 @@
 from .base import EpisodeSafetyMetrics
-from .utils import safe_mean, safe_min, safe_max
+from .utils import safe_mean, safe_min, safe_max, is_valid_number
+from ..metric_observation import observe, flag_observation
 
 
 def aggregate_episode_safety_metrics(frame_metrics_list):
-    n = len(frame_metrics_list)
+    rows = list(frame_metrics_list)
+    n = len(rows)
 
-    if n == 0:
-        return EpisodeSafetyMetrics(
-            num_frames=0,
-            min_ttc_s=None,
-            avg_ttc_s=None,
-            min_thw_s=None,
-            avg_thw_s=None,
-            max_drac_mps2=None,
-            avg_drac_mps2=None,
-            min_dcpa_m=None,
-            avg_dcpa_m=None,
-            min_predicted_ttc_s=None,
-            min_future_distance_m=None,
-            avg_future_distance_m=None,
-            unsafe_ttc_ratio=0.0,
-            unsafe_thw_ratio=0.0,
-            unsafe_drac_ratio=0.0,
-            unsafe_dcpa_ratio=0.0,
-            unsafe_future_distance_ratio=0.0,
-            avg_physical_risk_index=None,
-            max_physical_risk_index=None,
-            physical_risk_exposure=0.0,
-            has_critical_ttc=False,
-            has_critical_drac=False,
-            has_critical_spatial_risk=False,
-        )
+    def values(name):
+        return [getattr(m, name, None) for m in rows]
 
-    ttc_vals = [m.ttc_s for m in frame_metrics_list]
-    thw_vals = [m.thw_s for m in frame_metrics_list]
-    drac_vals = [m.drac_mps2 for m in frame_metrics_list]
-    dcpa_vals = [m.dcpa_m for m in frame_metrics_list]
-    pttc_vals = [m.predicted_ttc_s for m in frame_metrics_list]
-    mfd_vals = [m.min_future_distance_m for m in frame_metrics_list]
-    risk_vals = [m.physical_risk_index for m in frame_metrics_list]
+    observations = {}
+    ratios = {}
+    for key in ("ttc", "thw", "drac", "dcpa", "future_distance"):
+        name = "unsafe_" + key + "_ratio"
+        observation = flag_observation(values("unsafe_" + key))
+        observations[name] = observation
+        ratios[name] = observation["value"]
+    exposure = observe(values("physical_risk_index"), unit="UPRI_diagnostic")
+    observations["physical_risk_exposure"] = exposure
 
-    unsafe_ttc_ratio = sum(1 for m in frame_metrics_list if m.unsafe_ttc) / n
-    unsafe_thw_ratio = sum(1 for m in frame_metrics_list if m.unsafe_thw) / n
-    unsafe_drac_ratio = sum(1 for m in frame_metrics_list if m.unsafe_drac) / n
-    unsafe_dcpa_ratio = sum(1 for m in frame_metrics_list if m.unsafe_dcpa) / n
-    unsafe_future_distance_ratio = sum(1 for m in frame_metrics_list if m.unsafe_future_distance) / n
+    def critical(name, predicate):
+        data = values(name)
+        valid = [v for v in data if is_valid_number(v)]
+        if any(predicate(v) for v in valid):
+            return True
+        return False if n > 0 and len(valid) == n else None
 
-    valid_risk_vals = [v for v in risk_vals if v is not None]
-    physical_risk_exposure = sum(valid_risk_vals) / n if valid_risk_vals else 0.0
-
-    max_drac = safe_max(drac_vals)
-    min_ttc = safe_min(ttc_vals)
-    min_dcpa = safe_min(dcpa_vals)
-    min_mfd = safe_min(mfd_vals)
-
+    ttc = critical("ttc_s", lambda v: v < 1.5)
+    drac = critical("drac_mps2", lambda v: v > 6)
+    spatial = [
+        critical("dcpa_m", lambda v: v < 1.5),
+        critical("min_future_distance_m", lambda v: v < 1.5),
+    ]
     return EpisodeSafetyMetrics(
         num_frames=n,
-
-        min_ttc_s=min_ttc,
-        avg_ttc_s=safe_mean(ttc_vals),
-        min_thw_s=safe_min(thw_vals),
-        avg_thw_s=safe_mean(thw_vals),
-        max_drac_mps2=max_drac,
-        avg_drac_mps2=safe_mean(drac_vals),
-
-        min_dcpa_m=min_dcpa,
-        avg_dcpa_m=safe_mean(dcpa_vals),
-        min_predicted_ttc_s=safe_min(pttc_vals),
-        min_future_distance_m=min_mfd,
-        avg_future_distance_m=safe_mean(mfd_vals),
-
-        unsafe_ttc_ratio=unsafe_ttc_ratio,
-        unsafe_thw_ratio=unsafe_thw_ratio,
-        unsafe_drac_ratio=unsafe_drac_ratio,
-        unsafe_dcpa_ratio=unsafe_dcpa_ratio,
-        unsafe_future_distance_ratio=unsafe_future_distance_ratio,
-
-        avg_physical_risk_index=safe_mean(risk_vals),
-        max_physical_risk_index=safe_max(risk_vals),
-        physical_risk_exposure=physical_risk_exposure,
-
-        has_critical_ttc=min_ttc is not None and min_ttc < 1.5,
-        has_critical_drac=max_drac is not None and max_drac > 6.0,
+        min_ttc_s=safe_min(values("ttc_s")),
+        avg_ttc_s=safe_mean(values("ttc_s")),
+        min_thw_s=safe_min(values("thw_s")),
+        avg_thw_s=safe_mean(values("thw_s")),
+        max_drac_mps2=safe_max(values("drac_mps2")),
+        avg_drac_mps2=safe_mean(values("drac_mps2")),
+        min_dcpa_m=safe_min(values("dcpa_m")),
+        avg_dcpa_m=safe_mean(values("dcpa_m")),
+        min_predicted_ttc_s=safe_min(values("predicted_ttc_s")),
+        min_future_distance_m=safe_min(values("min_future_distance_m")),
+        avg_future_distance_m=safe_mean(values("min_future_distance_m")),
+        **ratios,
+        avg_physical_risk_index=exposure["value"],
+        max_physical_risk_index=safe_max(values("physical_risk_index")),
+        physical_risk_exposure=exposure["value"],
+        has_critical_ttc=ttc,
+        has_critical_drac=drac,
         has_critical_spatial_risk=(
-            (min_dcpa is not None and min_dcpa < 1.5) or
-            (min_mfd is not None and min_mfd < 1.5)
+            True
+            if True in spatial
+            else False if all(v is False for v in spatial) else None
         ),
+        metric_observations=observations
     )

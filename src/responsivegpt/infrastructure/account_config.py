@@ -80,6 +80,21 @@ def load_private_env(
     return merged
 
 
+def compatible_api_settings(env: Mapping[str, str], backend: str = "project") -> dict:
+    """Select a complete credential/endpoint pair; never mix two providers."""
+    if backend == "project":
+        key, url = "JIEKOU_API_KEY", "JIEKOU_BASE_URL"
+        default = "https://api.jiekou.ai/openai"
+    elif backend == "openai":
+        key, url = "OPENAI_API_KEY", "OPENAI_BASE_URL"
+        default = "https://api.openai.com/v1"
+    else:
+        raise ValueError("Unknown API backend")
+    if not env.get(key):
+        raise ValueError(f"Missing {key} for explicitly selected API backend {backend}")
+    return {"api_key": env[key], "base_url": env.get(url) or default}
+
+
 def redact_env(env: Mapping[str, str]) -> dict[str, str]:
     redacted: dict[str, str] = {}
     for key, value in env.items():

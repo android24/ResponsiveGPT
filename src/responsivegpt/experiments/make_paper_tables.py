@@ -10,6 +10,7 @@ RAG_TABLE_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -48,6 +49,7 @@ CROSS_DATASET_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -86,6 +88,7 @@ PROFILE_TABLE_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -101,6 +104,9 @@ PROFILE_TABLE_FIELDS = [
     "avg_underreaction_rate",
     "avg_overreaction_rate",
     "avg_reaction_delay_frames",
+    "avg_reaction_delay_source_frames",
+    "avg_reaction_delay_steps",
+    "avg_reaction_delay_s",
     "avg_decision_flip_rate",
     "planning_reuse_rate",
     "risk_phase_transition_rate",
@@ -112,6 +118,7 @@ MODE_TABLE_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -130,6 +137,9 @@ MODE_TABLE_FIELDS = [
     "avg_underreaction_rate",
     "avg_overreaction_rate",
     "avg_reaction_delay_frames",
+    "avg_reaction_delay_source_frames",
+    "avg_reaction_delay_steps",
+    "avg_reaction_delay_s",
     "avg_decision_flip_rate",
     "reactive_llm_call_rate",
     "reactive_llm_attempt_rate",
@@ -147,6 +157,7 @@ WEIGHTED_PRIMARY_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "profile_protocol_enabled",
     "profile_adaptation_episodes",
@@ -171,11 +182,53 @@ WEIGHTED_PRIMARY_FIELDS = [
     "singleton_strata_count",
 ]
 
+STRONG_BASELINE_FIELDS = [
+    "estimator",
+    "dataset",
+    "mode",
+    "profile_name",
+    "baseline_variant",
+    "output_contract",
+    "dilu_decision_count",
+    "dilu_action_flip_rate_per_decision",
+    "dilu_embedding_total_tokens",
+    "rag_variant",
+    "planning_variant",
+    "llm_policy_family",
+    "use_profile_learner",
+    "profile_adaptation_episodes",
+    "frame_selection",
+    "critical_top_k",
+    "num_runs",
+    "total_events",
+    "total_frames",
+    "precision",
+    "recall",
+    "f1",
+    "accuracy",
+    "avg_underreaction_rate",
+    "avg_overreaction_rate",
+    "avg_reaction_delay_frames",
+    "avg_reaction_delay_source_frames",
+    "avg_reaction_delay_steps",
+    "avg_reaction_delay_s",
+    "avg_decision_flip_rate",
+    "reactive_llm_call_rate",
+    "reactive_llm_attempt_rate",
+    "planning_reuse_rate",
+    "risk_phase_transition_rate",
+    "reactive_total_tokens",
+    "planning_total_tokens",
+    "reflection_total_tokens",
+    "all_context_total_tokens",
+]
+
 PROFILE_LEARNING_FIELDS = [
     "estimator",
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -188,6 +241,9 @@ PROFILE_LEARNING_FIELDS = [
     "avg_overreaction_rate",
     "avg_reaction_success_rate",
     "avg_reaction_delay_frames",
+    "avg_reaction_delay_source_frames",
+    "avg_reaction_delay_steps",
+    "avg_reaction_delay_s",
     "avg_decision_flip_rate",
     "avg_decision_intervention_rate",
     "avg_unnecessary_intervention_rate",
@@ -202,6 +258,7 @@ PROFILE_ADAPTATION_BUDGET_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "rag_variant",
     "planning_variant",
@@ -231,6 +288,12 @@ PROFILE_ADAPTATION_BUDGET_FIELDS = [
 ]
 
 
+# Version columns are part of exported interpretation, not just internal keys.
+for _fields in (RAG_TABLE_FIELDS, CROSS_DATASET_FIELDS, PROFILE_TABLE_FIELDS,
+                MODE_TABLE_FIELDS, WEIGHTED_PRIMARY_FIELDS, STRONG_BASELINE_FIELDS,
+                PROFILE_LEARNING_FIELDS, PROFILE_ADAPTATION_BUDGET_FIELDS):
+    _fields.extend(["metric_version", "method_version"])
+
 def _llm_policy_family(value) -> str:
     text = str(value or "")
     normalized = re.sub(
@@ -244,6 +307,7 @@ BUDGET_AUDIT_FIELDS = [
     "dataset",
     "mode",
     "profile_name",
+    "baseline_variant",
     "use_profile_learner",
     "planning_variant",
     "llm_policy_variant",
@@ -261,11 +325,19 @@ BUDGET_AUDIT_FIELDS = [
 
 
 def _mean(values):
-    vals = [float(v) for v in values if isinstance(v, (int, float)) or str(v).replace(".", "", 1).isdigit()]
-    return sum(vals) / len(vals) if vals else ""
+    import math
+    vals=[]
+    for value in values:
+        if value in (None,'') or isinstance(value,bool):continue
+        try:v=float(value)
+        except (ValueError,TypeError):continue
+        if math.isfinite(v):vals.append(v)
+    return sum(vals)/len(vals) if vals else None
 
 
 def _is_formal_performance_row(row: dict) -> bool:
+    if row.get('qualification_version'):
+        return str(row.get('evaluation_valid','')).lower() in {'true','1'} and str(row.get('technical_complete','')).lower() in {'true','1'} and row.get('result_readiness')=='PRIMARY_READY'
     enabled = str(
         row.get("profile_protocol_enabled", "")
     ).strip().lower() in {"1", "true"}
@@ -280,12 +352,15 @@ def _treatment_cell(row: dict) -> tuple:
         str(row.get("dataset", "unknown")),
         str(row.get("mode", "unknown")),
         str(row.get("profile_name", "unknown")),
+        str(row.get("baseline_variant", "responsivegpt_full")),
         str(row.get("use_profile_learner", "")),
         str(row.get("planning_variant", "unknown")),
         _llm_policy_family(row.get("llm_policy_variant", "")),
         str(row.get("profile_adaptation_episodes", "")),
         str(row.get("frame_selection", "")),
         str(row.get("critical_top_k", "")),
+        str(row.get('metric_version','legacy_metrics_unversioned')),
+        str(row.get('method_version','legacy_method_unversioned')),
     )
 
 
@@ -294,12 +369,15 @@ def _cell_fields(key: tuple) -> dict:
         "dataset",
         "mode",
         "profile_name",
+        "baseline_variant",
         "use_profile_learner",
         "planning_variant",
         "llm_policy_family",
         "profile_adaptation_episodes",
         "frame_selection",
         "critical_top_k",
+        "metric_version",
+        "method_version",
     ), key))
 
 
@@ -370,6 +448,9 @@ def _summarize_group(group: list[dict]) -> dict:
         "avg_underreaction_rate": _mean([r.get("avg_underreaction_rate") for r in group]),
         "avg_overreaction_rate": _mean([r.get("avg_overreaction_rate") for r in group]),
         "avg_reaction_delay_frames": _mean([r.get("avg_reaction_delay_frames") for r in group]),
+        "avg_reaction_delay_source_frames": _mean([r.get("avg_reaction_delay_source_frames") for r in group]),
+        "avg_reaction_delay_steps": _mean([r.get("avg_reaction_delay_steps") for r in group]),
+        "avg_reaction_delay_s": _mean([r.get("avg_reaction_delay_s") for r in group]),
         "avg_decision_flip_rate": _mean([r.get("avg_decision_flip_rate") for r in group]),
         "reactive_llm_call_rate": _mean([r.get("reactive_llm_call_rate") for r in group]),
         "reactive_llm_attempt_rate": _mean([r.get("reactive_llm_attempt_rate") for r in group]),
@@ -479,9 +560,14 @@ def make_weighted_primary_table(
             continue
         out.append({
             "estimator": "design_weighted_primary",
+            "metric_version": row.get("metric_version", "legacy_metrics_unversioned"),
+            "method_version": row.get("method_version", "legacy_method_unversioned"),
             "dataset": row.get("dataset"),
             "mode": row.get("mode"),
             "profile_name": row.get("profile_name"),
+            "baseline_variant": row.get(
+                "baseline_variant", "responsivegpt_full"
+            ),
             "use_profile_learner": row.get("use_profile_learner"),
             "profile_protocol_enabled": row.get(
                 "profile_protocol_enabled"
@@ -523,6 +609,55 @@ def make_weighted_primary_table(
     return out
 
 
+def make_strong_baseline_table(
+    rows: list[dict],
+    output_dir: str | Path,
+) -> list[dict]:
+    """Summarize all methods without mixing their component settings.
+
+    This is deliberately separate from the RAG ablation table: a non-LLM
+    comparator is a method-level counterfactual, not a ``no_rag`` setting of
+    ResponsiveGPT.
+    """
+    grouped = defaultdict(list)
+    for row in rows:
+        if not _is_formal_performance_row(row):
+            continue
+        key = _treatment_cell(row) + (
+            str(row.get("rag_variant", "unknown")),
+        )
+        grouped[key].append(row)
+
+    out = []
+    for key, group in sorted(grouped.items()):
+        item = {
+            "estimator": "unweighted_descriptive",
+            "rag_variant": key[-1],
+            "reactive_total_tokens": _mean(
+                row.get("reactive_total_tokens") for row in group
+            ),
+            "planning_total_tokens": _mean(
+                row.get("planning_total_tokens") for row in group
+            ),
+            "reflection_total_tokens": _mean(row.get("reflection_total_tokens") for row in group),
+            "all_context_total_tokens": _mean(row.get("all_context_total_tokens") for row in group),
+            "output_contract": ",".join(sorted({str(row.get("output_contract", "risk_feedback")) for row in group})),
+            "dilu_decision_count": _mean(row.get("dilu_decision_count") for row in group),
+            "dilu_action_flip_rate_per_decision": _mean(row.get("dilu_action_flip_rate_per_decision") for row in group),
+            "dilu_embedding_total_tokens": _mean(row.get("dilu_embedding_total_tokens") for row in group),
+        }
+        item.update(_cell_fields(key[:-1]))
+        item.update(_summarize_group(group))
+        out.append(item)
+
+    write_csv(
+        Path(output_dir) / "strong_baseline_table.csv",
+        out,
+        fieldnames=STRONG_BASELINE_FIELDS,
+    )
+    return out
+
+
 def make_profile_learning_ablation_table(
     rows: list[dict],
     output_dir: str | Path,
@@ -554,6 +689,9 @@ def make_profile_learning_ablation_table(
             "avg_reaction_delay_frames": _mean([
                 row.get("avg_reaction_delay_frames") for row in group
             ]),
+            "avg_reaction_delay_source_frames": _mean([row.get("avg_reaction_delay_source_frames") for row in group]),
+            "avg_reaction_delay_steps": _mean([row.get("avg_reaction_delay_steps") for row in group]),
+            "avg_reaction_delay_s": _mean([row.get("avg_reaction_delay_s") for row in group]),
             "avg_decision_flip_rate": _mean([
                 row.get("avg_decision_flip_rate") for row in group
             ]),
@@ -613,6 +751,7 @@ def make_profile_adaptation_budget_curve(
                 row.get("dataset", "unknown"),
                 row.get("mode", "unknown"),
                 row.get("profile_name", "unknown"),
+                row.get("baseline_variant", "responsivegpt_full"),
                 row.get("use_profile_learner", ""),
                 row.get("rag_variant", "unknown"),
                 row.get("planning_variant", "unknown"),
@@ -620,6 +759,8 @@ def make_profile_adaptation_budget_curve(
                     row.get("llm_policy_variant", "")
                 ),
                 int(row.get("profile_adaptation_episodes") or 0),
+                row.get("metric_version", "legacy_metrics_unversioned"),
+                row.get("method_version", "legacy_method_unversioned"),
             )
             grouped[key].append(row)
     for row in weighted_rows:
@@ -634,11 +775,14 @@ def make_profile_adaptation_budget_curve(
             row.get("dataset", "unknown"),
             row.get("mode", "unknown"),
             row.get("profile_name", "unknown"),
+            row.get("baseline_variant", "responsivegpt_full"),
             row.get("use_profile_learner", ""),
             row.get("rag_variant", "unknown"),
             row.get("planning_variant", "unknown"),
             _llm_policy_family(row.get("llm_policy_variant", "")),
             int(row.get("profile_adaptation_episodes") or 0),
+                row.get("metric_version", "legacy_metrics_unversioned"),
+                row.get("method_version", "legacy_method_unversioned"),
         )
         weighted_grouped[key][metric_names[metric]].append(
             row.get("weighted_mean")
@@ -649,22 +793,28 @@ def make_profile_adaptation_budget_curve(
         dataset,
         mode,
         profile_name,
+        baseline_variant,
         use_profile_learner,
         rag_variant,
         planning_variant,
         llm_policy_family,
         adaptation_episodes,
+        metric_version,
+        method_version,
     ), group in sorted(grouped.items()):
         weighted = weighted_grouped.get(
             (
                 dataset,
                 mode,
                 profile_name,
+                baseline_variant,
                 use_profile_learner,
                 rag_variant,
                 planning_variant,
                 llm_policy_family,
                 adaptation_episodes,
+                metric_version,
+                method_version,
             ),
             {},
         )
@@ -673,8 +823,11 @@ def make_profile_adaptation_budget_curve(
         out.append({
             "estimator": "design_weighted_primary",
             "dataset": dataset,
+            "metric_version": metric_version,
+            "method_version": method_version,
             "mode": mode,
             "profile_name": profile_name,
+            "baseline_variant": baseline_variant,
             "use_profile_learner": use_profile_learner,
             "rag_variant": rag_variant,
             "planning_variant": planning_variant,
@@ -776,6 +929,7 @@ def make_budget_match_audit(
             row.get("dataset"),
             row.get("mode"),
             row.get("profile_name"),
+            row.get("baseline_variant", "responsivegpt_full"),
             row.get("use_profile_learner"),
             row.get("planning_variant"),
             row.get("llm_policy_variant"),
@@ -836,9 +990,10 @@ def make_budget_match_audit(
             "dataset": key[0],
             "mode": key[1],
             "profile_name": key[2],
-            "use_profile_learner": key[3],
-            "planning_variant": key[4],
-            "llm_policy_variant": key[5],
+            "baseline_variant": key[3],
+            "use_profile_learner": key[4],
+            "planning_variant": key[5],
+            "llm_policy_variant": key[6],
             "comparison_dimension": (
                 "rag_variant" if is_rag_comparison else "not_applicable"
             ),

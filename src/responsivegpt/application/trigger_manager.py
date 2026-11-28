@@ -1,4 +1,5 @@
 import uuid
+from dataclasses import replace
 from typing import List, Optional
 
 from ..domain.models import SceneState, DriverProfile
@@ -46,7 +47,7 @@ class TriggerManager:
     def evaluate(
         self,
         scene: SceneState,
-        profile: DriverProfile,
+        profile: dict,
         decision: dict,
         human_feedback: str = "",
         recent_decisions: Optional[List[dict]] = None,
@@ -216,52 +217,13 @@ class TriggerManager:
                         profile_update.get("preferred_time_headway_delta", 0.0) + 0.1
                     )
 
-        # ---------- 5) 人类反馈 Trigger ----------
-        fb = (human_feedback or "").lower()
-        if any(k in fb for k in ["危险", "不安全", "不舒服", "too dangerous", "unsafe"]):
-            trig = TriggerEvent(
-                trigger_id=str(uuid.uuid4()),
-                trigger_type="human_feedback",
-                level="profile",
-                source="human",
-                activated=True,
-                score=1.0,
-                reason="human feedback indicates safety dissatisfaction",
-                action="increase_safety_weight",
-                action_value=0.1,
-                target_layer="global",
-                parameter_key="global.risk_sensitivity",
-                priority=60,
-                ttl_episodes=3,
-                scene_type=scene.scene_type,
-                event_type=scene.event_type,
-                frame_index=scene.frame_index,
-            )
-            triggers.append(trig)
-            profile_update["risk_sensitivity_delta"] = profile_update.get("risk_sensitivity_delta", 0.0) + 0.1
-
-        if any(k in fb for k in ["太慢", "低效", "too slow", "效率太低"]):
-            trig = TriggerEvent(
-                trigger_id=str(uuid.uuid4()),
-                trigger_type="preference_mismatch",
-                level="profile",
-                source="human",
-                activated=True,
-                score=0.8,
-                reason="human feedback indicates efficiency dissatisfaction",
-                action="increase_efficiency_weight",
-                action_value=0.1,
-                target_layer="global",
-                parameter_key="global.efficiency_weight",
-                priority=50,
-                ttl_episodes=3,
-                scene_type=scene.scene_type,
-                event_type=scene.event_type,
-                frame_index=scene.frame_index,
-            )
-            triggers.append(trig)
-            profile_update["safety_weight_delta"] = profile_update.get("safety_weight_delta", 0.0) - 0.1
-            profile_update["efficiency_weight_delta"] = profile_update.get("efficiency_weight_delta", 0.0) + 0.1
+        # Untyped text has no preference authority, including negations and
+        # ambiguous language. Typed controlled feedback has its own ingestion.
+        # Risk triggers describe environment responses only.
+        triggers = [replace(t, target_layer=None, parameter_key=None,
+                    action=t.action if t.action in ('apply_guardrail','freeze_lane_change','slowdown_bias') else 'slowdown_bias')
+                    for t in triggers]
+        profile_update = {}
 
         triggers = sorted(triggers, key=lambda x: x.priority, reverse=True)
         return triggers, guardrails, profile_update

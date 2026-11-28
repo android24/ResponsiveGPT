@@ -19,25 +19,9 @@ class LayeredProfileLearner:
         self.lr = lr
 
     def apply(self, profile: dict, triggers: list, profile_update: dict, decision: dict) -> dict:
-        p = deepcopy(profile)
-
-        self._ensure_structure(p)
-
-        # profile_update is retained as an auditable proposal. Applying both
-        # it and the originating trigger would double-count the same signal.
-        for trig in triggers:
-            if not trig.activated:
-                continue
-            self._apply_trigger(p, trig)
-
-        # 3) 若 LLM 已给 tuning_suggestion，再做轻量融合
-        tuning = decision.get("tuning_suggestion", {})
-        self._apply_tuning_suggestion(p, tuning)
-
-        # 4) 最终 guardrails
-        self._normalize_and_guardrail(p)
-
-        return p
+        # Retired untyped mutation port. The live learner is the evidence-bound
+        # preference proposer + PreferenceCommitter, not risk/keyword smoothing.
+        return deepcopy(profile)
 
     def _ensure_structure(self, p: dict):
         p.setdefault("driver_type", "unknown")

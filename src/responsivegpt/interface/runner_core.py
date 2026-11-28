@@ -7,8 +7,18 @@ import time
 from collections import Counter
 from copy import deepcopy
 from pathlib import Path
+from ..experiments.selection_manifest import (SelectionConfig, selection_config, build_selection_manifest,
+    validate_selection_manifest, manifest_hash, SELECTION_VERSION, census_candidates)
 
-from dataclasses import asdict
+from ..evaluation.frame_record_schema import FRAME_SCHEMA_VERSION, FrameRecord, ensure_frame_file, write_frame_record, metric_frame_values
+from ..evaluation.metric_observation import METRIC_VERSION,finite,pool_observations,metric_from_record
+from ..application.call_identity import semantic_hash
+from ..application.cache_scope import private_cache_scope
+from ..application.runtime_resources import append_history,HISTORY_FRAMES,MAX_RUN_FRAMES,RAG_TOP_K
+from ..application.temporal_inputs import TaskClock,TemporalInputGate,load_feedback_schedule
+from ..infrastructure.atomic_io import atomic_json,atomic_bytes,append_json_record
+from ..application.run_recovery import checkpoint_commit,preserve_recovery_inputs,valid_jsonl_prefix,iter_valid_jsonl_bytes
+from dataclasses import asdict, replace
 
 from ..evaluation.metrics import compute_step_metrics
 from ..evaluation.classification import compute_confusion_and_scores
@@ -32,6 +42,7 @@ from ..evaluation.round_labels import derive_round_risk_label_from_summary_row
 from ..evaluation.ind_labels import derive_ind_risk_label
 
 from ..application.planning_memory import PlanningMemory
+from ..application.planning_policy import planning_policy, planning_refresh_decision
 from ..application.planning_service import PlanningService
 from ..application.budget_governor import BudgetGovernor
 from ..application.case_memory import (
@@ -39,6 +50,7 @@ from ..application.case_memory import (
     build_case_memory_query,
     case_memory_hint_text,
 )
+from ..application.baselines import BASELINE_PROTOCOL_VERSION, normalize_baseline_variant, recording_id_from_metadata, is_dilu_method
 from ..infrastructure.llm_jiekou import LLMBudgetExceeded, is_fatal_api_error
 from ..experiments.stratified_sampler import _allocate_quotas
 from ..application.planning_formatter import (
@@ -48,6 +60,7 @@ from ..application.planning_formatter import (
     compact_json,
 )
 from ..evaluation.planning_quality import compute_planning_quality
+from ..evaluation.planning_freshness import compute_planning_freshness_metrics
 
 from ..rag import (
     RAGOrchestrator,
@@ -59,8 +72,7 @@ from ..rag import (
 
 def append_jsonl(path: str, obj: dict):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "a", encoding="utf-8") as f:
-        f.write(json.dumps(obj, ensure_ascii=False) + "\n")
+    append_json_record(path,obj)
 
 
 def _read_jsonl(path: str) -> list[dict]:
@@ -80,10 +92,7 @@ def _increment_distribution(summary: dict, field: str, key: str, count: int = 1)
 
 
 def _atomic_write_json(path: str, obj: dict) -> None:
-    temp_path = f"{path}.tmp"
-    with open(temp_path, "w", encoding="utf-8") as stream:
-        json.dump(obj, stream, ensure_ascii=False, indent=2)
-    os.replace(temp_path, path)
+    atomic_json(path,obj)
 
 
 def _file_sha256(path: str) -> str:
@@ -156,7 +165,8 @@ def _restore_episode_state(
 ) -> tuple[int, bool]:
     summary.clear()
     summary.update(deepcopy(snapshot["summary"]))
-    service.repo.save(deepcopy(snapshot["profile"]))
+    if service.repo.load() != snapshot["profile"]:
+        service.repo.save(deepcopy(snapshot["profile"]))
     service.llm.import_usage_state(
         deepcopy(snapshot["llm_usage_state"])
     )
@@ -173,19 +183,30 @@ def _restore_episode_state(
 def _prune_jsonl_to_events(path: str, completed: set[int]) -> None:
     if not os.path.exists(path):
         return
-    rows = [
-        row
-        for row in _read_jsonl(path)
-        if int(row.get("event_index", -1)) in completed
-    ]
-    with open(path, "w", encoding="utf-8") as stream:
-        for row in rows:
-            stream.write(json.dumps(row, ensure_ascii=False) + "\n")
+    covered=0;changed=False
+    for line,row in iter_valid_jsonl_bytes(path):
+        covered+=len(line)
+        if int(row.get('event_index',-1)) not in completed:changed=True
+    if not changed and covered==os.path.getsize(path):return
+    preserve_recovery_inputs(Path(path).parent,[Path(path).name])
+    data=bytearray()
+    for line,row in iter_valid_jsonl_bytes(path):
+        if int(row.get('event_index',-1)) in completed:data.extend(line)
+    atomic_bytes(path,bytes(data))
 
 
 def _prune_frame_csv_to_events(path: str, completed: set[int]) -> None:
     if not os.path.exists(path):
         return
+    changed=False
+    with open(path,'r',encoding='utf-8',newline='') as stream:
+        reader=csv.reader(stream);next(reader,None)
+        for row in reader:
+            try:keep=int(row[0]) in completed
+            except (ValueError,IndexError):keep=False
+            if not keep:changed=True;break
+    if not changed:return
+    preserve_recovery_inputs(Path(path).parent,[Path(path).name])
     with open(path, "r", encoding="utf-8", newline="") as stream:
         rows = list(csv.reader(stream))
     if not rows:
@@ -198,8 +219,9 @@ def _prune_frame_csv_to_events(path: str, completed: set[int]) -> None:
             continue
         if event_index in completed:
             kept.append(row)
-    with open(path, "w", encoding="utf-8", newline="") as stream:
-        csv.writer(stream).writerows(kept)
+    import io
+    stream=io.StringIO(newline='');csv.writer(stream).writerows(kept)
+    atomic_bytes(path,stream.getvalue().encode())
 
 
 def safe_len(x) -> int:
@@ -323,6 +345,9 @@ def init_summary(args, template_profile_path: str):
     return {
         "dataset": args.dataset,
         "mode": args.mode,
+        "baseline_variant": normalize_baseline_variant(
+            getattr(args, "baseline_variant", "responsivegpt_full")
+        ),
         "dry_run": bool(getattr(args, "dry_run", False)),
         "inspect_only": bool(getattr(args, "inspect_only", False)),
         "total_events": 0,
@@ -336,8 +361,8 @@ def init_summary(args, template_profile_path: str):
         "empty_sequences": 0,
         "rows_seen": 0,
         "row_start_index": int(getattr(args, "start_index", 0) or 0),
-        "row_end_index": int(getattr(args, "end_index", -1) or -1),
-        "shard_id": int(getattr(args, "shard_id", -1) or -1),
+        "row_end_index": selection_config(args).end_index,
+        "shard_id": selection_config(args).shard_id,
         "num_shards": int(getattr(args, "num_shards", 0) or 0),
         "rows_skipped_by_range": 0,
         "rows_skipped_by_shard": 0,
@@ -570,20 +595,20 @@ def select_experiment_rows(
     num_shards: int = 0,
     episode_order_seed: int = 0,
 ) -> tuple[list[tuple[int, object]], dict[str, int]]:
-    selected = []
+    rows = list(rows)
+    cfg = SelectionConfig.from_mapping(dict(start_index=start_index,end_index=end_index,shard_id=shard_id,
+                                            num_shards=num_shards,episode_order_seed=episode_order_seed))
+    selected = [(i,rows[i]) for i in cfg.indices(len(rows))]
     skipped_by_range = 0
     skipped_by_shard = 0
-    shard_enabled = shard_id >= 0 and num_shards > 0
+    shard_enabled = cfg.shard_id is not None
     for idx, row in enumerate(rows):
-        if idx < start_index or (end_index >= 0 and idx >= end_index):
+        if idx < cfg.start_index or (cfg.end_index is not None and idx >= cfg.end_index):
             skipped_by_range += 1
             continue
-        if shard_enabled and (idx % num_shards) != shard_id:
+        if shard_enabled and (idx % cfg.num_shards) != cfg.shard_id:
             skipped_by_shard += 1
             continue
-        selected.append((idx, row))
-    if episode_order_seed:
-        random.Random(episode_order_seed).shuffle(selected)
     return selected, {
         "rows_skipped_by_range": skipped_by_range,
         "rows_skipped_by_shard": skipped_by_shard,
@@ -710,17 +735,7 @@ def load_profile_adaptation_strata(
     ) as stream:
         summary_rows = [dict(row) for row in csv.DictReader(stream)]
     expected_rows = len(summary_rows)
-    seed_suffix = ""
-    if "_seed" in summary_path.stem:
-        seed_suffix = summary_path.stem.rsplit("_seed", 1)[1]
-    candidates = [
-        summary_path.parent / f"{dataset}_cumulative_census.csv",
-    ]
-    if seed_suffix:
-        candidates.append(
-            summary_path.parent
-            / f"{dataset}_core_sample_census_seed{seed_suffix}.csv"
-        )
+    candidates = census_candidates(summary_csv,dataset)
     for path in candidates:
         if not path.exists():
             continue
@@ -760,9 +775,47 @@ def load_profile_adaptation_strata(
 
 
 def run_interaction_experiment(args, ctx):
+    from ..application.online_inputs import current_risk_scene, current_input_metadata, replay_input_policy
+
+    input_policy = replay_input_policy(args)
     logger = ctx["logger"]
+    cache_budget=ctx.get("cache_budget")
+    feedback_schedule=load_feedback_schedule(getattr(args,"feedback_events_jsonl",""))
+    namespace=getattr(ctx["service"],"cache_namespace",{})
+    temporal_trace_path=os.path.join(logger.run_dir,"temporal_trace.jsonl")
     service = ctx["service"]
+    if hasattr(service.llm,'bind_ledger'):service.llm.bind_ledger(logger.ledger)
+    service.allow_retrospective_inputs = args.mode == "batch"
     effective_driver_type = ctx["effective_driver_type"]
+    baseline_controller = ctx.get("baseline_controller")
+    baseline_variant = normalize_baseline_variant(
+        ctx.get(
+            "baseline_variant",
+            getattr(args, "baseline_variant", "responsivegpt_full"),
+        )
+    )
+    dilu_method = is_dilu_method(baseline_variant)
+    action_output = bool(getattr(args, "action_output", 0))
+    from ..application.action_contract import ACTION_INPUT_PROTOCOL
+    action_input_protocol = ACTION_INPUT_PROTOCOL if dilu_method or action_output else None
+    action_summary_sha256 = _file_sha256(args.summary_csv) if dilu_method or action_output else None
+    action_generation = None
+    if dilu_method or action_output:
+        from ..application.action_contract import action_generation_settings
+        action_generation = action_generation_settings(service.llm, dilu=dilu_method)
+        if action_generation["fallback_model"]:
+            raise ValueError("Action comparison requires a fixed chat backbone without model fallback")
+    action_protocol = {"enabled": action_output,
+                       "interval_frames": int(getattr(args, "action_decision_interval_frames", 25))} if action_output else None
+    if action_output and (baseline_variant != "responsivegpt_full" or args.mode != "episode"
+                          or getattr(args, "frame_selection", "all") != "all"
+                          or action_protocol["interval_frames"] <= 0):
+        raise ValueError("Invalid controlled full-method action configuration")
+    if action_output:
+        service.action_output = True
+    dilu_protocol = service.protocol_metadata() if dilu_method else None
+    if dilu_method and (args.mode != "episode" or getattr(args, "frame_selection", "all") != "all"):
+        raise ValueError("DiLu action replay requires episode mode and frame_selection=all")
 
     planning_interval = getattr(args, "planning_interval", 20)
     planning_risk_threshold = getattr(args, "planning_risk_threshold", 0.45)
@@ -772,15 +825,35 @@ def run_interaction_experiment(args, ctx):
     inspect_only = bool(getattr(args, "inspect_only", False))
     dry_run = bool(getattr(args, "dry_run", False))
     event_adapter = build_event_adapter(args.dataset, args.summary_csv)
+    source_rows = list(event_adapter.iter_rows())
+    selection_cfg = selection_config(args)
+    selection_path = os.path.join(logger.run_dir,"selection_manifest.json")
+    selection = build_selection_manifest(len(source_rows),selection_cfg,source_sha256=_file_sha256(args.summary_csv))
+    selection["adaptation_context"] = {"enabled":bool(getattr(args,"profile_protocol_enabled",0)),
+        "episodes":getattr(args,"profile_adaptation_episodes",0),"pool":getattr(args,"profile_adaptation_pool_episodes",0),
+        "allocation":getattr(args,"profile_adaptation_allocation","neyman"),
+        "census_hashes":{str(p):_file_sha256(p) for p in census_candidates(args.summary_csv,args.dataset) if p.is_file()}
+            if getattr(args,"profile_protocol_enabled",0) else {}}
+    selection["sha256"]=manifest_hash(selection)
+    if os.path.exists(selection_path):
+        with open(selection_path,encoding="utf-8") as stream:
+            previous_selection=json.load(stream)
+        validate_selection_manifest(previous_selection,source_sha256=selection["source_sha256"])
+        if any(previous_selection.get(k)!=selection[k] for k in ("config","source_count","selected_ids","adaptation_context")):
+            raise ValueError("Selection changed since checkpoint; original evidence preserved")
     thresholds = thresholds_for_dataset(args.dataset)
     planning_service = PlanningService(
         service.llm,
-        cache_dir=str(getattr(args, "planning_cache_dir", "") or ""),
+        cache_dir=str(cache_budget.root/"planning") if cache_budget else str(getattr(args, "planning_cache_dir", "") or ""),
         cache_enabled=not bool(getattr(args, "disable_planning_cache", False)),
     )
 
+    planning_service.cache.budget=cache_budget
     frame_metrics_path = os.path.join(logger.run_dir, "frame_metrics.csv")
     episode_summary_path = os.path.join(logger.run_dir, "episode_summary.jsonl")
+    if not os.path.exists(episode_summary_path):
+        with open(episode_summary_path,'x',encoding='utf-8') as stream:
+            stream.flush();os.fsync(stream.fileno())
     profile_trace_path = os.path.join(logger.run_dir, "profile_trace.jsonl")
     trigger_trace_path = os.path.join(logger.run_dir, "trigger_trace.jsonl")
     profile_delta_path = os.path.join(logger.run_dir, "profile_delta.jsonl")
@@ -791,10 +864,31 @@ def run_interaction_experiment(args, ctx):
         logger.run_dir, "episode_checkpoint.json"
     )
     checkpoint = {}
+    baseline_model_hash = getattr(getattr(baseline_controller, "model", None), "artifact_sha256", "")
     completed_event_indices = set()
     if os.path.exists(checkpoint_path):
         with open(checkpoint_path, "r", encoding="utf-8") as stream:
             checkpoint = json.load(stream)
+        if checkpoint.get("baseline_protocol_version") != BASELINE_PROTOCOL_VERSION:
+            raise ValueError("Checkpoint uses an older baseline protocol; start a new run")
+        if dilu_method and checkpoint.get("dilu_protocol") != dilu_protocol:
+            raise ValueError("DiLu memory/cadence/protocol changed since checkpoint; start a new run")
+        if checkpoint.get("action_protocol") != action_protocol:
+            raise ValueError("Action output/cadence changed since checkpoint; start a new run")
+        if checkpoint.get("action_input_protocol") != action_input_protocol:
+            raise ValueError("Action input protocol changed since checkpoint; start a new run")
+        if checkpoint.get("input_policy") != input_policy:
+            raise ValueError("Replay input policy changed since checkpoint; start a new run")
+        if checkpoint.get("planning_policy") != planning_policy(args):
+            raise ValueError("Planning freshness policy changed since checkpoint; start a new run")
+        if checkpoint.get("action_summary_sha256") != action_summary_sha256:
+            raise ValueError("Action summary identity changed since checkpoint; start a new run")
+        if checkpoint.get("action_generation") != action_generation:
+            raise ValueError("Action generation settings changed since checkpoint; start a new run")
+        if dilu_method:
+            service.restore_embedding_usage(checkpoint.get("dilu_embedding_usage", {}))
+        if baseline_model_hash and checkpoint.get("baseline_model_sha256") != baseline_model_hash:
+            raise ValueError("Baseline model artifact changed since checkpoint; start a new run")
         expected_fingerprint = str(
             getattr(args, "experiment_fingerprint", "") or ""
         )
@@ -821,6 +915,7 @@ def run_interaction_experiment(args, ctx):
             guardrail_trace_path,
             planning_trace_path,
             rag_trace_path,
+            temporal_trace_path,
         ):
             _prune_jsonl_to_events(path, completed_event_indices)
         _prune_frame_csv_to_events(
@@ -837,68 +932,22 @@ def run_interaction_experiment(args, ctx):
         rag_mode=getattr(args, "rag_mode", "full"),
         budget=getattr(args, "rag_budget", "reactive"),
         top_k=getattr(args, "rag_top_k", 12),
-        cache_dir=str(getattr(args, "rag_cache_dir", "") or ""),
+        cache_dir=str(cache_budget.root/"rag") if cache_budget else str(getattr(args, "rag_cache_dir", "") or ""),
         cache_enabled=not bool(getattr(args, "disable_rag_cache", False)),
     )
 
+    rag.cache.budget=cache_budget
     global_frame_records_for_rag = []
 
-    if not os.path.exists(frame_metrics_path):
-        with open(
-            frame_metrics_path, "w", newline="", encoding="utf-8"
-        ) as f:
-            writer = csv.writer(f)
-            writer.writerow([
-            "event_index",
-            "recordingId",
-            "event_id",
-            "eventType",
-            "pair_type",
-            "location_id",
-            "ego_id",
-            "other_id",
-            "frame_index",
-
-            "ttc_s",
-            "thw_s",
-            "drac_mps2",
-            "dcpa_m",
-            "ttca_s",
-            "predicted_ttc_s",
-            "min_future_distance_m",
-            "physical_risk_index",
-            "physical_risk_level",
-
-            "is_violation",
-            "ego_speed_mps",
-            "rel_speed_mps",
-            "headway_m",
-            "vrus_present",
-            "num_triggers",
-            "num_rules",
-            "num_law_evidence",
-            "num_case_evidence",
-            "num_scenario_evidence",
-
-            "llm_called",
-            "decision_source",
-            "planning_active",
-            "planning_age_frames",
-            "planning_risk_level",
-            "planning_strategy",
-
-            # ===== RAG v1 grounding columns =====
-            "rag_mode",
-            "num_rag_evidence",
-            "used_evidence_count",
-            "is_grounded",
-            "evidence_support_level",
-            "hallucinated_evidence_count",
-            ])
+    ensure_frame_file(frame_metrics_path)
 
     summary = checkpoint.get("summary") or init_summary(
         args, template_profile_path=ctx.get("template_profile_path", "")
     )
+    summary["input_policy"] = input_policy
+    summary["planning_policy"] = planning_policy(args)
+    if not input_policy["current_frame_input_eligible"]:
+        print("[WARN] Retrospective diagnostic mode; not eligible for current-frame online input claims")
     summary.setdefault("planning_calls", 0)
     summary.setdefault("planning_enabled", bool(getattr(args, "use_planning_thread", 0)))
     for field in (
@@ -940,7 +989,8 @@ def run_interaction_experiment(args, ctx):
         summary.setdefault(field, 0)
 
     case_memory = CausalCaseMemory(
-        enabled=bool(getattr(args, "use_case_memory", 0)),
+        enabled=bool(getattr(args, "use_case_memory", 0)) and not dilu_method,
+        exclude_same_recording=True,
         top_k=int(getattr(args, "case_memory_top_k", 3) or 3),
         min_similarity=float(
             getattr(args, "case_memory_min_similarity", 0.72) or 0.72
@@ -949,6 +999,7 @@ def run_interaction_experiment(args, ctx):
             getattr(args, "case_memory_novelty_threshold", 0.45) or 0.45
         ),
     )
+    case_memory.import_counters(checkpoint.get("case_memory_counters", {}))
     for episode in _read_jsonl(episode_summary_path):
         record = episode.get("case_memory_record")
         if isinstance(record, dict):
@@ -977,13 +1028,13 @@ def run_interaction_experiment(args, ctx):
 
     processed_events = len(completed_event_indices)
     start_index = int(getattr(args, "start_index", 0) or 0)
-    end_index = int(getattr(args, "end_index", -1) or -1)
-    shard_id = int(getattr(args, "shard_id", -1) or -1)
-    num_shards = int(getattr(args, "num_shards", 0) or 0)
+    end_index = selection_cfg.end_index
+    shard_id = selection_cfg.shard_id
+    num_shards = selection_cfg.num_shards
 
     episode_order_seed = int(getattr(args, "episode_order_seed", 0) or 0)
     indexed_rows, selection_stats = select_experiment_rows(
-        event_adapter.iter_rows(),
+        source_rows,
         start_index=start_index,
         end_index=end_index,
         shard_id=shard_id,
@@ -991,7 +1042,14 @@ def run_interaction_experiment(args, ctx):
         episode_order_seed=episode_order_seed,
     )
     summary.update(selection_stats)
-
+    summary["metric_version"]=METRIC_VERSION
+    summary["aggregation_identity"]=ctx.get("aggregation_identity")
+    summary["empty_selection"]=not bool(selection_cfg.indices(len(source_rows),apply_limit=False))
+    if dilu_method and service.memory is not None:
+        service.memory.validate_evaluation_recordings(
+            [recording_id_from_metadata(event_adapter.row_metadata(row)) for _, row in indexed_rows],
+            dataset=args.dataset,
+        )
     profile_adaptation_episodes = max(
         0, int(getattr(args, "profile_adaptation_episodes", 0) or 0)
     )
@@ -1152,6 +1210,20 @@ def run_interaction_experiment(args, ctx):
         for item in indexed_rows
         if item[0] not in adaptation_pool_indices
     ]
+    selection["adaptation_pool_ids"] = adaptation_pool_order
+    selection["adaptation_ids"] = adaptation_pool_order[:profile_adaptation_episodes]
+    selection["planned_execution_ids"] = [i for i,_ in (indexed_rows[:selection_cfg.limit] if selection_cfg.limit else indexed_rows)]
+    selection["executed_ids"] = sorted(completed_event_indices)
+    selection["sha256"] = manifest_hash(selection)
+    validate_selection_manifest(selection,source_sha256=_file_sha256(args.summary_csv))
+    _atomic_write_json(selection_path,selection)
+    summary["selection_version"] = SELECTION_VERSION
+    if baseline_variant == "simple_risk_model" and baseline_controller is not None:
+        evaluated_rows = indexed_rows[:args.limit] if args.limit > 0 else indexed_rows
+        summary["baseline_model_validation"] = baseline_controller.validate_evaluation_recordings(
+            [recording_id_from_metadata(event_adapter.row_metadata(row)) for _, row in evaluated_rows],
+            dataset=args.dataset,
+        )
     profile_pilot_limited = bool(
         profile_protocol_enabled
         and int(getattr(args, "limit", 0) or 0) > 0
@@ -1182,7 +1254,10 @@ def run_interaction_experiment(args, ctx):
     ) -> None:
         if event_index is not None:
             completed_event_indices.add(event_index)
-        _atomic_write_json(checkpoint_path, {
+        selection["executed_ids"]=sorted(completed_event_indices)
+        selection["sha256"]=manifest_hash(selection)
+        _atomic_write_json(selection_path,selection)
+        checkpoint_commit(checkpoint_path, {
             "experiment_fingerprint": str(
                 getattr(args, "experiment_fingerprint", "") or ""
             ),
@@ -1193,6 +1268,17 @@ def run_interaction_experiment(args, ctx):
                 completed_event_indices
             ),
             "summary": summary,
+            "baseline_model_sha256": baseline_model_hash,
+            "baseline_protocol_version": BASELINE_PROTOCOL_VERSION,
+            "dilu_protocol": dilu_protocol,
+            "action_protocol": action_protocol,
+            "action_input_protocol": action_input_protocol,
+            "input_policy": input_policy,
+            "planning_policy": planning_policy(args),
+            "action_summary_sha256": action_summary_sha256,
+            "action_generation": action_generation,
+            "dilu_embedding_usage": service.embedding_usage() if dilu_method else None,
+            "case_memory_counters": case_memory.export_counters(),
             "profile": service.repo.load(),
             "llm_usage_state": service.llm.export_usage_state(),
             "rag_phase_stats": rag_phase_stats,
@@ -1203,6 +1289,7 @@ def run_interaction_experiment(args, ctx):
 
     def fail_episode(event_index: int, reason: str) -> None:
         nonlocal processed_events, adapted_profile_saved
+        spent_usage = service.llm.export_usage_state() if dilu_method or action_output else None
         processed_events, adapted_profile_saved = (
             _restore_episode_state(
                 episode_snapshot,
@@ -1211,12 +1298,20 @@ def run_interaction_experiment(args, ctx):
                 rag_phase_stats,
             )
         )
+        if spent_usage is not None:
+            # Roll back incomplete predictions, never refund already spent API budget.
+            service.llm.import_usage_state(spent_usage)
+            counter = "dilu_aborted_episode_count" if dilu_method else "action_aborted_episode_count"
+            summary[counter] = summary.get(counter, 0) + 1
         failed_events[str(event_index)] = reason
         commit_episode_checkpoint()
         raise RuntimeError(
             f"Episode {event_index} cannot be evaluated: {reason}"
         )
 
+    # Baseline commit precedes every possible network request, including the
+    # first episode. It makes pre-episode rollback reconstructable.
+    if not os.path.exists(checkpoint_path):commit_episode_checkpoint()
     evaluation_index_set = set(evaluation_indices)
     for episode in _read_jsonl(episode_summary_path):
         if int(episode.get("event_index", -1)) not in evaluation_index_set:
@@ -1266,6 +1361,10 @@ def run_interaction_experiment(args, ctx):
             else "evaluation"
         )
         is_evaluation_phase = experiment_phase == "evaluation"
+        frozen_profile_phase = profile_protocol_enabled and is_evaluation_phase
+        if hasattr(service.repo, 'read_only'):
+            service.repo.read_only = frozen_profile_phase
+        case_memory.read_only = frozen_profile_phase
         episode_feedback = (
             args.feedback
             if not profile_protocol_enabled
@@ -1295,6 +1394,8 @@ def run_interaction_experiment(args, ctx):
         processed_events += 1
         episode_sequence_order = processed_events
         metadata = event_adapter.row_metadata(row)
+        if baseline_controller is not None:
+            baseline_controller.select_recording(recording_id_from_metadata(metadata))
 
         if args.mode == "batch":
             scenes = [event_adapter.row_to_scene(row)]
@@ -1327,6 +1428,19 @@ def run_interaction_experiment(args, ctx):
 
             scenes = list(seq_adapter.iter_scenes())
 
+        summary['runtime_source_frames']=summary.get('runtime_source_frames',0)+len(scenes)
+        if summary['runtime_source_frames']>MAX_RUN_FRAMES:fail_episode(idx,'Frozen maximum run source frames exceeded')
+        sequence_sha256 = None
+        explicit_fps=getattr(args,'source_frame_rate_hz',None)
+        if explicit_fps is not None:scenes=[replace(scene,frame_rate_hz=explicit_fps) for scene in scenes]
+        inference_metadata = current_input_metadata(metadata) if args.mode == "episode" else metadata
+        if dilu_method or action_output:
+            from ..application.action_contract import current_action_scene
+            sequence_sha256 = _file_sha256(sequence_path)
+            scenes = [current_action_scene(scene) for scene in scenes]
+        elif args.mode == "episode":
+            scenes = [current_risk_scene(scene) for scene in scenes]
+
         if not scenes:
             summary["empty_sequences"] += 1
             if summary["empty_sequences"] <= 5:
@@ -1349,6 +1463,9 @@ def run_interaction_experiment(args, ctx):
         ttc_values = []
         violation_flags = []
         recent_decisions = []
+        task_clock=TaskClock()
+        temporal_gate=TemporalInputGate(feedback_schedule.get(idx,[]),user_id=namespace.get("user_id",logger.run_id),run_id=logger.run_id)
+        untimed_episode_feedback=episode_feedback
         feedback_consumed = False
 
         episode_trigger_stats = Counter()
@@ -1365,7 +1482,7 @@ def run_interaction_experiment(args, ctx):
         scene_history_for_planning = []
         safety_history_for_planning = []
 
-        last_planning_frame_pos = None
+        last_planning_attempt_frame = None
         last_llm_frame_pos = None
         last_llm_risk_level = None
         last_llm_risk_index = None
@@ -1387,7 +1504,13 @@ def run_interaction_experiment(args, ctx):
         # 不调用 LLM
         # ============================================================
         if inspect_only:
+            for frame_pos,scene in enumerate(scenes):
+                write_frame_record(frame_metrics_path,FrameRecord.from_values(event_index=idx,
+                    frame_index=scene.frame_index,recordingId=metadata.get('recordingId'),
+                    vrus_present=scene.vrus_present,decision_source='inspect_only',execution_mode='inspect_only',
+                    **metric_frame_values(scene,decision_step=frame_pos)))
             append_jsonl(episode_summary_path, {
+                "metric_version":METRIC_VERSION,
                 "event_index": idx,
                 "experiment_phase": experiment_phase,
                 "dataset": args.dataset,
@@ -1436,57 +1559,54 @@ def run_interaction_experiment(args, ctx):
         if dry_run:
             frame_safety_metrics_list = []
 
-            for scene in scenes:
+            for frame_pos,scene in enumerate(scenes):
                 frame_safety = compute_frame_safety_metrics(scene, thresholds)
                 frame_safety_metrics_list.append(frame_safety)
 
-                with open(frame_metrics_path, "a", newline="", encoding="utf-8") as f:
-                    writer = csv.writer(f)
-                    writer.writerow([
-                        idx,
-                        metadata.get("recordingId"),
-                        metadata.get("event_id"),
-                        metadata.get("eventType"),
-                        metadata.get("pair_type"),
-                        metadata.get("location_id"),
-                        metadata.get("egoId") or metadata.get("egoTrackId") or metadata.get("ego_track_id"),
-                        metadata.get("otherId") or metadata.get("otherTrackId") or metadata.get("trackId_2"),
-                        scene.frame_index,
-
-                        "" if frame_safety.ttc_s is None else round(frame_safety.ttc_s, 4),
-                        "" if frame_safety.thw_s is None else round(frame_safety.thw_s, 4),
-                        "" if frame_safety.drac_mps2 is None else round(frame_safety.drac_mps2, 4),
-                        "" if frame_safety.dcpa_m is None else round(frame_safety.dcpa_m, 4),
-                        "" if frame_safety.ttca_s is None else round(frame_safety.ttca_s, 4),
-                        "" if frame_safety.predicted_ttc_s is None else round(frame_safety.predicted_ttc_s, 4),
-                        "" if frame_safety.min_future_distance_m is None else round(frame_safety.min_future_distance_m, 4),
-                        "" if frame_safety.physical_risk_index is None else round(frame_safety.physical_risk_index, 4),
-                        frame_safety.physical_risk_level,
-
-                        "",  # is_violation
-                        scene.ego_speed_mps,
-                        scene.rel_speed_mps,
-                        scene.headway_m,
-                        int(scene.vrus_present),
-                        0,
-                        0,
-                        0,
-                        0,
-                        0,
-
-                        0,              # llm_called
-                        "dry_run",      # decision_source
-                        0,              # planning_active
-                        "",             # planning_age_frames
-                        "",             # planning_risk_level
-                        "",             # planning_strategy
-                        "none",         # rag_mode
-                        0,              # num_rag_evidence
-                        0,              # used_evidence_count
-                        0,              # is_grounded
-                        "none",         # evidence_support_level
-                        0,              # hallucinated_evidence_count
-                    ])
+                write_frame_record(frame_metrics_path, FrameRecord.from_values(
+                    event_index=idx,
+                    recordingId=metadata.get('recordingId'),
+                    event_id=metadata.get('event_id'),
+                    eventType=metadata.get('eventType'),
+                    pair_type=metadata.get('pair_type'),
+                    location_id=metadata.get('location_id'),
+                    ego_id=metadata.get('egoId') or metadata.get('egoTrackId') or metadata.get('ego_track_id'),
+                    other_id=metadata.get('otherId') or metadata.get('otherTrackId') or metadata.get('trackId_2'),
+                    frame_index=scene.frame_index,
+                    ttc_s='' if frame_safety.ttc_s is None else round(frame_safety.ttc_s, 4),
+                    thw_s='' if frame_safety.thw_s is None else round(frame_safety.thw_s, 4),
+                    drac_mps2='' if frame_safety.drac_mps2 is None else round(frame_safety.drac_mps2, 4),
+                    dcpa_m='' if frame_safety.dcpa_m is None else round(frame_safety.dcpa_m, 4),
+                    ttca_s='' if frame_safety.ttca_s is None else round(frame_safety.ttca_s, 4),
+                    predicted_ttc_s='' if frame_safety.predicted_ttc_s is None else round(frame_safety.predicted_ttc_s, 4),
+                    min_future_distance_m='' if frame_safety.min_future_distance_m is None else round(frame_safety.min_future_distance_m, 4),
+                    physical_risk_index='' if frame_safety.physical_risk_index is None else round(frame_safety.physical_risk_index, 4),
+                    physical_risk_level=frame_safety.physical_risk_level,
+                    is_violation='',
+                    ego_speed_mps=scene.ego_speed_mps,
+                    rel_speed_mps=scene.rel_speed_mps,
+                    headway_m=scene.headway_m,
+                    vrus_present=scene.vrus_present,
+                    num_triggers=0,
+                    num_rules=0,
+                    num_law_evidence=0,
+                    num_case_evidence=0,
+                    num_scenario_evidence=0,
+                    llm_called=0,
+                    decision_source='dry_run',
+                    planning_active=0,
+                    planning_age_frames='',
+                    planning_risk_level='',
+                    planning_strategy='',
+                    rag_mode='none',
+                    num_rag_evidence=0,
+                    used_evidence_count=0,
+                    is_grounded=0,
+                    evidence_support_level='none',
+                    hallucinated_evidence_count=0,
+                    execution_mode='dry_run',
+                **metric_frame_values(scene,frame_safety,decision_step=frame_pos),
+                ))
 
             episode_safety = aggregate_episode_safety_metrics(frame_safety_metrics_list)
 
@@ -1495,6 +1615,7 @@ def run_interaction_experiment(args, ctx):
                 global_episode_safety_records.append(asdict(episode_safety))
 
             append_jsonl(episode_summary_path, {
+                "metric_version":METRIC_VERSION,
                 "event_index": idx,
                 "experiment_phase": experiment_phase,
                 "dataset": args.dataset,
@@ -1552,7 +1673,12 @@ def run_interaction_experiment(args, ctx):
         summary["candidate_frames"] += len(scenes)
         summary["selected_frames"] += evaluated_frame_count
 
+        last_dilu_frame = None
         for frame_pos, scene, precomputed_frame_safety in frame_iter:
+            scope={'event_index':idx,'frame_index':scene.frame_index,'experiment_phase':experiment_phase}
+            if hasattr(service.llm,'set_request_scope'):service.llm.set_request_scope(**scope)
+            embedder=getattr(getattr(service,'retriever',None),'embedder',None)
+            if hasattr(embedder,'set_request_scope'):embedder.set_request_scope(**scope)
             summary["reactive_frames"] += 1
 
             # ==================================================
@@ -1561,7 +1687,7 @@ def run_interaction_experiment(args, ctx):
             rag_result = make_empty_rag_result(
                 dataset=args.dataset,
                 scene=scene,
-                metadata=metadata,
+                metadata=inference_metadata,
                 budget=getattr(args, "rag_budget", "reactive"),
             )
 
@@ -1602,8 +1728,21 @@ def run_interaction_experiment(args, ctx):
             )
             episode_risk_phase_counts[risk_phase] += 1
 
-            scene_history_for_planning.append(summarize_scene(scene))
-            safety_history_for_planning.append(summarize_safety(frame_safety))
+            append_history(scene_history_for_planning,summarize_scene(scene))
+            append_history(safety_history_for_planning,summarize_safety(frame_safety))
+            summary['runtime_history_peak']=max(summary.get('runtime_history_peak',0),len(scene_history_for_planning),len(safety_history_for_planning),len(recent_decisions))
+            if type(scene.frame_index) is int:
+                clock=task_clock.observe(scene)
+            else:
+                clock={'source_frame':None,'source_time_s':None,'frame_rate_hz':None,'status':'unknown'}
+            temporal=temporal_gate.advance(clock)
+            if feedback_schedule:episode_feedback=temporal['feedback_text']
+            else:episode_feedback=untimed_episode_feedback
+            current_scope=private_cache_scope(user_id=namespace.get('user_id',logger.run_id),protocol=namespace.get('protocol',input_policy),
+                profile=safe_dict(service.repo.load()),knowledge_hash=getattr(getattr(service,'retriever',None),'retrieval_fingerprint',''),
+                temporal={'arrived_feedback':temporal['arrived_feedback'],'active_intents':temporal['active_intents']})
+            planning_identity_changed=planning_memory.bind_identity(current_scope)
+            if planning_identity_changed:summary['planning_context_invalidations']=summary.get('planning_context_invalidations',0)+1
 
             base_planning_interval = int(getattr(args, "planning_interval", 20))
             base_planning_min_gap = int(getattr(args, "planning_min_gap", 10))
@@ -1656,7 +1795,7 @@ def run_interaction_experiment(args, ctx):
                     base_llm_risk_delta_threshold,
                 )
             )
-            rag.top_k = int(budget_decision.get("rag_top_k", rag.top_k))
+            rag.top_k = min(RAG_TOP_K,int(budget_decision.get("rag_top_k", rag.top_k)))
 
             # ============================================================
             # 3. Planning Thread 调度
@@ -1669,96 +1808,64 @@ def run_interaction_experiment(args, ctx):
             planning_time_horizon_s = float(getattr(args, "planning_time_horizon_s", 3.0))
             planning_max_history = int(getattr(args, "planning_max_history", 12))
 
-            current_frame_id = scene.frame_index if scene.frame_index is not None else frame_pos
-
-            should_plan = False
-            planning_refresh_reasons = []
-            planning_reuse_reason = ""
-
-            if planning_enabled and not dry_run and not inspect_only:
-                if frame_pos == 0:
-                    should_plan = True
-                    planning_refresh_reasons.append("first_frame")
-                else:
-                    interval_due = planning_interval > 0 and frame_pos % planning_interval == 0
-                    risk_due = (
-                    frame_safety.physical_risk_index is not None
-                    and frame_safety.physical_risk_index >= planning_risk_threshold
-                    )
-                    stale_due = planning_memory.is_stale(current_frame_id)
-                    phase_due = risk_phase_changed
-
-                    if planning_mode == "interval":
-                        should_plan = interval_due
-                        if interval_due:
-                            planning_refresh_reasons.append("interval_due")
-                    elif planning_mode == "risk":
-                        should_plan = risk_due
-                        if risk_due:
-                            planning_refresh_reasons.append("risk_due")
-                    elif planning_mode == "interval_risk":
-                        should_plan = interval_due or risk_due or stale_due or phase_due
-                        if interval_due:
-                            planning_refresh_reasons.append("interval_due")
-                        if risk_due:
-                            planning_refresh_reasons.append("risk_due")
-                        if stale_due:
-                            planning_refresh_reasons.append("stale_due")
-                        if phase_due:
-                            planning_refresh_reasons.append(f"phase_changed:{risk_phase}")
-                    else:
-                        should_plan = False
-
+            current_frame_id = scene.frame_index
             max_planning_calls = int(getattr(args, "max_planning_calls", 0) or 0)
-            if should_plan and max_planning_calls > 0 and summary.get("planning_calls", 0) >= max_planning_calls:
-                should_plan = False
-                planning_reuse_reason = "planning_call_budget_exhausted"
-                summary["planning_budget_exhausted"] = True
-                summary["planning_budget_exhausted_frames"] += 1
-            if should_plan and service.llm.budget_exhausted("planning"):
-                should_plan = False
-                planning_reuse_reason = "planning_api_budget_exhausted"
-                summary["planning_budget_exhausted"] = True
-                summary["planning_budget_exhausted_frames"] += 1
-
-            can_plan_by_gap = (
-                last_planning_frame_pos is None
-                or frame_pos - last_planning_frame_pos >= planning_min_gap
+            planning_refresh = planning_refresh_decision(
+                enabled=planning_enabled, runnable=not dry_run and not inspect_only,
+                mode=planning_mode, current_frame=current_frame_id,
+                last_attempt_frame=last_planning_attempt_frame,
+                interval=planning_interval, min_gap=planning_min_gap,
+                risk_due=(frame_safety.physical_risk_index is not None
+                          and frame_safety.physical_risk_index >= planning_risk_threshold),
+                stale_due=planning_memory.is_stale(current_frame_id),
+                phase_changed=risk_phase_changed, risk_phase=risk_phase,
+                call_budget_exhausted=(max_planning_calls > 0
+                                      and summary.get("planning_calls", 0) >= max_planning_calls),
+                api_budget_exhausted=service.llm.budget_exhausted("planning"),
             )
-            if should_plan and not can_plan_by_gap:
-                planning_reuse_reason = "planning_min_gap"
-
-            if should_plan and can_plan_by_gap:
-                event_type = metadata.get("eventType") or metadata.get("pair_type") or ""
-                pair_type = metadata.get("pair_type") or ""
+            planning_refresh_reasons = planning_refresh["refresh_reasons"]
+            planning_reuse_reason = planning_refresh["blocked_reason"]
+            if planning_reuse_reason in {"planning_call_budget_exhausted", "planning_api_budget_exhausted"}:
+                summary["planning_budget_exhausted"] = True
+                summary["planning_budget_exhausted_frames"] += 1
+            planning_updated = False
+            if planning_refresh["allowed"]:
+                event_type = inference_metadata.get("eventType") or inference_metadata.get("pair_type") or ""
+                pair_type = inference_metadata.get("pair_type") or ""
                 vrus_present = bool(scene.vrus_present)
-                with (
-                    service.llm.usage_context("planning"),
-                    service.llm.phase_usage_context(
-                        f"{experiment_phase}_planning"
-                    ),
-                ):
-                    planning_output = planning_service.plan(
-                        dataset=args.dataset,
-                        driver_type=effective_driver_type,
-                        feedback=episode_feedback,
-                        planning_interval=planning_interval,
-                        current_frame=scene.frame_index or frame_pos,
-                        time_horizon_s=args.planning_time_horizon_s,
-                        recent_scene_summaries=compact_json(scene_history_for_planning, max_items=args.planning_max_history),
-                        recent_safety_summaries=compact_json(safety_history_for_planning, max_items=args.planning_max_history),
-                        recent_decision_summaries=compact_json(
-                            [summarize_decision(d) for d in decision_list],
-                            max_items=args.planning_max_history,
+                try:
+                    with (
+                        service.llm.usage_context("planning"),
+                        service.llm.phase_usage_context(
+                            f"{experiment_phase}_planning"
                         ),
-                        current_safety_snapshot=json.dumps(
-                            summarize_safety(frame_safety),
-                            ensure_ascii=False,
-                        ),
-                        event_type=event_type,
-                        pair_type=pair_type,
-                        vrus_present=vrus_present,
-                    )
+                    ):
+                        planning_output = planning_service.plan(
+                            dataset=args.dataset,
+                            driver_type=effective_driver_type,
+                            feedback=episode_feedback,
+                            planning_interval=planning_interval,
+                            current_frame=current_frame_id,
+                            time_horizon_s=args.planning_time_horizon_s,
+                            recent_scene_summaries=compact_json(scene_history_for_planning, max_items=args.planning_max_history),
+                            recent_safety_summaries=compact_json(safety_history_for_planning, max_items=args.planning_max_history),
+                            recent_decision_summaries=compact_json(
+                                [summarize_decision(d) for d in decision_list],
+                                max_items=args.planning_max_history,
+                            ),
+                            current_safety_snapshot=json.dumps(
+                                summarize_safety(frame_safety),
+                                ensure_ascii=False,
+                            ),
+                            event_type=event_type,
+                            pair_type=pair_type,
+                            vrus_present=vrus_present,
+                            cache_context=current_scope,
+                        )
+                except Exception as exc:
+                    if dilu_method or action_output:
+                        fail_episode(idx, f"Action planning error: {exc}")
+                    raise
 
                 planning_fallback = bool(
                     planning_output.get("diagnostics", {}).get("fallback")
@@ -1777,10 +1884,10 @@ def run_interaction_experiment(args, ctx):
                         summary.get("planning_cache_misses", 0) + 1
                     )
                 if not planning_fallback:
-                    planning_memory.update(
+                    planning_updated = planning_memory.update(
                         planning_output, current_frame_id
                     )
-                last_planning_frame_pos = frame_pos
+                last_planning_attempt_frame = current_frame_id
 
                 if planning_fallback:
                     summary["planning_failures"] = summary.get("planning_failures", 0) + 1
@@ -1801,6 +1908,8 @@ def run_interaction_experiment(args, ctx):
                     "risk_phase": risk_phase,
                     "risk_phase_changed": risk_phase_changed,
                     "planning_refresh_reasons": planning_refresh_reasons,
+                    "planning_policy": planning_policy(args),
+                    "planning_refresh": planning_refresh,
                 }
 
                 planning_records.append(planning_record)
@@ -1822,25 +1931,22 @@ def run_interaction_experiment(args, ctx):
             # 2.1 Planning Hint 给 Reactive Thread
             # ============================================================
             planning_hint = ""
-            planning_metadata = {}
-
             planning_peek = bool(getattr(args, "planning_peek", 1))
-            if (
-                planning_enabled
-                and planning_peek
-                and planning_memory.last_update_frame is not None
-            ):
+            planning_admission = planning_memory.admission(
+                current_frame_id, enabled=planning_enabled, peek=planning_peek
+            )
+            if planning_admission["hint_admitted"]:
                 planning_hint = planning_memory.to_reactive_hint(
                     current_frame=current_frame_id
                 )
-                planning_metadata = {
-                    "planning_age_frames": current_frame_id - planning_memory.last_update_frame,
-                    "last_update_frame": planning_memory.last_update_frame,
-                }
-                if not (should_plan and can_plan_by_gap):
+                if not planning_hint:
+                    planning_admission.update(hint_admitted=False, suppression_reason="hint_size_limit")
+                elif not planning_updated:
                     if not planning_reuse_reason:
                         planning_reuse_reason = (
-                            "phase_stable"
+                            "refresh_failed"
+                            if planning_refresh["allowed"]
+                            else "phase_stable"
                             if not risk_phase_changed
                             else f"phase_changed_reused:{risk_phase}"
                         )
@@ -1852,15 +1958,17 @@ def run_interaction_experiment(args, ctx):
                         "planning_reuse_reason_distribution",
                         planning_reuse_reason,
                     )
-                planning_metadata["risk_phase"] = risk_phase
-                planning_metadata["risk_phase_changed"] = risk_phase_changed
-                planning_metadata["planning_reuse_reason"] = planning_reuse_reason
+            planning_metadata = {
+                **planning_admission, "risk_phase": risk_phase,
+                "risk_phase_changed": risk_phase_changed,
+                "planning_reuse_reason": planning_reuse_reason,
+            }
 
             case_memory_query = build_case_memory_query(
                 event_index=idx,
                 memory_order=episode_sequence_order,
                 dataset=args.dataset,
-                metadata=metadata,
+                metadata=inference_metadata,
                 scene=scene,
                 frame_safety=frame_safety,
                 risk_phase=risk_phase,
@@ -1875,18 +1983,16 @@ def run_interaction_experiment(args, ctx):
                 case_hint
                 and bool(getattr(args, "case_memory_include_in_prompt", 1))
             ):
-                planning_hint = (
-                    f"{planning_hint}\n{case_hint}"
-                    if planning_hint
-                    else case_hint
-                )
+                planning_metadata["case_memory_hint"] = case_hint
                 planning_metadata["case_memory"] = case_memory_result
             elif case_memory_result.get("enabled"):
                 planning_metadata["case_memory"] = case_memory_result
 
-            planning_conflict, planning_conflict_detail = (
-                planning_reactive_conflict(planning_memory, recent_decisions)
-            )
+            planning_conflict, planning_conflict_detail = False, {}
+            if planning_hint:
+                planning_conflict, planning_conflict_detail = (
+                    planning_reactive_conflict(planning_memory, recent_decisions)
+                )
             if planning_conflict:
                 summary["planning_reactive_conflict_frames"] = (
                     summary.get("planning_reactive_conflict_frames", 0) + 1
@@ -1908,18 +2014,19 @@ def run_interaction_experiment(args, ctx):
                     dataset=args.dataset,
                     scene=scene,
                     frame_safety=frame_safety,
-                    metadata=metadata,
+                    metadata=inference_metadata,
                     driver_type=effective_driver_type,
                     feedback=episode_feedback,
                     planning_hint=planning_hint,
                     profile=profile_for_rag,
+                    cache_context=current_scope,
                 )
 
                 if not isinstance(rag_result, dict):
                     rag_result = make_empty_rag_result(
                         dataset=args.dataset,
                         scene=scene,
-                        metadata=metadata,
+                        metadata=inference_metadata,
                         budget=getattr(args, "rag_budget", "reactive"),
                     )
 
@@ -1939,10 +2046,14 @@ def run_interaction_experiment(args, ctx):
             except Exception as e:
                 print(f"[WARN] RAG failed: event={idx}, frame={scene.frame_index}, error={e}")
             finally:
-                rag_phase_stats[experiment_phase]["calls"] += 1
-                rag_phase_stats[experiment_phase]["latencies_ms"].append(
-                    (time.perf_counter() - rag_started) * 1000.0
-                )
+                # Deterministic comparators have RAG forcibly disabled. The
+                # no-op orchestration path remains for schema consistency, but
+                # must not be reported as a retrieval call or RAG latency.
+                if baseline_variant == "responsivegpt_full":
+                    rag_phase_stats[experiment_phase]["calls"] += 1
+                    rag_phase_stats[experiment_phase]["latencies_ms"].append(
+                        (time.perf_counter() - rag_started) * 1000.0
+                    )
 
             # ============================================================
             # 3. Reactive Thread / LLM 调用策略
@@ -2036,7 +2147,8 @@ def run_interaction_experiment(args, ctx):
                 pending_grounding_missing_ids = None
                 pending_grounding_missing_start_frame_pos = None
             planning_hint_updated = (
-                planning_metadata.get("last_update_frame") is not None
+                bool(planning_hint)
+                and planning_metadata.get("last_update_frame") is not None
                 and planning_metadata.get("last_update_frame") != last_llm_planning_update_frame
             )
             gate_reasons = llm_call_reasons(
@@ -2060,6 +2172,15 @@ def run_interaction_experiment(args, ctx):
                 planning_reactive_conflict=planning_conflict,
             )
             call_llm = bool(gate_reasons)
+            if dilu_method or action_output:
+                if scene.frame_index is None:
+                    fail_episode(idx, "Action benchmark requires source frame indices")
+                interval = service.decision_interval_frames if dilu_method else action_protocol["interval_frames"]
+                call_llm = (last_dilu_frame is None or
+                            scene.frame_index - last_dilu_frame >= interval)
+                gate_reasons = ["dilu_decision_tick" if dilu_method else "controlled_action_tick"] if call_llm else []
+                if call_llm:
+                    last_dilu_frame = scene.frame_index
 
             # dry_run / inspect_only 理论上前面已经 continue，这里再防御一次
             if dry_run or inspect_only:
@@ -2088,6 +2209,8 @@ def run_interaction_experiment(args, ctx):
                 summary["llm_budget_exhausted_frames"] += 1
             else:
                 llm_skip_reason = ""
+            if (dilu_method or action_output) and llm_skip_reason:
+                fail_episode(idx, f"Action decision tick skipped: {llm_skip_reason}")
             if call_llm:
                 for reason in gate_reasons or ["unspecified"]:
                     _increment_distribution(
@@ -2097,7 +2220,9 @@ def run_interaction_experiment(args, ctx):
                     )
             else:
                 if not llm_skip_reason:
-                    if recent_decisions and bool(getattr(args, "reuse_last_decision", 1)):
+                    if baseline_controller is not None:
+                        llm_skip_reason = f"baseline:{baseline_variant}"
+                    elif recent_decisions and bool(getattr(args, "reuse_last_decision", 1)):
                         llm_skip_reason = "reuse_last_decision"
                     elif str(getattr(args, "llm_policy", "hybrid")).lower() == "none":
                         llm_skip_reason = "policy_none"
@@ -2110,6 +2235,7 @@ def run_interaction_experiment(args, ctx):
                 )
 
             llm_succeeded = False
+            baseline_outcome = None
             if call_llm:
                 step_feedback = episode_feedback
                 if (
@@ -2134,6 +2260,7 @@ def run_interaction_experiment(args, ctx):
                             evidence_pack=evidence_pack,
                             frame_safety=frame_safety,
                             require_grounded_decision=bool(getattr(args, "require_grounded_decision", 0)),
+                            cache_context=current_scope,
                             allow_profile_update=(
                                 not profile_protocol_enabled
                                 or experiment_phase == "adaptation"
@@ -2165,6 +2292,8 @@ def run_interaction_experiment(args, ctx):
                         summary["llm_budget_exhausted"] = True
 
                 except LLMBudgetExceeded as e:
+                    if dilu_method or action_output:
+                        fail_episode(idx, f"Action budget exhausted; no physics substitution: {e}")
                     summary["llm_budget_exhausted"] = True
                     summary["llm_budget_exhausted_frames"] += 1
                     result = None
@@ -2176,7 +2305,16 @@ def run_interaction_experiment(args, ctx):
                         f"event={idx}, frame={scene.frame_index}, error={e}"
                     )
                 except Exception as e:
+                    from ..infrastructure.request_ledger import raw_json,RequestUnresolved
+                    from ..domain.decision_result import InvalidResponse
+                    append_jsonl(os.path.join(logger.run_dir,'invalid_responses.jsonl'),{
+                        'event_index':idx,'frame_index':scene.frame_index,'error_class':type(e).__name__,
+                        'raw_response_text':raw_json(getattr(e,'raw',None)),
+                        'raw_sha256':getattr(e,'raw_sha256',None),'attempt_id':getattr(service.llm,'last_attempt_id',None)})
+                    if isinstance(e,RequestUnresolved):raise
                     kind = error_kind(e)
+                    if dilu_method or action_output:
+                        fail_episode(idx, f"Action decision error; no physics substitution: {e}")
                     if kind == "fatal_api":
                         summary["fatal_api_error_count"] = (
                             summary.get("fatal_api_error_count", 0) + 1
@@ -2214,13 +2352,25 @@ def run_interaction_experiment(args, ctx):
                     )
                     result = None
                     decision = fallback_decision_from_physics(frame_safety)
+                    decision['response_status']='invalid_response' if isinstance(e,ValueError) else 'request_failed'
+                    decision['native_success']=False
                     decision_source = "physics_fallback_after_llm_error"
                     summary["non_llm_frames"] += 1
 
             else:
                 result = None
 
-                if bool(getattr(args, "reuse_last_decision", 1)) and recent_decisions:
+                if baseline_controller is not None:
+                    baseline_outcome = baseline_controller.decide(
+                        scene=scene,
+                        frame_safety=frame_safety,
+                        profile=service.repo.load(),
+                        recent_decisions=recent_decisions,
+                        case_memory_result=case_memory_result,
+                    )
+                    decision = dict(baseline_outcome.decision)
+                    decision_source = baseline_outcome.source
+                elif bool(getattr(args, "reuse_last_decision", 1)) and recent_decisions:
                     decision = dict(recent_decisions[-1])
                     decision["source"] = "reused_last_decision"
                 else:
@@ -2229,9 +2379,27 @@ def run_interaction_experiment(args, ctx):
                 decision_source = decision.get("source", "physics_fallback")
                 summary["non_llm_frames"] += 1
 
+            if (dilu_method or action_output) and "action_id" not in decision:
+                fail_episode(idx, "Missing native action; physics fallback is not an action baseline")
+
             # 给 decision 统一补充来源字段，后续 planning quality / CSV 会用到
+            if decision_source not in {'llm','llm_cache_hit'}:
+                decision.setdefault('response_status','fallback' if 'fallback' in decision_source else 'not_applicable')
+                decision['native_success']=False
+            elif dilu_method and 'action_id' in decision:
+                decision['response_status']='valid_action'
+                decision['native_success']=True
             decision["_source"] = decision_source
-            decision["_planning_hint_used"] = bool(planning_hint)
+            decision["_planning_hint_used"] = bool(planning_hint) and llm_succeeded
+            decision["_case_memory_prompt_used"] = bool(planning_metadata.get("case_memory_hint")) and llm_succeeded
+            case_memory.record_usage(
+                prompt_injected=decision["_case_memory_prompt_used"],
+                accepted=(
+                    bool(decision.get("_used_memory_ids")) and llm_succeeded
+                    or bool(baseline_outcome and baseline_outcome.metadata.get("case_memory_accepted"))
+                ),
+                rule_changed=bool(baseline_outcome and baseline_outcome.metadata.get("case_memory_decision_changed")),
+            )
             decision["_planning_age_frames"] = planning_metadata.get("planning_age_frames")
             decision["_ego_speed_mps"] = scene.ego_speed_mps
             decision["_headway_m"] = scene.headway_m
@@ -2283,6 +2451,13 @@ def run_interaction_experiment(args, ctx):
                 evidence_dict = getattr(result, "evidence", {}) or {}
                 rules_list = safe_list_dict(getattr(result, "rules", []))
                 profile_update = getattr(result, "profile_update", {})
+            elif baseline_outcome is not None:
+                trigger_dicts = safe_list_dict(baseline_outcome.triggers)
+                guardrail_dict = safe_dict(baseline_outcome.guardrails)
+                profile_dict = active_profile_snapshot
+                evidence_dict = {}
+                rules_list = []
+                profile_update = {}
             else:
                 trigger_dicts = []
                 guardrail_dict = {}
@@ -2299,6 +2474,15 @@ def run_interaction_experiment(args, ctx):
             if m.is_violation is not None:
                 violation_flags.append(bool(m.is_violation))
 
+            temporal_gate.record_decision(f'event:{idx}:frame:{scene.frame_index}',clock['source_time_s'])
+            if llm_called or planning_updated:
+                temporal_gate.mark_delivered([event['feedback_id'] for event in temporal['arrived_feedback']])
+            append_jsonl(temporal_trace_path,{'event_index':idx,'decision_id':f'event:{idx}:frame:{scene.frame_index}',
+                'user_id':current_scope['user_id'],'clock':clock,'temporal':temporal,'cache_scope':current_scope,
+                'planning_context_invalidated':planning_identity_changed,
+                'profile_hash_after':semantic_hash(safe_dict(service.repo.load())),
+                'runtime_history_lengths':{'scene':len(scene_history_for_planning),'safety':len(safety_history_for_planning),'decisions':len(recent_decisions)},
+                'cache_budget':cache_budget.stats() if cache_budget else None})
             recent_decisions.append(decision)
             if args.mode == "episode" and args.history_window > 0:
                 recent_decisions = recent_decisions[-args.history_window:]
@@ -2322,16 +2506,26 @@ def run_interaction_experiment(args, ctx):
                 "event_index": idx,
                 "experiment_phase": experiment_phase,
                 "metadata": metadata,
+                "input_policy": input_policy,
+                "inference_metadata": inference_metadata,
                 "sequence_path": sequence_path,
+                "sequence_sha256": sequence_sha256,
                 "scene": scene.__dict__,
                 "profile": profile_dict,
                 "decision": decision,
                 "decision_source": decision_source,
+                "baseline_variant": baseline_variant,
+                "baseline_metadata": (
+                    dict(baseline_outcome.metadata)
+                    if baseline_outcome is not None else {}
+                ),
                 "risk_phase": risk_phase,
                 "risk_phase_changed": risk_phase_changed,
                 "llm_call_reasons": gate_reasons,
                 "llm_skip_reason": "" if call_llm else llm_skip_reason,
                 "planning_hint": planning_hint,
+                "planning_admission": planning_admission,
+                "planning_refresh": planning_refresh,
                 "planning_reuse_reason": planning_reuse_reason,
                 "planning_refresh_reasons": planning_refresh_reasons,
                 "planning_reactive_conflict": planning_conflict,
@@ -2368,8 +2562,16 @@ def run_interaction_experiment(args, ctx):
                     "is_violation": m.is_violation,
                 },
                 "frame_safety": asdict(frame_safety),
+                "metric_version":METRIC_VERSION,
+                "source_time_s":scene.source_time_s,
+                "decision_step":frame_pos,
                 "dataset_risk_label": dataset_risk,
             }
+            if action_input_protocol:
+                frame_record["action_input_protocol"] = action_input_protocol
+                frame_record["inference_metadata"] = inference_metadata
+                if decision_source in {"llm", "llm_cache_hit"} and evidence_pack.get("num_evidence"):
+                    frame_record["evidence_pack_ref"] = logger.write_evidence_snapshot(evidence_pack)
             if is_evaluation_phase:
                 global_frame_records_for_rag.append(frame_record)
             logger.append_decision(frame_record)
@@ -2418,60 +2620,59 @@ def run_interaction_experiment(args, ctx):
             used_evidence_ids = output_grounding.get("used_evidence_ids", [])
             hallucinated_ids = output_grounding.get("hallucinated_evidence_ids", [])
 
-            with open(frame_metrics_path, "a", newline="", encoding="utf-8") as f:
-                writer = csv.writer(f)
-                writer.writerow([
-                    idx,
-                    metadata.get("recordingId"),
-                    metadata.get("event_id"),
-                    metadata.get("eventType"),
-                    metadata.get("pair_type"),
-                    metadata.get("location_id"),
-                    metadata.get("egoId") or metadata.get("egoTrackId") or metadata.get("ego_track_id"),
-                    metadata.get("otherId") or metadata.get("otherTrackId") or metadata.get("trackId_2"),
-                    scene.frame_index,
-                    "" if m.ttc_s is None else round(m.ttc_s, 4),
-                    "" if m.thw_s is None else round(m.thw_s, 4),
-                    "" if m.drac_mps2 is None else round(m.drac_mps2, 4),
-                    "" if m.dcpa_m is None else round(m.dcpa_m, 4),
-                    "" if m.ttca_s is None else round(m.ttca_s, 4),
-                    "" if m.predicted_ttc_s is None else round(m.predicted_ttc_s, 4),
-                    "" if m.min_future_distance_m is None else round(m.min_future_distance_m, 4),
-                    "" if m.physical_risk_index is None else round(m.physical_risk_index, 4),
-                    m.physical_risk_level,
-
-                    "" if m.is_violation is None else int(m.is_violation),
-                    scene.ego_speed_mps,
-                    scene.rel_speed_mps,
-                    scene.headway_m,
-                    int(scene.vrus_present),
-                    safe_len(trigger_dicts),
-                    safe_len(rules_list),
-                    safe_len(evidence_dict.get("laws", [])),
-                    safe_len(evidence_dict.get("cases", [])),
-                    safe_len(evidence_dict.get("scenarios", [])),
-
-                    int(call_llm),
-                    decision_source,
-                    int(planning_memory.last_update_frame is not None),
-                    "" if planning_memory.last_update_frame is None else current_frame_id - planning_memory.last_update_frame,
-                    planning_memory.get()
-                        .get("risk_forecast", {})
-                        .get("risk_level"),
-                    planning_memory.get()
-                        .get("recommended_strategy", {})
-                        .get("strategy"),
-
-                     # ===== RAG v1 grounding metrics =====
-                    getattr(args, "rag_mode", "none"),
-                    evidence_pack.get("num_evidence", 0),
-                    safe_len(used_evidence_ids),
-                    int(bool(output_grounding.get("is_grounded"))),
-                    output_grounding.get("evidence_support_level", "none"),
-                    safe_len(hallucinated_ids),
-                ])
+            write_frame_record(frame_metrics_path, FrameRecord.from_values(
+                event_index=idx,
+                recordingId=metadata.get('recordingId'),
+                event_id=metadata.get('event_id'),
+                eventType=metadata.get('eventType'),
+                pair_type=metadata.get('pair_type'),
+                location_id=metadata.get('location_id'),
+                ego_id=metadata.get('egoId') or metadata.get('egoTrackId') or metadata.get('ego_track_id'),
+                other_id=metadata.get('otherId') or metadata.get('otherTrackId') or metadata.get('trackId_2'),
+                frame_index=scene.frame_index,
+                ttc_s='' if m.ttc_s is None else round(m.ttc_s, 4),
+                thw_s='' if m.thw_s is None else round(m.thw_s, 4),
+                drac_mps2='' if m.drac_mps2 is None else round(m.drac_mps2, 4),
+                dcpa_m='' if m.dcpa_m is None else round(m.dcpa_m, 4),
+                ttca_s='' if m.ttca_s is None else round(m.ttca_s, 4),
+                predicted_ttc_s='' if m.predicted_ttc_s is None else round(m.predicted_ttc_s, 4),
+                min_future_distance_m='' if m.min_future_distance_m is None else round(m.min_future_distance_m, 4),
+                physical_risk_index='' if m.physical_risk_index is None else round(m.physical_risk_index, 4),
+                physical_risk_level=m.physical_risk_level,
+                is_violation='' if m.is_violation is None else int(m.is_violation),
+                ego_speed_mps=scene.ego_speed_mps,
+                rel_speed_mps=scene.rel_speed_mps,
+                headway_m=scene.headway_m,
+                vrus_present=scene.vrus_present,
+                num_triggers=safe_len(trigger_dicts),
+                num_rules=safe_len(rules_list),
+                num_law_evidence=safe_len(evidence_dict.get('laws', [])),
+                num_case_evidence=safe_len(evidence_dict.get('cases', [])),
+                num_scenario_evidence=safe_len(evidence_dict.get('scenarios', [])),
+                llm_called=int(call_llm),
+                decision_source=decision_source,
+                planning_active=int(planning_memory.last_update_frame is not None),
+                planning_age_frames=planning_admission['planning_age_frames'],
+                planning_risk_level=planning_memory.get().get('risk_forecast', {}).get('risk_level'),
+                planning_strategy=planning_memory.get().get('recommended_strategy', {}).get('strategy'),
+                planning_hint_admitted=int(planning_admission['hint_admitted']),
+                planning_freshness_state=planning_admission['state'],
+                planning_refresh_blocked_reason=planning_refresh['blocked_reason'],
+                rag_mode=getattr(args, 'rag_mode', 'none'),
+                num_rag_evidence=evidence_pack.get('num_evidence', 0),
+                used_evidence_count=safe_len(used_evidence_ids),
+                is_grounded=int(bool(output_grounding.get('is_grounded'))),
+                evidence_support_level=output_grounding.get('evidence_support_level', 'none'),
+                hallucinated_evidence_count=safe_len(hallucinated_ids),
+                execution_mode='normal',
+                **metric_frame_values(scene,frame_safety,decision_step=frame_pos),
+                response_status=decision.get('response_status', 'not_applicable'),
+                native_success=decision_source in {'llm','llm_cache_hit'} and bool(decision.get('native_success',False)),
+            ))
 
         episode_llm_violation = (sum(violation_flags) > 0) if violation_flags else False
+        if dilu_method:
+            episode_llm_violation = None
         episode_safety = aggregate_episode_safety_metrics(frame_safety_metrics_list)
         alignment = compute_llm_physics_alignment(
             frame_safety_metrics_list,
@@ -2482,6 +2683,8 @@ def run_interaction_experiment(args, ctx):
             decision_list,
             trigger_list_by_frame=trigger_list_by_frame,
         )
+        alignment_record = asdict(alignment) if not dilu_method else {}
+        behavior_record = asdict(behavior) if not dilu_method else {}
         episode_planning_enabled = bool(getattr(args, "use_planning_thread", 0))
         if episode_planning_enabled:
             planning_quality = compute_planning_quality(
@@ -2506,13 +2709,13 @@ def run_interaction_experiment(args, ctx):
 
         if is_evaluation_phase:
             global_episode_safety_records.append(asdict(episode_safety))
-            global_alignment_records.append(asdict(alignment))
-            global_behavior_records.append(asdict(behavior))
-        case_memory_record = case_memory.add_episode(
+            global_alignment_records.append(alignment_record)
+            global_behavior_records.append(behavior_record)
+        case_memory_record = None if frozen_profile_phase else case_memory.add_episode(
             event_index=idx,
             memory_order=episode_sequence_order,
             dataset=args.dataset,
-            metadata=metadata,
+            metadata=inference_metadata,
             profile_name=args.profile_name,
             frame_safety_metrics=frame_safety_metrics_list,
             decisions=decision_list,
@@ -2520,6 +2723,7 @@ def run_interaction_experiment(args, ctx):
             risk_phase_counts=dict(episode_risk_phase_counts),
         )
         episode_summary = {
+            "metric_version":METRIC_VERSION,
             "event_index": idx,
             "experiment_phase": experiment_phase,
             "dataset": args.dataset,
@@ -2536,8 +2740,10 @@ def run_interaction_experiment(args, ctx):
             "episode_avg_ttc_estimated": avg_ttc_est,
 
             "episode_safety": asdict(episode_safety),
-            "llm_physics_alignment": asdict(alignment),
-            "behavior_safety": asdict(behavior),
+            "llm_physics_alignment": alignment_record,
+            "behavior_safety": behavior_record,
+            "risk_classification_available": not dilu_method,
+            "dilu_reflection_status": dilu_protocol["reflection_status"] if dilu_method else None,
 
             "planning_quality": planning_quality,
             "planning_call_count": len(planning_records),
@@ -2556,6 +2762,7 @@ def run_interaction_experiment(args, ctx):
         ] += evaluated_frame_count
         if is_evaluation_phase:
             summary["dataset_risk_true"] += int(dataset_risk)
+        if is_evaluation_phase and not dilu_method:
             summary["episode_llm_violation_true"] += int(
                 episode_llm_violation
             )
@@ -2582,9 +2789,11 @@ def run_interaction_experiment(args, ctx):
             or 0
         ) == 0
     )
-    if dry_run or inspect_only or no_evaluation_episodes:
+    if dry_run or inspect_only or no_evaluation_episodes or dilu_method:
         summary["classification_skipped"] = True
-        if no_evaluation_episodes and not (dry_run or inspect_only):
+        if dilu_method:
+            summary["classification_skip_reason"] = "DiLu outputs actions, not risk or legal-compliance labels"
+        elif no_evaluation_episodes and not (dry_run or inspect_only):
             summary["classification_skip_reason"] = (
                 "No evaluation episodes were executed; adaptation-only "
                 "pilot runs do not produce formal classification metrics."
@@ -2646,7 +2855,7 @@ def run_interaction_experiment(args, ctx):
     )
 
     def _avg(records, key):
-        vals = [r.get(key) for r in records if isinstance(r.get(key), (int, float))]
+        vals = [r.get(key) for r in records if finite(r.get(key))]
         return sum(vals) / len(vals) if vals else None
 
     summary["global_safety"] = {
@@ -2685,6 +2894,23 @@ def run_interaction_experiment(args, ctx):
         "avg_decision_flip_rate": _avg(global_behavior_records, "decision_flip_rate"),
         "avg_risk_level_variance": _avg(global_behavior_records, "risk_level_variance"),
     }
+    for section,records in [('global_safety',global_episode_safety_records),('global_alignment',global_alignment_records),('global_behavior',global_behavior_records)]:
+        observations={}
+        for field in list(summary[section]):
+            if not field.startswith('avg_'):continue
+            key=field[4:]
+            if any(key in (r.get('metric_observations') or {}) for r in records):
+                observations[field]=pool_observations([metric_from_record(r,key) for r in records])
+                summary[section][field]=observations[field]['value']
+        summary[section]['metric_observations']=observations
+        summary[section]['metric_version']=METRIC_VERSION
+    for key in ('reaction_delay_steps','reaction_delay_s'):
+        observation=pool_observations([metric_from_record(r,key) for r in global_behavior_records])
+        summary['global_behavior']['avg_'+key]=observation['value']
+        summary['global_behavior']['metric_observations']['avg_'+key]=observation
+    summary['global_behavior']['avg_reaction_delay_source_frames']=summary['global_behavior']['avg_reaction_delay_frames']
+    if 'avg_reaction_delay_frames' in summary['global_behavior']['metric_observations']:
+        summary['global_behavior']['metric_observations']['avg_reaction_delay_source_frames']=summary['global_behavior']['metric_observations']['avg_reaction_delay_frames']
     try:
         initial_profile = service.repo.get_template()
         final_profile = service.repo.load()
@@ -2738,6 +2964,7 @@ def run_interaction_experiment(args, ctx):
     phase_usage = service.llm.phase_usage_summary()
     reactive_usage = api_usage.get("reactive", {})
     planning_usage = api_usage.get("planning", {})
+    reflection_usage = api_usage.get("reflection", {})
     phase_costs = {}
     for phase in ("adaptation", "evaluation"):
         reactive_phase = phase_usage.get(
@@ -2746,12 +2973,16 @@ def run_interaction_experiment(args, ctx):
         planning_phase = phase_usage.get(
             f"{phase}_planning", {}
         )
+        reflection_phase = phase_usage.get(f"{phase}_reflection", {})
         phase_frames = int(
             summary["profile_protocol"].get(
                 f"{phase}_frames", 0
             ) or 0
         )
         phase_costs[phase] = {
+            "reflection_attempts": int(reflection_phase.get("attempts", 0) or 0),
+            "reflection_total_tokens": int(reflection_phase.get("total_tokens", 0) or 0),
+            "reflection_successes": int(reflection_phase.get("successes", 0) or 0),
             "frames": phase_frames,
             "reactive_attempts": int(
                 reactive_phase.get("attempts", 0) or 0
@@ -2892,7 +3123,40 @@ def run_interaction_experiment(args, ctx):
         planning_budget["token_overshoot"]
     )
     summary["case_memory"] = case_memory.stats()
+    if dilu_method:
+        decisions = [row["decision"] for row in global_frame_records_for_rag
+                     if row.get("decision_source") in {"llm", "llm_cache_hit"}
+                     and row.get("decision", {}).get("_dilu")]
+        embedding_tokens = [d["_dilu"].get("embedding_total_tokens") for d in decisions]
+        summary["dilu"] = {
+            **dilu_protocol,
+            "scope": "evaluation_decision_ticks",
+            "decision_count": len(decisions),
+            "action_distribution": dict(Counter(str(d["action_id"]) for d in decisions)),
+            "retrieved_examples": sum(len(d["_dilu"]["retrieved_memory_ids"]) for d in decisions),
+            "embedding_requests": sum(d["_dilu"].get("embedding_requests", 0) for d in decisions),
+            "embedding_total_tokens": (sum(embedding_tokens)
+                                       if all(value is not None for value in embedding_tokens) else None),
+            "overall_embedding_usage": service.embedding_usage(),
+            "risk_classification_available": False,
+            "closed_loop_outcomes_available": False,
+        }
+        # Count transitions within an episode, never across unrelated clips.
+        tick_rows = [row for row in global_frame_records_for_rag
+                     if row.get("decision_source") in {"llm", "llm_cache_hit"}
+                     and row.get("decision", {}).get("_dilu")]
+        pairs = [(left, right) for left, right in zip(tick_rows, tick_rows[1:])
+                 if left["event_index"] == right["event_index"]]
+        summary["dilu"]["action_flip_rate_per_decision"] = (
+            sum(left["decision"]["action_id"] != right["decision"]["action_id"]
+                for left, right in pairs) / len(pairs) if pairs else None
+        )
+        summary["global_alignment"]["available"] = False
+        summary["global_behavior"]["reaction_censored_episodes"] = None
     summary["budget_governor"] = budget_governor.stats()
+    summary["global_planning_freshness"] = compute_planning_freshness_metrics(
+        global_frame_records_for_rag, enabled=bool(getattr(args, "use_planning_thread", 0))
+    )
     summary["token_time_efficiency"] = {
         "llm_calls": summary.get("llm_calls", 0),
         "llm_cache_hits": summary.get("llm_cache_hits", 0),
@@ -2988,6 +3252,9 @@ def run_interaction_experiment(args, ctx):
         "planning_total_tokens": int(
             planning_usage.get("total_tokens", 0) or 0
         ),
+        "reflection_total_tokens": int(reflection_usage.get("total_tokens", 0) or 0),
+        "reflection_api_attempts": int(reflection_usage.get("attempts", 0) or 0),
+        "all_context_total_tokens": sum(int(item.get("total_tokens", 0) or 0) for item in api_usage.values()),
         "reactive_latency_ms_p50": reactive_usage.get("latency_ms_p50", 0.0),
         "reactive_latency_ms_p95": reactive_usage.get("latency_ms_p95", 0.0),
         "planning_latency_ms_p50": planning_usage.get("latency_ms_p50", 0.0),
@@ -3098,10 +3365,25 @@ def run_interaction_experiment(args, ctx):
         ),
     }
 
-    summary["global_rag"] = compute_rag_metrics(global_frame_records_for_rag)
+    observations={}
+    for name in ['planning_hit_rate','planning_precision','planning_miss_rate','planning_false_alarm_rate','planning_reactive_consistency']:
+        observations['avg_'+name]=pool_observations([metric_from_record(r,name) for r in global_planning_quality_records])
+        summary['global_planning']['avg_'+name]=observations['avg_'+name]['value']
+    summary['global_planning']['metric_observations']=observations
+    summary['global_planning']['censored_count']=sum(r.get('censored_count',0) for r in global_planning_quality_records)
+    summary['global_planning']['unknown_count']=sum(r.get('unknown_count',0) for r in global_planning_quality_records)
+    summary['global_rag'] = compute_rag_metrics(global_frame_records_for_rag)
 
-    with open(os.path.join(logger.run_dir, "summary.json"), "w", encoding="utf-8") as f:
-        json.dump(summary, f, ensure_ascii=False, indent=2)
+    summary['qualification_version']='execution_qualification_v1'
+    summary['frame_schema_version']=FRAME_SCHEMA_VERSION
+    summary['technical_complete']=not bool(failed_events) and set(completed_event_indices)==set(selection['planned_execution_ids'])
+    summary['evaluation_valid']=False
+    summary['claim_supported']=False
+    summary['qualification_reason']='Historical replay/inspection has no independent hidden simulated target or executed new-method control loop'
+    summary['result_readiness']='DRY_RUN' if dry_run else 'INSPECT_ONLY' if inspect_only else 'ENGINEERING_ONLY'
+    summary['runtime_resources']={'history_limit':HISTORY_FRAMES,'max_run_frames':MAX_RUN_FRAMES,'cache':cache_budget.stats() if cache_budget else None,'source_frames':summary.get('runtime_source_frames',0),'history_peak':summary.get('runtime_history_peak',0)}
+    summary['request_ledger']=logger.ledger.summary()
+    atomic_json(os.path.join(logger.run_dir,'summary.json'),summary)
     commit_episode_checkpoint(completed=True)
 
     with open(os.path.join(logger.run_dir, "summary.csv"), "w", newline="", encoding="utf-8") as f:

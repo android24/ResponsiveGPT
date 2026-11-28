@@ -3,6 +3,7 @@ import copy
 import re
 from dataclasses import asdict, is_dataclass
 from typing import Any
+from .decision_result import validate_reactive_core
 
 
 # =========================
@@ -947,8 +948,7 @@ def validate_decision_json(obj: dict) -> dict:
     - supports reason/rationale alias
     """
 
-    if not isinstance(obj, dict):
-        obj = {}
+    validate_reactive_core(obj)
 
     # ==================================================
     # 1. risk level
@@ -1071,5 +1071,9 @@ def validate_decision_json(obj: dict) -> dict:
     for k, v in obj.items():
         if k not in repaired:
             repaired[k] = v
+
+    repaired['response_status']='valid'
+    repaired['response_schema_version']='reactive_validation_v2'
+    repaired['native_success']=True
 
     return repaired

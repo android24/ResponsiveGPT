@@ -1,0 +1,6 @@
+# Optional isolated simulator environment; do not install the legacy DiLu LLM SDK.
+gymnasium==0.28.1
+highway-env==1.8.2
+pygame==2.6.1
+jax-jumpy==1.0.0
+Farama-Notifications==0.0.4

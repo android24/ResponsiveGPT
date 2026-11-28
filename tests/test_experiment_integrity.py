@@ -20,6 +20,7 @@ from responsivegpt.experiments.experiment_fingerprint import (
 from responsivegpt.experiments.config_loader import load_config
 from responsivegpt.experiments.experiment_content_audit import (
     run_audit as run_experiment_content_audit,
+    APPROVED_ROLES,
 )
 from responsivegpt.experiments.experiment_matrix import expand_jobs
 from responsivegpt.experiments.make_paper_tables import (
@@ -158,6 +159,39 @@ class ExperimentIntegrityTests(unittest.TestCase):
         self.assertIs(result, profile)
         self.assertIsInstance(result, dict)
 
+    def test_action_only_dilu_accepts_unavailable_classification_not_fabricated_scores(self):
+        summary = self._summary()
+        summary.update(classification_skipped=True, baseline_variant="dilu_style_memory",
+                       precision=None, recall=None, f1=None, accuracy=None,
+                       dilu={"execution": "offline_action_replay", "risk_classification_available": False,
+                             "decision_count": 1})
+        result = validate_summary(summary, {"baseline_variant": "dilu_style_memory"})
+        self.assertTrue(result["execution_valid"], result["execution_failure_reasons"])
+        self.assertIn("no risk-classification", result["quality_observations"][0])
+        summary["f1"] = 1.0
+        self.assertIn("DiLu action replay contains unsupported classification scores",
+                      validate_summary(summary)["execution_failure_reasons"])
+        summary["f1"] = None
+        summary["dilu"]["decision_count"] = 0
+        self.assertIn("DiLu action replay produced no decisions",
+                      validate_summary(summary)["execution_failure_reasons"])
+
+    def test_null_metric_exception_does_not_hide_missing_classifier_outputs(self):
+        summary = self._summary()
+        summary.update(precision=None, recall=None, f1=None, accuracy=None)
+        self.assertIn("f1 is null", validate_summary(summary)["execution_failure_reasons"])
+        summary.update(classification_skipped=True, baseline_variant="dilu_style_memory",
+                       dilu={"execution": "offline_action_replay", "risk_classification_available": False,
+                             "decision_count": 1})
+        for change in ({"baseline_variant": "responsivegpt_full"}, {"dry_run": True},
+                       {"inspect_only": True}, {"dilu": {"risk_classification_available": True}}):
+            with self.subTest(change=change):
+                result = validate_summary({**summary, **change})
+                self.assertFalse(result["execution_valid"])
+                self.assertIn("f1 is null", result["execution_failure_reasons"])
+        self.assertIn("f1 is null", validate_summary(summary, {"baseline_variant": "responsivegpt_full"})
+                      ["execution_failure_reasons"])
+
     def test_causal_case_memory_only_uses_prior_cases_without_labels(self):
         memory = CausalCaseMemory(
             enabled=True,
@@ -257,11 +291,12 @@ class ExperimentIntegrityTests(unittest.TestCase):
     def test_missing_tuning_suggestion_remains_empty(self):
         self.assertEqual(
             {},
-            validate_decision_json({})["tuning_suggestion"],
+            validate_decision_json({'risk_level':'low','is_potential_violation':False,'confidence':0.8})["tuning_suggestion"],
         )
         self.assertEqual(
             {"risk_sensitivity": 0.8},
             validate_decision_json({
+                'risk_level':'low','is_potential_violation':False,'confidence':0.8,
                 "tuning_suggestion": {"risk_sensitivity": 0.8}
             })["tuning_suggestion"],
         )
@@ -302,7 +337,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
 
         class Chat:
             def complete_json(self, _system, _user):
-                return {
+                return {"confidence": 0.8, 
                     "risk_level": "low",
                     "is_potential_violation": False,
                     "recommended_action": "maintain_speed",
@@ -359,7 +394,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
 
         class Chat:
             def complete_json(self, _system, _user):
-                return {
+                return {"confidence": 0.8, 
                     "risk_level": "high",
                     "is_potential_violation": True,
                     "recommended_action": "decelerate",
@@ -400,7 +435,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
         )
         self.assertEqual(initial, repo.value)
 
-    def test_efficiency_dissatisfaction_increases_efficiency_weight(self):
+    def test_untyped_efficiency_text_cannot_change_preference(self):
         scene = SceneState(
             scene_type="highD",
             ego_speed_mps=20.0,
@@ -416,40 +451,18 @@ class ExperimentIntegrityTests(unittest.TestCase):
         triggers, _, profile_update = TriggerManager().evaluate(
             scene=scene,
             profile={},
-            decision={
+            decision={"confidence": 0.8, 
                 "risk_level": "low",
                 "is_potential_violation": False,
             },
             human_feedback="too slow",
         )
-        preference_trigger = next(
-            trigger
-            for trigger in triggers
-            if trigger.trigger_type == "preference_mismatch"
-        )
-        self.assertEqual(
-            "increase_efficiency_weight", preference_trigger.action
-        )
-        profile = {
-            "global": {
-                "risk_sensitivity": 0.5,
-                "safety_weight": 0.6,
-                "efficiency_weight": 0.4,
-            },
-        }
-        updated = LayeredProfileLearner().apply(
-            profile=profile,
-            triggers=[preference_trigger],
-            profile_update=profile_update,
-            decision={},
-        )
-        self.assertGreater(
-            updated["global"]["efficiency_weight"],
-            profile["global"]["efficiency_weight"],
-        )
-        self.assertAlmostEqual(
-            0.416, updated["global"]["efficiency_weight"]
-        )
+        self.assertFalse(any(t.trigger_type == 'preference_mismatch' for t in triggers))
+        self.assertEqual({}, profile_update)
+        profile = {'global': {'risk_sensitivity': .5, 'safety_weight': .6, 'efficiency_weight': .4}}
+        updated = LayeredProfileLearner().apply(profile, triggers, profile_update,
+                    {'tuning_suggestion': {'efficiency_weight_delta': .1}})
+        self.assertEqual(profile, updated)
 
     def test_matrix_supports_profile_specific_feedback(self):
         config = {
@@ -777,6 +790,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
         self.assertEqual([1], [row["event_index"] for row in rows])
 
     def test_resume_without_checkpoint_resets_partial_first_episode(self):
+        """Legacy destructive expectation replaced by W2 evidence preservation."""
         with tempfile.TemporaryDirectory() as tmp:
             run_dir = Path(tmp)
             (run_dir / "runtime_profile.json").write_text(
@@ -789,11 +803,12 @@ class ExperimentIntegrityTests(unittest.TestCase):
             (run_dir / ".job.lock").write_text(
                 "123\n", encoding="utf-8"
             )
-            _prepare_resume_run_dir(str(run_dir))
-            self.assertFalse(
+            with self.assertRaisesRegex(ValueError,'reconciliation'):_prepare_resume_run_dir(str(run_dir))
+            self.assertTrue(
                 (run_dir / "runtime_profile.json").exists()
             )
-            self.assertFalse((run_dir / "decisions.jsonl").exists())
+            self.assertTrue((run_dir / "decisions.jsonl").exists())
+            self.assertEqual('{"event_index": 0}\n',(run_dir / "decisions.jsonl").read_text())
             self.assertTrue((run_dir / ".job.lock").exists())
 
     def test_resume_with_checkpoint_preserves_committed_state(self):
@@ -927,10 +942,14 @@ class ExperimentIntegrityTests(unittest.TestCase):
                 return None
 
             def iter_scenes(self):
-                return iter([object()])
+                return iter([SceneState(scene_type="highD", ego_speed_mps=10., headway_m=20.,
+                                        lane_change=False, dist_to_intersection_m=9999.,
+                                        traffic_light="unknown", vrus_present=False)])
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
+            from responsivegpt.evaluation.run_logger import RunLogger
+            logger=RunLogger(run_dir=str(root))
             template = root / "profile.json"
             runtime = root / "runtime_profile.json"
             template.write_text(
@@ -948,10 +967,6 @@ class ExperimentIntegrityTests(unittest.TestCase):
             )
             service = SimpleNamespace(
                 repo=repo, llm=llm, retriever=None
-            )
-            logger = SimpleNamespace(
-                run_dir=str(root),
-                decisions_path=str(root / "decisions.jsonl"),
             )
             args = SimpleNamespace(
                 dataset="highd",
@@ -1104,6 +1119,39 @@ class ExperimentIntegrityTests(unittest.TestCase):
                 "episode checkpoint contains failed events",
                 result["execution_failure_reasons"],
             )
+
+    def test_validation_rejects_mixed_input_policies_but_preserves_legacy(self):
+        from responsivegpt.application.online_inputs import replay_input_policy
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            policy = replay_input_policy(SimpleNamespace(mode="episode", frame_selection="all"))
+            summary = self._summary()
+            summary["input_policy"] = policy
+            config = {"input_policy": policy}
+            checkpoint = {"completed": True, "completed_event_indices": [0],
+                          "summary": summary, "input_policy": policy}
+            (root / "episode_summary.jsonl").write_text('{"event_index": 0}\n')
+
+            def validate():
+                for name, value in (("summary", summary), ("config", config),
+                                    ("episode_checkpoint", checkpoint)):
+                    (root / f"{name}.json").write_text(json.dumps(value))
+                return validate_run_dir(root)["execution_failure_reasons"]
+
+            self.assertFalse(any("input policy" in reason for reason in validate()))
+            config.pop("input_policy")
+            self.assertIn("config input policy != final summary", validate())
+            config["input_policy"] = policy
+            checkpoint["input_policy"] = {**policy, "protocol": "old"}
+            self.assertIn("episode checkpoint input policy != final summary", validate())
+            checkpoint["input_policy"] = policy
+            checkpoint["summary"] = {**summary, "input_policy": None}
+            self.assertIn("episode checkpoint input policy != final summary", validate())
+            checkpoint["summary"].pop("input_policy")
+            for value in (config, summary, checkpoint):
+                value.pop("input_policy")
+            self.assertFalse(any("input policy" in reason for reason in validate()))
 
     def test_profile_limit_applies_after_protocol_split(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -1434,6 +1482,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
             ))
 
     def test_llm_retries_are_explicit_and_counted(self):
+        """W2 retains the probe but prohibits retry after uncertain dispatch."""
         model = JiekouChatModel(
             api_key="test",
             base_url="http://localhost",
@@ -1476,11 +1525,13 @@ class ExperimentIntegrityTests(unittest.TestCase):
             },
         )()
         with model.usage_context("reactive"):
-            self.assertEqual("{}", model._complete_with_fallback("s", "u"))
-        self.assertEqual(2, attempts["count"])
+            with self.assertRaises(APITimeoutError):model._complete_with_fallback("s", "u")
+        self.assertEqual(1, attempts["count"])
         self.assertEqual(
-            2, model.usage_summary()["reactive"]["attempts"]
+            1, model.usage_summary()["reactive"]["attempts"]
         )
+        self.assertEqual(1,model.usage_summary()['reactive']['unknown_requests'])
+        self.assertGreater(model.usage_summary()['reactive']['reserved_tokens'],0)
 
     def test_llm_request_budget_blocks_the_next_network_request(self):
         model = JiekouChatModel(
@@ -1883,6 +1934,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
 
     def test_planning_schema_preserves_slow_to_fast_evidence(self):
         validated = validate_planning_output({
+            "confidence":0.8,"recommended_strategy":{"strategy":"yield"},
             "risk_forecast": {
                 "risk_level": "high",
                 "metric_evidence": {
@@ -1909,7 +1961,7 @@ class ExperimentIntegrityTests(unittest.TestCase):
     def test_planning_memory_uses_staleness_control(self):
         memory = PlanningMemory()
         memory.update(
-            {"staleness_control": {"valid_for_frames": 25}},
+            {"confidence":0.8,"risk_forecast":{"risk_level":"unknown"},"recommended_strategy":{"strategy":"unknown"},"staleness_control": {"valid_for_frames": 25}, "diagnostics": {"fallback": False}},
             frame_index=10,
         )
         self.assertFalse(memory.is_stale(35))
@@ -1958,11 +2010,8 @@ class ExperimentIntegrityTests(unittest.TestCase):
         ]
         result = compute_planning_quality(
             records,
-            [risky, risky],
-            [
-                {"risk_level": "high", "recommended_action": "decelerate"},
-                {"risk_level": "high", "recommended_action": "decelerate"},
-            ],
+            [SimpleNamespace(frame_index=i,unsafe_ttc=True,unsafe_drac=False,unsafe_dcpa=False,unsafe_future_distance=False,physical_risk_index=0.8) for i in range(12)],
+            [{"risk_level":"high","recommended_action":"decelerate"} for _ in range(12)],
         )
         self.assertEqual(0.5, result["planning_hit_rate"])
         self.assertEqual(1.0, result["planning_precision"])
@@ -1992,11 +2041,11 @@ class ExperimentIntegrityTests(unittest.TestCase):
             },
         )()
         result = compute_behavior_safety_metrics(
-            [safe, safe, risky, risky, risky],
-            [{"is_potential_violation": False, "risk_level": "low"}] * 5,
+            [SimpleNamespace(frame_index=i,**{key:getattr(m,key) for key in ('unsafe_ttc','unsafe_drac','unsafe_dcpa','unsafe_future_distance','physical_risk_index')}) for i,m in enumerate([safe,safe,risky,risky,risky])],
+            [{"confidence": 0.8, "is_potential_violation": False, "risk_level": "low"}] * 5,
         )
         self.assertIsNone(result.reaction_delay_frames)
-        self.assertEqual(0.0, result.reaction_success_rate)
+        self.assertIsNone(result.reaction_success_rate)
         self.assertTrue(result.reaction_censored)
         self.assertEqual(2, result.first_risky_frame_pos)
         self.assertEqual(2, result.reaction_observation_window_frames)
@@ -4092,11 +4141,25 @@ class ExperimentIntegrityTests(unittest.TestCase):
                         "avg_usable_to_raw_frame_ratio": 1.0,
                     },
                 ])
-            manifest = run_experiment_content_audit(
-                "src/responsivegpt/experiments/configs",
-                tmp,
-                str(episode_audit),
-            )
+            # This test audits matrix structure. Real model/memory artifacts are
+            # intentionally checked separately and must not be fabricated here.
+            # Isolate the approved plan; drafts in the workspace remain subject
+            # to the real audit and must not be silently promoted by this test.
+            config_dir = Path(tmp) / "approved_configs"
+            config_dir.mkdir()
+            for source in Path("src/responsivegpt/experiments/configs").glob("*.json"):
+                payload = json.loads(source.read_text())
+                if source.stem == "datasets" or payload.get("name", source.stem) in APPROVED_ROLES:
+                    (config_dir / source.name).write_bytes(source.read_bytes())
+            with patch("responsivegpt.application.baselines.SimpleRiskModel.load"), \
+                 patch("responsivegpt.application.dilu_baseline.load_baseline_memory"), \
+                 patch("responsivegpt.application.dilu_memory.DiLuMemory.load") as memory_loader:
+                memory_loader.return_value.entries = [{}, {}, {}]
+                manifest = run_experiment_content_audit(
+                    str(config_dir),
+                    tmp,
+                    str(episode_audit),
+                )
             self.assertEqual([], manifest["approved_configs_missing_or_failed"])
             self.assertEqual([], manifest["failed_configs"])
             self.assertTrue(manifest["data_coverage_ok"])

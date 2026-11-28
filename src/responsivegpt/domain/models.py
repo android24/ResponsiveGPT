@@ -9,11 +9,11 @@ class SceneState:
     scene_type: SceneType
     ego_speed_mps: float
     headway_m: float
-    lane_change: bool
+    lane_change: Optional[bool]
 
     dist_to_intersection_m: float
     traffic_light: str
-    vrus_present: bool
+    vrus_present: Optional[bool]
 
     lead_speed_mps: Optional[float] = None
     rel_speed_mps: Optional[float] = None
@@ -39,6 +39,9 @@ class SceneState:
     min_dhw_raw: Optional[float] = None
 
     lane_change_direction: Optional[str] = None
+    traffic_observation: Optional[dict] = None
+    source_time_s: Optional[float] = None
+    frame_rate_hz: Optional[float] = None
 
 @dataclass
 class DriverProfile:
@@ -55,8 +58,8 @@ class RetrievedRule:
 
 @dataclass(frozen=True)
 class StepResult:
-    profile: DriverProfile
-    rules: list[RetrievedRule]
+    profile: dict
+    rules: list[dict]
     decision: dict
     triggers: list = field(default_factory=list)
     guardrails: dict = field(default_factory=dict)

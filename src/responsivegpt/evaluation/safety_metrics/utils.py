@@ -3,7 +3,7 @@ from typing import Optional, Iterable
 
 
 def is_valid_number(x) -> bool:
-    return isinstance(x, (int, float)) and not math.isnan(x) and not math.isinf(x)
+    return type(x) in (int,float) and math.isfinite(x)
 
 
 def clean_float(x, default=None):

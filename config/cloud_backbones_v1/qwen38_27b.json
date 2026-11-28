@@ -1,0 +1,8 @@
+{
+  "schema_version": "responsivegpt_cloud_backbone_v1",
+  "family": "qwen",
+  "model": "qwen/qwen3.8-27b",
+  "transport": "openai_chat",
+  "generation": {"enable_thinking": false, "temperature": 0.4},
+  "reported_model_ids": ["qwen/qwen3.8-27b", "Qwen/Qwen3.8-27B", "qwen3.8-27b"]
+}

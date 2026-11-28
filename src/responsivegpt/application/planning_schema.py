@@ -1,3 +1,7 @@
+from .planning_policy import nonnegative_frame
+from ..domain.decision_result import InvalidResponse,require_finite_json
+
+
 ALLOWED_PLANNING_STRATEGIES = {
     "keep_current",
     "increase_headway",
@@ -68,6 +72,8 @@ def default_planning_output(reason: str = "default fallback") -> dict:
             "used_frames": 0,
             "token_budget_class": "planning",
             "fallback": True,
+            "response_status": "fallback",
+            "native_success": False,
         },
     }
 
@@ -76,8 +82,30 @@ def validate_planning_output(obj: dict) -> dict:
     """
     宽松校验 + 自动修复，保证 Planning Memory 永远有结构化内容。
     """
-    if not isinstance(obj, dict):
-        return default_planning_output("planning output is not dict")
+    if not isinstance(obj,dict) or not obj:
+        raise InvalidResponse('planning must be a nonempty object',obj)
+    require_finite_json(obj)
+    diagnostics=obj.get('diagnostics')
+    if diagnostics is not None and not isinstance(diagnostics,dict):raise InvalidResponse('planning diagnostics must be an object',obj)
+    if isinstance(diagnostics,dict) and 'fallback' in diagnostics and type(diagnostics['fallback']) is not bool:
+        raise InvalidResponse('planning fallback must be a boolean',obj)
+    for key in ('risk_forecast','recommended_strategy','reactive_guidance','staleness_control','scenario_assessment','focus_object'):
+        if key in obj and not isinstance(obj[key],dict):raise InvalidResponse('planning '+key+' must be an object',obj)
+    rf=obj.get('risk_forecast') or {}
+    if 'time_horizon_s' in rf and (type(rf['time_horizon_s']) not in (int,float) or rf['time_horizon_s']<0):
+        raise InvalidResponse('planning time horizon must be a nonnegative number',obj)
+    metrics=rf.get('metric_evidence')
+    if metrics is not None and (not isinstance(metrics,dict) or any(v is not None and type(v) not in (int,float) for v in metrics.values())):
+        raise InvalidResponse('planning metric evidence must contain numeric or unknown values',obj)
+    fallback=isinstance(obj.get('diagnostics'),dict) and obj['diagnostics'].get('fallback') is True
+    if not fallback:
+        rf,rs=obj.get('risk_forecast'),obj.get('recommended_strategy')
+        if not isinstance(rf,dict) or rf.get('risk_level') not in ALLOWED_RISK_LEVELS:
+            raise InvalidResponse('planning risk missing or invalid',obj)
+        if not isinstance(rs,dict) or rs.get('strategy') not in ALLOWED_PLANNING_STRATEGIES:
+            raise InvalidResponse('planning strategy missing or invalid',obj)
+        c=obj.get('confidence')
+        if type(c) not in (int,float) or not 0<=c<=1:raise InvalidResponse('planning confidence missing or invalid',obj)
 
     out = default_planning_output("auto repaired")
     out.update(obj)
@@ -174,7 +202,11 @@ def validate_planning_output(obj: dict) -> dict:
     if not isinstance(sc, dict):
         sc = {}
     out["staleness_control"] = {
-        "valid_for_frames": int(_safe_float(sc.get("valid_for_frames"), 10)),
+        # Missing/invalid validity is not permission to reuse a plan.
+        "valid_for_frames": nonnegative_frame(
+            (obj.get("staleness_control") or {}).get("valid_for_frames")
+            if isinstance(obj.get("staleness_control"), dict) else None
+        ),
         "refresh_if": _safe_list(sc.get("refresh_if")),
         "staleness_risk": str(sc.get("staleness_risk", "medium")),
     }
@@ -189,7 +221,7 @@ def validate_planning_output(obj: dict) -> dict:
         validity_level = "short"
 
     out["validity"] = {
-        "valid_for_frames": int(_safe_float(validity.get("valid_for_frames"), 10)),
+        "valid_for_frames": nonnegative_frame(validity.get("valid_for_frames")),
         "validity_level": validity_level,
         "refresh_condition": str(validity.get("refresh_condition", "risk changes")),
     }
@@ -201,6 +233,8 @@ def validate_planning_output(obj: dict) -> dict:
         "used_frames": int(_safe_float(diagnostics.get("used_frames"), 0)),
         "token_budget_class": str(diagnostics.get("token_budget_class", "planning")),
         "fallback": bool(diagnostics.get("fallback", False)),
+        "response_status": "fallback" if fallback else "valid",
+        "native_success": not fallback,
     }
 
     return out
