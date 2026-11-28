@@ -1,0 +1,50 @@
+id,stage,requirement,pass_condition,mandatory,planned_evidence_hint
+AUD-01,G0,核验实际实验盘点,本次可读的17个矩阵及460槽位逐项有来源和状态；376摘要历史哈希匹配；缺失或无法核验项显式列出，不把槽位当用户。,true,docs/plans/20261028_execution/evidence/AUD-01.json
+AUD-02,G0,固定源码和测试基线,161源码哈希快照保存；329离线测试0failure/error/skip；测试与网络阻断范围记录。,true,docs/plans/20261028_execution/evidence/AUD-02.json
+AUD-03,G0,复验关键断点并声明边界,合成画像覆盖、缓存、时钟、inD、grounding反例可复现；历史/当前版本及只读范围明确。,true,docs/plans/20261028_execution/evidence/AUD-03.json
+MET-01,G1,概念边界与状态语义,风险、违规、动作可行性与偏好分别定义并允许unknown；这是概念/执行边界，不是四个独立分类或人工标注任务；长期偏好/临时意图/环境状态有独立字段、单位、边界和所有权。,true,docs/plans/20261028_execution/evidence/MET-01.json
+MET-02,G1,模拟反馈与输出契约,user/feedback/target_decision/time/source/scope/version齐全；本轮反馈由明示受控模拟程序产生，不需真人或人工标签；模型推断不作独立目标；schema迁移有版本。,true,docs/plans/20261028_execution/evidence/MET-02.json
+MET-03,G1,风险场与约束接口,写明采用的风险模型、公式或来源、输入时刻、参数、单位、误差/未知处理及UPRI关系；共同约束不被用户任意调低；不将指标重命名为DRF。,true,docs/plans/20261028_execution/evidence/MET-03.json
+MET-04,G1,更新算法可执行定义,给出证据整合、冲突/歧义、临时/长期提交和有界更新的完整算法/伪代码及反例；透明起点与候选新机制分开，不仅写LLM推理。,true,docs/plans/20261028_execution/evidence/MET-04.json
+MET-05,G1,实际任务数据与调用链登记,列明实际采用的数据/recording/重叠轨迹/模拟目标/seed、既往曝光及开发/留出候选；列明启用模块及相关已知正确性缺陷的处置；不默认三数据集全覆盖或旧core未见；未用旧组件不阻塞主线。,true,docs/plans/20261028_execution/evidence/MET-05.json
+MET-06,G1,可观测目标与执行接口,三个纵向维度的含义及动作/控制映射、信息不足处理明确；能指出如何外部评价偏好，不用自身画像当真值。,true,docs/plans/20261028_execution/evidence/MET-06.json
+MET-07,G1,近邻及理论主张边界,RESPOND等直接近邻逐机制比较；列出假设及可推翻结果；已有风险场/CoT/状态修复不冒充首创。,true,docs/plans/20261028_execution/evidence/MET-07.json
+REL-01,G2,主线缓存身份隔离,实际启用的模型/生成设置、协议、用户、画像/知识版本改变时不复用不兼容结果；同身份复用一致；所选planning缓存原跨模型探针不再命中A结果；不要求新增其他模型家族。,true,docs/plans/20261028_execution/evidence/REL-01.json
+REL-02,G2,主线时钟与输入正确性,观测/执行时间、反馈到达、意图TTL、慢层有效期和评价窗口可对齐；边界/延迟/缺帧夹具正确；unknown/censored不填负例且当前输入不读未来；检查G1所选组件已知输入缺陷；不要求重评旧警告预测或普查旧NAS影响。,true,docs/plans/20261028_execution/evidence/REL-02.json
+REL-05,G2,启用调用的持久请求账本,实际启用的快/慢层及检索调用在请求前持久attempt_id；成功/错误/中断有终态或unknown；响应后提交前崩溃不丢记录或重复请求；未知usage不猜账单；不要求实现未启用传输或反思模块。,true,docs/plans/20261028_execution/evidence/REL-05.json
+REL-06,G2,新偏好协议结果资格,当前入口分别输出technical_complete/evaluation_valid/claim_supported；pilot、dry_run、缺独立模拟目标不得PRIMARY_READY；旧profile资格不决定新主结果；不要求全面重构所有历史报告。,true,docs/plans/20261028_execution/evidence/REL-06.json
+REL-07,G2,声明范围内资源与恢复,在当前任务声明的最长运行及并发范围内验证资源上限、完整日志与恢复；故障不截掉已返回未提交请求证据；允许复用现有实现，不要求全帧日志通用流式重构或无关资源优化。,true,docs/plans/20261028_execution/evidence/REL-07.json
+PREF-01,G3,风险流与偏好信号隔离,没有偏好反馈的连续高风险输入仅改变临时安全响应，长期偏好规范化内容哈希不变；模型反思不自动成为用户反馈。,true,docs/plans/20261028_execution/evidence/PREF-01.json
+PREF-02,G3,双向反馈产生有效变化,同一有选择场景中相反有效反馈只改变相关维度、方向相反且有界；更新进入提示/建议；强制动作场景不强求动作不同。,true,docs/plans/20261028_execution/evidence/PREF-02.json
+PREF-03,G3,临时意图到期与恢复,限定本段/本次的反馈只写临时状态；过期/撤销后恢复持久偏好；不永久改变全局习惯。,true,docs/plans/20261028_execution/evidence/PREF-03.json
+PREF-04,G3,模拟主体身份和来源,A反馈不改变B状态；错用户、未来时间、无目标或不支持来源拒绝/隔离并留理由；模拟反馈不能冒充真人对原轨迹的体验；不要求采集真人反馈。,true,docs/plans/20261028_execution/evidence/PREF-04.json
+PREF-05,G3,原子提交及恰好一次,重复ID/重试/重启不重复更新；写入/提交各断点故障后持久状态为完整旧版或新版；反馈消费与版本一致；在实际目标存储介质验收。,true,docs/plans/20261028_execution/evidence/PREF-05.json
+PREF-06,G3,有效快照一致,scene默认项不吞掉已学偏好；真实约束覆盖有理由；reactive/planning/RAG/执行记录同user和有效hash/version。,true,docs/plans/20261028_execution/evidence/PREF-06.json
+PREF-07,G3,适配与评价隔离,冻结评价阶段长期状态和用户记忆不因测试反馈改变；在线模式先计分后更新；两种协议分开标记。,true,docs/plans/20261028_execution/evidence/PREF-07.json
+INT-01,G4,真实风险输入接入,风险数值有实际来源与版本；当前输入不含未来轨迹；约束可选择性/unknown可追溯；不是仅prompt声称使用DRF。,true,docs/plans/20261028_execution/evidence/INT-01.json
+INT-02,G4,慢层完整偏好输入,慢层获得同一有效快照及反馈证据，不只driver_type；风险预测任务和偏好更新任务分权限。,true,docs/plans/20261028_execution/evidence/INT-02.json
+INT-03,G4,结构化推理作用链,证据/约束/反馈范围/冲突/更新各输出有schema；hold/temp/persistent/uncertain都可处理；提案通过验证才提交；无解析失败静默造成功。,true,docs/plans/20261028_execution/evidence/INT-03.json
+INT-04,G4,隐藏目标隔离与推理对照,直接提案/通用推理/结构化方案使用相同信息、输出接口及校验器；隐藏模拟目标不进入普通方法输入/记忆；受控来源与作用域夹具可自动核验，不新增人工CoT标签。,true,docs/plans/20261028_execution/evidence/INT-04.json
+INT-05,G4,过期输出与失败恢复,错用户/错版本/超有效期慢输出拒用；处理过程中版本变化须复核；慢层超时失败时快层用有效状态回退并记录；不靠禁用planning冒充接通。,true,docs/plans/20261028_execution/evidence/INT-05.json
+INT-06,G4,反馈记忆与支持检索隔离,公共知识与用户反馈分开；错用户/未来/失效记忆拒用；检索再读不重复学习；证据ID可追溯且不把引用存在称语义正确；不设RAG语义/法规人工标注或独立性能实验。,true,docs/plans/20261028_execution/evidence/INT-06.json
+SIM-01,G5,完整系统实际执行,simulator step消费ResponsiveGPT service的实际输出并改变后续状态；有完整调用/版本轨迹；独立DiLu或脚本运行不能冒充full LLM效果。,true,docs/plans/20261028_execution/evidence/SIM-01.json
+SIM-02,G5,偏好维度可执行,同初态有选择夹具下，目标余量/平顺/进展改变能经控制映射影响实际行为；量纲、范围及不可观测维度记录。,true,docs/plans/20261028_execution/evidence/SIM-02.json
+SIM-03,G5,共同约束与回退,所有方法共用执行检查；保存原始候选/最终动作/干预原因；空可行集合与unknown按预规则处理，不宣称保证安全。,true,docs/plans/20261028_execution/evidence/SIM-03.json
+SIM-04,G5,独立受控模拟反馈,目标决策、隐藏目标与反馈程序版本齐全；目标独立于learned-profile并对方法隐藏；校验无目标泄漏及各方法反馈可见性一致；不要求真人反馈。,true,docs/plans/20261028_execution/evidence/SIM-04.json
+SIM-05,G5,时间与费用真实记录,记录source time、wall time、快慢时延、预算和过期；仿真暂停推理不得宣称真实实时控制；超预算按预规则停止并留账。,true,docs/plans/20261028_execution/evidence/SIM-05.json
+SIM-06,G5,受限集成验收,先零API替身验证，再在已有实际授权范围内做小模型pilot；故障/中断/恢复用例有证据；真实语言效果不由mock代替。,true,docs/plans/20261028_execution/evidence/SIM-06.json
+DEV-01,G6,偏好强基线公平,固定画像、完整历史直接提示、透明更新、full及任务匹配必要偏好近邻使用相同反馈/风险/执行权限；adapted改动公开；修复收益与新机制分开；不要求DiLu扩展、旧强基线矩阵或OOF风险模型。,true,docs/plans/20261028_execution/evidence/DEV-01.json
+DEV-02,G6,开发与正式留出,group/prior-exposure清单固定且不重叠；正式目标/环境组合有独立性依据；无可用未见来源时限定主张而不虚称泛化。,true,docs/plans/20261028_execution/evidence/DEV-02.json
+DEV-03,G6,独立模拟评价校准,隐藏模拟目标与行为指标的量纲/方向/覆盖及unknown处理明确；自动夹具区分不同目标且不惩罚必要安全响应；不用learned-profile或同模型自评作唯一目标；不安排人工评价。,true,docs/plans/20261028_execution/evidence/DEV-03.json
+DEV-04,G6,实质和安全界限预定,delta_star、安全margin、主要比较族、CI/检验和多重性均有开发依据；在正式结果前冻结，不能为通过结果放宽。,true,docs/plans/20261028_execution/evidence/DEV-04.json
+DEV-05,G6,规模与停止规则,根据独立单位、开发方差、目标精度/效应决定规模，保存计算；预算、失败、缺失、排除、序贯规则预定；不只写默认10seed。,true,docs/plans/20261028_execution/evidence/DEV-05.json
+DEV-06,G6,正式协议与manifest锁定,protocol-freeze全部必需字段非空且hash齐；正式run ID/config/split/model/budget不可变；封存holdout时间早于正式执行。,true,docs/plans/20261028_execution/evidence/DEV-06.json
+DEV-07,G6,开发结果与去留,记录全部开发失败/null；完成小闭环及主对照可行性检查；若需改方法须升版并重新定义未用测试，不以筛显著性选方案。,true,docs/plans/20261028_execution/evidence/DEV-07.json
+RUN-01,G7,正式槽位完整性,manifest所有槽位有可对账状态；成功主比较覆盖满足冻结要求；失败/缺失按预规则处理并报告；覆盖不足G7保持HOLD，不补成成功或删失后冒充完成。,true,docs/plans/20261028_execution/evidence/RUN-01.json
+RUN-02,G7,运行身份与来源,raw outputs/config/source/data/model/KB/profile/metrics/split身份与冻结清单一致；无隐式模型fallback；版本漂移隔离重审。,true,docs/plans/20261028_execution/evidence/RUN-02.json
+RUN-03,G7,费用与质量账本,所有调用和失败成本、缓存、reservation/unknown及实际时延可对账；同上限不写同实际用量；报告质量—成本关系。,true,docs/plans/20261028_execution/evidence/RUN-03.json
+RUN-04,G7,正式评价无泄漏,只使用当前允许观测，测试目标及未来反馈不可见；冻结评价状态不更新；预先在线协议严格先计分后反馈。,true,docs/plans/20261028_execution/evidence/RUN-04.json
+ANL-01,G8,统计可复现,不可变原始输出可复算主表；按模拟目标/完整运行/环境和实际使用recording的复用结构配对或分簇；报告效应/CI和覆盖；模拟条件不称真实用户样本。,true,docs/plans/20261028_execution/evidence/ANL-01.json
+ANL-02,G8,分析对应实际算法,风险误差、适用条件、可识别与失效分析对应实际算法；如声称理论贡献则命题和假设须成立；不强加一项独立理论项目，不为未执行控制器证明或包装实现恒等式。,true,docs/plans/20261028_execution/evidence/ANL-02.json
+ANL-03,G8,科学结论分档,按冻结delta/margin/多重性判断SUPPORTED/NOT_SUPPORTED/INCONCLUSIVE；null不删；CI跨零不称等效；无证据的主张收缩。,true,docs/plans/20261028_execution/evidence/ANL-03.json
+ANL-04,G8,稿件证据闭环,每项贡献关联原始运行/代码/理论/统计与限制；pilot/历史版本不冒充新正式结果；公开仿真不冒充真实满意度或一般安全保证。,true,docs/plans/20261028_execution/evidence/ANL-04.json

@@ -1,0 +1,1126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:responsivegpt:contracts:v1",
+  "$defs": {
+    "ObservationClock": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "source_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_time_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "frame_rate_hz": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 1e-06
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "wall_arrival_s": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_frame",
+        "source_time_s",
+        "frame_rate_hz",
+        "wall_arrival_s"
+      ],
+      "additionalProperties": false
+    },
+    "TrafficObservation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "clock": {
+          "$ref": "#/$defs/ObservationClock"
+        },
+        "ego_x_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lead_x_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gap_m": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ego_speed_mps": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lead_speed_mps": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "a_prev_mps2": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -8,
+              "maximum": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "validity": {
+          "enum": [
+            "valid",
+            "invalid",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "clock",
+        "ego_x_m",
+        "lead_x_m",
+        "gap_m",
+        "ego_speed_mps",
+        "lead_speed_mps",
+        "a_prev_mps2",
+        "validity"
+      ],
+      "additionalProperties": false
+    },
+    "PreferenceState": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "content_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "values": {
+          "type": "object",
+          "properties": {
+            "following_margin_s": {
+              "type": "number",
+              "minimum": 1.0,
+              "maximum": 3.5
+            },
+            "comfort_jerk_mps3": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 3.0
+            },
+            "progress_speed_mps": {
+              "type": "number",
+              "minimum": 10.0,
+              "maximum": 30.0
+            }
+          },
+          "required": [
+            "following_margin_s",
+            "comfort_jerk_mps3",
+            "progress_speed_mps"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "user_id",
+        "version",
+        "content_hash",
+        "values"
+      ],
+      "additionalProperties": false
+    },
+    "FeedbackEvent": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "feedback_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_at_time_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "arrived_at_time_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "source": {
+          "enum": [
+            "controlled_simulation",
+            "model_inference"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "behavior_comparison",
+            "explicit_preference",
+            "environment_notice"
+          ]
+        },
+        "scope": {
+          "enum": [
+            "persistent",
+            "temporary",
+            "environment",
+            "uncertain"
+          ]
+        },
+        "dimension": {
+          "anyOf": [
+            {
+              "enum": [
+                "following_margin_s",
+                "comfort_jerk_mps3",
+                "progress_speed_mps"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "enum": [
+            -1,
+            0,
+            1
+          ]
+        },
+        "expires_at_time_s": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "raw_text": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "feedback_id",
+        "user_id",
+        "target_decision_id",
+        "observed_at_time_s",
+        "arrived_at_time_s",
+        "source",
+        "kind",
+        "scope",
+        "dimension",
+        "direction",
+        "expires_at_time_s",
+        "raw_text"
+      ],
+      "additionalProperties": false
+    },
+    "UpdateProposal": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "proposal_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_profile_version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_snapshot_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "feedback_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "update_decision": {
+          "enum": [
+            "hold",
+            "temporary_override",
+            "propose_persistent_update",
+            "uncertain"
+          ]
+        },
+        "dimension": {
+          "anyOf": [
+            {
+              "enum": [
+                "following_margin_s",
+                "comfort_jerk_mps3",
+                "progress_speed_mps"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "delta": {
+          "type": "number"
+        },
+        "expires_at_time_s": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "maxLength": 600
+        }
+      },
+      "required": [
+        "schema_version",
+        "proposal_id",
+        "user_id",
+        "source_profile_version",
+        "source_snapshot_hash",
+        "feedback_ids",
+        "evidence_ids",
+        "update_decision",
+        "dimension",
+        "delta",
+        "expires_at_time_s",
+        "summary"
+      ],
+      "additionalProperties": false
+    },
+    "EffectiveSnapshot": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "profile_version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "profile_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "intent_version": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "risk_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "context_group_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_time_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "effective_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "values": {
+          "type": "object",
+          "properties": {
+            "following_margin_s": {
+              "type": "number",
+              "minimum": 1.0,
+              "maximum": 3.5
+            },
+            "comfort_jerk_mps3": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 3.0
+            },
+            "progress_speed_mps": {
+              "type": "number",
+              "minimum": 10.0,
+              "maximum": 30.0
+            }
+          },
+          "required": [
+            "following_margin_s",
+            "comfort_jerk_mps3",
+            "progress_speed_mps"
+          ],
+          "additionalProperties": false
+        },
+        "composition_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "user_id",
+        "profile_version",
+        "profile_hash",
+        "intent_version",
+        "risk_version",
+        "context_group_id",
+        "source_time_s",
+        "effective_hash",
+        "values",
+        "composition_reasons"
+      ],
+      "additionalProperties": false
+    },
+    "ControlProposal": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "longitudinal_bias_mps2": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        }
+      },
+      "required": [
+        "schema_version",
+        "decision_id",
+        "user_id",
+        "snapshot_hash",
+        "longitudinal_bias_mps2"
+      ],
+      "additionalProperties": false
+    },
+    "RiskContext": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_frame": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "model_version": {
+          "const": "longitudinal_braking_constraint_v1"
+        },
+        "risk_level": {
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "unknown"
+          ]
+        },
+        "shortfall": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feasibility": {
+          "enum": [
+            "known_feasible",
+            "known_infeasible",
+            "unknown"
+          ]
+        },
+        "feasible_accel_interval": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": -8,
+                "maximum": 2
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "validity": {
+          "enum": [
+            "valid",
+            "invalid",
+            "unknown"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "user_id",
+        "source_frame",
+        "model_version",
+        "risk_level",
+        "shortfall",
+        "feasibility",
+        "feasible_accel_interval",
+        "validity",
+        "reasons"
+      ],
+      "additionalProperties": false
+    },
+    "DecisionResult": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "source_time_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "native_status": {
+          "enum": [
+            "valid",
+            "invalid_response",
+            "unknown"
+          ]
+        },
+        "execution_status": {
+          "enum": [
+            "candidate_only",
+            "executed",
+            "fallback",
+            "best_effort_infeasible",
+            "unknown_fallback",
+            "invalid"
+          ]
+        },
+        "raw_response_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "candidate_accel_mps2": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -8,
+              "maximum": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "final_accel_mps2": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": -8,
+              "maximum": 2
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "compliance": {
+          "enum": [
+            "compliant",
+            "violation",
+            "unknown"
+          ]
+        },
+        "intervention_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "schema_version",
+        "decision_id",
+        "user_id",
+        "snapshot_hash",
+        "source_time_s",
+        "native_status",
+        "execution_status",
+        "raw_response_sha256",
+        "candidate_accel_mps2",
+        "final_accel_mps2",
+        "compliance",
+        "intervention_reasons"
+      ],
+      "additionalProperties": false
+    },
+    "ExecutionOutcome": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "decision_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "before": {
+          "$ref": "#/$defs/TrafficObservation"
+        },
+        "after": {
+          "$ref": "#/$defs/TrafficObservation"
+        },
+        "actual_accel_mps2": {
+          "type": "number",
+          "minimum": -8,
+          "maximum": 2
+        },
+        "collision": {
+          "type": "boolean"
+        },
+        "termination": {
+          "enum": [
+            "running",
+            "collision",
+            "time_limit_survival",
+            "invalid",
+            "resource_limit"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "decision_id",
+        "user_id",
+        "snapshot_hash",
+        "before",
+        "after",
+        "actual_accel_mps2",
+        "collision",
+        "termination"
+      ],
+      "additionalProperties": false
+    },
+    "RequestAttempt": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "attempt_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logical_request_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "call_identity_hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "state": {
+          "enum": [
+            "prepared",
+            "dispatch_started",
+            "response_recorded",
+            "parsed",
+            "invalid_response",
+            "unknown"
+          ]
+        },
+        "usage_status": {
+          "enum": [
+            "not_sent",
+            "known",
+            "unknown"
+          ]
+        },
+        "known_tokens": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reserved_tokens": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "response_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "latency_ms": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "latency_status": {
+          "enum": [
+            "observed",
+            "unknown",
+            "censored",
+            "not_sent"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "attempt_id",
+        "logical_request_id",
+        "run_id",
+        "call_identity_hash",
+        "state",
+        "usage_status",
+        "known_tokens",
+        "reserved_tokens",
+        "response_sha256",
+        "latency_ms",
+        "latency_status"
+      ],
+      "additionalProperties": false
+    },
+    "MetricObservation": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "metric_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "observed",
+            "invalid",
+            "unknown",
+            "censored",
+            "not_applicable",
+            "not_computable"
+          ]
+        },
+        "valid_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "total_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "window_start_s": {
+          "type": "number",
+          "minimum": 0
+        },
+        "window_end_s": {
+          "type": "number",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "metric_version",
+        "metric",
+        "unit",
+        "value",
+        "status",
+        "valid_count",
+        "total_count",
+        "window_start_s",
+        "window_end_s"
+      ],
+      "additionalProperties": false
+    },
+    "RunIdentity": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "run_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method_version": {
+          "const": "responsivegpt_risk_conditioned_feedback_v1"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "metric_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "protocol_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mode": {
+          "enum": [
+            "engineering",
+            "adapt_then_freeze",
+            "online_predict_then_feedback"
+          ]
+        },
+        "max_paid_requests": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "resume_run_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "run_id",
+        "method_version",
+        "source_sha256",
+        "config_sha256",
+        "metric_version",
+        "protocol_version",
+        "mode",
+        "max_paid_requests",
+        "resume_run_id"
+      ],
+      "additionalProperties": false
+    },
+    "SelectionManifest": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "start_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_index": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "shard_id": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "num_shards": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "selected_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "adaptation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evaluation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "order_seed": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_sha256",
+        "start_index",
+        "end_index",
+        "shard_id",
+        "num_shards",
+        "selected_ids",
+        "adaptation_ids",
+        "evaluation_ids",
+        "order_seed"
+      ],
+      "additionalProperties": false
+    },
+    "HiddenTarget": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "responsivegpt_contracts_v1"
+        },
+        "user_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_family": {
+          "enum": [
+            "P1",
+            "P2"
+          ]
+        },
+        "h_star": {
+          "type": "number",
+          "minimum": 1.0,
+          "maximum": 3.5
+        },
+        "j_cap_star": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 3.0
+        },
+        "v_star": {
+          "type": "number",
+          "minimum": 10,
+          "maximum": 30
+        }
+      },
+      "required": [
+        "schema_version",
+        "user_id",
+        "target_family",
+        "h_star",
+        "j_cap_star",
+        "v_star"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

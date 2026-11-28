@@ -1,0 +1,31 @@
+{
+  "contract_version": "responsivegpt_preference_contract_v1",
+  "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+  "frozen_at": "2026-11-07T11:02:16.619331+08:00",
+  "scope": "method design and interfaces only; implementation and formal scientific protocol not frozen",
+  "files": {
+    "parameters.json": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e",
+    "task-contract.md": "197157f82820019affc96845e60327029ea5c23b0940fa54700c6361d4cebda1",
+    "state-feedback-contract.md": "8ad7dc5b3470955ccce01556f9be9f3fc63b4682550f9f97f414f4aa5afc46c7",
+    "schemas.json": "0069e1489cec1fbb41184f8e48fdbfa5b43461e52bc3f2615a44e96467d3996a",
+    "schema-cases.json": "1d7e77ca7b0f134d6958ecdba88fab0c0011c9b8a2edfdb930dd0a1a61864cea",
+    "risk-and-constraint-contract.md": "a4b7f7c66661e94e56d9ed6ccefc5c6a46eac9c108ac4bcf0838a28f8cd5c340",
+    "controller-mapping.md": "7c1ae471cf4a09553660347c59054f62bb56a08f0be7f3321c17c24ae5a3962f",
+    "method-spec-frozen.md": "58a3cde90f1ad6d96f1bab30149592d68b2d485cd1f5ebcb2290251b15e22c6c",
+    "evaluation-clock-and-missingness.md": "287ee26a112f9a1a5e622e4771c3bfa1d1be7feefeb87d79859956c4a3929b23",
+    "identity-and-recovery-contract.md": "4ef6c721827723d38d4db868c25cf1d5ee9bcff4210d850f5a8060318f30586d",
+    "migration-contract.md": "51f3991887cbf029e9b51d8bf10fc8a64068998a33bfb545029ab166114795ac",
+    "enabled-call-chain.json": "f222d5175a95571f60b122b400ea31addbd0f97d01a4063486bfc37764f6bbac",
+    "prior-exposure-manifest.json": "475e9d1dbbeb7bf00e3ff7318e726ff29c4be6259c5b2a8bc96909cfcbfb9d36",
+    "near-neighbor-review.md": "894f623e775e62f6a2a1998540f9a42bed2b3ade8c51fb340d363977a040d2ae",
+    "references.json": "827b67c2b6b21fa3a6b44405d00ae4548649d434c276f2989ac2da85439728ac",
+    "neighbor-differences.csv": "8bfe849c085c3a60ed3190fb880a1b48992161311f99b9e146cd23a122776e4a",
+    "engineering-validation-plan.json": "4d0e45494cb5826afd1fba904475b57de8e2803e204e99cc6a44a3f942e13dd6",
+    "method-blueprint.md": "bacbd1f3d2f92fa99d7abd854df0fe0d1e982db1edb3d8a36dc282abe7aee4f0",
+    "method-spec.md": "90f5cf8c9594d4369a7a4dc3e617388a3e684d044a07b99e87f4addbb3712fca",
+    "assumptions-and-risks.md": "6c7a87a554e8f4c92e1b31f10f9a2628f747bcf889c5ba9d1503189403cdfafb",
+    "claim-evidence-map.md": "6e58470b7d497cd9cf65c238522a716e940bebef62f45321d171067127b79817",
+    "phase5-handoff.md": "10cad8d22f6899531134f327b29aa885fa75d19a8c28794899f93cecb08d3c1d",
+    "design-decisions.md": "376d8a2e6226d23939b6e2a045f6f66134bb179846a5375c7b013ae61ea82556"
+  }
+}

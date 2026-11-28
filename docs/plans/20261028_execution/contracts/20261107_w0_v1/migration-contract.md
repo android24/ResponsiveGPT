@@ -1,0 +1,13 @@
+# 迁移与兼容契约
+
+旧数据、审计、结果及NAS全只读；新方法/指标/schema/cache使用新身份和目录。不得将v17/v30历史结果改名本方法。原有329测试是旧回归基线；旧错误语义断言若需改变，记录旧/新契约与等价覆盖，不删/skip隐藏问题。
+
+扁平DriverProfile和旧分层dict通过显式legacy_profile_import_v1校验导入新快照；user_id必须由调用者显式提供，不能用driver_type作用户ID。following余量可从preferred_time_headway读取；旧risk_sensitivity/safety_weight/efficiency_weight不具三个新维度的等价含义，归档为legacy_context，不能猜成新偏好；smoothness/progress缺失在显式新建时用合同初值，并记录defaulted来源。
+
+不支持/损坏schema拒绝或隔离，不静默回默认；版本提升输出新文件和映射日志，原JSON hash不变。旧absolute场景覆盖需显式标legacy，不进入新组合规则；旧字符串反馈默认uncertain，除非受控适配器提供可验证scope/来源/目标，不能仅凭关键词升级为persistent。
+
+旧action_id replay定义保留；新连续控制的偏置适配用独立版本，禁止重标旧动作分数。旧reaction_delay_frames位置差和旧planning未来标签保留legacy_metric身份；新metric处理源帧/严格未来窗/unknown。缺原始请求latency的历史P95只能not_computable，不能补造样本。
+
+接口迁移顺序：W1身份/选择→W2持久原语与严格响应→W3指标/日志→W4提交器与状态→W5同快照调用→W6执行。新仓库单一权威，旧repo作为适配而非第二权威。所有相关入口及兼容代码在enabled-call-chain登记存在性，未实现标planned。
+
+代码/协议/指标变化时保留原PASS证据并使受影响条目及下游失效，重验后生成新证据。G0仅保留历史身份。G1合同版本变化也需重验，不在正式测试后调门槛。回退切新run/版本，不能回滚已发调用成本和已消费反馈。

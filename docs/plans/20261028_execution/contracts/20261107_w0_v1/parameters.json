@@ -1,0 +1,89 @@
+{
+  "contract_version": "responsivegpt_preference_contract_v1",
+  "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+  "task": "two_vehicle_longitudinal_v1",
+  "schema_version": "responsivegpt_contracts_v1",
+  "preferences": {
+    "following_margin_s": {
+      "unit": "s",
+      "minimum": 1.0,
+      "maximum": 3.5,
+      "initial": 2.0,
+      "step": 0.1
+    },
+    "comfort_jerk_mps3": {
+      "unit": "m/s^3",
+      "minimum": 0.5,
+      "maximum": 3.0,
+      "initial": 1.5,
+      "step": 0.1
+    },
+    "progress_speed_mps": {
+      "unit": "m/s",
+      "minimum": 10.0,
+      "maximum": 30.0,
+      "initial": 20.0,
+      "step": 0.5
+    }
+  },
+  "simulation": {
+    "dt_s": 0.2,
+    "fast_interval_frames": 5,
+    "max_episode_s": 60.0,
+    "max_run_frames": 10000,
+    "feedback_window_s": 3.0,
+    "feedback_arrival_delay_frames": 1,
+    "speed_limit_mps": 30.0,
+    "preference_score_windows_s": [
+      [
+        3.0,
+        12.0
+      ],
+      [
+        42.0,
+        57.0
+      ]
+    ]
+  },
+  "controller": {
+    "kv_per_s": 0.4,
+    "kg_per_s2": 0.2,
+    "desired_standstill_gap_m": 2.0,
+    "comfort_accel_min_mps2": -3.0,
+    "accel_max_mps2": 2.0,
+    "fast_bias_min_mps2": -1.0,
+    "fast_bias_max_mps2": 1.0
+  },
+  "shared_constraints": {
+    "minimum_gap_m": 2.0,
+    "minimum_time_headway_s": 0.8,
+    "ego_brake_bound_mps2": 8.0,
+    "lead_brake_bound_mps2": 8.0,
+    "hard_jerk_mps3": 8.0,
+    "maximum_observation_age_s": 0.2,
+    "feasibility_tolerance_m": 1e-06
+  },
+  "evidence": {
+    "buffer_per_dimension": 32,
+    "min_behavioral_decisions": 2,
+    "min_behavioral_context_groups": 2,
+    "consensus_min_abs": 0.5,
+    "local_action_contrast_floor_mps2": 0.01,
+    "default_temporary_ttl_s": 10.0,
+    "maximum_temporary_ttl_s": 60.0
+  },
+  "resources": {
+    "history_frames": 64,
+    "rag_top_k": 4,
+    "cache_entries_per_run": 256,
+    "users_per_validation_run": 2,
+    "independent_concurrent_runs": 4,
+    "writers_per_run": 1,
+    "pending_slow_per_user": 1,
+    "max_rss_mib_per_run": 1024,
+    "max_raw_output_mib_per_run": 512,
+    "max_contract_inference_requests": 0
+  },
+  "parameter_status": "engineering design defaults, not empirically optimal; changes require a new method/contract version",
+  "formal_effect_size_and_safety_noninferiority_margin": null
+}

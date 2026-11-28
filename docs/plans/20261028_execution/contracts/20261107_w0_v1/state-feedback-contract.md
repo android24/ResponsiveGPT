@@ -1,0 +1,19 @@
+# 状态、反馈与提交契约
+
+所有对象带schema_version。长期状态由(user_id,version,content_hash)标识；临时意图有自己的版本、start_time、expires_at和scope。环境风险独立存储；同一决策所用EffectiveSnapshot不可变，并向reactive/planning/RAG/执行共享user/version/hash。公共KB与用户反馈记忆分区，反馈检索不会形成新的独立真值。
+
+反馈必含feedback_id、user_id、target_decision_id、observed_at_time_s、arrived_at_time_s、source、kind、scope、dimension、direction、schema_version和raw_text。当前source只允许controlled_simulation进入学习；model_inference只准诊断；没有human来源数据，不得改标签称真人反馈。direction为参数坐标的-1/0/+1，不是自然语言“更平顺”的未经翻译方向；target数值和隐藏目标ID不得出现在方法输入。
+
+kind分behavior_comparison、explicit_preference、environment_notice。scope分persistent、temporary、environment、uncertain。任何scope缺失/歧义为uncertain，不猜永久。环境通知不学习；模型自提tuning不构成反馈。explicit_preference可以在强制制动时有效；behavior_comparison必须通过局部可辨识性检查，不能机械屏蔽全部高风险反馈。
+
+有效性：decision必须存在且属于相同user/run，decision.time<=observed_at<=arrived_at<=处理时刻；行为反馈还要求目标决策窗口已结束。重复(user,feedback_id)同内容返回既有状态，同ID不同内容拒绝。跨用户、未来、无目标、来源不支持或版本不支持隔离并记原因，不由LLM重新解释成有效。
+
+临时意图取值为有界三维delta；expires_at必填，兼容入口仅在显式temporary时可用10秒默认TTL，最大60秒，左闭右开[start,expires)。同一维度冲突临时意图按(arrived_at,feedback_id)排序取最后一条，不把相加饱和当作稳定偏好。撤销和到期恢复原长期值；TTL用source time不按模型调用次数递减。
+
+快照合成：迁移时填初始值→长期偏好→有效临时delta→仅填缺省的场景默认→参数边界检查。场景default/bias不得绝对覆盖已有偏好。真正的动作硬约束在执行器施加，保留base/effective/candidate/final的来源差异。旧absolute配置不可模糊当新bias读取。
+
+唯一提交器才有状态写能力。原生LLM响应和慢提案须先完成类型/引用/语义检查，再验证expected_profile_version、允许scope、反馈消费集合、单位/边界和时序，最后在同一SQLite事务中写新画像版本、反馈消费和审计记录；冲突返回stale_proposal，不覆盖新状态。没有状态变化不创建伪学习版本。调用成本账本不参加业务退款式回滚。
+
+本地SQLite位于新run目录，单run单执行者，同user跨提交者用expected_version/CAS；旧JSON仅只读导入和导出。JsonProfileRepository本身另须原子替换修复，以保护仍在使用的旧接口。数据库提交完成而JSON导出失败只标导出失败，不撤销反馈消费。冻结评价给只读能力，driver_type初始化只能在显式新建/迁移时发生。
+
+反馈状态机：received→validated→pending/held/rejected；pending可进入committed或expired_not_learned。pending证据重读不新增权重；每dimension最多32条，按(arrival,id)淘汰时留expired记录。一次提交只消费该批独立ID。无证据、冲突、错误/过期提案均hold/uncertain，保留全部原始记录。

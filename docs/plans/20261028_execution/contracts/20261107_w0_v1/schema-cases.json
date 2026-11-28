@@ -1,0 +1,820 @@
+{
+  "examples": {
+    "ObservationClock": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "source_frame": 5,
+      "source_time_s": 1.0,
+      "frame_rate_hz": 5,
+      "wall_arrival_s": 2
+    },
+    "PreferenceState": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "user_id": "sim-A",
+      "version": 0,
+      "content_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+      "values": {
+        "following_margin_s": 2.0,
+        "comfort_jerk_mps3": 1.5,
+        "progress_speed_mps": 20.0
+      }
+    },
+    "FeedbackEvent": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "feedback_id": "f-1",
+      "user_id": "sim-A",
+      "target_decision_id": "d-1",
+      "observed_at_time_s": 4,
+      "arrived_at_time_s": 4.2,
+      "source": "controlled_simulation",
+      "kind": "behavior_comparison",
+      "scope": "persistent",
+      "dimension": "following_margin_s",
+      "direction": 1,
+      "expires_at_time_s": null,
+      "raw_text": "prefer more following margin"
+    },
+    "UpdateProposal": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "proposal_id": "p-1",
+      "user_id": "sim-A",
+      "source_profile_version": 0,
+      "source_snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+      "feedback_ids": [
+        "f-1",
+        "f-2"
+      ],
+      "evidence_ids": [
+        "d-1",
+        "d-2"
+      ],
+      "update_decision": "propose_persistent_update",
+      "dimension": "following_margin_s",
+      "delta": 0.1,
+      "expires_at_time_s": null,
+      "summary": "two distinct contexts with consistent feedback"
+    },
+    "EffectiveSnapshot": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "snapshot_id": "s-1",
+      "user_id": "sim-A",
+      "profile_version": 0,
+      "profile_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+      "intent_version": 0,
+      "risk_version": "longitudinal_braking_constraint_v1",
+      "context_group_id": "constant_init_15_18_40",
+      "source_time_s": 1,
+      "effective_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+      "values": {
+        "following_margin_s": 2.0,
+        "comfort_jerk_mps3": 1.5,
+        "progress_speed_mps": 20.0
+      },
+      "composition_reasons": [
+        "persistent_values"
+      ]
+    },
+    "ControlProposal": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "decision_id": "d-1",
+      "user_id": "sim-A",
+      "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+      "longitudinal_bias_mps2": 0
+    },
+    "RiskContext": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "user_id": "sim-A",
+      "source_frame": 5,
+      "model_version": "longitudinal_braking_constraint_v1",
+      "risk_level": "unknown",
+      "shortfall": null,
+      "feasibility": "unknown",
+      "feasible_accel_interval": null,
+      "validity": "unknown",
+      "reasons": [
+        "missing_observation"
+      ]
+    },
+    "DecisionResult": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "decision_id": "d-1",
+      "user_id": "sim-A",
+      "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+      "source_time_s": 1,
+      "native_status": "invalid_response",
+      "execution_status": "fallback",
+      "raw_response_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "candidate_accel_mps2": null,
+      "final_accel_mps2": 0,
+      "compliance": "unknown",
+      "intervention_reasons": [
+        "invalid_response"
+      ]
+    },
+    "RequestAttempt": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "attempt_id": "a-1",
+      "logical_request_id": "q-1",
+      "run_id": "run-1",
+      "call_identity_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "state": "unknown",
+      "usage_status": "unknown",
+      "known_tokens": null,
+      "reserved_tokens": 100,
+      "response_sha256": null,
+      "latency_ms": null,
+      "latency_status": "unknown"
+    },
+    "MetricObservation": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "metric_version": "metric_v2",
+      "metric": "physical_risk_exposure",
+      "unit": "index",
+      "value": null,
+      "status": "unknown",
+      "valid_count": 0,
+      "total_count": 1,
+      "window_start_s": 0,
+      "window_end_s": 3
+    },
+    "RunIdentity": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "run_id": "run-1",
+      "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "metric_version": "metric_v2",
+      "protocol_version": "responsivegpt_preference_contract_v1",
+      "mode": "engineering",
+      "max_paid_requests": 0,
+      "resume_run_id": null
+    },
+    "SelectionManifest": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "start_index": 0,
+      "end_index": 4,
+      "shard_id": 0,
+      "num_shards": 2,
+      "selected_ids": [
+        "row-0",
+        "row-2"
+      ],
+      "adaptation_ids": [
+        "row-0"
+      ],
+      "evaluation_ids": [
+        "row-2"
+      ],
+      "order_seed": 0
+    },
+    "HiddenTarget": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "user_id": "sim-A",
+      "target_family": "P1",
+      "h_star": 2,
+      "j_cap_star": 1.5,
+      "v_star": 20
+    },
+    "TrafficObservation": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "clock": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_frame": 5,
+        "source_time_s": 1.0,
+        "frame_rate_hz": 5,
+        "wall_arrival_s": 2
+      },
+      "ego_x_m": 0,
+      "lead_x_m": 40,
+      "gap_m": 40,
+      "ego_speed_mps": 15,
+      "lead_speed_mps": 18,
+      "a_prev_mps2": 0,
+      "validity": "valid"
+    },
+    "ExecutionOutcome": {
+      "schema_version": "responsivegpt_contracts_v1",
+      "decision_id": "d-1",
+      "user_id": "sim-A",
+      "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+      "before": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "clock": {
+          "schema_version": "responsivegpt_contracts_v1",
+          "source_frame": 5,
+          "source_time_s": 1.0,
+          "frame_rate_hz": 5,
+          "wall_arrival_s": 2
+        },
+        "ego_x_m": 0,
+        "lead_x_m": 40,
+        "gap_m": 40,
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 18,
+        "a_prev_mps2": 0,
+        "validity": "valid"
+      },
+      "after": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "clock": {
+          "schema_version": "responsivegpt_contracts_v1",
+          "source_frame": 6,
+          "source_time_s": 1.2,
+          "frame_rate_hz": 5,
+          "wall_arrival_s": 2.2
+        },
+        "ego_x_m": 3.02,
+        "lead_x_m": 43.6,
+        "gap_m": 40.58,
+        "ego_speed_mps": 15.2,
+        "lead_speed_mps": 18,
+        "a_prev_mps2": 1,
+        "validity": "valid"
+      },
+      "actual_accel_mps2": 1,
+      "collision": false,
+      "termination": "running"
+    }
+  },
+  "cases": [
+    {
+      "id": "valid_ObservationClock",
+      "type": "ObservationClock",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_frame": 5,
+        "source_time_s": 1.0,
+        "frame_rate_hz": 5,
+        "wall_arrival_s": 2
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_PreferenceState",
+      "type": "PreferenceState",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "sim-A",
+        "version": 0,
+        "content_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+        "values": {
+          "following_margin_s": 2.0,
+          "comfort_jerk_mps3": 1.5,
+          "progress_speed_mps": 20.0
+        }
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_FeedbackEvent",
+      "type": "FeedbackEvent",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "feedback_id": "f-1",
+        "user_id": "sim-A",
+        "target_decision_id": "d-1",
+        "observed_at_time_s": 4,
+        "arrived_at_time_s": 4.2,
+        "source": "controlled_simulation",
+        "kind": "behavior_comparison",
+        "scope": "persistent",
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "raw_text": "prefer more following margin"
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_UpdateProposal",
+      "type": "UpdateProposal",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "proposal_id": "p-1",
+        "user_id": "sim-A",
+        "source_profile_version": 0,
+        "source_snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "feedback_ids": [
+          "f-1",
+          "f-2"
+        ],
+        "evidence_ids": [
+          "d-1",
+          "d-2"
+        ],
+        "update_decision": "propose_persistent_update",
+        "dimension": "following_margin_s",
+        "delta": 0.1,
+        "expires_at_time_s": null,
+        "summary": "two distinct contexts with consistent feedback"
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_EffectiveSnapshot",
+      "type": "EffectiveSnapshot",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "snapshot_id": "s-1",
+        "user_id": "sim-A",
+        "profile_version": 0,
+        "profile_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+        "intent_version": 0,
+        "risk_version": "longitudinal_braking_constraint_v1",
+        "context_group_id": "constant_init_15_18_40",
+        "source_time_s": 1,
+        "effective_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "values": {
+          "following_margin_s": 2.0,
+          "comfort_jerk_mps3": 1.5,
+          "progress_speed_mps": 20.0
+        },
+        "composition_reasons": [
+          "persistent_values"
+        ]
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_ControlProposal",
+      "type": "ControlProposal",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "longitudinal_bias_mps2": 0
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_RiskContext",
+      "type": "RiskContext",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "sim-A",
+        "source_frame": 5,
+        "model_version": "longitudinal_braking_constraint_v1",
+        "risk_level": "unknown",
+        "shortfall": null,
+        "feasibility": "unknown",
+        "feasible_accel_interval": null,
+        "validity": "unknown",
+        "reasons": [
+          "missing_observation"
+        ]
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_DecisionResult",
+      "type": "DecisionResult",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "source_time_s": 1,
+        "native_status": "invalid_response",
+        "execution_status": "fallback",
+        "raw_response_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "candidate_accel_mps2": null,
+        "final_accel_mps2": 0,
+        "compliance": "unknown",
+        "intervention_reasons": [
+          "invalid_response"
+        ]
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_RequestAttempt",
+      "type": "RequestAttempt",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "attempt_id": "a-1",
+        "logical_request_id": "q-1",
+        "run_id": "run-1",
+        "call_identity_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "state": "unknown",
+        "usage_status": "unknown",
+        "known_tokens": null,
+        "reserved_tokens": 100,
+        "response_sha256": null,
+        "latency_ms": null,
+        "latency_status": "unknown"
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_MetricObservation",
+      "type": "MetricObservation",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "metric_version": "metric_v2",
+        "metric": "physical_risk_exposure",
+        "unit": "index",
+        "value": null,
+        "status": "unknown",
+        "valid_count": 0,
+        "total_count": 1,
+        "window_start_s": 0,
+        "window_end_s": 3
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_RunIdentity",
+      "type": "RunIdentity",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "run_id": "run-1",
+        "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "metric_version": "metric_v2",
+        "protocol_version": "responsivegpt_preference_contract_v1",
+        "mode": "engineering",
+        "max_paid_requests": 0,
+        "resume_run_id": null
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_SelectionManifest",
+      "type": "SelectionManifest",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "start_index": 0,
+        "end_index": 4,
+        "shard_id": 0,
+        "num_shards": 2,
+        "selected_ids": [
+          "row-0",
+          "row-2"
+        ],
+        "adaptation_ids": [
+          "row-0"
+        ],
+        "evaluation_ids": [
+          "row-2"
+        ],
+        "order_seed": 0
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_HiddenTarget",
+      "type": "HiddenTarget",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "sim-A",
+        "target_family": "P1",
+        "h_star": 2,
+        "j_cap_star": 1.5,
+        "v_star": 20
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_TrafficObservation",
+      "type": "TrafficObservation",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "clock": {
+          "schema_version": "responsivegpt_contracts_v1",
+          "source_frame": 5,
+          "source_time_s": 1.0,
+          "frame_rate_hz": 5,
+          "wall_arrival_s": 2
+        },
+        "ego_x_m": 0,
+        "lead_x_m": 40,
+        "gap_m": 40,
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 18,
+        "a_prev_mps2": 0,
+        "validity": "valid"
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "valid_ExecutionOutcome",
+      "type": "ExecutionOutcome",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "before": {
+          "schema_version": "responsivegpt_contracts_v1",
+          "clock": {
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_frame": 5,
+            "source_time_s": 1.0,
+            "frame_rate_hz": 5,
+            "wall_arrival_s": 2
+          },
+          "ego_x_m": 0,
+          "lead_x_m": 40,
+          "gap_m": 40,
+          "ego_speed_mps": 15,
+          "lead_speed_mps": 18,
+          "a_prev_mps2": 0,
+          "validity": "valid"
+        },
+        "after": {
+          "schema_version": "responsivegpt_contracts_v1",
+          "clock": {
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_frame": 6,
+            "source_time_s": 1.2,
+            "frame_rate_hz": 5,
+            "wall_arrival_s": 2.2
+          },
+          "ego_x_m": 3.02,
+          "lead_x_m": 43.6,
+          "gap_m": 40.58,
+          "ego_speed_mps": 15.2,
+          "lead_speed_mps": 18,
+          "a_prev_mps2": 1,
+          "validity": "valid"
+        },
+        "actual_accel_mps2": 1,
+        "collision": false,
+        "termination": "running"
+      },
+      "expected": "valid"
+    },
+    {
+      "id": "hidden_goal_in_control_rejected",
+      "type": "ControlProposal",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "longitudinal_bias_mps2": 0,
+        "h_star": 2
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "hidden_target_family_in_snapshot_rejected",
+      "type": "EffectiveSnapshot",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "snapshot_id": "s-1",
+        "user_id": "sim-A",
+        "profile_version": 0,
+        "profile_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+        "intent_version": 0,
+        "risk_version": "longitudinal_braking_constraint_v1",
+        "context_group_id": "constant_init_15_18_40",
+        "source_time_s": 1,
+        "effective_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "values": {
+          "following_margin_s": 2.0,
+          "comfort_jerk_mps3": 1.5,
+          "progress_speed_mps": 20.0
+        },
+        "composition_reasons": [
+          "persistent_values"
+        ],
+        "target_family": "P1"
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "hidden_target_values_in_feedback_rejected",
+      "type": "FeedbackEvent",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "feedback_id": "f-1",
+        "user_id": "sim-A",
+        "target_decision_id": "d-1",
+        "observed_at_time_s": 4,
+        "arrived_at_time_s": 4.2,
+        "source": "controlled_simulation",
+        "kind": "behavior_comparison",
+        "scope": "persistent",
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "raw_text": "prefer more following margin",
+        "target_values": [
+          2,
+          1.5,
+          20
+        ]
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "untyped_feedback_direction_rejected",
+      "type": "FeedbackEvent",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "feedback_id": "f-1",
+        "user_id": "sim-A",
+        "target_decision_id": "d-1",
+        "observed_at_time_s": 4,
+        "arrived_at_time_s": 4.2,
+        "source": "controlled_simulation",
+        "kind": "behavior_comparison",
+        "scope": "persistent",
+        "dimension": "following_margin_s",
+        "direction": "increase",
+        "expires_at_time_s": null,
+        "raw_text": "prefer more following margin"
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "empty_user_rejected",
+      "type": "FeedbackEvent",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "feedback_id": "f-1",
+        "user_id": "",
+        "target_decision_id": "d-1",
+        "observed_at_time_s": 4,
+        "arrived_at_time_s": 4.2,
+        "source": "controlled_simulation",
+        "kind": "behavior_comparison",
+        "scope": "persistent",
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "raw_text": "prefer more following margin"
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "out_of_bounds_bias_rejected",
+      "type": "ControlProposal",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "longitudinal_bias_mps2": 2
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "out_of_bounds_preference_rejected",
+      "type": "PreferenceState",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "sim-A",
+        "version": 0,
+        "content_hash": "36ba011ccf6f7707c0c988994d879e4ccadfdb5254135cd17acc1032931fc574",
+        "values": {
+          "following_margin_s": 2.0,
+          "comfort_jerk_mps3": 10,
+          "progress_speed_mps": 20.0
+        }
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "negative_source_frame_rejected",
+      "type": "ObservationClock",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_frame": -1,
+        "source_time_s": 1.0,
+        "frame_rate_hz": 5,
+        "wall_arrival_s": 2
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "boolean_frame_rejected",
+      "type": "ObservationClock",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_frame": true,
+        "source_time_s": 1.0,
+        "frame_rate_hz": 5,
+        "wall_arrival_s": 2
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "unsupported_schema_rejected",
+      "type": "RunIdentity",
+      "value": {
+        "schema_version": "old",
+        "run_id": "run-1",
+        "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "config_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "metric_version": "metric_v2",
+        "protocol_version": "responsivegpt_preference_contract_v1",
+        "mode": "engineering",
+        "max_paid_requests": 0,
+        "resume_run_id": null
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "invented_success_state_rejected",
+      "type": "DecisionResult",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "decision_id": "d-1",
+        "user_id": "sim-A",
+        "snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "source_time_s": 1,
+        "native_status": "valid_low",
+        "execution_status": "fallback",
+        "raw_response_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "candidate_accel_mps2": null,
+        "final_accel_mps2": 0,
+        "compliance": "unknown",
+        "intervention_reasons": [
+          "invalid_response"
+        ]
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "human_feedback_source_not_current_scope",
+      "type": "FeedbackEvent",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "feedback_id": "f-1",
+        "user_id": "sim-A",
+        "target_decision_id": "d-1",
+        "observed_at_time_s": 4,
+        "arrived_at_time_s": 4.2,
+        "source": "human",
+        "kind": "behavior_comparison",
+        "scope": "persistent",
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "raw_text": "prefer more following margin"
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "arbitrary_write_operation_rejected",
+      "type": "UpdateProposal",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "proposal_id": "p-1",
+        "user_id": "sim-A",
+        "source_profile_version": 0,
+        "source_snapshot_hash": "fad7a27f2e96b3c6e6d4c9bf7e99241f853245ffe0381cf954511b0a7fc335a8",
+        "feedback_ids": [
+          "f-1",
+          "f-2"
+        ],
+        "evidence_ids": [
+          "d-1",
+          "d-2"
+        ],
+        "update_decision": "overwrite",
+        "dimension": "following_margin_s",
+        "delta": 0.1,
+        "expires_at_time_s": null,
+        "summary": "two distinct contexts with consistent feedback"
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "duplicate_selected_ids_rejected",
+      "type": "SelectionManifest",
+      "value": {
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "start_index": 0,
+        "end_index": 4,
+        "shard_id": 0,
+        "num_shards": 2,
+        "selected_ids": [
+          "row-0",
+          "row-0"
+        ],
+        "adaptation_ids": [
+          "row-0"
+        ],
+        "evaluation_ids": [
+          "row-2"
+        ],
+        "order_seed": 0
+      },
+      "expected": "invalid"
+    },
+    {
+      "id": "empty_native_response_rejected",
+      "type": "DecisionResult",
+      "value": {},
+      "expected": "invalid"
+    }
+  ]
+}

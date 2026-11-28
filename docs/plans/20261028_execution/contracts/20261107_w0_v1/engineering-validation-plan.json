@@ -1,0 +1,403 @@
+{
+  "scope": "future behavioral regressions; W0 only validates specification fixtures",
+  "issues": [
+    {
+      "id": "F01",
+      "original_evidence_keys": [
+        "shard_zero"
+      ],
+      "tests": [
+        "tests/test_remediation_selection_identity.py"
+      ],
+      "cases": [
+        "4行、0/2分片必须只选[0,2]；1/2只选[1,3]，并集4行且交集为空。",
+        "覆盖0、None、缺省、end_index=0、空集合、shard越界/num_shards=0和非整数输入；数字字符串只在配置层明确解析。",
+        "经真实参数构建→runner→fingerprint→validator入口验证；适配池/limit/seed组合及数据文件改变触发身份失配。"
+      ],
+      "close_after": "W1"
+    },
+    {
+      "id": "F02",
+      "original_evidence_keys": [
+        "frozen_profile"
+      ],
+      "tests": [
+        "tests/test_remediation_preference_state.py"
+      ],
+      "cases": [
+        "balanced持久画像、aggressive入参、allow_profile_update=False：存储字节/版本/hash不变，save/commit无调用。",
+        "高风险、正反反馈、tuning、scene覆盖、异常与重启均不越过只读边界。",
+        "在线模式先保留已评分决策再提交反馈，评分前状态不可被将来到达反馈改变。"
+      ],
+      "close_after": "W4"
+    },
+    {
+      "id": "F03",
+      "original_evidence_keys": [
+        "risk_changes_preference",
+        "model_self_tuning"
+      ],
+      "tests": [
+        "tests/test_remediation_preference_state.py",
+        "tests/test_remediation_snapshot_integration.py"
+      ],
+      "cases": [
+        "连续高风险且无偏好反馈、任意tuning或反思：长期内容hash不变。",
+        "同一可选择场景，独立的相反有效反馈只改变目标维度、方向相反且在边界内。",
+        "受迫制动、冲突/不明确反馈hold；快慢层共享提交验证器，过期提案或错版本不能覆盖新状态。"
+      ],
+      "close_after": "W5"
+    },
+    {
+      "id": "F04",
+      "original_evidence_keys": [
+        "guardrails_not_enforced"
+      ],
+      "tests": [
+        "tests/test_remediation_action_execution.py"
+      ],
+      "cases": [
+        "原1m/20mps闭合场景的FASTER候选被共同检查拒绝或修正，实际执行值等于记录的final_action。",
+        "可行的正常候选不被无条件改成制动；有选择余地时不同有效偏好经同一控制映射改变轨迹。",
+        "覆盖不可用动作、未知观测、无可行集合、执行异常/中断；轨迹包含执行前后状态和版本，不能用mock env.step替代最终执行接线证据。"
+      ],
+      "close_after": "W6"
+    },
+    {
+      "id": "F05",
+      "original_evidence_keys": [
+        "feedback_negation_and_replay"
+      ],
+      "tests": [
+        "tests/test_remediation_feedback_lifecycle.py"
+      ],
+      "cases": [
+        "not unsafe/并不危险不被当安全不满；正向、负向、否定和含混反馈分别测试。",
+        "同ID同内容在重试、重新检索、重启、并发时至多学习一次；同ID不同内容拒绝。",
+        "A反馈/缓存/记忆不影响B；错用户、未来到达、无目标、旧版本/不支持来源隔离；临时意图撤销/到期恢复原长期偏好。"
+      ],
+      "close_after": "W5"
+    },
+    {
+      "id": "F06",
+      "original_evidence_keys": [
+        "profile_interrupted_write"
+      ],
+      "tests": [
+        "tests/test_remediation_state_persistence.py"
+      ],
+      "cases": [
+        "写前、写中、替换前/后和真实子进程终止后，只可读到完整旧版或新版；临时残留可识别而非当有效数据。",
+        "事务提交前后崩溃/重启：反馈消费标记和画像版本一致；重复反馈不再更新。",
+        "两个提交者读同版本，仅一个可提交，另一个显式冲突；旧JSON迁移与导出失败有明确状态。"
+      ],
+      "close_after": "W4"
+    },
+    {
+      "id": "F07",
+      "original_evidence_keys": [
+        "missing_usage",
+        "resume_without_checkpoint"
+      ],
+      "tests": [
+        "tests/test_remediation_request_recovery.py"
+      ],
+      "cases": [
+        "usage=None/缺字段/非法值，max_tokens=1不可能允许两次未知成本调用仍报0；可发送上界不足时请求前拒绝。",
+        "每个发送/响应/业务提交断点实际终止子进程并恢复：已返回响应不丢、未知保留、无重复网络调用。",
+        "无首checkpoint也保留文件hash和已知响应；恢复前后known/reserved/unknown守恒；planning与reactive错误/缓存路径均对账。",
+        "在W5/W6集成再次核验检索、规划、执行异常、run停止和预算上限；不得以关闭实际启用模块规避覆盖。"
+      ],
+      "close_after": "W6"
+    },
+    {
+      "id": "F08",
+      "original_evidence_keys": [
+        "planning_cache_cross_model"
+      ],
+      "tests": [
+        "tests/test_remediation_cache_identity.py"
+      ],
+      "cases": [
+        "同上下文先A后B，B必须实际调用自己的替身并返回B结果；跨endpoint、生成参数、协议、KB/画像版本各自测试。",
+        "完全相同语义身份仍可合法命中，不能通过全局禁缓存修复；公共知识缓存与私有用户反馈缓存分别测试。",
+        "W5验证错用户/旧版本/过期慢输出拒用，快/慢/RAG/执行使用同一snapshot hash。"
+      ],
+      "close_after": "W5"
+    },
+    {
+      "id": "F09",
+      "original_evidence_keys": [
+        "empty_decision"
+      ],
+      "tests": [
+        "tests/test_remediation_decision_validation.py"
+      ],
+      "cases": [
+        "{}、null、数组、缺字段、字符串布尔、越界/非有限confidence、错误枚举分别拒绝或unknown，不返回默认low/0.5。",
+        "有效低风险响应正常通过；合法别名适配有版本；解析修复失败、缓存坏响应和planning失败可追溯。",
+        "真实runner错误路径的原生成功数不增加、长期状态不变、结果资格不升级；不得全部禁用模型路径。"
+      ],
+      "close_after": "W5"
+    },
+    {
+      "id": "F10",
+      "original_evidence_keys": [
+        "unknown_metrics"
+      ],
+      "tests": [
+        "tests/test_remediation_metric_validity.py"
+      ],
+      "cases": [
+        "全部缺失：风险暴露与alignment为unknown/None且valid_count=0，不能为0/1。",
+        "固定有效观测增加缺失帧，不改善有效观测均值，覆盖率降低；混合缺失、部分指标可用、NaN/Inf、空episode均检查。",
+        "指标→CSV/JSON→加权汇总/表格round-trip保持三值语义与分母，禁止None在读入时被or 0补成安全。"
+      ],
+      "close_after": "W3"
+    },
+    {
+      "id": "F11",
+      "original_evidence_keys": [
+        "overlay_hides_learning"
+      ],
+      "tests": [
+        "tests/test_remediation_snapshot_integration.py"
+      ],
+      "cases": [
+        "原highD risk_sensitivity固定0.2覆盖不再吞掉长期0.55；在无硬约束时有效值按冻结合成规则响应学习变化。",
+        "硬约束下动作可相同但来源可解释；临时意图到期/撤销恢复；不同场景/错用户/旧schema组合检查。",
+        "捕获实际快慢prompt、检索查询和控制入参，hash/user/version一致；仅持久画像变化不足以通过。"
+      ],
+      "close_after": "W5"
+    },
+    {
+      "id": "F12",
+      "original_evidence_keys": [
+        "truncated_future_window"
+      ],
+      "tests": [
+        "tests/test_remediation_evaluation_clock.py"
+      ],
+      "cases": [
+        "10帧期望只有末尾1帧安全：不计FP/TN；真实完整安全窗可计FP/TN。",
+        "当前帧风险但未来安全、未来窗口边界的风险、不同fps、缺口/重复或非单调时钟、unknown预测分别核验。",
+        "完全覆盖的阳性/阴性计数正确；censored不能提高precision或被旧汇总当0，旧metric版本显式标记。"
+      ],
+      "close_after": "W3"
+    },
+    {
+      "id": "F13",
+      "original_evidence_keys": [
+        "reaction_clock"
+      ],
+      "tests": [
+        "tests/test_remediation_evaluation_clock.py"
+      ],
+      "cases": [
+        "源帧100→150：steps=1、source_frames=50；已知25Hz时秒=2。",
+        "连续帧、稀疏critical、adapter跳帧、未知帧率、无风险/无响应、跨episode重置分别核验。",
+        "对同时间轴做不同采样，物理时延保持一致；观察窗和触发时延用同一时钟。"
+      ],
+      "close_after": "W3"
+    },
+    {
+      "id": "F14",
+      "original_evidence_keys": [
+        "dry_run_unknown_vru",
+        "dry_run_csv"
+      ],
+      "tests": [
+        "tests/test_remediation_frame_serialization.py"
+      ],
+      "cases": [
+        "缺traffic_observation的合法dry_run不崩溃，VRU保持unknown而非伪False。",
+        "当前43列表头与行逐字段对应，num_rag_evidence不再读成none；往schema增加一字段后三种模式同步正确。",
+        "dry_run/inspect/正常/缓存/physics fallback/错误降级round-trip和错误列数拒绝。"
+      ],
+      "close_after": "W3"
+    },
+    {
+      "id": "F15",
+      "original_evidence_keys": [
+        "run_directory_collision"
+      ],
+      "tests": [
+        "tests/test_remediation_selection_identity.py"
+      ],
+      "cases": [
+        "固定同秒同tag，两run目录/配置/日志不同；4个独立进程同时创建不混写。",
+        "显式相同目录的第二个create拒绝且文件hash不变；同run双执行者不能同时写。",
+        "正确身份可显式恢复；错config/source/model/metric身份拒绝，拒绝发生在清理或写config之前。"
+      ],
+      "close_after": "W2"
+    },
+    {
+      "id": "F16",
+      "original_evidence_keys": [
+        "method_mixing"
+      ],
+      "tests": [
+        "tests/test_remediation_shard_aggregation.py"
+      ],
+      "cases": [
+        "responsivegpt_full与risk_rule相同其他配置：分别输出或明确拒绝，绝不相加。",
+        "同方法合法分片能正常合并；不同mode/learner/seed/protocol/metric/model不得合片。",
+        "重复shard、重叠样本、漏片、失败/pilot/dry_run、缺身份CSV给准确覆盖与资格；不用旧NAS数据验证。"
+      ],
+      "close_after": "W3"
+    },
+    {
+      "id": "F17",
+      "original_evidence_keys": [
+        "percentile_averaging"
+      ],
+      "tests": [
+        "tests/test_remediation_shard_aggregation.py"
+      ],
+      "cases": [
+        "100个1ms+100个100ms，合并P95=100ms，绝不50.5ms。",
+        "不等大小分片、空分片、重复attempt、失败请求、unknown/censored latency及极值核验。",
+        "只给片级分位时不输出伪总体值；声明的分位算法在固定数组上与独立排序参考值一致。"
+      ],
+      "close_after": "W3"
+    }
+  ],
+  "architecture_controls": [
+    {
+      "id": "A01",
+      "name": "唯一状态提交边界",
+      "work_packages": [
+        "W2",
+        "W4",
+        "W5"
+      ],
+      "findings": [
+        "F02",
+        "F03",
+        "F05",
+        "F06"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_preference_state.py",
+        "tests/test_remediation_state_persistence.py"
+      ],
+      "closure_condition": "全部状态写入经同一提交器；只读/无证据/错版本路径零持久变更；反馈消费与版本同事务"
+    },
+    {
+      "id": "A02",
+      "name": "一致身份",
+      "work_packages": [
+        "W1",
+        "W2",
+        "W3",
+        "W5"
+      ],
+      "findings": [
+        "F01",
+        "F07",
+        "F08",
+        "F15",
+        "F16"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_selection_identity.py",
+        "tests/test_remediation_cache_identity.py",
+        "tests/test_remediation_shard_aggregation.py"
+      ],
+      "closure_condition": "选择/调用/缓存/恢复/汇总身份可关联；独立集合检查成立；合法复用与错误隔离同时成立"
+    },
+    {
+      "id": "A03",
+      "name": "有效性与三值语义",
+      "work_packages": [
+        "W2",
+        "W3",
+        "W5"
+      ],
+      "findings": [
+        "F09",
+        "F10",
+        "F12",
+        "F14"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_decision_validation.py",
+        "tests/test_remediation_metric_validity.py",
+        "tests/test_remediation_frame_serialization.py"
+      ],
+      "closure_condition": "invalid/unknown/censored/fallback在schema与序列化及下游资格中不丢失；缺失不改善分数"
+    },
+    {
+      "id": "A04",
+      "name": "类型与主体隔离",
+      "work_packages": [
+        "W0",
+        "W4",
+        "W5"
+      ],
+      "findings": [
+        "F02",
+        "F05",
+        "F08",
+        "F11"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_feedback_lifecycle.py",
+        "tests/test_remediation_snapshot_integration.py"
+      ],
+      "closure_condition": "typed ports实现一致；A/B状态、反馈、缓存、规划与记忆隔离；旧格式迁移及不支持版本拒绝"
+    },
+    {
+      "id": "A05",
+      "name": "runner职责与有限资源",
+      "work_packages": [
+        "W1",
+        "W2",
+        "W3",
+        "W5",
+        "W7"
+      ],
+      "findings": [
+        "F01",
+        "F07",
+        "F14",
+        "F15"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_runner_resources.py",
+        "tests/test_remediation_request_recovery.py"
+      ],
+      "closure_condition": "职责调用图经代码复核；历史窗口有界；至少10000源帧/2身份/4独立run压力及恢复统计验证，资源不超冻结范围"
+    },
+    {
+      "id": "A06",
+      "name": "检查到执行闭环",
+      "work_packages": [
+        "W5",
+        "W6",
+        "W7"
+      ],
+      "findings": [
+        "F04"
+      ],
+      "mandatory": true,
+      "status": "OPEN",
+      "planned_tests": [
+        "tests/test_remediation_action_execution.py",
+        "tests/test_remediation_end_to_end.py"
+      ],
+      "closure_condition": "最终动作被真实本地仿真状态转移消费；干预/unknown/空集合与反馈因果轨迹完整；不以独立DiLu或mock执行器替代"
+    }
+  ],
+  "runtime_tests_executed": false
+}

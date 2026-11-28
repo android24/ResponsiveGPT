@@ -1,0 +1,18 @@
+matrix,location,job_slots,status_counts,reuse_role,required_action,new_preference_primary_eligible
+action_backbone_acceptance_claude_responsivegpt_bsse_v30,local,6,"{""completed"": 1, ""started"": 1, ""not_started"": 4}",未完整跨家族技术试验,保留中断和未知费用；不安排恢复/扩跑；仅实际复用该传输时处理相关恢复缺陷,false
+action_backbone_acceptance_gpt_responsivegpt_bsse_v30,local,6,"{""completed"": 6}",v30动作技术验收,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+action_native_acceptance_gpt41mini_v1,local,6,"{""completed"": 6}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+action_native_acceptance_gpt41mini_v25,local,6,"{""completed"": 6}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+action_native_acceptance_v1,local,6,"{""failed"": 1, ""not_started"": 5}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_strong_baselines_v1,local,36,"{""dry_run"": 36}",旧dry-run装配,保留只读为旧dry-run；不安排人工标签、OOF风险模型训练或旧矩阵补跑；新主线另建偏好对照,false
+paper_case_memory_budget_ablation_token_saver,NAS,36,"{""dry_run"": 36}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_case_memory_budget_ablation_token_saver_v2,NAS,36,"{""completed"": 36}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_core_main_sampled_token_saver_final_v2,NAS,27,"{""completed"": 27}",v17风险/警告历史回放,保留只读；v2/v3不作独立样本；不改名为新偏好结果、不安排重跑,false
+paper_core_main_sampled_token_saver_final_v3,NAS,27,"{""completed"": 27}",v17风险/警告历史回放,保留只读；v2/v3不作独立样本；不改名为新偏好结果、不安排重跑,false
+paper_core_planning_ablation_sampled_token_saver_v3,NAS,36,"{""completed"": 36}",旧critical-frame规划消融和负结果,保留旧版本诊断和负结果；不安排历史预测重评；新快慢偏好主张按新协议验证,false
+paper_core_profile_learning_ablation,NAS,180,"{""completed"": 180}",旧风险驱动画像更新诊断,保留只读诊断；旧utility不作新主终点；不为旧矩阵补标签或重跑,false
+paper_core_rag_budget_matched,NAS,27,"{""completed"": 27}",旧同上限RAG比较,保留只读并披露实际成本不匹配；不安排独立RAG实验、标注或重跑,false
+paper_cornercase_token_efficiency_smoke,NAS,4,"{""completed"": 4}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_dense_sparse_planning_calibration_v2,NAS,12,"{""completed"": 12}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_final_system_fullframe_showcase_v1,NAS,3,"{""completed"": 3}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false
+paper_mode_comparison_token_saver,NAS,6,"{""completed"": 6}",历史技术/风险/模块支持证据,仅保留原版本历史资产；不安排补标签、扩展或旧矩阵补跑，不改名为新偏好结果,false

@@ -1,0 +1,8 @@
+id,url,section,verified,boundary
+RESPOND,https://arxiv.org/html/2512.20179v1,4.2—4.5,"risk-pattern memory and human alternative-action feedback, personalized sub-pattern activation in low risk",not a proven gap; current method must compare feedback scope and cross-context updates
+DMW,https://arxiv.org/html/2603.25740v1,5.3—5.4,long-term user embedding and short-term language instructions; learned VLA personalization,long/short separation not novel; no VLA training in current scope
+SubjectiveRiskIRL,https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70412,risk-independent reward and risk-threshold trajectory distribution,joint subjective-risk and reward inference from demonstrated trajectories,risk/preference conceptual separation already has prior art; no IRL training required here
+DriveCoT,https://arxiv.org/html/2403.16996v1,3—4,"CARLA dataset, rule-generated reasoning labels and trained driving CoT baseline",structured driving reasoning itself not new; no human CoT annotation added
+DiLu,https://arxiv.org/abs/2309.16292v3,abstract,"reasoning, reflection and memory-based driving agent",memory/reasoning not new; no numerical reproduction or reflection expansion required
+DRF,https://pmc.ncbi.nlm.nih.gov/articles/PMC7525534/,abstract and risk modeling,perceived event probability field with event consequences and threshold controller,not equivalent to UPRI or the present stopping-distance constraint
+RSS,https://arxiv.org/abs/1708.06374v6,abstract,formal interpretable safety model,background only; present simplified constraint does not inherit its guarantees

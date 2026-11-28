@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "selected_task": "two_vehicle_longitudinal_v1",
+  "status": "G1 development selection, no run executed",
+  "selected_recordings": [],
+  "selected_real_trajectory_overlap": [],
+  "public_real_datasets_in_primary_chain": [],
+  "legacy_policy": "all named matrices and existing curated traffic recordings conservatively development-exposed; no legacy asset is sealed holdout",
+  "legacy_matrices": [
+    {
+      "matrix": "action_backbone_acceptance_claude_responsivegpt_bsse_v30",
+      "location": "local",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30",
+      "location": "local",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "action_native_acceptance_gpt41mini_v1",
+      "location": "local",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "action_native_acceptance_gpt41mini_v25",
+      "location": "local",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "action_native_acceptance_v1",
+      "location": "local",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_strong_baselines_v1",
+      "location": "local",
+      "slots": 36,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_case_memory_budget_ablation_token_saver",
+      "location": "NAS",
+      "slots": 36,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_case_memory_budget_ablation_token_saver_v2",
+      "location": "NAS",
+      "slots": 36,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_core_main_sampled_token_saver_final_v2",
+      "location": "NAS",
+      "slots": 27,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_core_main_sampled_token_saver_final_v3",
+      "location": "NAS",
+      "slots": 27,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_core_planning_ablation_sampled_token_saver_v3",
+      "location": "NAS",
+      "slots": 36,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_core_profile_learning_ablation",
+      "location": "NAS",
+      "slots": 180,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_core_rag_budget_matched",
+      "location": "NAS",
+      "slots": 27,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_cornercase_token_efficiency_smoke",
+      "location": "NAS",
+      "slots": 4,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_dense_sparse_planning_calibration_v2",
+      "location": "NAS",
+      "slots": 12,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_final_system_fullframe_showcase_v1",
+      "location": "NAS",
+      "slots": 3,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    },
+    {
+      "matrix": "paper_mode_comparison_token_saver",
+      "location": "NAS",
+      "slots": 6,
+      "new_primary_eligible": false,
+      "recording_level_exposure": "not independently re-inventoried; conservatively exposed if reused"
+    }
+  ],
+  "development_instances": [
+    {
+      "instance_id": "dev_constant_adaptation",
+      "program_id": "constant",
+      "seed": 101,
+      "role": "adaptation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 18,
+        "gap_m": 40,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "fde024890e08e5aa58653d038fc1a87adc85d22ed3827b5efc1efc4ed57c33a8"
+    },
+    {
+      "instance_id": "dev_constant_development_evaluation",
+      "program_id": "constant",
+      "seed": 102,
+      "role": "development_evaluation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 19,
+        "gap_m": 42,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "6d80198cb3a298b6f301294f2c99b782c7e0c260d658a993dc9b3bb5f0896edd"
+    },
+    {
+      "instance_id": "dev_brake_recover_adaptation",
+      "program_id": "brake_recover",
+      "seed": 201,
+      "role": "adaptation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 18,
+        "gap_m": 40,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "0493b50fd2e1a68b590d1207abf7794c84229c44aad5082d90d9dbb38923ecd6"
+    },
+    {
+      "instance_id": "dev_brake_recover_development_evaluation",
+      "program_id": "brake_recover",
+      "seed": 202,
+      "role": "development_evaluation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 19,
+        "gap_m": 42,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "f76e06cf6a36953c6b175f619503992e83e81471086555097eef67240a83719e"
+    },
+    {
+      "instance_id": "dev_pulse_adaptation",
+      "program_id": "pulse",
+      "seed": 301,
+      "role": "adaptation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 15,
+        "lead_speed_mps": 18,
+        "gap_m": 40,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "e950074861700fa0db5a097eef7c812c689c3fd1db598e5fda4367a904e6c82f"
+    },
+    {
+      "instance_id": "dev_pulse_development_evaluation",
+      "program_id": "pulse",
+      "seed": 302,
+      "role": "development_evaluation",
+      "users": [
+        "sim-A",
+        "sim-B"
+      ],
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 19,
+        "gap_m": 42,
+        "a_prev_mps2": 0
+      },
+      "trajectory_group_id": "cd6f1bbc897cbb8e1abdaddcd0be84f04f5f66b7685f65ecd1fda5d9afaacbe7"
+    }
+  ],
+  "seed_semantics": "identity placeholder for future deterministic generator randomness; current lead profiles deterministic; instances also differ by episode ID, no frame-level split",
+  "simulated_targets": {
+    "source": "independent evaluator program",
+    "families": [
+      "P1 behavior correction",
+      "P2 explicit parameter comparison"
+    ],
+    "values_created": false,
+    "values_not_method_input": true
+  },
+  "holdout_candidates": {
+    "status": "NOT_GENERATED_NOT_SEALED",
+    "namespace": "formal_candidate_v1",
+    "criteria": "disjoint scenario instance and seed namespace; unseen environment/target combinations; no development evaluation use",
+    "formal_split_manifest": null
+  },
+  "limitations": [
+    "same latent target across scenarios is a simulated identity, not a real person",
+    "no unseen-real-recording claim",
+    "all scalar ranges and program families discussed here are definition-exposed; only new instances/combinations may later be held out"
+  ],
+  "overlap_policy": "trajectory identity is program + actual initial state, not unused seed/episode ID; adaptation/development-evaluation groups must be disjoint"
+}

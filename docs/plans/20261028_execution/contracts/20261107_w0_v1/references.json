@@ -1,0 +1,55 @@
+{
+  "checked_date": "2026-11-07",
+  "sources": [
+    {
+      "id": "RESPOND",
+      "url": "https://arxiv.org/html/2512.20179v1",
+      "section": "4.2—4.5",
+      "verified": "risk-pattern memory and human alternative-action feedback, personalized sub-pattern activation in low risk",
+      "boundary": "not a proven gap; current method must compare feedback scope and cross-context updates"
+    },
+    {
+      "id": "DMW",
+      "url": "https://arxiv.org/html/2603.25740v1",
+      "section": "5.3—5.4",
+      "verified": "long-term user embedding and short-term language instructions; learned VLA personalization",
+      "boundary": "long/short separation not novel; no VLA training in current scope"
+    },
+    {
+      "id": "SubjectiveRiskIRL",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/10.1002/aisy.70412",
+      "section": "risk-independent reward and risk-threshold trajectory distribution",
+      "verified": "joint subjective-risk and reward inference from demonstrated trajectories",
+      "boundary": "risk/preference conceptual separation already has prior art; no IRL training required here"
+    },
+    {
+      "id": "DriveCoT",
+      "url": "https://arxiv.org/html/2403.16996v1",
+      "section": "3—4",
+      "verified": "CARLA dataset, rule-generated reasoning labels and trained driving CoT baseline",
+      "boundary": "structured driving reasoning itself not new; no human CoT annotation added"
+    },
+    {
+      "id": "DiLu",
+      "url": "https://arxiv.org/abs/2309.16292v3",
+      "section": "abstract",
+      "verified": "reasoning, reflection and memory-based driving agent",
+      "boundary": "memory/reasoning not new; no numerical reproduction or reflection expansion required"
+    },
+    {
+      "id": "DRF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525534/",
+      "section": "abstract and risk modeling",
+      "verified": "perceived event probability field with event consequences and threshold controller",
+      "boundary": "not equivalent to UPRI or the present stopping-distance constraint"
+    },
+    {
+      "id": "RSS",
+      "url": "https://arxiv.org/abs/1708.06374v6",
+      "section": "abstract",
+      "verified": "formal interpretable safety model",
+      "boundary": "background only; present simplified constraint does not inherit its guarantees"
+    }
+  ],
+  "limits": "targeted primary-source check, not exhaustive novelty search; no private repository content uploaded"
+}

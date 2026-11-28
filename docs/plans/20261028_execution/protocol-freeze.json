@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "plan_id": "responsivegpt_execution_20261028",
+  "status": "METHOD_CONTRACT_FROZEN_ONLY",
+  "method_contract_frozen": true,
+  "formal_protocol_frozen": false,
+  "fields": {
+    "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+    "state_and_feedback_schema": {
+      "schema": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/schemas.json",
+        "sha256": "0069e1489cec1fbb41184f8e48fdbfa5b43461e52bc3f2615a44e96467d3996a"
+      },
+      "semantics": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/state-feedback-contract.md",
+        "sha256": "8ad7dc5b3470955ccce01556f9be9f3fc63b4682550f9f97f414f4aa5afc46c7"
+      }
+    },
+    "risk_representation_and_source": {
+      "model": "longitudinal_braking_constraint_v1",
+      "contract": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/risk-and-constraint-contract.md",
+        "sha256": "a4b7f7c66661e94e56d9ed6ccefc5c6a46eac9c108ac4bcf0838a28f8cd5c340"
+      },
+      "upri": "legacy diagnostic only"
+    },
+    "shared_constraint_contract": {
+      "contract": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/risk-and-constraint-contract.md",
+        "sha256": "a4b7f7c66661e94e56d9ed6ccefc5c6a46eac9c108ac4bcf0838a28f8cd5c340"
+      },
+      "parameters": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+        "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+      }
+    },
+    "preference_dimensions_units_bounds": {
+      "parameters": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+        "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+      },
+      "dimensions": [
+        "following_margin_s",
+        "comfort_jerk_mps3",
+        "progress_speed_mps"
+      ]
+    },
+    "candidate_update_rule": {
+      "contract": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/method-spec-frozen.md",
+        "sha256": "58a3cde90f1ad6d96f1bab30149592d68b2d485cd1f5ebcb2290251b15e22c6c"
+      },
+      "implemented": false
+    },
+    "controller_mapping_and_fallback": {
+      "contract": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/controller-mapping.md",
+        "sha256": "7c1ae471cf4a09553660347c59054f62bb56a08f0be7f3321c17c24ae5a3962f"
+      },
+      "implemented": false
+    },
+    "endpoint_semantics": {
+      "contract": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/evaluation-clock-and-missingness.md",
+        "sha256": "287ee26a112f9a1a5e622e4771c3bfa1d1be7feefeb87d79859956c4a3929b23"
+      },
+      "formal_primary_selection": "G6 pending"
+    },
+    "prior_exposure_and_split_policy": {
+      "manifest": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/prior-exposure-manifest.json",
+        "sha256": "475e9d1dbbeb7bf00e3ff7318e726ff29c4be6259c5b2a8bc96909cfcbfb9d36"
+      },
+      "formal_holdout": "not generated or sealed"
+    },
+    "primary_metric_formula_direction": null,
+    "smallest_effect_delta_star_and_rationale": null,
+    "safety_margin_and_rationale": null,
+    "primary_comparisons_and_multiplicity": null,
+    "sample_size_and_independent_unit_rationale": null,
+    "missing_failure_exclusion_rules": null,
+    "model_and_generation_settings": null,
+    "max_model_requests": null,
+    "max_total_tokens": null,
+    "max_wall_time_seconds": null,
+    "split_manifest_path": null,
+    "run_manifest_path": null,
+    "source_data_kb_metric_hashes": null,
+    "holdout_sealed_at": null,
+    "formal_frozen_at": null
+  },
+  "required_before_G1_pass": [
+    "method_version",
+    "state_and_feedback_schema",
+    "risk_representation_and_source",
+    "shared_constraint_contract",
+    "preference_dimensions_units_bounds",
+    "candidate_update_rule",
+    "controller_mapping_and_fallback",
+    "endpoint_semantics",
+    "prior_exposure_and_split_policy"
+  ],
+  "required_before_G6_pass": [
+    "method_version",
+    "state_and_feedback_schema",
+    "risk_representation_and_source",
+    "shared_constraint_contract",
+    "preference_dimensions_units_bounds",
+    "candidate_update_rule",
+    "controller_mapping_and_fallback",
+    "endpoint_semantics",
+    "prior_exposure_and_split_policy",
+    "primary_metric_formula_direction",
+    "smallest_effect_delta_star_and_rationale",
+    "safety_margin_and_rationale",
+    "primary_comparisons_and_multiplicity",
+    "sample_size_and_independent_unit_rationale",
+    "missing_failure_exclusion_rules",
+    "model_and_generation_settings",
+    "max_model_requests",
+    "max_total_tokens",
+    "max_wall_time_seconds",
+    "split_manifest_path",
+    "run_manifest_path",
+    "source_data_kb_metric_hashes",
+    "holdout_sealed_at",
+    "formal_frozen_at"
+  ],
+  "notes": [
+    "所有空值是明确的前置工作，不是任意默认值。",
+    "G1完成方法语义冻结；G6依据开发校准冻结正式阈值/规模/预算。",
+    "不得用正式留出结果选择效应阈值或放宽安全margin。",
+    "范围校正不冻结方法参数或正式协议；不要求人工标注、OOF训练、DiLu复现或旧矩阵补跑。实际调用链存在已知正确性问题必须在启用前修复。"
+  ],
+  "scope_revision": "20261029_scope_alignment_v2",
+  "research_scope": {
+    "ego_preference_dimensions": [
+      "following_margin",
+      "smoothness",
+      "progress"
+    ],
+    "feedback_source": "controlled_simulation",
+    "evaluation_source": [
+      "hidden_simulated_target",
+      "executed_behavior_metrics"
+    ],
+    "human_annotation_required": false,
+    "human_subject_study_required": false,
+    "all_three_datasets_required": false,
+    "historical_label_completion_required": false,
+    "source_of_truth": "docs/plans/20261028_execution/scope-alignment-review.md"
+  },
+  "method_frozen_at": "2026-11-07T11:02:16.619331+08:00",
+  "method_contract_bundle": {
+    "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+    "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+  }
+}

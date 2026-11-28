@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "status": "SELECTED_FOR_IMPLEMENTATION_NOT_EXECUTED",
+  "actual_current_entry": "responsivegpt.interface.run_ablation -> experiment_builder -> runner_core -> service.step",
+  "primary_target_flow": [
+    "identity/selection",
+    "current observation",
+    "risk/constraint + effective snapshot",
+    "fast/slow/RAG",
+    "strict validators",
+    "fixed controller/common check",
+    "env.step(final)",
+    "outcome -> feedback -> single committer"
+  ],
+  "existing_components": [
+    {
+      "path": "src/responsivegpt/interface/run_ablation.py",
+      "sha256": "c9dae4722c6f4ac0a9c2d9d6457110db46ece2df915e6070b011a8e57569cf29",
+      "role": "legacy_entry",
+      "findings": [
+        "F01",
+        "F14",
+        "F15"
+      ],
+      "disposition": "retain legacy only; new route entry to be added in W1-W6"
+    },
+    {
+      "path": "src/responsivegpt/interface/experiment_builder.py",
+      "sha256": "7e46f06743d24ffe8ba5e3af559471e1a194817023ff24c14c30b3458a5507a4",
+      "role": "builder",
+      "findings": [
+        "F07",
+        "F15"
+      ],
+      "disposition": "repair run creation/recovery, no secret reads in W0"
+    },
+    {
+      "path": "src/responsivegpt/interface/runner_core.py",
+      "sha256": "7b8c0a813bf7ee715270da3f5b8aa15e563804656f79cff13217360ecba21da8",
+      "role": "orchestrator",
+      "findings": [
+        "F01",
+        "F02",
+        "F04",
+        "F05",
+        "F07",
+        "F09",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "disposition": "split responsibilities and add new task adapter later"
+    },
+    {
+      "path": "src/responsivegpt/application/service.py",
+      "sha256": "e144e97b309593b7fccd5137abee1fc73959cdec41b61f111c913c4db552a2b5",
+      "role": "fast_service",
+      "findings": [
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F09",
+        "F11"
+      ],
+      "disposition": "reuse interface after strict validation/no blind save"
+    },
+    {
+      "path": "src/responsivegpt/application/planning_service.py",
+      "sha256": "aee0d6705745ad7e7ca341053f489e9f9bcf677af1786b7a1c74ab9494f9fc4e",
+      "role": "slow_risk_service",
+      "findings": [
+        "F03",
+        "F05",
+        "F08",
+        "F11"
+      ],
+      "disposition": "split risk/planning and preference proposal rights"
+    },
+    {
+      "path": "src/responsivegpt/application/planning_memory.py",
+      "sha256": "ea9ec6c840a95ff0386cf3d67d093da1c188462a9fbfef20835e0817cf850a2d",
+      "role": "plan_memory",
+      "findings": [
+        "F08",
+        "F11"
+      ],
+      "disposition": "add user/profile version binding, keep freshness checks"
+    },
+    {
+      "path": "src/responsivegpt/application/trigger_manager.py",
+      "sha256": "4553a6ea796bc651c2b196c98417f31979ce2129c2630d724b1d5cfeb661d212",
+      "role": "safety_events",
+      "findings": [
+        "F03",
+        "F05"
+      ],
+      "disposition": "remove implicit persistent-learning permission"
+    },
+    {
+      "path": "src/responsivegpt/application/layered_profile_learner.py",
+      "sha256": "a530a8ff2cb9a6fd1419d25269937bcb1ae5d2596a65812ef1bb772d99d0331b",
+      "role": "legacy_learner",
+      "findings": [
+        "F03",
+        "F05"
+      ],
+      "disposition": "not an implementation of new candidate; replace new-route update path"
+    },
+    {
+      "path": "src/responsivegpt/infrastructure/profile_repo.py",
+      "sha256": "1e9665def2b8d2db81b7da219378faca8201e00cc3d33a84a1bb9d791d7b6edb",
+      "role": "legacy_profile_adapter",
+      "findings": [
+        "F06"
+      ],
+      "disposition": "atomic save plus read-only import; new transactional authority planned"
+    },
+    {
+      "path": "src/responsivegpt/infrastructure/profile_loader.py",
+      "sha256": "1103db5c7ceceaf0da3306efbe0d29603ffd500a5a0b63a8c807cf5a2947ab91",
+      "role": "snapshot_composer",
+      "findings": [
+        "F11"
+      ],
+      "disposition": "replace absolute bias with declared composition"
+    },
+    {
+      "path": "src/responsivegpt/domain/models.py",
+      "sha256": "fa58336fb6195adf83a55f14eb283e09d5c8aef71b2f10c3e9e426685e88c27b",
+      "role": "models",
+      "findings": [
+        "F02",
+        "F11"
+      ],
+      "disposition": "new versioned domain types later; legacy retained"
+    },
+    {
+      "path": "src/responsivegpt/domain/ports.py",
+      "sha256": "fe26567cfd384f5ee9e29ccb3a8eb7a451422edc49b5023b9e9ea1fe8e47ab29",
+      "role": "ports",
+      "findings": [
+        "F06",
+        "F11"
+      ],
+      "disposition": "align profile port to real nested snapshot type"
+    },
+    {
+      "path": "src/responsivegpt/infrastructure/llm_jiekou.py",
+      "sha256": "8f2ab401885a43020a97b7290692ad3c3c5bab1eae2d773137a3b6759d19391e",
+      "role": "chat_transport",
+      "findings": [
+        "F07",
+        "F08",
+        "F09",
+        "F17"
+      ],
+      "disposition": "reuse fixed explicitly authorized transport after durable ledger, zero real calls now"
+    },
+    {
+      "path": "src/responsivegpt/rag/rag_orchestrator.py",
+      "sha256": "bf877ad8ead19a8b3c660bc774f988339f2ea2b2f809d91dda8e5e130a70e770",
+      "role": "support_retrieval",
+      "findings": [
+        "F08",
+        "F11"
+      ],
+      "disposition": "fixed support only; private feedback isolated"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/safety_metrics/risk_index.py",
+      "sha256": "18235f63cd9fb203ed2709e3c03492d1e54cf59bda798fa369d6adf3c767db92",
+      "role": "legacy_upri_diagnostic",
+      "findings": [
+        "F10"
+      ],
+      "disposition": "not primary constraint or preference truth"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/safety_metrics/frame_metrics.py",
+      "sha256": "2a066cc5040089bf01f09966e53ae6ca030e6d844b470d8f2703902899f8d3fa",
+      "role": "legacy_frame_diagnostic",
+      "findings": [
+        "F10"
+      ],
+      "disposition": "tri-state repairs before reuse"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/safety_metrics/episode_metrics.py",
+      "sha256": "eb74f42dea45cea0e0bc68a4b6f4dd350c089cc4b5ac419512303fcfa1b63535",
+      "role": "metric_aggregation",
+      "findings": [
+        "F10"
+      ],
+      "disposition": "valid denominator and coverage"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/safety_metrics/alignment.py",
+      "sha256": "b53556614a2de9b53c7aa9cdbaee1f17391470b5840edfd9e0a73a8b763271d9",
+      "role": "alignment",
+      "findings": [
+        "F10"
+      ],
+      "disposition": "unknown does not score as agreement"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/planning_quality.py",
+      "sha256": "e271bbee670bc4fa3b0bf6f81328862c5212ffddfce090dfafc36e3c0c9a4eaf",
+      "role": "legacy_prediction_metric",
+      "findings": [
+        "F12"
+      ],
+      "disposition": "strict source-time future window, repair even if legacy-only"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/safety_metrics/behavior_metrics.py",
+      "sha256": "cc5f82ff31b8658a24e6bdc7c9e869ff72516218e799a0b9c46021602c85d6d9",
+      "role": "legacy_reaction_metric",
+      "findings": [
+        "F13"
+      ],
+      "disposition": "source frame and seconds, repair even if legacy-only"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/run_logger.py",
+      "sha256": "618cae432c4f754211dfda4128e7e083a4673c6377ee86f7666c66310b99507d",
+      "role": "logging",
+      "findings": [
+        "F14",
+        "F15"
+      ],
+      "disposition": "unique identity and named record schema"
+    },
+    {
+      "path": "src/responsivegpt/experiments/aggregate_shards.py",
+      "sha256": "36a20319aaf1f0bb8ea9f9030245ab8d7c2d0db5f901196b11d95eda579e772a",
+      "role": "legacy_rollup",
+      "findings": [
+        "F16",
+        "F17"
+      ],
+      "disposition": "repair grouping and raw-latency P95; not new-method estimator"
+    },
+    {
+      "path": "src/responsivegpt/experiments/experiment_fingerprint.py",
+      "sha256": "28aa74879a1b3dbe1ca0f016d2e8f87e4a185243322c9426390f63ff0f112933",
+      "role": "identity",
+      "findings": [
+        "F01",
+        "F08",
+        "F16"
+      ],
+      "disposition": "include real semantic identities and selection manifest"
+    },
+    {
+      "path": "src/responsivegpt/experiments/validate_runs.py",
+      "sha256": "28e7e6af5efbb97c70273e1e7b805ec94d2767b89c4461cf59fbb1485f1e2e58",
+      "role": "qualification",
+      "findings": [
+        "F01",
+        "F09",
+        "F14",
+        "F16"
+      ],
+      "disposition": "independent validity/technical/claim statuses"
+    }
+  ],
+  "planned_components": [
+    {
+      "path": "src/responsivegpt/application/run_identity.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/application/effective_snapshot.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/application/preference_committer.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/infrastructure/state_store.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/infrastructure/request_ledger.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/application/action_validator.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/application/execution_service.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/interface/run_preference_simulation.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/simulation/longitudinal_env.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    },
+    {
+      "path": "src/responsivegpt/evaluation/simulated_feedback.py",
+      "exists_now": false,
+      "state": "PLANNED_NOT_IMPLEMENTED"
+    }
+  ],
+  "disabled_in_new_primary": [
+    "dilu agent/reflection/ada002",
+    "inD/rounD/highD replay adapters",
+    "human annotation/OOF training",
+    "learned world model or VLA training"
+  ],
+  "models": {
+    "engineering": "deterministic contract fixtures only",
+    "real_model_selected": false,
+    "paid_call_authorized": false
+  },
+  "data_binding": "prior-exposure-manifest.json"
+}

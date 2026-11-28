@@ -1,0 +1,29 @@
+{
+  "status": "SEALED",
+  "schema_version": "g6_window_intent_clock_engineering_v1",
+  "sealed_at": "2026-11-26T23:43:58+08:00",
+  "files": {
+    "README.md": "27acbc4becfde0b9ae65b25f8c20b4d8b9b80724e4b28a496cc076d323d79e93",
+    "cases/arrival.json": "e18fdacc004c27c290f87e5519ed2e6a560ef0ec0b03b8601e61f6f635d5c96d",
+    "cases/expiry.json": "140720b582b07d6807bfd74e85996324091a962a52204183d5a89c3ddb0c47ff",
+    "cases/joint_expiry.json": "40a9d95a25ae7808b2bd7febd64f7cde636fba956a07c7506826c7e412bc8813",
+    "cases/replacement.json": "aae6132a196783ac0a4b7ebf0b98abe648474cac9243be5ac3a74f42a912590b",
+    "cases/revocation.json": "c85f745a9194a0236f5bc52eb6fdcf52851a3e302a3903f1c8c577ce7294368a",
+    "cases/whole.json": "995b8f8de74695079840ca82b1a5cae6d25e4750e499563575cebfb1599b9b25",
+    "clock_replay.py": "f386327e7c6cea40450cbd0ff2dbd443f639965205dd52c9035332acebfbec46",
+    "disposition.json": "6add5bd268c3e216dca47e7ac234d153f407b04ed65607f756308c94e552c5f0",
+    "durable/arrival.json": "b1831620cb5e08afaa710297b0bbaa9cec7ebbed75eb48fc6bfbc7efd231aff6",
+    "durable/expiry.json": "689df7e6ea18a80558dc0112c192c789f7a1e4aa73b3e58efaa14759e4205147",
+    "durable/joint_expiry.json": "16c1f4b67cb95256964a36db289042a3a147c447f9a0505551e0581108b7e5d2",
+    "durable/replacement.json": "cdee134d672ac21dbebdeba89ab3868be7dd12d21c6245b110de7bd6b99e3c8d",
+    "durable/revocation.json": "21e74499c7f562eb73e263c10f6658fcf2b31ab1bf9b0d4906e027380a026a08",
+    "durable/whole.json": "2c36ee5947baa938684f8071a283aad92d765fc1d827ff72407fdb46e652a5bf",
+    "gate-before-G6.json": "395882101fbfe75de552dd3627ab70ecc928ab6ad97305c0ad2e3b5e489d395f",
+    "gate-before-G7.json": "93aba6793fb8ab1f409ecdbb41e66efe0ec7b74fdaaf3f77f823c5c27eb0556c",
+    "repeatability.json": "62b0acffd34a8eebe5c3a5ecb2a3a7376044305aa1967827373092fcb1bb107a",
+    "restart/replacement.json": "d9dc2ee3cfdc7410429b55426cef62d5b968fa753f8fc48b2e7288b331584d89",
+    "run_cases.py": "6f8aeccf4d9966d89266725cd22b4a0bb26997d649d0dd55a2c16f89a5a5152e",
+    "verification.json": "7f61229fe4d16869ef1099ebd89186ef2fbc89190ff0ed4ba064b1c89d1a43a0",
+    "verify.py": "c2242262c031039cace78b51b60800c32ef15f17a1cc518f173a04e58b1cc014"
+  }
+}
