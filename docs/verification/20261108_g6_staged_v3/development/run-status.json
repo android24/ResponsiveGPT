@@ -1,0 +1,246 @@
+{
+  "missing": 0,
+  "planned": 20,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-01__fixed_profile.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-01__fixed_profile",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.830173969268799
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-01__full_history_direct.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-01__full_history_direct",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.506728887557983
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-01__transparent_update.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-01__transparent_update",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.880789995193481
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-01__respond_pattern_plus_transparent.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-01__respond_pattern_plus_transparent",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.211513996124268
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-01__full.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-01__full",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.107314109802246
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-02__fixed_profile.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-02__fixed_profile",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.667855978012085
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-02__transparent_update.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-02__transparent_update",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.618699073791504
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-02__full_history_direct.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-02__full_history_direct",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.402647972106934
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-02__full.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-02__full",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.444637060165405
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-02__respond_pattern_plus_transparent.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-02__respond_pattern_plus_transparent",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.290822982788086
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-03__fixed_profile.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-03__fixed_profile",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.924923181533813
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-03__full_history_direct.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-03__full_history_direct",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.440032958984375
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-03__transparent_update.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-03__transparent_update",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.933234930038452
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-03__respond_pattern_plus_transparent.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-03__respond_pattern_plus_transparent",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.379762887954712
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-03__full.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-03__full",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.16495394706726
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-04__fixed_profile.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-04__fixed_profile",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.653855085372925
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-04__full_history_direct.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-04__full_history_direct",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.571204900741577
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-04__transparent_update.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-04__transparent_update",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 14.727644920349121
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-04__full.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-04__full",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.063414096832275
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/run_g6_staged_v3.py",
+        "--run-one",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_g6_staged_v3/development/configs/dev-04__respond_pattern_plus_transparent.json"
+      ],
+      "exit_code": 0,
+      "slot_id": "dev-04__respond_pattern_plus_transparent",
+      "status": "COMPLETED",
+      "wall_elapsed_s": 15.662144899368286
+    }
+  ]
+}

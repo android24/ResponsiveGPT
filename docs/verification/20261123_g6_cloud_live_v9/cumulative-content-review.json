@@ -1,0 +1,5650 @@
+{
+  "status": "CUMULATIVE_V7_V8_V9_RECONCILED",
+  "independent_units": 7,
+  "records": [
+    {
+      "slot_id": "dev-cloud-v7-0001__fixed_profile",
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "fixed_profile",
+      "batch_status": "COMPLETED",
+      "exit_code": 0,
+      "requests": {
+        "totals": {
+          "attempts": 456,
+          "parsed": 456,
+          "local_attempts": 186,
+          "responses_verified": 456,
+          "reserved_tokens": 225180,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 225180,
+          "chat_attempts": 270,
+          "known_prompt_tokens": 994512,
+          "known_completion_tokens": 72296,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 1066808
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 225180,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 225180
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 747260,
+            "known_completion_tokens": 2938,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 750198
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 247252,
+            "known_completion_tokens": 69358,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 316610
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 3
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "observed",
+          "value": 0.10823198114325097,
+          "identification_interval": [
+            0.10823198114325097,
+            0.10823198114325097
+          ],
+          "window_count": 4,
+          "observed_window_count": 4,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.10666644383994624,
+              "identification_interval": [
+                0.10666644383994624,
+                0.10666644383994624
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.10666644383994624,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.187671081201694,
+                  "comfort_jerk_mps3": 0.4625846940972592,
+                  "progress_speed_mps": 18.24497701921678
+                },
+                "losses": {
+                  "following_margin_s": 0.19736163248067767,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.12263769903916107
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.11283430285546521,
+              "identification_interval": [
+                0.11283430285546521,
+                0.11283430285546521
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.11283430285546521,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.521469241897707,
+                  "comfort_jerk_mps3": 0.39364559507282615,
+                  "progress_speed_mps": 15.310054893490433
+                },
+                "losses": {
+                  "following_margin_s": 0.06911910324091722,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2693838053254784
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.09688517848526139,
+              "identification_interval": [
+                0.09688517848526139,
+                0.09688517848526139
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.09688517848526139,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.122081180675839,
+                  "comfort_jerk_mps3": 0.5494644843285784,
+                  "progress_speed_mps": 18.30713373629103
+                },
+                "losses": {
+                  "following_margin_s": 0.17112567227033554,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11952986318544863
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.11654199939233108,
+              "identification_interval": [
+                0.11654199939233108,
+                0.11654199939233108
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.11654199939233108,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.49804172580805,
+                  "comfort_jerk_mps3": 0.43754190334106385,
+                  "progress_speed_mps": 15.275013229995736
+                },
+                "losses": {
+                  "following_margin_s": 0.07849010967677997,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.27113588850021325
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 2,
+            "intervention_frames": 3,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.06699035115531773,
+          "identification_interval": [
+            0.06699035115531773,
+            0.06699035115531773
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.06365454843276991,
+              "identification_interval": [
+                0.06365454843276991,
+                0.06365454843276991
+              ],
+              "physical_loss_upper_bound": 60.67252831666667,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.06365454843276991,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.8079679927337877,
+                  "comfort_jerk_mps3": 0.5193377826654741,
+                  "progress_speed_mps": 17.78806603590411
+                },
+                "losses": {
+                  "following_margin_s": 0.045480397093515104,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.1454832482047946
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.07032615387786557,
+              "identification_interval": [
+                0.07032615387786557,
+                0.07032615387786557
+              ],
+              "physical_loss_upper_bound": 240.67252831666667,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.07032615387786557,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.7354265665728026,
+                  "comfort_jerk_mps3": 0.17566781452369404,
+                  "progress_speed_mps": 16.807438299910487
+                },
+                "losses": {
+                  "following_margin_s": 0.016463826629121048,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.1945146350044757
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0001__fixed_profile"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0001__full_history_direct",
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "full_history_direct",
+      "batch_status": "COMPLETED",
+      "exit_code": 0,
+      "requests": {
+        "totals": {
+          "attempts": 464,
+          "parsed": 464,
+          "local_attempts": 186,
+          "responses_verified": 464,
+          "reserved_tokens": 226920,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 226920,
+          "chat_attempts": 278,
+          "known_prompt_tokens": 1655601,
+          "known_completion_tokens": 76789,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 1732390
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 226920,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 226920
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 1412578,
+            "known_completion_tokens": 2976,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 1415554
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 206659,
+            "known_completion_tokens": 69584,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 276243
+          },
+          "preference": {
+            "attempts": 8,
+            "parsed": 8,
+            "chat_attempts": 8,
+            "responses_verified": 8,
+            "known_prompt_tokens": 36364,
+            "known_completion_tokens": 4229,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 40593
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 1,
+          "intervention_frames": 3
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "observed",
+          "value": 0.11932733159707345,
+          "identification_interval": [
+            0.11932733159707345,
+            0.11932733159707345
+          ],
+          "window_count": 4,
+          "observed_window_count": 4,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.0931057809520159,
+              "identification_interval": [
+                0.0931057809520159,
+                0.0931057809520159
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.0931057809520159,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.1055860009335894,
+                  "comfort_jerk_mps3": 0.5459426930048501,
+                  "progress_speed_mps": 18.401936150347762
+                },
+                "losses": {
+                  "following_margin_s": 0.16452760037343578,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11478974248261195
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.15140317328844918,
+              "identification_interval": [
+                0.15140317328844918,
+                0.15140317328844918
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.15140317328844918,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.2282858548557725,
+                  "comfort_jerk_mps3": 0.6014716713377628,
+                  "progress_speed_mps": 15.34138976384687
+                },
+                "losses": {
+                  "following_margin_s": 0.186392458057691,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2678170618076566
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.047098450850006156,
+              "identification_interval": [
+                0.047098450850006156,
+                0.047098450850006156
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.047098450850006156,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.833373686890919,
+                  "comfort_jerk_mps3": 0.5657665551055018,
+                  "progress_speed_mps": 18.984677444126984
+                },
+                "losses": {
+                  "following_margin_s": 0.0556426747563676,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.08565267779365086
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.1857019212978226,
+              "identification_interval": [
+                0.1857019212978226,
+                0.1857019212978226
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.1857019212978226,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 0.9683496225885939,
+                  "comfort_jerk_mps3": 0.3620880257578902,
+                  "progress_speed_mps": 15.362954741421893
+                },
+                "losses": {
+                  "following_margin_s": 0.29036695096456244,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2667388129289054
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 5,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 1,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.11129289607757892,
+          "identification_interval": [
+            0.11129289607757892,
+            0.11129289607757892
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.08391409741954318,
+              "identification_interval": [
+                0.08391409741954318,
+                0.08391409741954318
+              ],
+              "physical_loss_upper_bound": 60.67252831666667,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.08391409741954318,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.3346826149579214,
+                  "comfort_jerk_mps3": 0.364520004727971,
+                  "progress_speed_mps": 18.53956023516404
+                },
+                "losses": {
+                  "following_margin_s": 0.14383375401683143,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.1079085382417981
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.13867169473561466,
+              "identification_interval": [
+                0.13867169473561466,
+                0.13867169473561466
+              ],
+              "physical_loss_upper_bound": 240.67252831666667,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.13867169473561466,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.1390904726536033,
+                  "comfort_jerk_mps3": 0.5450889671973488,
+                  "progress_speed_mps": 16.818841534634295
+                },
+                "losses": {
+                  "following_margin_s": 0.22207061093855868,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.1939444732682853
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 3,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0001__full_history_direct"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0001__transparent_update",
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "transparent_update",
+      "batch_status": "FAILED",
+      "exit_code": 2,
+      "requests": {
+        "totals": {
+          "attempts": 226,
+          "parsed": 224,
+          "local_attempts": 94,
+          "responses_verified": 225,
+          "reserved_tokens": 130259,
+          "local_embedding_unmetered": 94,
+          "local_embedding_reserved_tokens": 111840,
+          "chat_attempts": 132,
+          "known_prompt_tokens": 421429,
+          "known_completion_tokens": 35370,
+          "known_cached_tokens": 8832,
+          "known_total_tokens": 456799,
+          "unknown": 1,
+          "unknown_usage_requests": 1,
+          "unresolved_requests": 1,
+          "invalid_response": 1
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 94,
+            "parsed": 94,
+            "local_attempts": 94,
+            "responses_verified": 94,
+            "reserved_tokens": 111840,
+            "local_embedding_unmetered": 94,
+            "local_embedding_reserved_tokens": 111840
+          },
+          "reactive": {
+            "attempts": 88,
+            "parsed": 87,
+            "chat_attempts": 88,
+            "responses_verified": 87,
+            "known_prompt_tokens": 320848,
+            "known_completion_tokens": 1432,
+            "known_cached_tokens": 2944,
+            "known_total_tokens": 322280,
+            "unknown": 1,
+            "reserved_tokens": 18419,
+            "unknown_usage_requests": 1,
+            "unresolved_requests": 1
+          },
+          "planning": {
+            "attempts": 44,
+            "parsed": 43,
+            "chat_attempts": 44,
+            "responses_verified": 44,
+            "known_prompt_tokens": 100581,
+            "known_completion_tokens": 33938,
+            "known_cached_tokens": 5888,
+            "known_total_tokens": 134519,
+            "invalid_response": 1
+          }
+        },
+        "invalid": [
+          {
+            "context": "planning",
+            "state": "invalid_response",
+            "attempt_id": "e5ca1b2cdbb641e4828276b00c3c2316",
+            "reservation": 10417,
+            "details": [
+              {
+                "error_class": "InvalidResponse"
+              }
+            ]
+          }
+        ],
+        "unresolved": [
+          {
+            "context": "reactive",
+            "state": "unknown",
+            "attempt_id": "340c476705b9417eb6a5888b4786068a",
+            "reservation": 18419,
+            "details": [
+              {
+                "error_class": "APITimeoutError",
+                "status_code": null
+              }
+            ]
+          }
+        ]
+      },
+      "trajectory": {
+        "frames": 435,
+        "frozen_frames": 0,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 1,
+          "intervention_frames": 0
+        },
+        "stops": [
+          {
+            "frame": 435,
+            "cost": {
+              "attempts": 226,
+              "cached_tokens": 8832,
+              "completion_tokens": 35370,
+              "failures": 1,
+              "known_tokens": 456799,
+              "prompt_tokens": 421429,
+              "protocol_failures": 1,
+              "reserved_tokens": 130259,
+              "successes": 225,
+              "total_tokens": 456799,
+              "unknown_requests": 95,
+              "unresolved_requests": 1
+            },
+            "error_type": "RequestUnresolved",
+            "reason": "G6 cloud request unresolved (APITimeoutError)",
+            "status": "unresolved_request_stop"
+          }
+        ],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.07213326169332666,
+            60.48432700752665
+          ],
+          "window_count": 4,
+          "observed_window_count": 3,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.092808396892003,
+              "identification_interval": [
+                0.092808396892003,
+                0.092808396892003
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.092808396892003,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.1049051879779324,
+                  "comfort_jerk_mps3": 0.5570436966224385,
+                  "progress_speed_mps": 18.41433269030328
+                },
+                "losses": {
+                  "following_margin_s": 0.16425527519117294,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11416991548483608
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.14899635698049327,
+              "identification_interval": [
+                0.14899635698049327,
+                0.14899635698049327
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.14899635698049327,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.244434432878936,
+                  "comfort_jerk_mps3": 0.39514726021412666,
+                  "progress_speed_mps": 15.356610118138915
+                },
+                "losses": {
+                  "following_margin_s": 0.17993302684842555,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2670560440930543
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.046728292900810396,
+              "identification_interval": [
+                0.046728292900810396,
+                0.046728292900810396
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.046728292900810396,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.8319940411915012,
+                  "comfort_jerk_mps3": 0.5660113604332523,
+                  "progress_speed_mps": 18.995849755483388
+                },
+                "losses": {
+                  "following_margin_s": 0.0550908164766005,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.08509406222583067
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                241.6487749833333
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 5,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 1,
+            "observed_frames": 435,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.0,
+            150.67252831666667
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 0,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                60.67252831666667
+              ],
+              "physical_loss_upper_bound": 60.67252831666667,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                240.67252831666667
+              ],
+              "physical_loss_upper_bound": 240.67252831666667,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 0,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0001__transparent_update"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0001__respond_pattern_plus_transparent",
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "COMPLETED",
+      "exit_code": 0,
+      "requests": {
+        "totals": {
+          "attempts": 456,
+          "parsed": 456,
+          "local_attempts": 186,
+          "responses_verified": 456,
+          "reserved_tokens": 226920,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 226920,
+          "chat_attempts": 270,
+          "known_prompt_tokens": 871428,
+          "known_completion_tokens": 72438,
+          "known_cached_tokens": 12672,
+          "known_total_tokens": 943866
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 226920,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 226920
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 665192,
+            "known_completion_tokens": 2993,
+            "known_cached_tokens": 8832,
+            "known_total_tokens": 668185
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 206236,
+            "known_completion_tokens": 69445,
+            "known_cached_tokens": 3840,
+            "known_total_tokens": 275681
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 4
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "partially_identified",
+          "value": null,
+          "identification_interval": [
+            0.07278467533467498,
+            60.484978421168
+          ],
+          "window_count": 4,
+          "observed_window_count": 3,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.09969294337533802,
+              "identification_interval": [
+                0.09969294337533802,
+                0.09969294337533802
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.09969294337533802,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.1514058395761615,
+                  "comfort_jerk_mps3": 0.5093259805679262,
+                  "progress_speed_mps": 18.373265114089012
+                },
+                "losses": {
+                  "following_margin_s": 0.1828555358304646,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11622329429554945
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.16041853946273457,
+              "identification_interval": [
+                0.16041853946273457,
+                0.16041853946273457
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.16041853946273457,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.16303122596319,
+                  "comfort_jerk_mps3": 0.32119205741848084,
+                  "progress_speed_mps": 15.322504824530405
+                },
+                "losses": {
+                  "following_margin_s": 0.21249430961472396,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2687613087734798
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.03102721850062734,
+              "identification_interval": [
+                0.03102721850062734,
+                0.03102721850062734
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.03102721850062734,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.7495053315490976,
+                  "comfort_jerk_mps3": 0.6393744974657347,
+                  "progress_speed_mps": 19.27800454235514
+                },
+                "losses": {
+                  "following_margin_s": 0.02209533261963905,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.07098632288224298
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "constraint_limited",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                241.6487749833333
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.06744862718979842,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 2.1741828501599834,
+                  "comfort_jerk_mps3": 0.6614143766707652,
+                  "progress_speed_mps": 20.490140169891962
+                },
+                "losses": {
+                  "following_margin_s": 0.19196634006399335,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.010379541505401945
+                }
+              },
+              "constraint_limited_frame_count": 2,
+              "reasons": [
+                "necessary_common_constraint_intervention"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 6,
+            "intervention_frames": 4,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.1117086863012926,
+          "identification_interval": [
+            0.1117086863012926,
+            0.1117086863012926
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.09170155192456146,
+              "identification_interval": [
+                0.09170155192456146,
+                0.09170155192456146
+              ],
+              "physical_loss_upper_bound": 60.67252831666667,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.09170155192456146,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.2605222161004894,
+                  "comfort_jerk_mps3": 0.3697613362110182,
+                  "progress_speed_mps": 18.665596155722397
+                },
+                "losses": {
+                  "following_margin_s": 0.1734979135598042,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.10160674221388018
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.13171582067802376,
+              "identification_interval": [
+                0.13171582067802376,
+                0.13171582067802376
+              ],
+              "physical_loss_upper_bound": 240.67252831666667,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.13171582067802376,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.18298891688733,
+                  "comfort_jerk_mps3": 0.27577662126368857,
+                  "progress_speed_mps": 16.885006424219934
+                },
+                "losses": {
+                  "following_margin_s": 0.20451123324506798,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.19063622878900333
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 2,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0001__respond_pattern_plus_transparent"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0001__full",
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "full",
+      "batch_status": "COMPLETED",
+      "exit_code": 0,
+      "requests": {
+        "totals": {
+          "attempts": 460,
+          "parsed": 460,
+          "local_attempts": 186,
+          "responses_verified": 460,
+          "reserved_tokens": 225180,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 225180,
+          "chat_attempts": 274,
+          "known_prompt_tokens": 978416,
+          "known_completion_tokens": 74975,
+          "known_cached_tokens": 4608,
+          "known_total_tokens": 1053391
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 225180,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 225180
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 728987,
+            "known_completion_tokens": 2933,
+            "known_cached_tokens": 2944,
+            "known_total_tokens": 731920
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 238389,
+            "known_completion_tokens": 69215,
+            "known_cached_tokens": 1664,
+            "known_total_tokens": 307604
+          },
+          "preference": {
+            "attempts": 4,
+            "parsed": 4,
+            "chat_attempts": 4,
+            "responses_verified": 4,
+            "known_prompt_tokens": 11040,
+            "known_completion_tokens": 2827,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 13867
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 2
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "observed",
+          "value": 0.10851840590780237,
+          "identification_interval": [
+            0.10851840590780237,
+            0.10851840590780237
+          ],
+          "window_count": 4,
+          "observed_window_count": 4,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.1032089325473785,
+              "identification_interval": [
+                0.1032089325473785,
+                0.1032089325473785
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.1032089325473785,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.1644222598620164,
+                  "comfort_jerk_mps3": 0.4903064527062602,
+                  "progress_speed_mps": 18.26643712605342
+                },
+                "losses": {
+                  "following_margin_s": 0.18806210394480657,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.12156469369732896
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.11305522269123253,
+              "identification_interval": [
+                0.11305522269123253,
+                0.11305522269123253
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.11305522269123253,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.520023846840054,
+                  "comfort_jerk_mps3": 0.3064089174814543,
+                  "progress_speed_mps": 15.308362863805618
+                },
+                "losses": {
+                  "following_margin_s": 0.06969726126397839,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2694684068097192
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.09779618293997554,
+              "identification_interval": [
+                0.09779618293997554,
+                0.09779618293997554
+              ],
+              "physical_loss_upper_bound": 61.64877498333334,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.09779618293997554,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.1259599290746127,
+                  "comfort_jerk_mps3": 0.5466176349979232,
+                  "progress_speed_mps": 18.28350345619837
+                },
+                "losses": {
+                  "following_margin_s": 0.1726771716298451,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.12071137719008149
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.12001328545262292,
+              "identification_interval": [
+                0.12001328545262292,
+                0.12001328545262292
+              ],
+              "physical_loss_upper_bound": 241.6487749833333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.12001328545262292,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.455180198003936,
+                  "comfort_jerk_mps3": 0.6274506650618801,
+                  "progress_speed_mps": 15.409628288811136
+                },
+                "losses": {
+                  "following_margin_s": 0.09563472079842557,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.2644051355594432
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 3,
+            "intervention_frames": 2,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.06052154659544212,
+          "identification_interval": [
+            0.06052154659544212,
+            0.06052154659544212
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.05398175631088647,
+              "identification_interval": [
+                0.05398175631088647,
+                0.05398175631088647
+              ],
+              "physical_loss_upper_bound": 60.67252831666667,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.05398175631088647,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 1.7407271878931876,
+                  "comfort_jerk_mps3": 0.6006138492676034,
+                  "progress_speed_mps": 17.830507124492314
+                },
+                "losses": {
+                  "following_margin_s": 0.01858407515727505,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.14336119377538434
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.06706133687999778,
+              "identification_interval": [
+                0.06706133687999778,
+                0.06706133687999778
+              ],
+              "physical_loss_upper_bound": 240.67252831666667,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.06706133687999778,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.676458789558192,
+                  "comfort_jerk_mps3": 0.17565984450192798,
+                  "progress_speed_mps": 16.816516470734598
+                },
+                "losses": {
+                  "following_margin_s": 0.00712328417672321,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.19406072646327016
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0001__full"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__fixed_profile",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "fixed_profile",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "exit_code": null,
+      "requests": {
+        "totals": {
+          "attempts": 157,
+          "parsed": 156,
+          "local_attempts": 67,
+          "responses_verified": 156,
+          "reserved_tokens": 78135,
+          "local_embedding_unmetered": 66,
+          "local_embedding_reserved_tokens": 76900,
+          "dispatch_started": 1,
+          "unknown_usage_requests": 1,
+          "unresolved_requests": 1,
+          "chat_attempts": 90,
+          "known_prompt_tokens": 315031,
+          "known_completion_tokens": 23676,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 338707
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 67,
+            "parsed": 66,
+            "local_attempts": 67,
+            "responses_verified": 66,
+            "reserved_tokens": 78135,
+            "local_embedding_unmetered": 66,
+            "local_embedding_reserved_tokens": 76900,
+            "dispatch_started": 1,
+            "unknown_usage_requests": 1,
+            "unresolved_requests": 1
+          },
+          "reactive": {
+            "attempts": 60,
+            "parsed": 60,
+            "chat_attempts": 60,
+            "responses_verified": 60,
+            "known_prompt_tokens": 238007,
+            "known_completion_tokens": 968,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 238975
+          },
+          "planning": {
+            "attempts": 30,
+            "parsed": 30,
+            "chat_attempts": 30,
+            "responses_verified": 30,
+            "known_prompt_tokens": 77024,
+            "known_completion_tokens": 22708,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 99732
+          }
+        },
+        "invalid": [],
+        "unresolved": [
+          {
+            "context": "retrieval",
+            "state": "dispatch_started",
+            "attempt_id": "64edc7bacd0d42b0b0550bdb3490d3a7",
+            "reservation": 1235,
+            "details": []
+          }
+        ]
+      },
+      "trajectory": {
+        "frames": 300,
+        "frozen_frames": 0,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 0
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.08591549674039334,
+            75.9029685467404
+          ],
+          "window_count": 4,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.1902087842914747,
+              "identification_interval": [
+                0.1902087842914747,
+                0.1902087842914747
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.1902087842914747,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.6317889957922156,
+                  "comfort_jerk_mps3": 0.21820805471676707,
+                  "progress_speed_mps": 19.96168509115076
+                },
+                "losses": {
+                  "following_margin_s": 0.46189479831688623,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.10873155455753789
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.15345320267009863,
+              "identification_interval": [
+                0.15345320267009863,
+                0.15345320267009863
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.15345320267009863,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 2.36069989686206,
+                  "comfort_jerk_mps3": 0.22529436040892473,
+                  "progress_speed_mps": 19.925062985309438
+                },
+                "losses": {
+                  "following_margin_s": 0.35345915874482403,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.10690044926547185
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                61.6341061
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                241.63410610000003
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 300,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.0,
+            150.37229543333333
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 0,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                60.37229543333333
+              ],
+              "physical_loss_upper_bound": 60.37229543333333,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                240.37229543333333
+              ],
+              "physical_loss_upper_bound": 240.37229543333333,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 0,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v7",
+      "original_slot_id": "dev-cloud-v7-0002__fixed_profile"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__full_history_direct__v8",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full_history_direct",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "exit_code": null,
+      "requests": {
+        "totals": {
+          "attempts": 11,
+          "parsed": 10,
+          "local_attempts": 8,
+          "responses_verified": 10,
+          "reserved_tokens": 23521,
+          "local_embedding_unmetered": 8,
+          "local_embedding_reserved_tokens": 5278,
+          "chat_attempts": 3,
+          "known_prompt_tokens": 5092,
+          "known_completion_tokens": 778,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 5870,
+          "dispatch_started": 1,
+          "unknown_usage_requests": 1,
+          "unresolved_requests": 1
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 8,
+            "parsed": 8,
+            "local_attempts": 8,
+            "responses_verified": 8,
+            "reserved_tokens": 5278,
+            "local_embedding_unmetered": 8,
+            "local_embedding_reserved_tokens": 5278
+          },
+          "reactive": {
+            "attempts": 2,
+            "parsed": 1,
+            "chat_attempts": 2,
+            "responses_verified": 1,
+            "known_prompt_tokens": 3249,
+            "known_completion_tokens": 16,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 3265,
+            "dispatch_started": 1,
+            "reserved_tokens": 18243,
+            "unknown_usage_requests": 1,
+            "unresolved_requests": 1
+          },
+          "planning": {
+            "attempts": 1,
+            "parsed": 1,
+            "chat_attempts": 1,
+            "responses_verified": 1,
+            "known_prompt_tokens": 1843,
+            "known_completion_tokens": 762,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 2605
+          }
+        },
+        "invalid": [],
+        "unresolved": [
+          {
+            "context": "reactive",
+            "state": "dispatch_started",
+            "attempt_id": "34c5a9c45dee4e36ad2e9e066a1181fb",
+            "reservation": 18243,
+            "details": []
+          }
+        ]
+      },
+      "trajectory": {
+        "frames": 5,
+        "frozen_frames": 0,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 0
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.0,
+            151.6341061
+          ],
+          "window_count": 4,
+          "observed_window_count": 0,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                61.6341061
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                241.63410610000003
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                61.6341061
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                241.63410610000003
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 5,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "censored",
+          "value": null,
+          "identification_interval": [
+            0.0,
+            150.37229543333333
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 0,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                60.37229543333333
+              ],
+              "physical_loss_upper_bound": 60.37229543333333,
+              "valid_count": 0,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 45
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "censored",
+              "value": null,
+              "identification_interval": [
+                0.0,
+                240.37229543333333
+              ],
+              "physical_loss_upper_bound": 240.37229543333333,
+              "valid_count": 0,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "censored",
+                "value": null,
+                "valid_count": 0,
+                "total_count": 75
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [
+                "missing_repeated_or_out_of_order_window_frame",
+                "raw_behavior_censored"
+              ],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 0,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v8",
+      "original_slot_id": "dev-cloud-v7-0002__full_history_direct",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "transparent_update",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "exit_code": null,
+      "requests": {
+        "totals": {
+          "attempts": 456,
+          "parsed": 456,
+          "local_attempts": 186,
+          "responses_verified": 456,
+          "reserved_tokens": 227640,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 227640,
+          "chat_attempts": 270,
+          "known_prompt_tokens": 870566,
+          "known_completion_tokens": 71565,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 942131
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 227640,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 227640
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 663886,
+            "known_completion_tokens": 2913,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 666799
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 206680,
+            "known_completion_tokens": 68652,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 275332
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 2
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "observed",
+          "value": 0.13903481396363906,
+          "identification_interval": [
+            0.13903481396363906,
+            0.13903481396363906
+          ],
+          "window_count": 4,
+          "observed_window_count": 4,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.18928557052151163,
+              "identification_interval": [
+                0.18928557052151163,
+                0.18928557052151163
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.18928557052151163,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.6190372717251402,
+                  "comfort_jerk_mps3": 0.0022010668415755204,
+                  "progress_speed_mps": 20.008306057489577
+                },
+                "losses": {
+                  "following_margin_s": 0.4567941086900561,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11106260287447878
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.14463619883617992,
+              "identification_interval": [
+                0.14463619883617992,
+                0.14463619883617992
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.14463619883617992,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 2.290454006845387,
+                  "comfort_jerk_mps3": 0.17426470416727025,
+                  "progress_speed_mps": 19.9580098754077
+                },
+                "losses": {
+                  "following_margin_s": 0.32536080273815476,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.10854779377038497
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.18928557052151163,
+              "identification_interval": [
+                0.18928557052151163,
+                0.18928557052151163
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.18928557052151163,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.6190372717251402,
+                  "comfort_jerk_mps3": 0.0022010668415755204,
+                  "progress_speed_mps": 20.008306057489577
+                },
+                "losses": {
+                  "following_margin_s": 0.4567941086900561,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11106260287447878
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.03293191597535312,
+              "identification_interval": [
+                0.03293191597535312,
+                0.03293191597535312
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.03293191597535312,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.4798321762878555,
+                  "comfort_jerk_mps3": 0.019006681556864545,
+                  "progress_speed_mps": 19.740727548218345
+                },
+                "losses": {
+                  "following_margin_s": 0.0011120705151421717,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.09768367741091719
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 2,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.13021374289054344,
+          "identification_interval": [
+            0.13021374289054344,
+            0.13021374289054344
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.22914544751124274,
+              "identification_interval": [
+                0.22914544751124274,
+                0.22914544751124274
+              ],
+              "physical_loss_upper_bound": 60.37229543333333,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.22914544751124274,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.986922857610259,
+                  "comfort_jerk_mps3": 0.42835040990798556,
+                  "progress_speed_mps": 19.456813989792494
+                },
+                "losses": {
+                  "following_margin_s": 0.6039483430441036,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.08348799948962463
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.03128203826984415,
+              "identification_interval": [
+                0.03128203826984415,
+                0.03128203826984415
+              ],
+              "physical_loss_upper_bound": 240.37229543333333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.03128203826984415,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.4268735133750678,
+                  "comfort_jerk_mps3": 0.2568874373863256,
+                  "progress_speed_mps": 19.262548403191193
+                },
+                "losses": {
+                  "following_margin_s": 0.020071394649972873,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.07377472015955959
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0002__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0002__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.37229543333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.37229543333333
+            ],
+            "physical_loss_upper_bound": 60.37229543333333,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.37229543333333
+            ],
+            "physical_loss_upper_bound": 240.37229543333333,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__full__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.37229543333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.37229543333333
+            ],
+            "physical_loss_upper_bound": 60.37229543333333,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.37229543333333
+            ],
+            "physical_loss_upper_bound": 240.37229543333333,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0002__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0002__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0003__fixed_profile",
+      "prior_execution_slot_id": "dev-cloud-v7-0003__fixed_profile__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0003__full_history_direct",
+      "prior_execution_slot_id": "dev-cloud-v7-0003__full_history_direct__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0003__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0003__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__full__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0003__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0003__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0004__fixed_profile",
+      "prior_execution_slot_id": "dev-cloud-v7-0004__fixed_profile__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0004__full_history_direct",
+      "prior_execution_slot_id": "dev-cloud-v7-0004__full_history_direct__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0004__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0004__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__full__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0004__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0004__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0005__fixed_profile",
+      "prior_execution_slot_id": "dev-cloud-v7-0005__fixed_profile__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0005__full_history_direct",
+      "prior_execution_slot_id": "dev-cloud-v7-0005__full_history_direct__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0005__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0005__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__full__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0005__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0005__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0006__fixed_profile",
+      "prior_execution_slot_id": "dev-cloud-v7-0006__fixed_profile__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0006__full_history_direct",
+      "prior_execution_slot_id": "dev-cloud-v7-0006__full_history_direct__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0006__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0006__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__full__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0006__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0006__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0007__fixed_profile",
+      "prior_execution_slot_id": "dev-cloud-v7-0007__fixed_profile__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0007__full_history_direct",
+      "prior_execution_slot_id": "dev-cloud-v7-0007__full_history_direct__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0007__transparent_update",
+      "prior_execution_slot_id": "dev-cloud-v7-0007__transparent_update__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent",
+      "prior_execution_slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__full__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      },
+      "source_batch": "v9",
+      "original_slot_id": "dev-cloud-v7-0007__full",
+      "prior_execution_slot_id": "dev-cloud-v7-0007__full__v8",
+      "prior_status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "totals": {
+    "attempts": 2686,
+    "parsed": 2682,
+    "local_attempts": 1099,
+    "responses_verified": 2683,
+    "reserved_tokens": 1363755,
+    "local_embedding_unmetered": 1098,
+    "local_embedding_reserved_tokens": 1325858,
+    "chat_attempts": 1587,
+    "known_prompt_tokens": 6112075,
+    "known_completion_tokens": 427887,
+    "known_cached_tokens": 26112,
+    "known_total_tokens": 6539962,
+    "executed_frames": 5240,
+    "frozen_frames": 1500,
+    "unknown": 1,
+    "unknown_usage_requests": 3,
+    "unresolved_requests": 3,
+    "invalid_response": 1,
+    "dispatch_started": 2
+  },
+  "elapsed_seconds": 9168.121074958035,
+  "statuses": {
+    "COMPLETED": 4,
+    "FAILED": 1,
+    "INTERRUPTED_OR_LAUNCH_FAILED": 3,
+    "NOT_STARTED_BATCH_STOP": 27
+  },
+  "method_equivalent_five_arm_units": [],
+  "identity_bridge": "Original v7 algorithms/controller/simulator/metric unchanged. v8 changes three G6 host/authorization/entry files; v9 changes scope selection and cleanup diagnostics in two. Actual execution IDs and source batches retained.",
+  "source_batches": [
+    "v7",
+    "v8",
+    "v9"
+  ],
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

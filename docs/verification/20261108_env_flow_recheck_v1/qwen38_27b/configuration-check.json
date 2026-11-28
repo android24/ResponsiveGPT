@@ -1,0 +1,39 @@
+{
+  "chat_endpoint": {
+    "host": "api.jiekou.ai",
+    "path": "/openai",
+    "port": null,
+    "route_query": [],
+    "scheme": "https"
+  },
+  "credential_configured": true,
+  "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "embedding_endpoint": {
+    "host": "localhost",
+    "path": "/",
+    "port": 11434,
+    "route_query": [],
+    "scheme": "http"
+  },
+  "embedding_model": "nomic-embed-text",
+  "generation": {
+    "enable_thinking": false,
+    "temperature": 0.4
+  },
+  "inference_calls": 0,
+  "manifest_sha256": "ba0fc44ad7fffed7f7c924c7408950a1466c5f7f397f400b661ff04c48468fe7",
+  "model": "qwen/qwen3.8-27b",
+  "model_key": "QWEN_MODEL",
+  "native_endpoint": null,
+  "precedence": [
+    ".env",
+    "config/accounts.local.json",
+    "process environment"
+  ],
+  "preparation_network_calls": 0,
+  "profile_key": "QWEN_PROFILE",
+  "profile_path": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/config/cloud_backbones_v1/qwen38_27b.json",
+  "profile_sha256": "44418212a08c18b0d7388aee906e192dee6a585a4dadaacb40d9683d37523c48",
+  "targets_in_authorization": false,
+  "transport": "openai_chat"
+}

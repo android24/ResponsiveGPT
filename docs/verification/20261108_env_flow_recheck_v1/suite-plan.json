@@ -1,0 +1,49 @@
+{
+  "status": "AUTHORIZED_INDEPENDENT_ENV_FLOW_RECHECK",
+  "aggregate_max_attempts": 180,
+  "aggregate_max_tokens": 450000,
+  "new_attempt_caps": 120,
+  "new_known_plus_reserved_token_caps": 330000,
+  "prior_costs_retained": {
+    "attempts": 53,
+    "local_embedding_attempts": 31,
+    "reserved_tokens": 33418,
+    "cloud_attempts": 22,
+    "known_tokens": 73926,
+    "known_plus_reserved_tokens": 107344
+  },
+  "conservative_combined_max_attempts": 173,
+  "conservative_combined_max_tokens": 437344,
+  "external_guard_s": 410,
+  "cases": [
+    {
+      "name": "claude_sonnet55",
+      "model": "claude-sonnet-5-5",
+      "slot": "env_recheck",
+      "manifest": "docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/pilot-public-manifest.json",
+      "manifest_sha256": "5fa285036bad8519db6ba60e40e3ef193f2c173bbf629f85302d2727fe85cb92",
+      "profile_path": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/config/cloud_backbones_v1/claude_sonnet55.json",
+      "profile_sha256": "0415f2cdde906a593f1d7b5678f65784ec7c174684b00da4247c3891c0382e55"
+    },
+    {
+      "name": "qwen38_27b",
+      "model": "qwen/qwen3.8-27b",
+      "slot": "env_recheck",
+      "manifest": "docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-public-manifest.json",
+      "manifest_sha256": "ba0fc44ad7fffed7f7c924c7408950a1466c5f7f397f400b661ff04c48468fe7",
+      "profile_path": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/config/cloud_backbones_v1/qwen38_27b.json",
+      "profile_sha256": "44418212a08c18b0d7388aee906e192dee6a585a4dadaacb40d9683d37523c48"
+    },
+    {
+      "name": "deepseek_v4pro",
+      "model": "deepseek/deepseek-v4-pro",
+      "slot": "env_recheck",
+      "manifest": "docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/pilot-public-manifest.json",
+      "manifest_sha256": "92119b88efd5b179a69871165a33afa966ca30d1ce9d8834a66b8273a0abeee0",
+      "profile_path": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/config/cloud_backbones_v1/deepseek_v4pro.json",
+      "profile_sha256": "85e7daf2c13088e72f64456469ce393dae112beed0284af9332a987e6605abb7"
+    }
+  ],
+  "new_scope": "Explicit user-requested env-recheck simulated user and brake_recover context; do not resume or resend old sim-A/constant unknown planning call.",
+  "user_authorization": "上述模型接入后，还是需要把对应的接入位置（.env）处都写清楚，整个流程是否能跑通，也许要再过一遍实验"
+}

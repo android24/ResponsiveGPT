@@ -1,0 +1,118 @@
+{
+  "result": "REVIEWED",
+  "planned_slots": 1,
+  "completed_slots": 1,
+  "SIM_06_candidate": "PASS",
+  "real_cloud_integration": true,
+  "claim_supported": false,
+  "aggregate_attempts": 22,
+  "aggregate_known_plus_reserved_tokens": 46074,
+  "secret_values_saved": false,
+  "independent_targets_in_requests": false,
+  "runs": [
+    {
+      "slot": "env_recheck",
+      "exit_code": 0,
+      "wall_elapsed_s": 83.99951387500914,
+      "source_frames": 30,
+      "native_controls": {
+        "valid": 6
+      },
+      "execution_status": {
+        "executed": 30
+      },
+      "collisions": 0,
+      "intervened_frames": 0,
+      "bias_range": [
+        -0.2,
+        0.0
+      ],
+      "request_contexts": {
+        "retrieval": 12,
+        "reactive": 6,
+        "planning": 3,
+        "preference": 1
+      },
+      "request_states": {
+        "parsed": 22
+      },
+      "provider_reported_models": {
+        "qwen/qwen3.8-27b": 10
+      },
+      "usage_status": {
+        "unknown": 12,
+        "known": 10
+      },
+      "known_tokens": 35962,
+      "reserved_tokens": 10112,
+      "requests": 22,
+      "profiles": [
+        {
+          "user_id": "env-recheck",
+          "version": 1,
+          "body": "{\"comfort_jerk_mps3\":1.4,\"following_margin_s\":2.0,\"progress_speed_mps\":20.0}",
+          "content_hash": "b8a34152b895da826153aa402fb13bdb9bdbaf1233407c004254cbec0ed5555b"
+        }
+      ],
+      "feedback_statuses": [
+        {
+          "status": "committed",
+          "n": 1
+        },
+        {
+          "status": "held",
+          "n": 2
+        }
+      ],
+      "slow_task_statuses": [
+        {
+          "kind": "preference",
+          "status": "collected",
+          "n": 1
+        },
+        {
+          "kind": "risk_planning",
+          "status": "collected",
+          "n": 3
+        }
+      ],
+      "independent_windows": [
+        {
+          "episode_id": "episode:0",
+          "score": {
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "status": "censored",
+            "total_count": 45,
+            "valid_count": 16,
+            "value": null
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:0",
+          "score": {
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "status": "censored",
+            "total_count": 75,
+            "valid_count": 0,
+            "value": null
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ],
+      "technical_complete": true,
+      "evaluation_valid": false,
+      "resource_peaks": {
+        "combined_rss_peak_bytes": 173682688,
+        "output_peak_bytes": 3874795
+      }
+    }
+  ],
+  "scope": "Integration pilot only; one development-exposed controlled episode, no effect estimate or formal safety guarantee."
+}

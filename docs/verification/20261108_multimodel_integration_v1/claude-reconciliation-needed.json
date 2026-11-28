@@ -1,0 +1,29 @@
+{
+  "status": "UNRESOLVED_DO_NOT_RESEND",
+  "model": "claude-sonnet-5-5",
+  "provider_endpoint": "https://api.jiekou.ai/anthropic/v1/messages",
+  "client_attempt_id": "2beb28783dde448589dc4c220172c1a1",
+  "provider_request_id": null,
+  "logical_key": "25d2c9824535570bc54d9745339dd1967864e622de3f115cb93862451016fe2d",
+  "ledger_request_sha256": "fb0b96b20127c8745901b6bdc3c14dd312246428755f04ddb633830610809f96",
+  "reservation_tokens": 9245,
+  "timeline": [
+    {
+      "state": "prepared",
+      "detail": "{\"identity_hash\": \"948b4da8685e2c22c4d08ff6907b83d5a1e2aeff37314c4fbabb02f4625b6a3d\", \"request_scope\": {\"kind\": \"risk_planning\", \"slow_task_id\": \"risk:ed3f020d4d4ef4a47d19ac3259b3daae73e3d62019cdfd634b99c690f51d15bc\", \"user_id\": \"sim-A\"}, \"request_scope_sha256\": \"41896b08cbab3219376a61c91458131ba92b0b812ffc6a9a10afe36783a0b936\", \"reservation\": 9245}",
+      "occurred_at": "2026-11-08T08:56:01.003062+00:00"
+    },
+    {
+      "state": "dispatch_started",
+      "detail": "{}",
+      "occurred_at": "2026-11-08T08:56:01.004106+00:00"
+    },
+    {
+      "state": "unknown",
+      "detail": "{\"error_class\": \"APIConnectionError\", \"raw_error_response\": null, \"status_code\": null}",
+      "occurred_at": "2026-11-08T08:56:06.007882+00:00"
+    }
+  ],
+  "needed": "Provider processing outcome, actual usage or explicit no-processing receipt. The client attempt ID is not a provider request ID; timing alone is insufficient to assert reconciliation. Preserve this sealed original, record reconciliation as new evidence, then define any next validation explicitly.",
+  "automatic_retry_or_resume": false
+}

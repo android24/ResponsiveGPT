@@ -1,0 +1,17 @@
+{
+  "execution_authorized": false,
+  "file_count": 8,
+  "files": {
+    "authorization-request.json": "b3867fbd9b6db3e569e09c1416fa0e85bad7d39ba67cf5b207800599b4136bbd",
+    "development-plan.json": "6c7cda26031aedb33999819428a07afe800789e7c8bbe555a2131c98ed8898b8",
+    "development-split.json": "142fd0e6c762a43b833c5638b382bd18977f191f25c023c9ea12bfa893821f6f",
+    "evaluation-inputs.json": "f93310b21628ffdbc3cec4dc662977054dae9fe964f212a050ce6827c98b5fd3",
+    "exposure-index.json": "c181832e8f8ecc5c1add2e3984d4c4a71586af0d008a25a8857e143feb0e01c8",
+    "prepare-gate.json": "63ce1fb0239c8533d52683ebf112f9754b70582b01dea26cb1244230646883aa",
+    "revision.json": "1edab5783136511b7b3f9357889ff8dfd01faace9e2830ebf8036f0627c9ece1",
+    "run-manifest.csv": "d7ea55fc9daa85a3eba14f177bbe4ae89e3aa24578ef2123ff60c913c48d54dc"
+  },
+  "plan_sha256": "6c7cda26031aedb33999819428a07afe800789e7c8bbe555a2131c98ed8898b8",
+  "real_model_calls": 0,
+  "status": "SEALED_PREPARATION_ONLY"
+}

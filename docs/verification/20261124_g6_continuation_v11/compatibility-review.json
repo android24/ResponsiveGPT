@@ -1,0 +1,80 @@
+{
+  "result": "PASS_COMMON_WIRE_AND_PHYSICAL_FIXTURE_COMPATIBILITY",
+  "fixtures": [
+    {
+      "arm": "fixed_profile",
+      "frames": 900,
+      "requests_by_context": {
+        "retrieval": 186,
+        "reactive": 180,
+        "planning": 90
+      },
+      "numeric_physical_outcomes_equal": true,
+      "owner_namespace": "v7 fixture namespace retained; v11 changes account-stop supervision and exact never-started scope only",
+      "new_bias_only_fast_requests": 180
+    },
+    {
+      "arm": "full_history_direct",
+      "frames": 900,
+      "requests_by_context": {
+        "retrieval": 186,
+        "reactive": 180,
+        "planning": 90,
+        "preference": 8
+      },
+      "numeric_physical_outcomes_equal": true,
+      "owner_namespace": "v7 fixture namespace retained; v11 changes account-stop supervision and exact never-started scope only",
+      "new_bias_only_fast_requests": 180
+    },
+    {
+      "arm": "transparent_update",
+      "frames": 900,
+      "requests_by_context": {
+        "retrieval": 186,
+        "reactive": 180,
+        "planning": 90
+      },
+      "numeric_physical_outcomes_equal": true,
+      "owner_namespace": "v7 fixture namespace retained; v11 changes account-stop supervision and exact never-started scope only",
+      "new_bias_only_fast_requests": 180
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "frames": 900,
+      "requests_by_context": {
+        "retrieval": 186,
+        "reactive": 180,
+        "planning": 90
+      },
+      "numeric_physical_outcomes_equal": true,
+      "owner_namespace": "v7 fixture namespace retained; v11 changes account-stop supervision and exact never-started scope only",
+      "new_bias_only_fast_requests": 180
+    },
+    {
+      "arm": "full",
+      "frames": 900,
+      "requests_by_context": {
+        "retrieval": 186,
+        "reactive": 180,
+        "planning": 90,
+        "preference": 5
+      },
+      "numeric_physical_outcomes_equal": true,
+      "owner_namespace": "v7 fixture namespace retained; v11 changes account-stop supervision and exact never-started scope only",
+      "new_bias_only_fast_requests": 180
+    }
+  ],
+  "real_model_calls": 0,
+  "common_wire": {
+    "arms": [
+      "fixed_profile",
+      "full_history_direct",
+      "transparent_update",
+      "respond_pattern_plus_transparent",
+      "full"
+    ],
+    "snapshot_cache_check": "PASS",
+    "requests_identical": true
+  },
+  "limitation": "Numeric deterministic traces and request counts match. User and run identities use v7 namespaces. Model distribution equivalence is not inferred from these fixtures."
+}

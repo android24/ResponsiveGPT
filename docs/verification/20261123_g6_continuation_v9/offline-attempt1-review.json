@@ -1,0 +1,9 @@
+{
+  "status": "RETAINED_FAILED_TEST_ATTEMPT",
+  "tests": 621,
+  "failures": 0,
+  "errors": 1,
+  "real_model_calls": 0,
+  "root_cause": "One existing batch test Popen double omitted pid; new cleanup diagnostics require the actual Popen pid interface.",
+  "correction": "Add synthetic pid to the isolated process double; production behavior and plan SHA unchanged."
+}

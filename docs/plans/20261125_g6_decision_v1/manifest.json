@@ -1,0 +1,14 @@
+{
+  "schema_version": "g6_development_decision_plan_v1",
+  "status": "SEALED",
+  "sealed_at": "2026-11-25T08:54:23.040274+08:00",
+  "files": {
+    "README.md": "c07de3c15db3405b9f12c277981ffe429d0e76cdd6b40ec5289968bb2f50597e",
+    "development-decision.json": "c4357f86173ba22a5ec762d6b16083d593f99d26c6cd603c160454654f2cde8a",
+    "protocol-draft-v3.json": "bccf8d753bbecc060c5ae1416168ce9b41bc210847971c90de255490950eb81b"
+  },
+  "file_count": 3,
+  "new_model_calls": 0,
+  "formal_protocol_frozen": false,
+  "decision": "NO_GO_FORMAL_CURRENT_EVIDENCE"
+}

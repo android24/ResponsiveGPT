@@ -1,0 +1,26 @@
+{
+  "status": "PREFLIGHT_PASS_PENDING_EXPLICIT_APPROVAL",
+  "plan_sha256": "96367114323b41a8262ff9dded23556c8abb09efafcdd94c3e3ba91ad3ab1745",
+  "slots": 7,
+  "model_calls": 0,
+  "host_power": {
+    "source": "AC Power",
+    "battery_percent": 100,
+    "minimum_battery_percent": 20
+  },
+  "cloud_gateway": {
+    "url": "https://api.highwayapi.ai/openai/chat/completions",
+    "method": "HEAD",
+    "http_status": 404,
+    "elapsed_ms": 425.8,
+    "direct": true,
+    "connect_timeout_s": 5,
+    "metadata_only": true
+  },
+  "local_embedding": {
+    "model": "nomic-embed-text:latest",
+    "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "metadata_only": true
+  },
+  "interpretation": "Connectivity and local digest only; account recovery reported directly by user, not verified by credential-free HEAD."
+}

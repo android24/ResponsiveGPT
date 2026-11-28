@@ -1,0 +1,329 @@
+{
+  "status": "RECONCILED_REAL_CALIBRATION",
+  "plan_sha256": "6efe6c63fa4ada01f9e9527716669e3a035bf68b10534ac0d6bfcf09a756e7f7",
+  "same_version_five_arm_units": [],
+  "independent_units": 7,
+  "slots_by_unit": {
+    "dev-cloud-v7-0001": [
+      {
+        "slot_id": "dev-cloud-v7-0001__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0001__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0001__transparent_update",
+        "arm": "transparent_update",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0001__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0001__full",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ],
+    "dev-cloud-v7-0002": [
+      {
+        "slot_id": "dev-cloud-v7-0002__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0003": [
+      {
+        "slot_id": "dev-cloud-v7-0003__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0004": [
+      {
+        "slot_id": "dev-cloud-v7-0004__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0005": [
+      {
+        "slot_id": "dev-cloud-v7-0005__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0006": [
+      {
+        "slot_id": "dev-cloud-v7-0006__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0007": [
+      {
+        "slot_id": "dev-cloud-v7-0007__fixed_profile",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full_history_direct",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__transparent_update",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {
+    "dev-cloud-v7-0001__fixed_profile": {
+      "store_sha256": "da884c970b4cededf8ebecb66bc4b3f2f1dae5dc1cfec639a1886b8202aae16b",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0001__full_history_direct": {
+      "store_sha256": "da1bb381b7d51c290dac14fcf9a8e6b160915f3a6fe1332f13d9f1055b0b0f71",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0001__respond_pattern_plus_transparent": {
+      "store_sha256": "de141a8257aa5545f52be4aa2bf872dd49ca2db8fd764c69883ada32d523c7b8",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0001__full": {
+      "store_sha256": "ef3923bf5ccd9cfeecd7d636f6c2ace5fe948cf523ccc4490d7c875baacbaf98",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "wire_contract": {
+    "dev-cloud-v7-0001__fixed_profile": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0001__full_history_direct": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "complete_history_prompts": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 8,
+      "matching_redundant_scope": 1,
+      "frozen_complete_history_prompts": 60
+    },
+    "dev-cloud-v7-0001__transparent_update": {
+      "reactive_parsed": 87,
+      "native_bias_only_verified": 87,
+      "planning_parsed": 43,
+      "planning_invalid_response": 1
+    },
+    "dev-cloud-v7-0001__respond_pattern_plus_transparent": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0001__full": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 4
+    },
+    "dev-cloud-v7-0002__fixed_profile": {
+      "reactive_parsed": 60,
+      "native_bias_only_verified": 60,
+      "planning_parsed": 30
+    }
+  },
+  "transport_errors": {
+    "dev-cloud-v7-0001__transparent_update": [
+      {
+        "attempt_id": "340c476705b9417eb6a5888b4786068a",
+        "exception_classes": [
+          "APITimeoutError",
+          "ConnectTimeout",
+          "ConnectTimeout",
+          "TimeoutError"
+        ]
+      }
+    ]
+  },
+  "power": {
+    "sample_window": [
+      "2026-11-22T20:41:22.686813+08:00",
+      "2026-11-22T22:51:01.032979+08:00"
+    ],
+    "sleep_wake_events": [
+      "2026-11-22 22:40:27 +0800 Sleep               \tEntering Sleep state due to 'Low Power Sleep':TCPKeepAlive=inactive Using Batt (Charge:1%) 605 secs",
+      "2026-11-22 22:50:32 +0800 Wake                \tWake from Hibernate [CDNVA] : due to acattach/UserActivity Assertion Using BATT (Charge:1%)"
+    ],
+    "owned_assertion_events": [
+      "2026-11-22 20:41:22 +0800 Assertions          \tPID 15097(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 20:45:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:04:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 20:45:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:04:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:00:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:19:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:00:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:19:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:15:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:34:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:15:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:34:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:30:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:49:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:30:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:49:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:45:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:04:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 21:45:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:04:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:00:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:19:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:00:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:19:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:15:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:34:09  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:15:32 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:34:09  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:22:40 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:41:17  id:0x0x100009866 [System: PrevIdle]",
+      "2026-11-22 22:22:40 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:41:17  id:0x0x700009867 [System: PrevIdle]",
+      "2026-11-22 22:37:40 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:56:17  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:37:40 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:56:17  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:40:26 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:59:03  id:0x0x100009866 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:40:26 +0800 Assertions          \tPID 15097(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:59:03  id:0x0x700009867 [System: PrevIdle DeclUser kDisp]",
+      "2026-11-22 22:51:01 +0800 Assertions          \tPID 15097(caffeinate) ClientDied PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:09:38  id:0x0x100009866 [System: PrevIdle PrevSleep DeclUser SRPrevSleep kCPU kDisp]",
+      "2026-11-22 22:51:01 +0800 Assertions          \tPID 15097(caffeinate) ClientDied PreventSystemSleep \"caffeinate command-line tool\" 02:09:38  id:0x0x700009867 [System: PrevIdle DeclUser SRPrevSleep kCPU kDisp]"
+    ]
+  },
+  "totals": {
+    "attempts": 2219,
+    "parsed": 2216,
+    "local_attempts": 905,
+    "responses_verified": 2217,
+    "reserved_tokens": 1112594,
+    "local_embedding_unmetered": 904,
+    "local_embedding_reserved_tokens": 1092940,
+    "chat_attempts": 1314,
+    "known_prompt_tokens": 5236417,
+    "known_completion_tokens": 355544,
+    "known_cached_tokens": 26112,
+    "known_total_tokens": 5591961,
+    "executed_frames": 4335,
+    "frozen_frames": 1200,
+    "unknown": 1,
+    "unknown_usage_requests": 2,
+    "unresolved_requests": 2,
+    "invalid_response": 1,
+    "dispatch_started": 1
+  },
+  "elapsed_seconds": 7778.346166375006,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

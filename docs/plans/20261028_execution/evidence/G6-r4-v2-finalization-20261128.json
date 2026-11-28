@@ -1,0 +1,43 @@
+{
+  "closed_at": "2026-11-28T10:52:12+08:00",
+  "plan_sha256": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+  "authorization_sha256": "c88bcfc0c85249f7e1c6dcd3a73ef1ae85aa01ca0fd86ef8707bb275e4b7b72c",
+  "raw_files": 294,
+  "statuses": {
+    "FAILED": 1,
+    "NOT_STARTED_BATCH_STOP": 4
+  },
+  "totals": {
+    "attempts": 371,
+    "parsed": 370,
+    "local_attempts": 152,
+    "responses_verified": 370,
+    "reserved_tokens": 202785,
+    "local_embedding_unmetered": 152,
+    "local_embedding_reserved_tokens": 183156,
+    "chat_attempts": 219,
+    "known_prompt_tokens": 799585,
+    "known_completion_tokens": 58689,
+    "known_cached_tokens": 0,
+    "known_total_tokens": 858274,
+    "unknown": 1,
+    "unknown_usage_requests": 1,
+    "unresolved_requests": 1,
+    "executed_frames": 725,
+    "frozen_frames": 125
+  },
+  "elapsed_seconds": 1023.883596041007,
+  "completed_slots": 0,
+  "unstarted_slots": 4,
+  "observed_pairs": 0,
+  "report": {
+    "path": "docs/verification/20261128_g6_r4_cloud_live_v2/README.md",
+    "sha256": "378096fff859649731260e25ba992129030a9941f1200d4b5a4d636a5ddfc0e4"
+  },
+  "evidence": {
+    "path": "docs/verification/20261128_g6_r4_cloud_live_v2/manifest.json",
+    "sha256": "f81f32779ebf770b40e893c5593f3dae330d29622ba51cdb8ff91fe94c6fe410"
+  },
+  "scope": "One matched R4 development unit; no resume, retry or replacement",
+  "decision": "NO_GO_FORMAL_CURRENT_EVIDENCE"
+}

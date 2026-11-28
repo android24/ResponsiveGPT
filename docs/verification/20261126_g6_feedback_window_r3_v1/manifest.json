@@ -1,0 +1,18 @@
+{
+  "status": "SEALED",
+  "schema_version": "g6_feedback_window_r3_preflight_v1",
+  "sealed_at": "2026-11-26T07:47:55.877650+08:00",
+  "files": {
+    "README.md": "92e634ca67b1a9c0a9714ca4c854df70e953c0889506e45e64a3b1de4ddf5f5a",
+    "disposition.json": "808efbb283691961108817180886e80806377e23aaea9933471100120a61d91b",
+    "gate-before-G6.json": "395882101fbfe75de552dd3627ab70ecc928ab6ad97305c0ad2e3b5e489d395f",
+    "gate-before-G7.json": "93aba6793fb8ab1f409ecdbb41e66efe0ec7b74fdaaf3f77f823c5c27eb0556c",
+    "historical.json": "bb32881c93bbaf01c72c49784d8cbbef4d550193898d51598493c3970bc4f0d7",
+    "intent-fixture.json": "6da916f4e484daf5498eb093702e66102c5d030cfb3fc7f9a2d9f53bf6d85bc0",
+    "intent_fixture.py": "5830d8bff8b5b29410a6a893a74a90b20cf8871b7374287c2e6dfa72234c987d",
+    "preflight-scope.md": "89a5d73a398fd500deec29ac4e0e0f3c061f02575a2f058e83b5a2416708ac94",
+    "provenance.json": "162bf11a1dd416d6a5d001eb76da7f40f7c18250a8d413892216e1cd81e63168",
+    "replay.py": "37d3482f0b370009e5bfb5391b4b3d731bb34cabd09c07286010b19aa271f96a"
+  },
+  "file_count": 10
+}

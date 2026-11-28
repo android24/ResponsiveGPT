@@ -1,0 +1,82 @@
+{
+  "aggregate_max_attempts": 40,
+  "aggregate_max_tokens": 110000,
+  "authorization_source": "Explicit --authorized for this single-use bounded manifest; does not authorize retries or formal studies.",
+  "binding": {
+    "backbone_profile": {
+      "family": "qwen",
+      "generation": {
+        "enable_thinking": false,
+        "temperature": 0.4
+      },
+      "model": "qwen/qwen3.8-27b",
+      "reported_model_ids": [
+        "qwen/qwen3.8-27b",
+        "Qwen/Qwen3.8-27B",
+        "qwen3.8-27b"
+      ],
+      "schema_version": "responsivegpt_cloud_backbone_v1",
+      "transport": "openai_chat"
+    },
+    "chat_endpoint": {
+      "host": "api.jiekou.ai",
+      "path": "/openai",
+      "port": null,
+      "route_query": [],
+      "scheme": "https"
+    },
+    "chat_model": "qwen/qwen3.8-27b",
+    "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "embedding_endpoint": {
+      "host": "localhost",
+      "path": "/",
+      "port": 11434,
+      "route_query": [],
+      "scheme": "http"
+    },
+    "embedding_model": "nomic-embed-text",
+    "max_completion_tokens": 2048,
+    "max_wall_time_s": 360,
+    "native_endpoint": null,
+    "timeout_s": 45
+  },
+  "failure_policy": "Stop new sends at existing budget/wall/three-invalid guard; no retry, fallback or unknown-call resume.",
+  "max_known_invalid_responses_per_run": 3,
+  "max_runs": 1,
+  "real_model_calls_authorized": true,
+  "runs": {
+    "env_recheck": {
+      "config": {
+        "feedback_program": "P2",
+        "fixture_bias": 0.0,
+        "initial": {
+          "ego_speed_mps": 15.0,
+          "gap_m": 40.0,
+          "lead_speed_mps": 18.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {},
+        "max_frames": 30,
+        "programs": [
+          "brake_recover"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 40,
+          "max_tokens": 110000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "env-recheck"
+        ]
+      }
+    }
+  },
+  "schema_version": "responsivegpt_env_prepared_pilot_v1",
+  "scope": "Public controlled-development compatibility recheck only; not a formal effect comparison or proof of generalization.",
+  "status": "AUTHORIZED_BOUNDED_PILOT",
+  "target_visibility": "Independent evaluation input only; never include targets in model authorization or method config."
+}

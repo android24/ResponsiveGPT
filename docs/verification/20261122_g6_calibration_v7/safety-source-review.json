@@ -1,0 +1,94 @@
+{
+  "review_date": "2026-11-22",
+  "research_question": "是否有可直接用于本项目的每次180秒仿真碰撞或硬违例概率差的统一正非劣界限",
+  "conclusion": "核验的一手公开材料支持按运行范围、事件定义、比较基准和证据制定验收目标。未找到为本研究直接规定1%、2%或5%正风险差的条款。",
+  "numeric_safety_margin_selected": null,
+  "sources": [
+    {
+      "id": "EU2022_1426",
+      "issuer": "European Commission, EUR-Lex",
+      "title": "Commission Implementing Regulation (EU) 2022/1426",
+      "edition_checked": "2026-03-24 consolidated text; original Official Journal act also checked",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022R1426-20260324",
+      "original_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1426",
+      "locators": [
+        "Article 2(28)",
+        "Annex II 7.1.1",
+        "Annex II footnote 1",
+        "Annex III Part 2 3.5.5.4.1(a)-(b)",
+        "Annex III Part 1 1.4.1"
+      ],
+      "verified_summary": "验收结合ODD、事故数据与谨慎人工驾驶基准，要求总体及相关场景风险不增加；附注给出10^-7死亡/运行小时的示例，限定可比运输情境。",
+      "project_application": "借鉴基准和场景论证；示例事件是死亡，分母为小时，本研究事件是碰撞或硬违例，分母为仿真单位，需额外严重度及暴露映射。",
+      "supports_fixed_positive_margin": false,
+      "access": "Official original and current consolidated clauses read. Consolidated text is a documentation aid."
+    },
+    {
+      "id": "ISO21448",
+      "issuer": "International Organization for Standardization",
+      "title": "ISO 21448:2022 Road vehicles — Safety of the intended functionality",
+      "url": "https://www.iso.org/standard/77490.html",
+      "locators": ["Official Abstract", "Edition 1, 2022-06"],
+      "verified_summary": "提供预期功能安全的论证框架及设计、验证和确认指导，围绕功能不足引发的不合理风险。",
+      "project_application": "为风险和验证过程提供框架，公开摘要没有可映射的正风险差。",
+      "supports_fixed_positive_margin": false,
+      "access": "Official catalogue and public abstract only; full standard clauses not claimed verified."
+    },
+    {
+      "id": "ISO34502",
+      "issuer": "International Organization for Standardization",
+      "title": "ISO 34502:2022 Road vehicles — Test scenarios for automated driving systems — Scenario based safety evaluation framework",
+      "url": "https://www.iso.org/standard/78951.html",
+      "locators": ["Official Abstract", "Edition 1, 2022-11"],
+      "verified_summary": "描述面向ADS产品开发的场景安全评价框架，公开范围适用受限出入口高速公路。",
+      "project_application": "支持明确场景与覆盖范围；本研究两个车辆的已知仿真程序仅覆盖所声明的情境。",
+      "supports_fixed_positive_margin": false,
+      "access": "Official catalogue and public abstract only; full standard clauses not claimed verified."
+    },
+    {
+      "id": "NHTSA_ADS",
+      "issuer": "US National Highway Traffic Safety Administration",
+      "title": "Automated Driving Systems",
+      "url": "https://www.nhtsa.gov/vehicle-manufacturers/automated-driving-systems",
+      "locators": ["What safety elements should entities consider in testing and deploying Automated Driving Systems?"],
+      "verified_summary": "自愿指导列明系统安全、ODD、回退、验证方法与数据记录等十二要素。",
+      "project_application": "支持记录验证方案和风险边界，页面没有给本研究的概率差数值。",
+      "supports_fixed_positive_margin": false,
+      "access": "Official guidance overview read."
+    },
+    {
+      "id": "RAND1478",
+      "issuer": "RAND Corporation",
+      "title": "Driving to Safety: How Many Miles of Driving Would It Take to Demonstrate Autonomous Vehicle Reliability?",
+      "authors": ["Nidhi Kalra", "Susan M. Paddock"],
+      "publication_date": "2016-04-12",
+      "doi": "10.7249/RR1478",
+      "url": "https://www.rand.org/pubs/research_reports/RR1478.html",
+      "locators": ["Key Takeaways", "Document Details"],
+      "verified_summary": "稀有的伤亡事件使单靠实车行驶作统计验证需要很大暴露量。",
+      "project_application": "解释安全验证样本需求与事件频率的关系，具体正margin仍需项目论证。",
+      "supports_fixed_positive_margin": false,
+      "access": "Author institution publication page read."
+    },
+    {
+      "id": "NIST_STATS",
+      "issuer": "US National Institute of Standards and Technology",
+      "title": "Exact binomial intervals, Bonferroni method and variance intervals",
+      "urls": [
+        "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+        "https://itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm"
+      ],
+      "locators": ["Exact Intervals for Small Numbers of Failures", "Bonferroni general inequality", "Variance test statistic and confidence intervals"],
+      "verified_summary": "公开精确二项、联合覆盖和方差区间的统计方法。",
+      "project_application": "提供计算方法，其参数选择、风险容许程度与采样总体由研究设计定义。",
+      "supports_fixed_positive_margin": false,
+      "access": "Official statistical handbook pages read."
+    }
+  ],
+  "project_inferences": [
+    "可用风险不增加作为待审的设计目标；零差边界不能因有限样本中均无事件就宣称通过。",
+    "若最终选择正margin，应有可接受风险差的任务论证，不能从候选池容量反推。",
+    "零容忍的实测事件门槛与总体风险差置信上界是两种不同声明，需在协议中明确其各自条件。"
+  ]
+}

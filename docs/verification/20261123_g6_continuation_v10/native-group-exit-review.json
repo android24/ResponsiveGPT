@@ -1,0 +1,19 @@
+{
+  "result": "PASS_TWO_NATIVE_ZOMBIE_GROUP_TRANSITIONS",
+  "model_calls": 0,
+  "network_calls": 0,
+  "records": [
+    {
+      "pid": 49614,
+      "initial_inventory": "49614 49611 49614 Z   \n",
+      "elapsed_seconds": 0.21930683399841655,
+      "verified_exit": true
+    },
+    {
+      "pid": 49616,
+      "initial_inventory": "49616 49611 49616 Z   \n",
+      "elapsed_seconds": 0.21232408400101122,
+      "verified_exit": true
+    }
+  ]
+}

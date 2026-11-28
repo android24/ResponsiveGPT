@@ -1,0 +1,38 @@
+{
+  "accessed_date": "2026-11-25",
+  "sources": [
+    {
+      "title": "EU 2022/1426 consolidated 2026-03-24",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02022R1426-20260324",
+      "sections": [
+        "Annex II 7.1.1",
+        "Annex III Part 2 3.5.5.4.1(a)-(b)",
+        "Footnote 1: fatalities per operating hour example"
+      ],
+      "supports": "ODD-specific validation and non-increase principles compared with manual driving; it does not directly set a positive risk-difference tolerance for our two-car simulator or our automated baselines.",
+      "inference": "Zero excess risk is a conservative policy candidate, not a statutory numerical simulator margin."
+    },
+    {
+      "title": "NIST exact binomial confidence limits",
+      "url": "https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/exacbici.htm",
+      "supports": "Invert binomial tails for exact probability limits; derive paired risk-difference bound by a union bound on its two discordant probabilities.",
+      "inference": "Our p10-p01 construction and internal alpha allocation are the project design, not a vehicle safety standard."
+    },
+    {
+      "title": "NIST Bonferroni method",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm",
+      "supports": "Overall noncoverage is bounded by the sum of individual noncoverage probabilities."
+    },
+    {
+      "title": "NIST one-sided SD confidence limits",
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc231.htm",
+      "supports": "Chi-square upper bound on SD."
+    },
+    {
+      "title": "NIST normality sensitivity of SD limits",
+      "url": "https://itl.nist.gov/div898/software/dataplot/refman1/auxillar/sdconfli.htm",
+      "supports": "The chi-square SD limits require approximately normal data and are highly sensitive to deviations from normality."
+    }
+  ],
+  "no_positive_simulator_margin_in_reviewed_sources": true
+}

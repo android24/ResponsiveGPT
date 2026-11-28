@@ -1,0 +1,50 @@
+{
+  "status": "DEVELOPMENT_DESCRIPTION_NOT_FORMAL_TEST",
+  "comparisons": [
+    {
+      "control": "fixed_profile",
+      "observed_complete_pairs": 4,
+      "full_minus_control_reference_mean": -0.007846136832857026,
+      "sample_sd": 0.006928413532491569,
+      "full_cohort_identification_interval": [
+        -38.67549365100068,
+        21.443778646618377
+      ]
+    },
+    {
+      "control": "full_history_direct",
+      "observed_complete_pairs": 3,
+      "full_minus_control_reference_mean": -0.02590569254896545,
+      "sample_sd": 0.033891849713684113,
+      "full_cohort_identification_interval": [
+        -64.64946379083193,
+        21.44172775916807
+      ]
+    },
+    {
+      "control": "transparent_update",
+      "observed_complete_pairs": 2,
+      "full_minus_control_reference_mean": 0.04521212238636413,
+      "sample_sd": 0.040658219073905016,
+      "full_cohort_identification_interval": [
+        -85.83312217462151,
+        21.488039070616583
+      ]
+    },
+    {
+      "control": "respond_pattern_plus_transparent",
+      "observed_complete_pairs": 5,
+      "full_minus_control_reference_mean": 0.0030099986389862414,
+      "sample_sd": 0.0532756098049114,
+      "full_cohort_identification_interval": [
+        -38.76862722931326,
+        21.442242287353405
+      ]
+    }
+  ],
+  "sign": "Negative loss difference favors Full; positive favors control. Complete pairs are descriptive only.",
+  "all_seven_original_units_retained": true,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED",
+  "conditional_precision_numbers_are_not_formal_n_or_new_call_authorization": true
+}

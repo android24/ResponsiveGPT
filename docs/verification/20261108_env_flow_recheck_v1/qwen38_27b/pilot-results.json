@@ -1,0 +1,110 @@
+{
+  "slots": [
+    {
+      "name": "qwen38_27b",
+      "model": "qwen/qwen3.8-27b",
+      "slot": "env_recheck",
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-m",
+        "responsivegpt.interface.run_cloud_pilot",
+        "--manifest",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-public-manifest.json",
+        "--run-slot",
+        "env_recheck",
+        "--targets-json",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/evaluation-inputs.json",
+        "--authorized"
+      ],
+      "exit_code": 0,
+      "wall_elapsed_s": 83.99951387500914,
+      "combined_rss_peak_bytes": 173682688,
+      "output_peak_bytes": 3874795,
+      "termination": null,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 22,
+          "cached_tokens": 0,
+          "completion_tokens": 3523,
+          "failures": 0,
+          "known_tokens": 35962,
+          "prompt_tokens": 32439,
+          "protocol_failures": 0,
+          "reserved_tokens": 10112,
+          "successes": 22,
+          "total_tokens": 35962,
+          "unknown_requests": 12,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 16,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 30,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 30,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "PILOT_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 30,
+          "normal_success": 30
+        },
+        "rss_parent_bytes": 90099712,
+        "run_id": "5f006d82fde54693aa09033759741549",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual cloud-model integration pilot + real longitudinal env.step; no formal scientific claim",
+        "score_window_status": {
+          "observed": 4
+        },
+        "slow_cache": {
+          "entries": 7,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 7,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 30,
+        "source_frames_this_invocation": 30,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 82.3657424999983
+      }
+    }
+  ],
+  "claim_supported": false,
+  "scope": "One bounded technical episode, not a scientific comparison."
+}

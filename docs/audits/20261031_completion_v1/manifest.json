@@ -1,0 +1,14 @@
+{
+  "status": "SEALED_FAILED_ATTEMPT",
+  "files": {
+    "audit.py": "54e4930b3a403112b0efcf37b477e6d505d624fb9be81fe16614712b1a4e41ef",
+    "before-G1.log": "ae1b7e1a4f1b9072343d00c0c2137441cf9639b5a5579353fd7b6fbdf9730135",
+    "before-G2.log": "365bfd9a1441f03c2128af6ebcfe91da96e7cfc1adec4fc2c6a2a8fe9baa5b6a",
+    "before-G7.log": "93748f7911900ed0ba9d10bf01e49b989404053c02def5477933bc47c7499334",
+    "failed-attempt.json": "dfd621d9fe86e9ed2ff397c418e987454d887999c9d2773d6bbb2266ceeb16d3",
+    "gate-integrity.log": "ae1b7e1a4f1b9072343d00c0c2137441cf9639b5a5579353fd7b6fbdf9730135",
+    "git-head.log": "796f63cf15e974d1d4f015c48f6d1331336631e3af587dcbbf3fe83ee72acafc",
+    "git-status-before.log": "c9d83d8c9140297df8e4b8432b1921bb3c4cab73cb2db80b7fac0d4e02d86099",
+    "require-G1.log": "a6526cac4cb689980a945d86ffa689c587074d13e094038dd9e7c94d3b3521d6"
+  }
+}

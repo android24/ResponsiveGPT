@@ -1,0 +1,67 @@
+{
+  "authorization_sha256": "377af2aff9ef4cb6a50bb1a9ae7ed044ef52b6bb0d30ab0775b2a81590ef8620",
+  "pending": 0,
+  "plan_sha256": "09965c03fe0774979105c5691d0eb8fdf90d75f4d38ad335d267451093993f95",
+  "planned": 3,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpc13tx02_/study/development-plan.json",
+        "--authorization",
+        "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpc13tx02_/study/authorization.json",
+        "--slot",
+        "dev-cloud-v1-0001__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 1,
+        "known_tokens": 0,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 10458,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "exit_code": 2,
+      "slot_id": "dev-cloud-v1-0001__fixed_profile",
+      "status": "FAILED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpc13tx02_/study/development-plan.json",
+        "--authorization",
+        "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpc13tx02_/study/authorization.json",
+        "--slot",
+        "dev-cloud-v1-0001__full_history_direct"
+      ],
+      "cost": {
+        "attempts": 1,
+        "known_tokens": 0,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 2000001,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "exit_code": 2,
+      "slot_id": "dev-cloud-v1-0001__full_history_direct",
+      "status": "ACCOUNTING_BUDGET_EXCEEDED"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev-cloud-v1-0001__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_the_slot_on_incomplete_invalid_unknown_or_slot_budget; continue_with_next_unstarted_slot_after_bounded_accounting; stop_batch_on_host_identity_supervision_accounting_or_total_budget_failure; no resume/retry/replacement",
+  "supervisor_pid": 36231,
+  "wall_elapsed_s": 0.009504833025857806
+}

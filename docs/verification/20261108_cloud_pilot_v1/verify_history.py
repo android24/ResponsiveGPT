@@ -1,0 +1,23 @@
+"""Read every member of the eleven pre-existing immutable evidence bundles."""
+from pathlib import Path
+import hashlib,json,sys
+HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[2]
+W6=ROOT/'docs/verification/20261107_remediation/W6_v1'
+W7=ROOT/'docs/verification/20261108_remediation/W7_v1'
+def sha(p):
+    h=hashlib.sha256()
+    with p.open('rb') as f:
+        for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+    return h.hexdigest()
+expected=json.loads((W6/'before.json').read_text())['immutable_manifests']
+expected[str((W6/'manifest.json').relative_to(ROOT))]='9d37efcd7208324cd190de44a86cc0a57c2d5e16c7090f34679a062297fa83ec'
+expected[str((W7/'manifest.json').relative_to(ROOT))]='3477e3fa03ac3ea57cd6c6b0646c5a432df1885ed309d5944b7fa8421907dc87'
+verified={}
+for name,want in expected.items():
+    p=ROOT/name;assert sha(p)==want,name
+    files=json.loads(p.read_text())['files']
+    for child,digest in files.items():assert sha(p.parent/child)==digest,(name,child)
+    verified[name]={'sha256':want,'files':len(files)}
+result={'result':'PASS','command':sys.argv,'manifests':verified,'files_verified':sum(v['files'] for v in verified.values())}
+(HERE/'immutable-inputs.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+print({'result':'PASS','manifests':len(verified),'members':result['files_verified']})

@@ -1,0 +1,76 @@
+{
+  "assessed_at": "2026-11-08T23:23:54.654646+08:00",
+  "reviewer": "Codex / single-agent substantive source, actual prompts, frame journals, hidden-target separation and metadata independence review; no independent human reviewer claim",
+  "engineering_scope": "20 fresh zero-API 600+300 staged development runs and an unused fixed candidate universe",
+  "G6": "IN_PROGRESS",
+  "criteria_pass": [
+    "DEV-01",
+    "DEV-02",
+    "DEV-03"
+  ],
+  "criteria_hold": [
+    "DEV-04",
+    "DEV-05",
+    "DEV-06",
+    "DEV-07"
+  ],
+  "current_tests": 584,
+  "old_tests_preserved": 572,
+  "current_code_files": 279,
+  "old_code_files_unchanged": 274,
+  "raw_stage_review": {
+    "result": "PASS_STAGED_RAW_ENGINEERING_REVIEW",
+    "scope": "ZERO_API_DEVELOPMENT_NOT_FORMAL",
+    "slots": 20,
+    "independent_development_units": 4,
+    "actual_frames_reintegrated": 18000,
+    "adaptation_frames": 12000,
+    "frozen_frames": 6000,
+    "request_responses_verified": 9171,
+    "full_history_packets": 752,
+    "frozen_full_history_packets": 240,
+    "withheld_test_feedback": 80,
+    "byte_immutable_user_stores": 20,
+    "frozen_state_hash_checks": 6000,
+    "unchanged_adaptation_trajectories_vs_v2": 20,
+    "history_transparent_equal_full_trajectories": 4,
+    "pattern_deployments": {
+      "adaptation": 266,
+      "frozen": 233
+    },
+    "adaptation_metric_statuses": {
+      "observed": 20
+    },
+    "frozen_metric_statuses": {
+      "observed": 20
+    },
+    "formal_model_variance_available": false,
+    "scientific_claims_unchanged": true
+  },
+  "unused_pool": {
+    "manifest_path": "docs/plans/20261108_g6_holdout_pool_v1/manifest.json",
+    "manifest_sha256": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+    "capacity": 256,
+    "formal_N": null,
+    "target_vectors": 256,
+    "context_groups": 768,
+    "executed_units": 0,
+    "model_calls": 0,
+    "exposure_source_files": 522,
+    "prior_target_vectors": 13,
+    "prior_context_groups": 28,
+    "target_overlap": 0,
+    "context_overlap": 0
+  },
+  "exposure_index_correction": "Initial generator normal-rg index omitted ignored outputs. Complete --hidden --no-ignore inventory and calibration controls independently audited; no pool regeneration or outcome filtering.",
+  "prior_sealed_manifests": 17,
+  "prior_sealed_members": 78504,
+  "new_unused_pool_manifests": 1,
+  "new_pool_members": 259,
+  "formal_protocol_bytes_unchanged": true,
+  "acceptance_criteria_bytes_unchanged": true,
+  "formal_protocol_frozen": false,
+  "scientific_claims": "NOT_EVALUATED",
+  "paid_calls": 0,
+  "remaining": "Bounded 900-frame real-model study entry and actual representative development variance, delta/margin/CI/multiplicity/N, exact run/config/model/budget formal freeze."
+}

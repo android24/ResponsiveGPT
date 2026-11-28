@@ -1,0 +1,102 @@
+{
+  "capacity_scenarios": [
+    {
+      "arm": "fixed_profile",
+      "fixture_attempts": 456,
+      "projected_known_plus_reserved_tokens": 1169886,
+      "projected_service_seconds": 1255.416147164577,
+      "sum_of_per_context_p95_seconds": 1682.4357025914069
+    },
+    {
+      "arm": "full_history_direct",
+      "fixture_attempts": 464,
+      "projected_known_plus_reserved_tokens": 1187304,
+      "projected_service_seconds": 1286.5378477165762,
+      "sum_of_per_context_p95_seconds": 1719.102750591439
+    },
+    {
+      "arm": "transparent_update",
+      "fixture_attempts": 456,
+      "projected_known_plus_reserved_tokens": 1169886,
+      "projected_service_seconds": 1255.416147164577,
+      "sum_of_per_context_p95_seconds": 1682.4357025914069
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "fixture_attempts": 456,
+      "projected_known_plus_reserved_tokens": 1169886,
+      "projected_service_seconds": 1255.416147164577,
+      "sum_of_per_context_p95_seconds": 1682.4357025914069
+    },
+    {
+      "arm": "full",
+      "fixture_attempts": 461,
+      "projected_known_plus_reserved_tokens": 1180772,
+      "projected_service_seconds": 1274.8672100095764,
+      "sum_of_per_context_p95_seconds": 1705.352607591427
+    }
+  ],
+  "formal_N": null,
+  "formal_overlap": 0,
+  "limitations": [
+    "Count-scaled two-pilot telemetry. This is neither a batch percentile nor a charge forecast.",
+    "Full-history prompts and current provider latency can be larger. The 1800 s watchdog and first-stop rule apply.",
+    "Two independent units support feasibility and accounting diagnostics. No variance or formal decision threshold is inferred."
+  ],
+  "pilot_ledgers": [
+    {
+      "path": "docs/verification/20261108_cloud_pilot_v1/contract_fix_v3/runs/A_constant/requests.sqlite",
+      "sha256": "c642d07295a6c5c44967084faaf750d78b76af1f3586b1316d3d43253ea6ebb3"
+    },
+    {
+      "path": "docs/verification/20261108_cloud_pilot_v1/contract_fix_v3/runs/B_brake/requests.sqlite",
+      "sha256": "be293aad0561ce2a7e3685139966df33442b21c383b8df1919add6c741bf8b26"
+    }
+  ],
+  "plan_sha256": "58428fe114d9c20f35b5f0422dab3070a170cc9b8420cf8567a14016c251b81c",
+  "prepared_aliases": [
+    "docs/plans/20261109_g6_cloud_development_v1/development-plan.json",
+    "docs/plans/20261109_g6_cloud_development_v2/development-plan.json",
+    "docs/verification/20261109_g6_cloud_entry_v1/prepared-inputs/development-plan.json"
+  ],
+  "prior_local_vectors_missing_token_count": 132,
+  "raw_exposure_files": 591,
+  "raw_target_or_context_overlap": 0,
+  "real_calls_this_review": 0,
+  "telemetry": {
+    "planning": {
+      "attempts": 60,
+      "invalid_responses": 0,
+      "mean_known_tokens": 3036.016666666667,
+      "mean_latency_ms": 8477.8411520662,
+      "mean_unmetered_reservation": 0,
+      "p95_latency_ms": 10265.297417005058
+    },
+    "preference": {
+      "attempts": 29,
+      "invalid_responses": 1,
+      "mean_known_tokens": 2177.310344827586,
+      "mean_latency_ms": 3890.21256899989,
+      "mean_unmetered_reservation": 0,
+      "p95_latency_ms": 4583.38100000401
+    },
+    "reactive": {
+      "attempts": 120,
+      "invalid_responses": 2,
+      "mean_known_tokens": 3780.358333333333,
+      "mean_latency_ms": 2684.667209716887,
+      "mean_unmetered_reservation": 0,
+      "p95_latency_ms": 4163.216999993892
+    },
+    "retrieval": {
+      "attempts": 132,
+      "invalid_responses": 0,
+      "mean_known_tokens": 0,
+      "mean_latency_ms": 49.30293402999682,
+      "mean_unmetered_reservation": 1162.2575757575758,
+      "p95_latency_ms": 49.354167000274174
+    }
+  },
+  "unique_development_contexts": 6,
+  "unique_development_targets": 2
+}

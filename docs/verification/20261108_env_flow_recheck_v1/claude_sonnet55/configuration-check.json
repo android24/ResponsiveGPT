@@ -1,0 +1,45 @@
+{
+  "chat_endpoint": {
+    "host": "api.jiekou.ai",
+    "path": "/openai",
+    "port": null,
+    "route_query": [],
+    "scheme": "https"
+  },
+  "credential_configured": true,
+  "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "embedding_endpoint": {
+    "host": "localhost",
+    "path": "/",
+    "port": 11434,
+    "route_query": [],
+    "scheme": "http"
+  },
+  "embedding_model": "nomic-embed-text",
+  "generation": {
+    "effort": "medium",
+    "thinking_type": "between_tools"
+  },
+  "inference_calls": 0,
+  "manifest_sha256": "5fa285036bad8519db6ba60e40e3ef193f2c173bbf629f85302d2727fe85cb92",
+  "model": "claude-sonnet-5-5",
+  "model_key": "CLAUDE_MODEL",
+  "native_endpoint": {
+    "host": "api.jiekou.ai",
+    "path": "/anthropic",
+    "port": null,
+    "route_query": [],
+    "scheme": "https"
+  },
+  "precedence": [
+    ".env",
+    "config/accounts.local.json",
+    "process environment"
+  ],
+  "preparation_network_calls": 0,
+  "profile_key": "CLAUDE_PROFILE",
+  "profile_path": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/config/cloud_backbones_v1/claude_sonnet55.json",
+  "profile_sha256": "0415f2cdde906a593f1d7b5678f65784ec7c174684b00da4247c3891c0382e55",
+  "targets_in_authorization": false,
+  "transport": "anthropic_messages"
+}

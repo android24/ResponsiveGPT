@@ -1,0 +1,298 @@
+{
+  "finalized_at": "2026-11-24T04:14:43.613183+08:00",
+  "status": "STOPPED_PROVIDER_ACCOUNT_RECOVERY_REQUIRED",
+  "live_evidence_manifest": {
+    "path": "docs/verification/20261123_g6_cloud_live_v10/manifest.json",
+    "sha256": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2"
+  },
+  "provider_failure_review": {
+    "path": "docs/verification/20261123_g6_cloud_live_v10/provider-account-stop-review.json",
+    "sha256": "2814743375e13a90627df30e70fe3ba91f394320b43c188541a8f6bcb0f1ab7b"
+  },
+  "cumulative_review": {
+    "path": "docs/verification/20261123_g6_cloud_live_v10/cumulative-content-review.json",
+    "sha256": "a620edccd9c63660e30381d1ce9c8146c5d6b744029915ecd542cd2add751239"
+  },
+  "development_interpretation": {
+    "path": "docs/verification/20261123_g6_cloud_live_v10/development-interpretation.json",
+    "sha256": "19561ce65837d0528004ffce8eb2c23e7fc999f8a39bd0af8b6c16066bb6b7c6"
+  },
+  "remaining_inventory": [
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "evaluation_initial": {
+        "ego_speed_mps": 15.708186,
+        "gap_m": 51.522542,
+        "lead_speed_mps": 17.376946,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 18.953045,
+          "gap_m": 47.50458,
+          "lead_speed_mps": 15.154294,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "direct",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "transparent",
+        "users": [
+          "controlled-dev-cloud-v7-0006"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v10",
+      "unit_id": "dev-cloud-v7-0006"
+    },
+    {
+      "arm": "full",
+      "evaluation_initial": {
+        "ego_speed_mps": 15.708186,
+        "gap_m": 51.522542,
+        "lead_speed_mps": 17.376946,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 18.953045,
+          "gap_m": 47.50458,
+          "lead_speed_mps": 15.154294,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-dev-cloud-v7-0006"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0006__full__v10",
+      "unit_id": "dev-cloud-v7-0006"
+    },
+    {
+      "arm": "fixed_profile",
+      "evaluation_initial": {
+        "ego_speed_mps": 18.756083,
+        "gap_m": 33.603957,
+        "lead_speed_mps": 17.873509,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 20.14379,
+          "gap_m": 37.479366,
+          "lead_speed_mps": 20.91264,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "direct",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "transparent",
+        "users": [
+          "controlled-dev-cloud-v7-0007"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0007__fixed_profile__v10",
+      "unit_id": "dev-cloud-v7-0007"
+    },
+    {
+      "arm": "full_history_direct",
+      "evaluation_initial": {
+        "ego_speed_mps": 18.756083,
+        "gap_m": 33.603957,
+        "lead_speed_mps": 17.873509,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 20.14379,
+          "gap_m": 37.479366,
+          "lead_speed_mps": 20.91264,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "direct",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "transparent",
+        "users": [
+          "controlled-dev-cloud-v7-0007"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0007__full_history_direct__v10",
+      "unit_id": "dev-cloud-v7-0007"
+    },
+    {
+      "arm": "transparent_update",
+      "evaluation_initial": {
+        "ego_speed_mps": 18.756083,
+        "gap_m": 33.603957,
+        "lead_speed_mps": 17.873509,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 20.14379,
+          "gap_m": 37.479366,
+          "lead_speed_mps": 20.91264,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "direct",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "transparent",
+        "users": [
+          "controlled-dev-cloud-v7-0007"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0007__transparent_update__v10",
+      "unit_id": "dev-cloud-v7-0007"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "evaluation_initial": {
+        "ego_speed_mps": 18.756083,
+        "gap_m": 33.603957,
+        "lead_speed_mps": 17.873509,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 20.14379,
+          "gap_m": 37.479366,
+          "lead_speed_mps": 20.91264,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "direct",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "transparent",
+        "users": [
+          "controlled-dev-cloud-v7-0007"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v10",
+      "unit_id": "dev-cloud-v7-0007"
+    },
+    {
+      "arm": "full",
+      "evaluation_initial": {
+        "ego_speed_mps": 18.756083,
+        "gap_m": 33.603957,
+        "lead_speed_mps": 17.873509,
+        "previous_accel_mps2": 0.0
+      },
+      "public_execution": {
+        "feedback_program": "P1",
+        "initial": {
+          "ego_speed_mps": 20.14379,
+          "gap_m": 37.479366,
+          "lead_speed_mps": 20.91264,
+          "previous_accel_mps2": 0.0
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 600,
+          "max_tokens": 2000000,
+          "stop_on_unresolved": true
+        },
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-dev-cloud-v7-0007"
+        ]
+      },
+      "slot_id": "dev-cloud-v7-0007__full__v10",
+      "unit_id": "dev-cloud-v7-0007"
+    }
+  ],
+  "remaining_inventory_status": "INVENTORY_ONLY_NOT_NEW_EXECUTABLE_PLAN_OR_AUTHORIZATION",
+  "remaining_original_per_slot_caps": {
+    "max_attempts": 600,
+    "max_tokens": 2000000,
+    "max_wall_time_s": 1800
+  },
+  "remaining_ceiling_if_new_plan_approved": {
+    "attempts": 4200,
+    "tokens": 14000000,
+    "wall_seconds": 12600
+  },
+  "current_cumulative_cost": {
+    "attempts": 9919,
+    "known_plus_reserved_tokens": 28927055,
+    "wall_seconds": 33350.95298154204
+  },
+  "automatic_top_up_or_unknown_retry": false
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "backbone_generalization_assessment_v1",
+  "status": "SEALED_ASSESSMENT_NOT_EXECUTION",
+  "files": {
+    "assessment.json": "b77c22e3f6799b31297205c140ff7ecaced1b0b5e39ae2d088d5a36fb1f30fe1",
+    "README.md": "9e61c1bb5d91f0f5ac20a063597af565575f0ccef75107c5c4d32bdb8c24d338"
+  }
+}

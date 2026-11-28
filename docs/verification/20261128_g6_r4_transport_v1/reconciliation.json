@@ -1,0 +1,173 @@
+{
+  "prior_entry": {
+    "sha256": "a64b3de41123aed38120a208462c8a4ad69621a60d68bc32f9e833ec065d9bb9",
+    "members": 214
+  },
+  "prior_live": {
+    "sha256": "f81f32779ebf770b40e893c5593f3dae330d29622ba51cdb8ff91fe94c6fe410",
+    "members": 321
+  },
+  "scope_refusals": 7,
+  "source_files": 225,
+  "matched_ledger_ids": [
+    {
+      "arm": "fixed_profile",
+      "fast": 180,
+      "slow": 90,
+      "embedding_excluded": 186
+    },
+    {
+      "arm": "full_history_direct",
+      "fast": 180,
+      "slow": 98,
+      "embedding_excluded": 186
+    },
+    {
+      "arm": "transparent_update",
+      "fast": 180,
+      "slow": 90,
+      "embedding_excluded": 186
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "fast": 180,
+      "slow": 90,
+      "embedding_excluded": 186
+    },
+    {
+      "arm": "full",
+      "fast": 180,
+      "slow": 98,
+      "embedding_excluded": 186
+    }
+  ],
+  "loopback_cases": {
+    "dns_error": [
+      [
+        [
+          "dns",
+          "failed",
+          0.07
+        ]
+      ]
+    ],
+    "fallback": [
+      [
+        [
+          "dns",
+          "completed",
+          0.175
+        ],
+        [
+          "tcp",
+          "failed",
+          5001.119
+        ],
+        [
+          "tcp",
+          "completed",
+          0.163
+        ],
+        [
+          "tls_handshake",
+          "completed",
+          3.035
+        ]
+      ]
+    ],
+    "post_connect_close": [
+      [
+        [
+          "dns",
+          "completed",
+          0.217
+        ],
+        [
+          "tcp",
+          "completed",
+          0.209
+        ],
+        [
+          "tls_handshake",
+          "completed",
+          3.141
+        ]
+      ]
+    ],
+    "reuse": [
+      [
+        [
+          "dns",
+          "completed",
+          0.209
+        ],
+        [
+          "tcp",
+          "completed",
+          0.194
+        ],
+        [
+          "tls_handshake",
+          "completed",
+          5.934
+        ]
+      ],
+      []
+    ],
+    "tcp_error": [
+      [
+        [
+          "dns",
+          "completed",
+          0.217
+        ],
+        [
+          "tcp",
+          "failed",
+          5001.109
+        ]
+      ]
+    ],
+    "tls_error": [
+      [
+        [
+          "dns",
+          "completed",
+          0.174
+        ],
+        [
+          "tcp",
+          "completed",
+          0.191
+        ],
+        [
+          "tls_handshake",
+          "failed",
+          2.599
+        ]
+      ]
+    ],
+    "tls_timeout": [
+      [
+        [
+          "dns",
+          "completed",
+          0.17
+        ],
+        [
+          "tcp",
+          "completed",
+          0.153
+        ],
+        [
+          "tls_handshake",
+          "failed",
+          5001.416
+        ]
+      ]
+    ]
+  },
+  "loopback_sdk_attempts": 8,
+  "real_cloud_dispatches": 0,
+  "prior_cloud_reservation": 19629
+}

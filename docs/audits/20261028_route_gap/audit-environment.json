@@ -1,0 +1,21 @@
+{
+  "recorded_at": "2026-10-29T00:08:40.888024+08:00",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]",
+  "python_executable": "/opt/anaconda3/bin/python",
+  "system": "Darwin",
+  "release": "25.6.0",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.8.4",
+    "openai": "2.21.0",
+    "gymnasium": null,
+    "highway-env": null,
+    "tiktoken": "0.12.0"
+  },
+  "git_head": "245c2c8174022ec93c3a68ff7285f10fdea37116",
+  "test_command": "MPLCONFIGDIR=/private/tmp/responsivegpt-audit-20261028 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src /opt/anaconda3/bin/python -u docs/audits/20261028_route_gap/audit.py",
+  "note": "Rerun offline tests; native simulator runtime is a separately isolated historical environment."
+}

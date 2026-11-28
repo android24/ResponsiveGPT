@@ -1,0 +1,180 @@
+{
+  "annotation_slots": [
+    {
+      "dataset": "highd",
+      "slot": 1,
+      "tasks": 11934,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    },
+    {
+      "dataset": "highd",
+      "slot": 2,
+      "tasks": 11934,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    },
+    {
+      "dataset": "ind",
+      "slot": 1,
+      "tasks": 9141,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    },
+    {
+      "dataset": "ind",
+      "slot": 2,
+      "tasks": 9141,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    },
+    {
+      "dataset": "round",
+      "slot": 1,
+      "tasks": 5592,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    },
+    {
+      "dataset": "round",
+      "slot": 2,
+      "tasks": 5592,
+      "identity_present": false,
+      "action_labels": 0,
+      "risk_labels": 0
+    }
+  ],
+  "gpt_usage": {
+    "responsivegpt_full/reactive/tokens": 182416,
+    "responsivegpt_full/reactive/attempts": 48,
+    "responsivegpt_full/planning/tokens": 45983,
+    "responsivegpt_full/planning/attempts": 14,
+    "dilu_style_memory/reactive/tokens": 155101,
+    "dilu_style_memory/reactive/attempts": 48,
+    "dilu_style_memory/planning/tokens": 0,
+    "dilu_style_memory/planning/attempts": 0
+  },
+  "pilot_eligibility_flags": [
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__highd__balanced__responsivegpt_fu__2bf0ed38",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    },
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__highd__balanced__dilu_style_froze__3b497462",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    },
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__ind__balanced__responsivegpt_full__7b331f98",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    },
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__ind__balanced__dilu_style_frozen__7398a832",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    },
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__round__balanced__responsivegpt_fu__758664f5",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    },
+    {
+      "job": "action_backbone_acceptance_gpt_responsivegpt_bsse_v30__round__balanced__dilu_style_froze__18008761",
+      "limit": 2,
+      "enabled": false,
+      "profile_frozen_during_evaluation": false,
+      "pilot_limited": false,
+      "formal_inference_eligible": true,
+      "execution_limit": 2
+    }
+  ],
+  "profile_adaptation": {
+    "jobs": 180,
+    "adaptive_jobs": 90,
+    "final_base_risk_values": [
+      1.0
+    ]
+  },
+  "planning_shared_cluster_reanalysis": [
+    {
+      "treatment": "planning_interval_no_peek",
+      "num_pairs": 2700,
+      "num_clusters": 122,
+      "baseline_mean": 0.08948481951007645,
+      "treatment_mean": 0.034762613012065374,
+      "mean_delta": -0.05472220649801107,
+      "bootstrap_ci_low": -0.07131122237984078,
+      "bootstrap_ci_high": -0.039851380674335746
+    },
+    {
+      "treatment": "planning_interval_peek",
+      "num_pairs": 2700,
+      "num_clusters": 122,
+      "baseline_mean": 0.08948481951007645,
+      "treatment_mean": 0.15045110030336184,
+      "mean_delta": 0.06096628079328539,
+      "bootstrap_ci_low": 0.04550148258178956,
+      "bootstrap_ci_high": 0.08067464614671756
+    },
+    {
+      "treatment": "planning_adaptive_peek",
+      "num_pairs": 2700,
+      "num_clusters": 122,
+      "baseline_mean": 0.08948481951007645,
+      "treatment_mean": 0.1177358603095943,
+      "mean_delta": 0.02825104079951786,
+      "bootstrap_ci_low": 0.020357669955321317,
+      "bootstrap_ci_high": 0.037568064578497914
+    }
+  ],
+  "archived_profile_utility_not_reestimated": [
+    {
+      "metric": "offline_profile_utility",
+      "direction": "higher_is_better",
+      "fixed_profile_mean": "0.810501",
+      "adaptive_profile_mean": "0.809835",
+      "mean_delta": "-0.000666",
+      "relative_delta": "-0.0008",
+      "bootstrap_ci95": "[-0.004141, 0.003380]",
+      "improved_seeds": "4",
+      "degraded_seeds": "6",
+      "ties": "0",
+      "holm_sign_p": "1.000000",
+      "holm_wilcoxon_p": "1.000000",
+      "evidence_status": "inconclusive",
+      "primary_inference": "order_seed_cluster_bootstrap_ci",
+      "num_order_seeds": "10"
+    }
+  ],
+  "actual_budget_match": {
+    "cells": 9,
+    "cells_within_archived_5pct_rule": 0
+  }
+}

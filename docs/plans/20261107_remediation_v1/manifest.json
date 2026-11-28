@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "plan_id": "responsivegpt_remediation_20261107_v1",
+  "sealed_at": "2026-11-07T10:39:35.031499+08:00",
+  "scope": "all plan baseline files except manifest itself; implementation status lives in external registry; revise by new version",
+  "hash_algorithm": "SHA-256",
+  "files": {
+    "README.md": "eceaad01efc679e8fc2169a3457b87bba2640a391cb2917a4de19fa057ab4542",
+    "architecture-matrix.csv": "4452ffaa982450311910c5691533954f7dede8d05e793b24bdf8689818da743c",
+    "before/docs/plans/20261028_execution/README.md": "4cd3a39c7ddf3b5283bdaf458c3a6434332ff54d7e822fd9f4f4c53ebb0298cf",
+    "before/docs/plans/20261028_execution/acceptance-registry.json": "7accb736f6648263d813a9dd6269a4f4aae117046e2b91a5401bc005a7a86d02",
+    "before/docs/plans/20261028_execution/execution-log.md": "f49ff8401d28e16e42454e5985f493a2a0c65873cada71c2eb7ab1415c84f36e",
+    "before/docs/plans/20261028_execution/scope-alignment-review.md": "890ce6613c6735c617d79a225846f8cf13549bfc82cff0368ca29f463c36d858",
+    "build_plan.py": "5501e0de0d195fc6f239bf048e6b025d0d2823cfe993a219e481bf0ef5d5a36c",
+    "commands.json": "2d79e3538c2c8b44ce5f36feb7289167b40b9be5dfa060f47ea23f6bc2441c15",
+    "finalize.py": "88821ca06db65489d59c97e06b607efd1ee5536bba97eb96d6175fbdfc5b2d73",
+    "gates-after.json": "670c377bb32fe93db866287f97b9755cded2428dc4f144a3ed28eb5bc97ce34d",
+    "gates-before.json": "670c377bb32fe93db866287f97b9755cded2428dc4f144a3ed28eb5bc97ce34d",
+    "git-status-before.txt": "b8fee306089e823f3283ee2da4b1d62b5b5ce887acc5ec14acddd6b725b1a532",
+    "input-provenance.json": "70af1a8b093a067e0edfcc7a506b1a3b6fb2beb4caa17f8231b0f14533dcec04",
+    "issue-matrix.csv": "c9659c98537e701fe989309faf26d235e9993c7ddeae877702c17d56983f177c",
+    "prepare.py": "247e04e4076a851efc548985fde493aa2f575348c6aeba6adbfc001ea1cdf49e",
+    "repair-plan.json": "08d96aa3e8811f79f4204d2da66b47b8da31b077da2d110007571e6c09df06c4",
+    "validate_plan.py": "faf240fe580d396de3d3bb9bee012b3264b3a424c498b14d01d69b55bc6b8a39",
+    "verification.json": "63a84c66a326ee8b73db66a3225f55cefc231a1703e5bc2b898d9492440f9a64"
+  }
+}

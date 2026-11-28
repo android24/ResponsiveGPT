@@ -1,0 +1,84 @@
+{
+  "scope": "engineering content review",
+  "criteria": {
+    "DEV-01": "同一工程单位的五臂分别完成 600 帧适配与 300 帧冻结，12 个反馈机会及到达时钟逐臂相同。各臂相对已验收轨迹的逐帧执行、控制风险和物理结果一致。持久更新数依次为 0、8、8、8、1。仅 Full 安装候选写入器。五臂共享预算和请求记账规则。",
+    "DEV-02": "确定性生成器从登记时的曝光快照独立复现该开发单位的目标和三个环境指纹。与已知 25 个目标、75 个环境以及 256 单位候选池交叉核对，交集为空。工程夹具已计入曝光。正式样本量未指定。",
+    "DEV-03": "独立固定窗口评价器的源码哈希与先前 PASS 记录一致。全量回归覆盖三个物理目标可区分、必要制动、安静轨迹舒适度不可区分及无效窗口。逐条复算 Full 的八个窗口。逐项检查慢进程的八个任务，窗口凭据只含方法、输入和结果摘要；未发现隐藏目标或评分字段。冻结期每臂四条模拟反馈全部截留。",
+    "DEV-07": "保留历史 35 槽终态和正式 NO_GO 决策。登记本包监督进程检查中断、共用 runner 指纹触发的八项历史回归错误、修正后的 635 项通过和本地五臂结果。真实草案 v2 保留 v1 的单位、目标、顺序与预算，方法与实际入口可追溯。批准新清单前真实派发为零。"
+  },
+  "legacy_base": {
+    "path": "src/responsivegpt/application/g6_cloud_runner.py",
+    "sha256": "9f140c784cdc4c7e657d256550d7fa258e1818f59bb1d428fa38aa6344dc3042"
+  },
+  "changed_preexisting_sources": [
+    "src/responsivegpt/application/g6_cloud_contract.py",
+    "src/responsivegpt/interface/g6_cloud_development.py"
+  ],
+  "reviewed_final_sources": [
+    {
+      "path": "src/responsivegpt/application/g6_cloud_contract.py",
+      "sha256": "3d7a81d45eff465eda91ebbad33694a6fd99219563753e3b653332a25147d21d"
+    },
+    {
+      "path": "src/responsivegpt/application/g6_cloud_runner.py",
+      "sha256": "9f140c784cdc4c7e657d256550d7fa258e1818f59bb1d428fa38aa6344dc3042"
+    },
+    {
+      "path": "src/responsivegpt/application/g6_window_candidate.py",
+      "sha256": "e8b3547424bc8c1c5a977c881be25612cbae26420eaf6a430afd8104556585c1"
+    },
+    {
+      "path": "src/responsivegpt/application/g6_window_cloud_runner.py",
+      "sha256": "a767eabe3e9006c109a89309b64e2cfc0ab8c6081ffeabe8d570ad04d275f36d"
+    },
+    {
+      "path": "src/responsivegpt/interface/g6_cloud_development.py",
+      "sha256": "356f0bf2987ec2b30546957af15031dde21e95a1f47bdd12739f179c4afbfe68"
+    },
+    {
+      "path": "tests/test_g6_window_candidate.py",
+      "sha256": "cbf3e802eb9212612367be0edc973c42dc2d1d92b399406cd54f06be35e75a0d"
+    }
+  ],
+  "slow_packets_checked": 8,
+  "distinct_feedback_checked": 8,
+  "qualification_fields": [
+    "input_hash",
+    "method_hash",
+    "result_hash"
+  ],
+  "prior_archive": {
+    "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/before/impact.json",
+    "sha256": "3e266ba120b8934a359416db0aa57a81588e3e79c5b115abce56fa7f3ec7277f"
+  },
+  "verified": [
+    {
+      "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/verification-final.json",
+      "sha256": "0a006cc2553da33c3909a51e4cdd8948e785bb2e0f8e8910fbc783892cf73c78"
+    },
+    {
+      "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/final-bridge/negative-controls.json",
+      "sha256": "51ca5c8bb2337fc09533044130c9815f2a83e2edde570b59c2ca783173fef855"
+    },
+    {
+      "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/full-regression/result.json",
+      "sha256": "b6d99ffda185f6f6a02ee5c0373316618d5142f8cccbc725b4dc5faf0d76c9df"
+    },
+    {
+      "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/draft-audit.json",
+      "sha256": "ebe487167694fa5e90933ded893d1c0616fb40b91d8230ae1189a2a2b0aaac2e"
+    },
+    {
+      "path": "docs/verification/20261127_g6_r4_cloud_entry_v1/draft-check.json",
+      "sha256": "8addfb0c6955faeea9f67b9fa004b2bb20b276f36168b26fba1a11ef263c0a70"
+    },
+    {
+      "path": "docs/plans/20261028_execution/protocol-freeze.json",
+      "sha256": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211"
+    },
+    {
+      "path": "docs/plans/20261028_execution/acceptance-criteria.csv",
+      "sha256": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a"
+    }
+  ]
+}

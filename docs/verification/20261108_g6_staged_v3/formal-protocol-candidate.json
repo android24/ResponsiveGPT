@@ -1,0 +1,23 @@
+{
+  "status": "UNFROZEN_G6_STAGED_CANDIDATE",
+  "formal_protocol_frozen": false,
+  "method_version": "responsivegpt_risk_conditioned_feedback_v1",
+  "stage_protocol": "600 source frames online adaptation + 300 frozen evaluation, one run/DB/ledger, continuous source clock",
+  "learning_feedback_limit": 8,
+  "evaluation_feedback": "withheld",
+  "candidate_primary_metric": "g6_staged_fixed_behavior_v3 wrapping original W0 physical windows",
+  "unused_pool_manifest": "docs/plans/20261108_g6_holdout_pool_v1/manifest.json",
+  "unused_pool_manifest_sha256": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+  "candidate_capacity_not_N": 256,
+  "selection": "first independently justified N, identically for all methods",
+  "formal_N": null,
+  "model_and_generation_settings": null,
+  "delta_star": null,
+  "safety_margin": null,
+  "formal_request_budget": null,
+  "formal_token_budget": null,
+  "formal_wall_budget": null,
+  "formal_run_manifest": null,
+  "real_model_paired_variance": null,
+  "not_authorization": "Engineering/candidate pool metadata is not a paid or formal run authorization."
+}

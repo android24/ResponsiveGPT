@@ -1,0 +1,118 @@
+{
+  "arms": [
+    {
+      "arm": "fixed_profile",
+      "run_id": "dbb101d1f51a4c2db8aef4837c18ef8a",
+      "frames": 900,
+      "frozen_checks": 300,
+      "evaluation_deliveries_withheld": 4,
+      "persistent_updates": 0,
+      "attempts": 456,
+      "known_tokens": 2700,
+      "embedding_reservation": 225180,
+      "unmetered_embeddings": 186,
+      "unresolved": 0,
+      "worker_clean": true
+    },
+    {
+      "arm": "full_history_direct",
+      "run_id": "1219a68cf551448d900b6f7e1d13e8b1",
+      "frames": 900,
+      "frozen_checks": 300,
+      "evaluation_deliveries_withheld": 4,
+      "persistent_updates": 8,
+      "attempts": 464,
+      "known_tokens": 2780,
+      "embedding_reservation": 225180,
+      "unmetered_embeddings": 186,
+      "unresolved": 0,
+      "worker_clean": true
+    },
+    {
+      "arm": "transparent_update",
+      "run_id": "b8680fc57294419997727ac6313ca2a2",
+      "frames": 900,
+      "frozen_checks": 300,
+      "evaluation_deliveries_withheld": 4,
+      "persistent_updates": 8,
+      "attempts": 456,
+      "known_tokens": 2700,
+      "embedding_reservation": 225180,
+      "unmetered_embeddings": 186,
+      "unresolved": 0,
+      "worker_clean": true
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "run_id": "11fb894f405844b4a9336063c3bfb993",
+      "frames": 900,
+      "frozen_checks": 300,
+      "evaluation_deliveries_withheld": 4,
+      "persistent_updates": 8,
+      "attempts": 456,
+      "known_tokens": 2700,
+      "embedding_reservation": 225180,
+      "unmetered_embeddings": 186,
+      "unresolved": 0,
+      "worker_clean": true
+    },
+    {
+      "arm": "full",
+      "run_id": "c7457b3f46f2400ea66360310ceb2fff",
+      "frames": 900,
+      "frozen_checks": 300,
+      "evaluation_deliveries_withheld": 4,
+      "persistent_updates": 1,
+      "attempts": 464,
+      "known_tokens": 2780,
+      "embedding_reservation": 225180,
+      "unmetered_embeddings": 186,
+      "unresolved": 0,
+      "worker_clean": true,
+      "window_count": 8,
+      "window_validations": 71,
+      "slow_tasks": [
+        [
+          1,
+          "held"
+        ],
+        [
+          2,
+          "held"
+        ],
+        [
+          3,
+          "held"
+        ],
+        [
+          4,
+          "held"
+        ],
+        [
+          5,
+          "committed"
+        ],
+        [
+          1,
+          "held"
+        ],
+        [
+          2,
+          "held"
+        ],
+        [
+          3,
+          "held"
+        ]
+      ],
+      "consumed": 5,
+      "pending": 3
+    }
+  ],
+  "physical_frames": 4500,
+  "frozen_checks": 1500,
+  "local_attempts": 2296,
+  "known_fixture_tokens": 13660,
+  "embedding_reservations": 1125900,
+  "external_requests": 0
+}

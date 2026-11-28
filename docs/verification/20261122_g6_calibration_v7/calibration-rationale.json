@@ -1,0 +1,98 @@
+{
+  "status": "PROPOSED_CALIBRATION_DESIGN",
+  "independent_units": 7,
+  "formal_n": null,
+  "basis": "Smallest n whose marginal normal-theory 95% SD upper limit is at most twice observed s. This is an engineering calibration precision choice.",
+  "assumptions": [
+    "independent units",
+    "approximately normal paired differences",
+    "complete pairs needed for this SD calculation"
+  ],
+  "missingness": "Retain all seven units and all arms. If pairs are incomplete, retain identified intervals, report eligible variance coverage and do not top up by observed outcomes.",
+  "design_grid": [
+    {
+      "units": 2,
+      "degrees_of_freedom": 1,
+      "marginal_95_sd_upper_multiplier": 15.947239402183659,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 63.8281536756102
+    },
+    {
+      "units": 3,
+      "degrees_of_freedom": 2,
+      "marginal_95_sd_upper_multiplier": 4.415396442701798,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 8.916218468101471
+    },
+    {
+      "units": 4,
+      "degrees_of_freedom": 3,
+      "marginal_95_sd_upper_multiplier": 2.9200085441242387,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 4.7359853960996965
+    },
+    {
+      "units": 5,
+      "degrees_of_freedom": 4,
+      "marginal_95_sd_upper_multiplier": 2.372355691409756,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 3.459547641298184
+    },
+    {
+      "units": 6,
+      "degrees_of_freedom": 5,
+      "marginal_95_sd_upper_multiplier": 2.0892574629617275,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 2.860944854404564
+    },
+    {
+      "units": 7,
+      "degrees_of_freedom": 6,
+      "marginal_95_sd_upper_multiplier": 1.9154283001981838,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 2.515510886340683
+    },
+    {
+      "units": 8,
+      "degrees_of_freedom": 7,
+      "marginal_95_sd_upper_multiplier": 1.7971507316515405,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 2.2904831705949737
+    },
+    {
+      "units": 9,
+      "degrees_of_freedom": 8,
+      "marginal_95_sd_upper_multiplier": 1.7110158699229967,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 2.1318450231719157
+    },
+    {
+      "units": 10,
+      "degrees_of_freedom": 9,
+      "marginal_95_sd_upper_multiplier": 1.6451975743942215,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 2.01365308408741
+    },
+    {
+      "units": 11,
+      "degrees_of_freedom": 10,
+      "marginal_95_sd_upper_multiplier": 1.593071995539451,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 1.9219354626621528
+    },
+    {
+      "units": 12,
+      "degrees_of_freedom": 11,
+      "marginal_95_sd_upper_multiplier": 1.5506352969257335,
+      "four_comparison_simultaneous_95_sd_upper_multiplier": 1.8485089855214276
+    }
+  ],
+  "estimated_formal_n": null,
+  "zero_safety_margin_assessment": {
+    "margin": 0,
+    "method": "difference of two one-sided exact binomial bounds for discordant event probabilities",
+    "alpha_per_internal_bound": 0.003125,
+    "zero_discordance_upper_n256": 0.022280543008655226,
+    "minimum_control_only_events_with_zero_full_only_for_upper_below_zero": 14,
+    "mathematical_purpose": "Shows that zero observed events in both methods cannot establish a non-increase risk-difference claim under a finite-sample upper confidence rule."
+  },
+  "resource_envelope": {
+    "slots": 35,
+    "max_attempts": 21000,
+    "max_tokens": 70000000,
+    "max_wall_seconds": 63000,
+    "parallel_slots": 1,
+    "execution_processes": 2
+  },
+  "real_model_calls": 0
+}

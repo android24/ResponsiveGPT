@@ -1,0 +1,12 @@
+{
+  "status": "SEALED",
+  "schema_version": "g6_window_writer_shadow_plans_v1",
+  "sealed_at": "2026-11-27T07:56:43+08:00",
+  "files": {
+    "experiment-plan.md": "62379d08d960ed7cdca93c0eb517cd9bda958f2591c185f8427c8150bb018123",
+    "five-arm-engineering.md": "27636642047e74ede6e2d7855fe2054bd4206b1b0228288c7fd969b7be2fe7bf",
+    "ledger-recheck.md": "685fe24bc7af37a5ab2ec299aa83476246d719f3f0534bffb2b31c02ca6f1741",
+    "negative-controls.md": "633fabbb3cac45a0c3cee64a7e5734fb76cc574d24e0b5cbce750059f0daecfb",
+    "r4-handoff.md": "acbd61d63bed234c4fb2e4c3aed520bc6af0e0c3cbb7f418be2223eb20f91431"
+  }
+}

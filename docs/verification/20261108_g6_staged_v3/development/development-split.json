@@ -1,0 +1,105 @@
+{
+  "evaluation_targets_same_simulated_subject": true,
+  "formal_holdout": false,
+  "frame_split": false,
+  "independent_units": 4,
+  "units": [
+    {
+      "adaptation_groups": [
+        "4c9635d3a14d620f064ce90105264177252cfcdeb6414fd8d0af91877b6c0005",
+        "939635d7f05115c64412ebfa5a3e1ce67e5a77b19adef39a793bf07e7349d2f3"
+      ],
+      "adaptation_initial": {
+        "ego_speed_mps": 15.3,
+        "gap_m": 41.7,
+        "lead_speed_mps": 18.2,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_groups": [
+        "ffa99bda4e7d7bdb9c2069be2edec1fda3a9bd44f72c2626b224b1293f84cad0"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 17.1,
+        "gap_m": 53.3,
+        "lead_speed_mps": 19.4,
+        "previous_accel_mps2": 0.0
+      },
+      "role": "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT",
+      "target_sha256": "18f911fbefc2446f76441bedd4a4508ab54b6896e0244f791d603901765ed7eb",
+      "unit_id": "dev-01"
+    },
+    {
+      "adaptation_groups": [
+        "3c188d09f7f7f608610a8798c573a3504cb7e5b409baa65949e55b44788c1e01",
+        "09c62ca02d539057e108473024f7a7f19693d730a68a057d3ebfe2414a562e9b"
+      ],
+      "adaptation_initial": {
+        "ego_speed_mps": 18.4,
+        "gap_m": 56.2,
+        "lead_speed_mps": 20.3,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_groups": [
+        "cae2e0c69af82ca72e688d1bd7ec17bd3b821bf93119465fdc4de2c0dc5c360b"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 16.6,
+        "gap_m": 58.7,
+        "lead_speed_mps": 21.2,
+        "previous_accel_mps2": 0.0
+      },
+      "role": "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT",
+      "target_sha256": "6305802d705ab26fee93186d81ca39fe15259a2d3a45cdd6c1483064b3745088",
+      "unit_id": "dev-02"
+    },
+    {
+      "adaptation_groups": [
+        "f3eb5a11a1df6c56eaea5244bd8bd647d94a296b2286fe5d8c5604b7d3df9b35",
+        "d8b86df444f4d3c7f51f4452ad403f44d03a19070abb71ed84e50ee0fe0731fa"
+      ],
+      "adaptation_initial": {
+        "ego_speed_mps": 20.2,
+        "gap_m": 66.1,
+        "lead_speed_mps": 17.4,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_groups": [
+        "7c55197867caa70c4c4d440fb194b517f283b1f0901c333b3b78d5ea8cfb27ee"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 18.9,
+        "gap_m": 62.5,
+        "lead_speed_mps": 16.8,
+        "previous_accel_mps2": 0.0
+      },
+      "role": "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT",
+      "target_sha256": "d9bdf03b5191a95e4892304e807d1b74ccbb9fce76fcdb19d6e8530c3116cfbb",
+      "unit_id": "dev-03"
+    },
+    {
+      "adaptation_groups": [
+        "108a5afcbbd3d15a7c4b797debc18af0c7f951a7796a20b9c3b666710f71c5c9",
+        "c0d21ba1881c20d5b654ec3ebec545461567eb155ad3054272c302fd0397c7de"
+      ],
+      "adaptation_initial": {
+        "ego_speed_mps": 12.3,
+        "gap_m": 33.4,
+        "lead_speed_mps": 15.1,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_groups": [
+        "56b84ac3a620ef08adf13b576313de79b553781fefba4c1c2e953ff6df04fd9e"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 13.7,
+        "gap_m": 45.6,
+        "lead_speed_mps": 17.3,
+        "previous_accel_mps2": 0.0
+      },
+      "role": "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT",
+      "target_sha256": "2741e4e7fef41f3f821726e4b42fd5f3868718c01511a3dfb9971c32ae64d109",
+      "unit_id": "dev-04"
+    }
+  ],
+  "version": "g6_adapt_then_frozen_study_v3"
+}

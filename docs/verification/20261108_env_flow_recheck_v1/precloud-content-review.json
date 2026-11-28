@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "assessed_at": "2026-11-08T17:32:10.343009+08:00",
+  "tests": 552,
+  "old_test_methods_retained": 545,
+  "reviewed_by": "Codex / single-agent substantive source, protocol and raw-content review",
+  "scope": "Actual dotenv model/profile resolution, offline preparation and runtime drift rejection; prepare-to-run application chain and safe native error diagnostics; actual wire requests and generation identities, native usage, model mismatch/truncation/unexpected thinking failures, unknown-call non-resend and full application fast/planning/preference/step paths tested offline.",
+  "raw_scope": "40000 recorded actual execution frames and 14 current-source real process-crash/recovery cases read. Old 4x10000 replay retains its original source; unchanged dependencies and full default chat hook-inlining AST proof bridge current defaults.",
+  "unchanged": "No controller, risk, numerical feedback, preference update rule, task validator, metric, 49 criteria or formal protocol changes.",
+  "paid_calls_so_far": 0,
+  "G5": "IN_PROGRESS; legacy GPT pilot raw evidence retained, new named-backbone compatibility checks next. No scientific claim."
+}

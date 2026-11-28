@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "public_key_sources": {
+    "CLAUDE_MODEL": ".env",
+    "CLAUDE_PROFILE": ".env",
+    "QWEN_MODEL": ".env",
+    "QWEN_PROFILE": ".env",
+    "DEEPSEEK_MODEL": ".env",
+    "DEEPSEEK_PROFILE": ".env",
+    "ANTHROPIC_BASE_URL": ".env",
+    "OLLAMA_EMBED_DIGEST": ".env"
+  },
+  "shared_credential_present": true,
+  "secrets_output": false,
+  "effective_model_values": {
+    "CLAUDE_MODEL": "claude-sonnet-5-5",
+    "QWEN_MODEL": "qwen/qwen3.8-27b",
+    "DEEPSEEK_MODEL": "deepseek/deepseek-v4-pro"
+  },
+  "native_endpoint": {
+    "scheme": "https",
+    "host": "api.jiekou.ai",
+    "port": null,
+    "path": "/anthropic",
+    "route_query": []
+  }
+}

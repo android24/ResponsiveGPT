@@ -1,0 +1,40 @@
+{
+  "result": "UPDATED_PUBLIC_SETTINGS_ONLY",
+  "existing_dotenv_values_preserved": true,
+  "credential_values_preserved": true,
+  "private_config_contents_copied": false,
+  "added_public_keys": [
+    "CLAUDE_MODEL",
+    "CLAUDE_PROFILE",
+    "ANTHROPIC_BASE_URL",
+    "QWEN_MODEL",
+    "QWEN_PROFILE",
+    "DEEPSEEK_MODEL",
+    "DEEPSEEK_PROFILE",
+    "OLLAMA_EMBED_DIGEST"
+  ],
+  "public_setting_line_numbers": {
+    "CLAUDE_MODEL": 33,
+    "CLAUDE_PROFILE": 34,
+    "ANTHROPIC_BASE_URL": 35,
+    "QWEN_MODEL": 36,
+    "QWEN_PROFILE": 37,
+    "DEEPSEEK_MODEL": 38,
+    "DEEPSEEK_PROFILE": 39,
+    "OLLAMA_EMBED_DIGEST": 40
+  },
+  "private_dotenv_sha256_after": "224d06e5757aeecd18a52dd390b763b51e7a7317e252d2f01e21c14e9ad3b53d",
+  "effective_precedence_confirmed": true,
+  "model_values": {
+    "CLAUDE_MODEL": "claude-sonnet-5-5",
+    "QWEN_MODEL": "qwen/qwen3.8-27b",
+    "DEEPSEEK_MODEL": "deepseek/deepseek-v4-pro"
+  },
+  "endpoint_identity": {
+    "scheme": "https",
+    "host": "api.jiekou.ai",
+    "port": null,
+    "path": "/anthropic",
+    "route_query": []
+  }
+}

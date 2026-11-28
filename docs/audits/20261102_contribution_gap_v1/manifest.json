@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "audit_id": "20261102_contribution_gap_v1",
+  "sealed_at_utc": "2026-11-02T14:28:08.303449+00:00",
+  "scope": "New review bundle and historical documentation snapshots; old evidence untouched",
+  "artifacts": [
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/README.md",
+      "sha256": "e9ed4f60a2f22b4e5aa2cf27b44022adbb18d723eab08bed6a8b69e416ed5146"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/audit-results.json",
+      "sha256": "77afd6960781fb70bf6d401cfc8cb255c433d17aad8ce14efe584a0d76c4b5a0"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/audit.py",
+      "sha256": "fc95207cda0110566bca1ce9c4e938972ae2d4c738f9a1bcc4faeb19ddd7e26e"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/cleanup-disposition.csv",
+      "sha256": "adf818ebf9329fc261a16dee021ae4c344e7498fd2f3f6d4a0ee1b3d794e6dfb"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/commands.json",
+      "sha256": "51aad22d95a4bf8d33a9ad6ee67e93ed7a76389c24a1bb60d24eaa1d8adb8217"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/execution-log-before.md",
+      "sha256": "8f78a6dc1ca8a8d606b8d8004cb86781c4f03ed946e7e0e20af6635a4628e697"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/input-provenance.json",
+      "sha256": "fa1ab6396a0c09026f2dfaf5e1245b530b7ffa77b6b5714dd64a0ea0afa899a9"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/mechanism-probes.json",
+      "sha256": "15fdc968e5a063461ec343cba9f1cbc50d90baff7da4d089cd3c959855fc0ccb"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/protected-before.json",
+      "sha256": "f552cd17458708225750b89a7e18394556f8dc6de6e0922b1adfad1257b53110"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/registration-verification.json",
+      "sha256": "862c7aefbb56c17c4b86598b7d6c451b50892ddab8e43fd60f4b6a529ea625aa"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/registry-before.json",
+      "sha256": "7324f7e04a83a469dd266b3a25606368d1faf2bfaf573c15e15261ae5dc276e8"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/seal.py",
+      "sha256": "0fe7dc885b851a4a76f1883d87de7f4b182f64a6f25d7027e6af728a8ebefc78"
+    },
+    {
+      "path": "docs/audits/20261102_contribution_gap_v1/source-identity.json",
+      "sha256": "e07c389f55efa9ed56b69512cf49beafc43c3f7f9712c77a61c66d2444a0a607"
+    },
+    {
+      "path": "docs/reference/20261102_legacy_workflows/README.md",
+      "sha256": "5936e888685085aaf55cafa84b7b906b493d6c253453419132716d5935cbc0a4"
+    },
+    {
+      "path": "docs/reference/20261102_legacy_workflows/README.original.md",
+      "sha256": "622952db248eade0caf36efb5c256bc71d2305618616db2ffbac38e3d8b74184"
+    },
+    {
+      "path": "docs/reference/20261102_legacy_workflows/experiments.original.md",
+      "sha256": "e4a35937836f2a5de5c9bfb2ab19b8ce7636687bf97094d0609353fe0cbbd9e5"
+    }
+  ],
+  "live_entry_hashes_at_seal": {
+    "README.md": "ee37c224dac92a95a0aa0255d601c08f0c2ad0aff6ae4903ce14888cb4b8446d",
+    "src/responsivegpt/experiments/README.md": "63293b85d22df8c4b7f9c06b8d5ac97bd45a83bdf1afe4c600f2dd0cf90ef0b8"
+  }
+}

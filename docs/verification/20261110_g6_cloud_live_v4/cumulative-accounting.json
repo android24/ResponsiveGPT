@@ -1,0 +1,35 @@
+{
+  "cumulative_v3_v4": {
+    "attempts": 1361,
+    "known_plus_reserved_tokens": 3784901,
+    "wall_seconds": 5557
+  },
+  "completed_slots_by_unit": {
+    "dev-cloud-v1-0001": 1
+  },
+  "complete_same_version_paired_units": [],
+  "prior_v3_unresolved_attempt": "054c5684c27040368db5df82dfe2e485",
+  "prior_v3_unresolved_reserved_tokens": 26693,
+  "historical_v2_unresolved_reserved_tokens": 14387,
+  "transport_errors": {
+    "dev-cloud-v1-0001__respond_pattern_plus_transparent": [
+      {
+        "attempt_id": "73f81bb957334f31ab73953866a26439",
+        "exception_classes": [
+          "APITimeoutError",
+          "ReadTimeout",
+          "ReadTimeout",
+          "TimeoutError"
+        ]
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {
+    "dev-cloud-v1-0001__transparent_update": {
+      "store_sha256": "63f8d0c6ce63e81f97795e4e1dfe60ca896c1ceaecc33d998371baa7378219fb",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "scientific_support": "NOT_EVALUATED"
+}

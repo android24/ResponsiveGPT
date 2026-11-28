@@ -1,0 +1,37 @@
+{
+  "result": "PASS",
+  "changed_source_files": [
+    "src/responsivegpt/application/g6_cloud_contract.py",
+    "src/responsivegpt/interface/g6_cloud_development.py"
+  ],
+  "g0_g5": [
+    {
+      "stage": "G0",
+      "source_files_unchanged": 0
+    },
+    {
+      "stage": "G1",
+      "source_files_unchanged": 1
+    },
+    {
+      "stage": "G2",
+      "source_files_unchanged": 265
+    },
+    {
+      "stage": "G3",
+      "source_files_unchanged": 265
+    },
+    {
+      "stage": "G4",
+      "source_files_unchanged": 265
+    },
+    {
+      "stage": "G5",
+      "source_files_unchanged": 265
+    }
+  ],
+  "method_controller_simulator_metrics_unchanged": true,
+  "original_units": 7,
+  "split_targets_exposure_byte_identical": true,
+  "real_model_calls": 0
+}

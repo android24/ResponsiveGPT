@@ -1,0 +1,21 @@
+{
+  "status": "PASS_DEVELOPMENT_DECISION_GUARDS",
+  "checks": {
+    "source_files_unchanged": 222,
+    "historical_members_verified": 8848,
+    "all_35_terminal_labels_retained": true,
+    "active_freeze_and_criteria_unchanged": true,
+    "no_formal_run_manifest_or_authorization": true,
+    "non_executable_draft_rejected": {
+      "type": "PermissionError",
+      "reason": "A versioned development-only draft is required"
+    },
+    "unchanged_four_comparisons_and_delta": true,
+    "feedback_rows_recomputed": 49,
+    "physical_frames_rechecked": 24510,
+    "positive_safety_margin_not_selected": true
+  },
+  "blocked_socket_attempts": 0,
+  "new_model_calls": 0,
+  "formal_claims_unchanged": true
+}

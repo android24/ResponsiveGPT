@@ -1,0 +1,197 @@
+{
+  "status": "RECONCILED_REAL_CALIBRATION",
+  "plan_sha256": "96367114323b41a8262ff9dded23556c8abb09efafcdd94c3e3ba91ad3ab1745",
+  "same_version_five_arm_units": [],
+  "independent_units": 7,
+  "slots_by_unit": {
+    "dev-cloud-v7-0006": [
+      {
+        "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v11",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full__v11",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ],
+    "dev-cloud-v7-0007": [
+      {
+        "slot_id": "dev-cloud-v7-0007__fixed_profile__v11",
+        "arm": "fixed_profile",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full_history_direct__v11",
+        "arm": "full_history_direct",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__transparent_update__v11",
+        "arm": "transparent_update",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v11",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full__v11",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {
+    "dev-cloud-v7-0006__full__v11": {
+      "store_sha256": "7a3b9cd107b2a3e086760d653e751979f45e05410e00e65625d49ade3c95a38c",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0007__fixed_profile__v11": {
+      "store_sha256": "62c86b4b43c28c7b4b084ad1207cad30ee322ecce575d7e8d222849520467356",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0007__full_history_direct__v11": {
+      "store_sha256": "8c6f2fa85b58638730a40e674c120a2e8c07d6ad460151c6999a433ff9fc8579",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0007__respond_pattern_plus_transparent__v11": {
+      "store_sha256": "02d7be84587b88b2cc1177830f161ea2378750d90fe3a0f05c9b945d423d90d7",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0007__full__v11": {
+      "store_sha256": "cad3f93741a089d17ff2eef5a1e0560cbc9e081e978937008a3daeb71f731cbb",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "wire_contract": {
+    "dev-cloud-v7-0006__respond_pattern_plus_transparent__v11": {
+      "reactive_parsed": 2,
+      "native_bias_only_verified": 2,
+      "planning_parsed": 1
+    },
+    "dev-cloud-v7-0006__full__v11": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 7
+    },
+    "dev-cloud-v7-0007__fixed_profile__v11": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0007__full_history_direct__v11": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "complete_history_prompts": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 6,
+      "matching_redundant_scope": 2,
+      "frozen_complete_history_prompts": 60
+    },
+    "dev-cloud-v7-0007__transparent_update__v11": {
+      "reactive_parsed": 129,
+      "native_bias_only_verified": 129,
+      "planning_parsed": 64
+    },
+    "dev-cloud-v7-0007__respond_pattern_plus_transparent__v11": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0007__full__v11": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 1
+    }
+  },
+  "transport_errors": {
+    "dev-cloud-v7-0006__respond_pattern_plus_transparent__v11": [
+      {
+        "attempt_id": "9437bb5282df4afcbb4ff3894baca443",
+        "exception_classes": [
+          "APITimeoutError",
+          "ReadTimeout",
+          "ReadTimeout",
+          "TimeoutError"
+        ]
+      }
+    ],
+    "dev-cloud-v7-0007__transparent_update__v11": [
+      {
+        "attempt_id": "b5623afaf3d74f18942d26d9738f03eb",
+        "exception_classes": [
+          "APITimeoutError",
+          "ReadTimeout",
+          "ReadTimeout",
+          "TimeoutError"
+        ]
+      }
+    ]
+  },
+  "power": {
+    "sample_window": [
+      "2026-11-24T23:32:42.159177+08:00",
+      "2026-11-25T02:01:13.448561+08:00"
+    ],
+    "sleep_wake_events": [],
+    "owned_assertion_events": [
+      "2026-11-24 23:32:42 +0800 Assertions          \tPID 42459(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x700008584 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-24 23:41:11 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:08:29  id:0x0x100008583 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-24 23:41:11 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:08:29  id:0x0x700008584 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-24 23:42:49 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:10:07  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 23:42:49 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:10:07  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 23:54:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:21:32  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 23:54:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:21:32  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 00:09:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:36:32  id:0x0x100008583 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:09:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:36:32  id:0x0x700008584 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:24:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:51:32  id:0x0x100008583 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:24:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:51:32  id:0x0x700008584 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:39:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:06:32  id:0x0x100008583 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:39:14 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:06:32  id:0x0x700008584 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-25 00:46:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:13:35  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 00:46:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:13:35  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:01:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:28:35  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:01:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:28:35  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:16:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:43:35  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:16:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:43:35  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:31:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:58:35  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:31:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:58:35  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:46:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:13:35  id:0x0x100008583 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 01:46:17 +0800 Assertions          \tPID 42459(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:13:35  id:0x0x700008584 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-25 02:01:13 +0800 Assertions          \tPID 42459(caffeinate) ClientDied PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:28:31  id:0x0x100008583 [System: PrevSleep kCPU]",
+      "2026-11-25 02:01:13 +0800 Assertions          \tPID 42459(caffeinate) ClientDied PreventSystemSleep \"caffeinate command-line tool\" 02:28:31  id:0x0x700008584 [System: No Assertions]"
+    ]
+  },
+  "totals": {
+    "attempts": 2636,
+    "parsed": 2634,
+    "local_attempts": 1074,
+    "responses_verified": 2634,
+    "reserved_tokens": 1325374,
+    "local_embedding_unmetered": 1074,
+    "local_embedding_reserved_tokens": 1300631,
+    "chat_attempts": 1562,
+    "known_prompt_tokens": 5971315,
+    "known_completion_tokens": 419787,
+    "known_cached_tokens": 9088,
+    "known_total_tokens": 6391102,
+    "unknown": 2,
+    "unknown_usage_requests": 2,
+    "unresolved_requests": 2,
+    "executed_frames": 5151,
+    "frozen_frames": 1541
+  },
+  "elapsed_seconds": 8911.289383583993,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

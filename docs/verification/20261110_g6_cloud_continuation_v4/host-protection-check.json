@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "inference_requests": 0,
+  "clock": "darwin CLOCK_MONOTONIC_RAW",
+  "caffeinate_pid": 10417,
+  "assertions": [
+    "PreventSystemSleep",
+    "PreventUserIdleSystemSleep"
+  ],
+  "initial_sleep_offset_s": 446969.245275583
+}

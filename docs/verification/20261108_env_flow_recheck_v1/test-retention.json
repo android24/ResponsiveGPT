@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "counts": {
+    "before": 545,
+    "after": 552,
+    "unchanged": 545
+  },
+  "new": 7,
+  "removed_or_changed_baseline_tests": 0
+}

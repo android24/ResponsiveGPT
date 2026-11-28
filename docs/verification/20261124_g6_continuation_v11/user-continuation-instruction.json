@@ -1,0 +1,11 @@
+{
+  "status": "USER_CONFIRMED_RECOVERY_AND_SEVEN_SLOT_CONTINUATION",
+  "user_quote": "已恢复，可以继续剩余 7 槽",
+  "source": "Current user reply to account recovery question",
+  "prior_request": "请继续上述未完成的任务",
+  "new_slots": 7,
+  "new_units": 0,
+  "retry_failed_or_unknown": false,
+  "credit_balance_independently_measured": false,
+  "real_model_calls": 0
+}

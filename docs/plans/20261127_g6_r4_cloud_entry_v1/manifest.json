@@ -1,0 +1,8 @@
+{
+  "status": "SEALED",
+  "schema_version": 1,
+  "sealed_at": "2026-11-28T10:14:59+08:00",
+  "files": {
+    "experiment-plan.md": "d91694d8c117076cee3339450c90ed6539bb026950ddd4f08bce3f8c7c7bf145"
+  }
+}

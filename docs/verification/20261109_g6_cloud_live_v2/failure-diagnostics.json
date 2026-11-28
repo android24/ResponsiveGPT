@@ -1,0 +1,33 @@
+{
+  "exception_chain": [
+    "APITimeoutError",
+    "ConnectTimeout",
+    "TimeoutError"
+  ],
+  "attempt_id": "551b3dfa50794eeab64ca4672db4b9db",
+  "latency_ms": 90507.40841700463,
+  "latency_status": "observed",
+  "request_events": [
+    [
+      "prepared",
+      "2026-11-09T15:40:11.056125+00:00"
+    ],
+    [
+      "dispatch_started",
+      "2026-11-09T15:40:11.083814+00:00"
+    ],
+    [
+      "unknown",
+      "2026-11-09T15:41:41.619480+00:00"
+    ]
+  ],
+  "child_exit_code": 1,
+  "supervisor_exit_code": 2,
+  "worker_status": "stopped",
+  "run_summary_present": false,
+  "slot_result_present": false,
+  "state": "STOPPED_UNRESOLVED",
+  "proxy_schemes_available_locally": [],
+  "cloud_transport_env_proxy_enabled": false,
+  "interpretation": "SDK connect timed out. No provider response, usage or request ID is durable. The trigger for the connection failure is not established."
+}

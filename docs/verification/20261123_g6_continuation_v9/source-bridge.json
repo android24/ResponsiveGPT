@@ -1,0 +1,15 @@
+{
+  "changed_files": {
+    "src/responsivegpt/application/g6_cloud_contract.py": {
+      "before": "7186c6ab8d658e37e69adfafaffb20481d3dca97277aebecf19cd6db89393b2f",
+      "after": "74a29f2a97bffb8a1f974f039b8f11012acc627318f2d4ea2d226eaf3becf1df"
+    },
+    "src/responsivegpt/interface/g6_cloud_development.py": {
+      "before": "89b4f63e0307188dcf2d20fba6ccf80d29b7005f9f79eab494ec7fe9261258dc",
+      "after": "06d092831734499f5c2692c071fab868485dc1c9b80262f35977b2ae0b00bee6"
+    }
+  },
+  "unchanged_files": 220,
+  "method_controller_metric_simulator_unchanged": true,
+  "description": "Exact 28-slot never-started continuation and cleanup PID/errno diagnostics; power policy and method remain unchanged."
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "g6_v11_terminal_finalization",
+  "status": "ORIGINAL_35_SLOT_COHORT_ALL_STARTED_RECONCILED_NO_PENDING_UNSTARTED",
+  "finalized_at": "2026-11-25T03:24:20.105685+08:00",
+  "live_evidence_manifest": {
+    "path": "docs/verification/20261124_g6_cloud_live_v11/manifest.json",
+    "sha256": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3"
+  },
+  "preparation_evidence_manifest": {
+    "path": "docs/verification/20261124_g6_continuation_v11/manifest.json",
+    "sha256": "beaf2bbb17a9167ab9d8664da6384867a9598726574309b7fbb5bd43d0b94b3d"
+  },
+  "plan_sha256": "96367114323b41a8262ff9dded23556c8abb09efafcdd94c3e3ba91ad3ab1745",
+  "authorization_sha256": "226961106e901e1f1d41e611ea1755d733eb5932037a593bc8819888b71a90d3",
+  "this_batch_statuses": {
+    "FAILED": 2,
+    "COMPLETED": 5
+  },
+  "cumulative_statuses": {
+    "COMPLETED": 22,
+    "FAILED": 10,
+    "INTERRUPTED_OR_LAUNCH_FAILED": 3
+  },
+  "cumulative_totals": {
+    "attempts": 12555,
+    "parsed": 12541,
+    "local_attempts": 5123,
+    "responses_verified": 12543,
+    "reserved_tokens": 6348828,
+    "local_embedding_unmetered": 5122,
+    "local_embedding_reserved_tokens": 6188129,
+    "chat_attempts": 7432,
+    "known_prompt_tokens": 28301511,
+    "known_completion_tokens": 1993192,
+    "known_cached_tokens": 78080,
+    "known_total_tokens": 30294703,
+    "executed_frames": 24510,
+    "frozen_frames": 7262,
+    "unknown": 10,
+    "unknown_usage_requests": 12,
+    "unresolved_requests": 12,
+    "invalid_response": 2,
+    "dispatch_started": 2
+  },
+  "cumulative_wall_s": 42262.24236512603,
+  "remaining_never_started_slots": [],
+  "failed_or_unknown_retry_authorized": false,
+  "all_historical_labels_preserved": true,
+  "observed_complete_pairs": {
+    "fixed_profile": 4,
+    "full_history_direct": 3,
+    "transparent_update": 2,
+    "respond_pattern_plus_transparent": 5
+  },
+  "reference_loss_deltas": {
+    "fixed_profile": -0.007846136832857026,
+    "full_history_direct": -0.02590569254896545,
+    "transparent_update": 0.04521212238636413,
+    "respond_pattern_plus_transparent": 0.0030099986389862414
+  },
+  "formal_N": null,
+  "formal_protocol_frozen": false,
+  "G6": "IN_PROGRESS",
+  "G7": "NOT_STARTED",
+  "scientific_claims": "NOT_EVALUATED",
+  "next_required_work": "DEV-04/05/06: assess safety criterion, retained missingness and formal precision/resource feasibility against actual negative and incomplete results; no automatic paid top-up or failed-slot retries."
+}

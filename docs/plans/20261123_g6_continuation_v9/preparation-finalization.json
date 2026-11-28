@@ -1,0 +1,122 @@
+{
+  "finalized_at": "2026-11-23T08:53:32.668031+08:00",
+  "status": "PREPARED_PENDING_EXPLICIT_USER_APPROVAL",
+  "new_inference_calls": 0,
+  "evidence_manifest": {
+    "path": "docs/verification/20261123_g6_continuation_v9/manifest.json",
+    "sha256": "d797a47ab39a14f7f71a22c05a07085873bbb6f7596f02cdcfc100eb5c74d4e4"
+  },
+  "commands": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/check_route_acceptance.py"
+      ],
+      "exit_code": 0,
+      "result": {
+        "validation_status": "PASS",
+        "registry_integrity": "PASS",
+        "criteria_count": 49,
+        "stage_status": {
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PASS",
+          "G6": "IN_PROGRESS",
+          "G7": "NOT_STARTED",
+          "G8": "NOT_STARTED"
+        },
+        "next_stage": "G6",
+        "formal_protocol_frozen": false,
+        "scientific_claims": {
+          "C1": "NOT_EVALUATED",
+          "C2": "NOT_EVALUATED",
+          "C3": "NOT_EVALUATED",
+          "C4": "NOT_EVALUATED",
+          "C5": "NOT_EVALUATED"
+        },
+        "errors": [],
+        "gate_errors": [],
+        "scope": "Dependency and evidence integrity only; content requires substantive review"
+      }
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/check_route_acceptance.py",
+        "--before",
+        "G6"
+      ],
+      "exit_code": 0,
+      "result": {
+        "validation_status": "PASS",
+        "registry_integrity": "PASS",
+        "criteria_count": 49,
+        "stage_status": {
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PASS",
+          "G6": "IN_PROGRESS",
+          "G7": "NOT_STARTED",
+          "G8": "NOT_STARTED"
+        },
+        "next_stage": "G6",
+        "formal_protocol_frozen": false,
+        "scientific_claims": {
+          "C1": "NOT_EVALUATED",
+          "C2": "NOT_EVALUATED",
+          "C3": "NOT_EVALUATED",
+          "C4": "NOT_EVALUATED",
+          "C5": "NOT_EVALUATED"
+        },
+        "errors": [],
+        "gate_errors": [],
+        "scope": "Dependency and evidence integrity only; content requires substantive review"
+      }
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "scripts/check_route_acceptance.py",
+        "--before",
+        "G7"
+      ],
+      "exit_code": 2,
+      "result": {
+        "validation_status": "FAIL",
+        "registry_integrity": "PASS",
+        "criteria_count": 49,
+        "stage_status": {
+          "G0": "PASS",
+          "G1": "PASS",
+          "G2": "PASS",
+          "G3": "PASS",
+          "G4": "PASS",
+          "G5": "PASS",
+          "G6": "IN_PROGRESS",
+          "G7": "NOT_STARTED",
+          "G8": "NOT_STARTED"
+        },
+        "next_stage": "G6",
+        "formal_protocol_frozen": false,
+        "scientific_claims": {
+          "C1": "NOT_EVALUATED",
+          "C2": "NOT_EVALUATED",
+          "C3": "NOT_EVALUATED",
+          "C4": "NOT_EVALUATED",
+          "C5": "NOT_EVALUATED"
+        },
+        "errors": [],
+        "gate_errors": [
+          "Cannot enter G7: prerequisite not PASS: G6"
+        ],
+        "scope": "Dependency and evidence integrity only; content requires substantive review"
+      }
+    }
+  ]
+}

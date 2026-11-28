@@ -1,0 +1,3051 @@
+{
+  "plan_sha256": "b78c4f43830b8d4ab7226839980d89b58a86d94309be2e0ed1338ffff1d436bc",
+  "authorization_sha256": "a13ba0a6c414391e0e452d79d48e8c7e4cc1645d49531c5b510b6e38fb30bf4a",
+  "elapsed_seconds": 1369.4416500000225,
+  "statuses": {
+    "INTERRUPTED_OR_LAUNCH_FAILED": 1,
+    "NOT_STARTED_BATCH_STOP": 27
+  },
+  "totals": {
+    "attempts": 456,
+    "parsed": 456,
+    "local_attempts": 186,
+    "responses_verified": 456,
+    "reserved_tokens": 227640,
+    "local_embedding_unmetered": 186,
+    "local_embedding_reserved_tokens": 227640,
+    "chat_attempts": 270,
+    "known_prompt_tokens": 870566,
+    "known_completion_tokens": 71565,
+    "known_cached_tokens": 0,
+    "known_total_tokens": 942131,
+    "executed_frames": 900,
+    "frozen_frames": 300
+  },
+  "records": [
+    {
+      "slot_id": "dev-cloud-v7-0002__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "transparent_update",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "exit_code": null,
+      "requests": {
+        "totals": {
+          "attempts": 456,
+          "parsed": 456,
+          "local_attempts": 186,
+          "responses_verified": 456,
+          "reserved_tokens": 227640,
+          "local_embedding_unmetered": 186,
+          "local_embedding_reserved_tokens": 227640,
+          "chat_attempts": 270,
+          "known_prompt_tokens": 870566,
+          "known_completion_tokens": 71565,
+          "known_cached_tokens": 0,
+          "known_total_tokens": 942131
+        },
+        "by_context": {
+          "retrieval": {
+            "attempts": 186,
+            "parsed": 186,
+            "local_attempts": 186,
+            "responses_verified": 186,
+            "reserved_tokens": 227640,
+            "local_embedding_unmetered": 186,
+            "local_embedding_reserved_tokens": 227640
+          },
+          "reactive": {
+            "attempts": 180,
+            "parsed": 180,
+            "chat_attempts": 180,
+            "responses_verified": 180,
+            "known_prompt_tokens": 663886,
+            "known_completion_tokens": 2913,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 666799
+          },
+          "planning": {
+            "attempts": 90,
+            "parsed": 90,
+            "chat_attempts": 90,
+            "responses_verified": 90,
+            "known_prompt_tokens": 206680,
+            "known_completion_tokens": 68652,
+            "known_cached_tokens": 0,
+            "known_total_tokens": 275332
+          }
+        },
+        "invalid": [],
+        "unresolved": []
+      },
+      "trajectory": {
+        "frames": 900,
+        "frozen_frames": 300,
+        "counts": {
+          "collision_frames": 0,
+          "hard_violation_frames": 0,
+          "intervention_frames": 2
+        },
+        "stops": [],
+        "adaptation": {
+          "metric_version": "g6_fixed_w0_behavior_windows_v2",
+          "status": "observed",
+          "value": 0.13903481396363906,
+          "identification_interval": [
+            0.13903481396363906,
+            0.13903481396363906
+          ],
+          "window_count": 4,
+          "observed_window_count": 4,
+          "windows": [
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.18928557052151163,
+              "identification_interval": [
+                0.18928557052151163,
+                0.18928557052151163
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.18928557052151163,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.6190372717251402,
+                  "comfort_jerk_mps3": 0.0022010668415755204,
+                  "progress_speed_mps": 20.008306057489577
+                },
+                "losses": {
+                  "following_margin_s": 0.4567941086900561,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11106260287447878
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:0",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.14463619883617992,
+              "identification_interval": [
+                0.14463619883617992,
+                0.14463619883617992
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.14463619883617992,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 2.290454006845387,
+                  "comfort_jerk_mps3": 0.17426470416727025,
+                  "progress_speed_mps": 19.9580098754077
+                },
+                "losses": {
+                  "following_margin_s": 0.32536080273815476,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.10854779377038497
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.18928557052151163,
+              "identification_interval": [
+                0.18928557052151163,
+                0.18928557052151163
+              ],
+              "physical_loss_upper_bound": 61.6341061,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.18928557052151163,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.6190372717251402,
+                  "comfort_jerk_mps3": 0.0022010668415755204,
+                  "progress_speed_mps": 20.008306057489577
+                },
+                "losses": {
+                  "following_margin_s": 0.4567941086900561,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.11106260287447878
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:1",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.03293191597535312,
+              "identification_interval": [
+                0.03293191597535312,
+                0.03293191597535312
+              ],
+              "physical_loss_upper_bound": 241.63410610000003,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.03293191597535312,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.4798321762878555,
+                  "comfort_jerk_mps3": 0.019006681556864545,
+                  "progress_speed_mps": 19.740727548218345
+                },
+                "losses": {
+                  "following_margin_s": 0.0011120705151421717,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.09768367741091719
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 2,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0,
+            "observed_frames": 600,
+            "declared_frames": 600
+          },
+          "integrity_errors": [],
+          "formal_primary_frozen": false,
+          "aggregation": "equal weight for each predeclared W0 window; retain all paired units"
+        },
+        "frozen": {
+          "metric_version": "g6_staged_fixed_behavior_v3",
+          "status": "observed",
+          "value": 0.13021374289054344,
+          "identification_interval": [
+            0.13021374289054344,
+            0.13021374289054344
+          ],
+          "source_frame_span": [
+            600,
+            900
+          ],
+          "episode_id": "episode:2",
+          "window_count": 2,
+          "observed_window_count": 2,
+          "windows": [
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                3.0,
+                12.0
+              ],
+              "status": "observed",
+              "value": 0.22914544751124274,
+              "identification_interval": [
+                0.22914544751124274,
+                0.22914544751124274
+              ],
+              "physical_loss_upper_bound": 60.37229543333333,
+              "valid_count": 45,
+              "total_count": 45,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.22914544751124274,
+                "valid_count": 45,
+                "total_count": 45,
+                "observed": {
+                  "following_margin_s": 2.986922857610259,
+                  "comfort_jerk_mps3": 0.42835040990798556,
+                  "progress_speed_mps": 19.456813989792494
+                },
+                "losses": {
+                  "following_margin_s": 0.6039483430441036,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.08348799948962463
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            },
+            {
+              "episode_id": "episode:2",
+              "metric_version": "g6_fixed_w0_behavior_windows_v2",
+              "raw_metric_version": "controlled_feedback_and_behavior_v1",
+              "window_s": [
+                42.0,
+                57.0
+              ],
+              "status": "observed",
+              "value": 0.03128203826984415,
+              "identification_interval": [
+                0.03128203826984415,
+                0.03128203826984415
+              ],
+              "physical_loss_upper_bound": 240.37229543333333,
+              "valid_count": 75,
+              "total_count": 75,
+              "raw_behavior": {
+                "metric_version": "controlled_feedback_and_behavior_v1",
+                "status": "observed",
+                "value": 0.03128203826984415,
+                "valid_count": 75,
+                "total_count": 75,
+                "observed": {
+                  "following_margin_s": 1.4268735133750678,
+                  "comfort_jerk_mps3": 0.2568874373863256,
+                  "progress_speed_mps": 19.262548403191193
+                },
+                "losses": {
+                  "following_margin_s": 0.020071394649972873,
+                  "comfort_jerk_mps3": 0.0,
+                  "progress_speed_mps": 0.07377472015955959
+                }
+              },
+              "constraint_limited_frame_count": 0,
+              "reasons": [],
+              "integrity_errors": []
+            }
+          ],
+          "safety": {
+            "observed_frames": 300,
+            "declared_frames": 300,
+            "collision_frames": 0,
+            "infeasible_frames": 0,
+            "intervention_frames": 0,
+            "unknown_risk_frames": 0,
+            "hard_violation_frames": 0
+          },
+          "integrity_errors": [],
+          "source_identity_preserved": true,
+          "formal_primary_frozen": false
+        }
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.37229543333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.37229543333333
+            ],
+            "physical_loss_upper_bound": 60.37229543333333,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.37229543333333
+            ],
+            "physical_loss_upper_bound": 240.37229543333333,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0002__full__v9",
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.37229543333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.37229543333333
+            ],
+            "physical_loss_upper_bound": 60.37229543333333,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.37229543333333
+            ],
+            "physical_loss_upper_bound": 240.37229543333333,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0003__full__v9",
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.81701130000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.81701130000001
+            ],
+            "physical_loss_upper_bound": 60.81701130000001,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.81701130000002
+            ],
+            "physical_loss_upper_bound": 240.81701130000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0004__full__v9",
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          150.05410500000002
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              60.054105
+            ],
+            "physical_loss_upper_bound": 60.054105,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              240.05410500000002
+            ],
+            "physical_loss_upper_bound": 240.05410500000002,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0005__full__v9",
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          153.332437
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              63.33243699999999
+            ],
+            "physical_loss_upper_bound": 63.33243699999999,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              243.332437
+            ],
+            "physical_loss_upper_bound": 243.332437,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0006__full__v9",
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          151.39492911666665
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              61.39492911666667
+            ],
+            "physical_loss_upper_bound": 61.39492911666667,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              241.39492911666665
+            ],
+            "physical_loss_upper_bound": 241.39492911666665,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__fixed_profile__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "fixed_profile",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__full_history_direct__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full_history_direct",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__transparent_update__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "transparent_update",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "respond_pattern_plus_transparent",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    },
+    {
+      "slot_id": "dev-cloud-v7-0007__full__v9",
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full",
+      "batch_status": "NOT_STARTED_BATCH_STOP",
+      "exit_code": null,
+      "declared_missing_frozen": {
+        "metric_version": "g6_staged_fixed_behavior_v3",
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.0,
+          149.07246128333333
+        ],
+        "source_frame_span": [
+          600,
+          900
+        ],
+        "episode_id": "episode:2",
+        "window_count": 2,
+        "observed_window_count": 0,
+        "windows": [
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              3.0,
+              12.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              59.072461283333325
+            ],
+            "physical_loss_upper_bound": 59.072461283333325,
+            "valid_count": 0,
+            "total_count": 45,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 45
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          },
+          {
+            "episode_id": "episode:2",
+            "metric_version": "g6_fixed_w0_behavior_windows_v2",
+            "raw_metric_version": "controlled_feedback_and_behavior_v1",
+            "window_s": [
+              42.0,
+              57.0
+            ],
+            "status": "censored",
+            "value": null,
+            "identification_interval": [
+              0.0,
+              239.07246128333335
+            ],
+            "physical_loss_upper_bound": 239.07246128333335,
+            "valid_count": 0,
+            "total_count": 75,
+            "raw_behavior": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "value": null,
+              "valid_count": 0,
+              "total_count": 75
+            },
+            "constraint_limited_frame_count": 0,
+            "reasons": [
+              "missing_repeated_or_out_of_order_window_frame",
+              "raw_behavior_censored"
+            ],
+            "integrity_errors": []
+          }
+        ],
+        "safety": {
+          "observed_frames": 0,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "source_identity_preserved": true,
+        "formal_primary_frozen": false
+      }
+    }
+  ],
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

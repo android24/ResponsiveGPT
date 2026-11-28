@@ -1,0 +1,210 @@
+{
+  "status": "RECONCILED_REAL_CALIBRATION",
+  "plan_sha256": "b78c4f43830b8d4ab7226839980d89b58a86d94309be2e0ed1338ffff1d436bc",
+  "same_version_five_arm_units": [],
+  "independent_units": 7,
+  "slots_by_unit": {
+    "dev-cloud-v7-0002": [
+      {
+        "slot_id": "dev-cloud-v7-0002__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0003": [
+      {
+        "slot_id": "dev-cloud-v7-0003__fixed_profile__v9",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full_history_direct__v9",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0004": [
+      {
+        "slot_id": "dev-cloud-v7-0004__fixed_profile__v9",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full_history_direct__v9",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0005": [
+      {
+        "slot_id": "dev-cloud-v7-0005__fixed_profile__v9",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full_history_direct__v9",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0006": [
+      {
+        "slot_id": "dev-cloud-v7-0006__fixed_profile__v9",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full_history_direct__v9",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0007": [
+      {
+        "slot_id": "dev-cloud-v7-0007__fixed_profile__v9",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full_history_direct__v9",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__transparent_update__v9",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v9",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full__v9",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {
+    "dev-cloud-v7-0002__transparent_update__v9": {
+      "store_sha256": "04e1de8180a145fe2e4475715758580cb3d6097b9dc4316d8568f4aaf8c4238f",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "wire_contract": {
+    "dev-cloud-v7-0002__transparent_update__v9": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    }
+  },
+  "transport_errors": {},
+  "power": {
+    "sample_window": [
+      "2026-11-23T19:50:04.867972+08:00",
+      "2026-11-23T20:12:54.309622+08:00"
+    ],
+    "sleep_wake_events": [],
+    "owned_assertion_events": [
+      "2026-11-23 19:50:04 +0800 Assertions          \tPID 44996(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x700009f64 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:02:07 +0800 Assertions          \tPID 44996(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:12:03  id:0x0x100009f63 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:02:07 +0800 Assertions          \tPID 44996(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:12:03  id:0x0x700009f64 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:07:44 +0800 Assertions          \tPID 44996(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:17:40  id:0x0x100009f63 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 20:07:44 +0800 Assertions          \tPID 44996(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:17:40  id:0x0x700009f64 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 20:12:54 +0800 Assertions          \tPID 44996(caffeinate) ClientDied PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:22:49  id:0x0x100009f63 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:12:54 +0800 Assertions          \tPID 44996(caffeinate) ClientDied PreventSystemSleep \"caffeinate command-line tool\" 00:22:49  id:0x0x700009f64 [System: PrevIdle DeclUser kDisp]"
+    ]
+  },
+  "totals": {
+    "attempts": 456,
+    "parsed": 456,
+    "local_attempts": 186,
+    "responses_verified": 456,
+    "reserved_tokens": 227640,
+    "local_embedding_unmetered": 186,
+    "local_embedding_reserved_tokens": 227640,
+    "chat_attempts": 270,
+    "known_prompt_tokens": 870566,
+    "known_completion_tokens": 71565,
+    "known_cached_tokens": 0,
+    "known_total_tokens": 942131,
+    "executed_frames": 900,
+    "frozen_frames": 300
+  },
+  "elapsed_seconds": 1369.4416500000225,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

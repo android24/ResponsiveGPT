@@ -1,0 +1,12 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "scripts/run_g6_cloud_development.py",
+    "check",
+    "--plan",
+    "docs/plans/20261109_g6_cloud_development_v2/development-plan.json"
+  ],
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/scripts/run_g6_cloud_development.py\", line 8, in <module>\n    if __name__=='__main__':raise SystemExit(main())\n                                             ^^^^^^\n  File \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/g6_cloud_development.py\", line 316, in main\n    plan=contract.validate_plan(args.plan)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/g6_cloud_contract.py\", line 78, in validate_plan\n    raise PermissionError('A versioned development-only draft is required')\nPermissionError: A versioned development-only draft is required\n"
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "g6_connection_timeout_diagnostic_v1",
+  "status": "SEALED",
+  "files": {
+    "README.md": "3472efc48ce1b0bd65542dabbb94416dc43b6cc3da87ce8f4a17406248c151a5",
+    "commands.jsonl": "b27927266a216ab57ac64caff5a24fc4d7fbe0b6695a9f37c060a6ecb15852c7",
+    "compare_transport.py": "c1c3ea889870d359f6164afd961f49fa790904eb8199e73538313b2d00769966",
+    "diagnosis.json": "c842012352166601704cfa2e2ba07801a63a68f83ca475773bb5e6030bdbfd01",
+    "direct-probe.json": "dc865fa8a3cbda762b16529e24f61942a778345f7d7b65a8dbff099df3ba0aee",
+    "pinned-public-ip-probe.json": "6979925e9c2d46d795045ec2f2af7f27464c83dbb730e4d517203546b5cb9ed2",
+    "probe_connectivity.py": "2cc154b8dddd115a26c3318a084afd3ff143341e6ca570dc964b25cc236ef74b",
+    "registry-before.json": "2f574bc93495d31c8576b78a5c706dc650a9df9960b742542378f9f23b04747c",
+    "transport-comparison.json": "4f7eb049bad57893ecbefef30f37646f226fdb207e455d684fb392f38cb4a22e"
+  },
+  "file_count": 9,
+  "sealed_at": "2026-11-09T23:55:51.644945+08:00",
+  "model_requests": 0
+}

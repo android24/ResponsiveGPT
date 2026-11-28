@@ -1,0 +1,87 @@
+{
+  "result": "PASS",
+  "command": [
+    "docs/verification/20261109_g6_cloud_entry_v1/verify_history.py"
+  ],
+  "manifests": {
+    "docs/audits/20261107_independent_code_v1/manifest.json": {
+      "sha256": "3780080495d227d6acb48050bb6ff0725484a16e4a25b824437027730f749aa7",
+      "files": 59
+    },
+    "docs/plans/20261107_remediation_v1/manifest.json": {
+      "sha256": "0114bd5771b9891d55826be373bd668879a40e4b95154f048344a954ae652e86",
+      "files": 18
+    },
+    "docs/plans/20261028_execution/contracts/20261107_w0_v1/manifest.json": {
+      "sha256": "6497890abfed0eb23e74ad5a0b9b624f58761ea40082c6ab8509ec86efcbf3f2",
+      "files": 49
+    },
+    "docs/verification/20261107_remediation/W1_v1/manifest.json": {
+      "sha256": "ee2fafa61881be1388c3504f7f3c74dccab3adda805d4fe59289d8b92bde4682",
+      "files": 348
+    },
+    "docs/verification/20261107_remediation/W2_v1/manifest.json": {
+      "sha256": "0e0158985436850abb692601fbf910cebbc1f23cbbe56a2114298e2ab8c08681",
+      "files": 1808
+    },
+    "docs/verification/20261107_remediation/W3_v1/manifest.json": {
+      "sha256": "06106993e0bf2cd8594a6a8991ebb7a43f67669374f4c4890cf4ce8d6a553f00",
+      "files": 1911
+    },
+    "docs/verification/20261107_remediation/G2_closure_v1/manifest.json": {
+      "sha256": "f80780e8c2f5daf6cd2d0323528c6edef11922eaa4c6b420f23438d021adba67",
+      "files": 7620
+    },
+    "docs/verification/20261107_remediation/W4_v1/manifest.json": {
+      "sha256": "50e2121eabf02badc1a3411be714354d427b51799e9adb3c639424c955ffb5d7",
+      "files": 6778
+    },
+    "docs/verification/20261107_remediation/W5_v1/manifest.json": {
+      "sha256": "cf00fc57450c4dd8732ca549f11b3fb967ae9dfd17a0321c2e8cc030a00e4aa8",
+      "files": 6705
+    },
+    "docs/verification/20261107_remediation/W6_v1/manifest.json": {
+      "sha256": "9d37efcd7208324cd190de44a86cc0a57c2d5e16c7090f34679a062297fa83ec",
+      "files": 19063
+    },
+    "docs/verification/20261108_remediation/W7_v1/manifest.json": {
+      "sha256": "3477e3fa03ac3ea57cd6c6b0646c5a432df1885ed309d5944b7fa8421907dc87",
+      "files": 29
+    },
+    "docs/verification/20261108_cloud_pilot_v1/manifest.json": {
+      "sha256": "a38d7ff2a2763320533f2d2d35e689810f1a1e0bf4746f02ed3746f556819894",
+      "files": 11430
+    },
+    "docs/plans/20261108_backbone_generalization_assessment_v1/manifest.json": {
+      "sha256": "26ff4d093abba9926cf5c888fabd5a4c1c39b26c4276991530a457d20d12afd8",
+      "files": 2
+    },
+    "docs/verification/20261108_multimodel_integration_v1/manifest.json": {
+      "sha256": "3987d6de4a4f141ade00357254fef97e48114e94df7801ab55b6274776c2ac02",
+      "files": 2836
+    },
+    "docs/verification/20261108_env_flow_recheck_v1/manifest.json": {
+      "sha256": "41475a780f3789c25d8d123f77872ce97c52ddca08f26223a995270607be1d05",
+      "files": 2888
+    },
+    "docs/verification/20261108_g6_development_v1/manifest.json": {
+      "sha256": "ef3422ac1bf144137a64c06a93055b284d3b148c273bbc5a1f74c90e178057ef",
+      "files": 6747
+    },
+    "docs/verification/20261108_g6_development_v2/manifest.json": {
+      "sha256": "a44a809fb47353dd5a45ebec37f2132c32b8b21128efac1e238fce333c67d28a",
+      "files": 10213
+    },
+    "docs/plans/20261108_g6_holdout_pool_v1/manifest.json": {
+      "sha256": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+      "files": 259
+    },
+    "docs/verification/20261108_g6_staged_v3/manifest.json": {
+      "sha256": "bae505812d7349ccefece70f5aeba45f7fff9d3514f2ed695b4dabe2bc641b79",
+      "files": 7982
+    }
+  },
+  "files_verified": 86745,
+  "previous_bundles": 19,
+  "previous_members": 86745
+}

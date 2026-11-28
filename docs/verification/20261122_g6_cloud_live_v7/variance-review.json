@@ -1,0 +1,417 @@
+{
+  "status": "ACTUAL_DEVELOPMENT_VARIANCE_REVIEW",
+  "independent_units": 7,
+  "completed_five_arm_units": [],
+  "comparison_count": 4,
+  "comparisons": {
+    "fixed_profile": {
+      "declared_independent_units": 7,
+      "observed_complete_pairs": 1,
+      "full_cohort_identification_interval": [
+        -129.29281541969902,
+        129.29096718982478
+      ],
+      "reference_mean": -0.006468804559875613,
+      "reference_sample_sd": null,
+      "conditional_simultaneous_95_sd_upper": null,
+      "complete_pair_conditional_precision_n": null,
+      "preliminary_precision_halfwidth": 0.0175,
+      "all_units_observed": false,
+      "interpretation": "Conditional normal-theory planning calculation. Missing/censored units retain intervals and prevent unconditional complete-case variance claims.",
+      "coverage": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "full_status": "COMPLETED",
+          "control_status": "COMPLETED",
+          "full_endpoint_status": "observed",
+          "control_endpoint_status": "observed",
+          "descriptive_delta": -0.006468804559875613,
+          "identification_interval": [
+            -0.006468804559875613,
+            -0.006468804559875613
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0002",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+          "full_endpoint_status": null,
+          "control_endpoint_status": "censored",
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.37229543333333,
+            150.37229543333333
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.81701130000002,
+            150.81701130000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0004",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.05410500000002,
+            150.05410500000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -153.332437,
+            153.332437
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0006",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -151.39492911666665,
+            151.39492911666665
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -149.07246128333333,
+            149.07246128333333
+          ]
+        }
+      ]
+    },
+    "full_history_direct": {
+      "declared_independent_units": 7,
+      "observed_complete_pairs": 1,
+      "full_cohort_identification_interval": [
+        -129.29914435468794,
+        129.2846382548359
+      ],
+      "reference_mean": -0.050771349482136796,
+      "reference_sample_sd": null,
+      "conditional_simultaneous_95_sd_upper": null,
+      "complete_pair_conditional_precision_n": null,
+      "preliminary_precision_halfwidth": 0.0175,
+      "all_units_observed": false,
+      "interpretation": "Conditional normal-theory planning calculation. Missing/censored units retain intervals and prevent unconditional complete-case variance claims.",
+      "coverage": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "full_status": "COMPLETED",
+          "control_status": "COMPLETED",
+          "full_endpoint_status": "observed",
+          "control_endpoint_status": "observed",
+          "descriptive_delta": -0.050771349482136796,
+          "identification_interval": [
+            -0.050771349482136796,
+            -0.050771349482136796
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0002",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.37229543333333,
+            150.37229543333333
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.81701130000002,
+            150.81701130000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0004",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.05410500000002,
+            150.05410500000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -153.332437,
+            153.332437
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0006",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -151.39492911666665,
+            151.39492911666665
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -149.07246128333333,
+            149.07246128333333
+          ]
+        }
+      ]
+    },
+    "transparent_update": {
+      "declared_independent_units": 7,
+      "observed_complete_pairs": 0,
+      "full_cohort_identification_interval": [
+        -150.80789227191494,
+        129.30053723998984
+      ],
+      "reference_mean": null,
+      "reference_sample_sd": null,
+      "conditional_simultaneous_95_sd_upper": null,
+      "complete_pair_conditional_precision_n": null,
+      "preliminary_precision_halfwidth": 0.0175,
+      "all_units_observed": false,
+      "interpretation": "Conditional normal-theory planning calculation. Missing/censored units retain intervals and prevent unconditional complete-case variance claims.",
+      "coverage": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "full_status": "COMPLETED",
+          "control_status": "FAILED",
+          "full_endpoint_status": "observed",
+          "control_endpoint_status": "censored",
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.61200677007122,
+            0.06052154659544212
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0002",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.37229543333333,
+            150.37229543333333
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.81701130000002,
+            150.81701130000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0004",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.05410500000002,
+            150.05410500000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -153.332437,
+            153.332437
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0006",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -151.39492911666665,
+            151.39492911666665
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -149.07246128333333,
+            149.07246128333333
+          ]
+        }
+      ]
+    },
+    "respond_pattern_plus_transparent": {
+      "declared_independent_units": 7,
+      "observed_complete_pairs": 1,
+      "full_cohort_identification_interval": [
+        -129.29920375329132,
+        129.28457885623249
+      ],
+      "reference_mean": -0.05118713970585048,
+      "reference_sample_sd": null,
+      "conditional_simultaneous_95_sd_upper": null,
+      "complete_pair_conditional_precision_n": null,
+      "preliminary_precision_halfwidth": 0.0175,
+      "all_units_observed": false,
+      "interpretation": "Conditional normal-theory planning calculation. Missing/censored units retain intervals and prevent unconditional complete-case variance claims.",
+      "coverage": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "full_status": "COMPLETED",
+          "control_status": "COMPLETED",
+          "full_endpoint_status": "observed",
+          "control_endpoint_status": "observed",
+          "descriptive_delta": -0.05118713970585048,
+          "identification_interval": [
+            -0.05118713970585048,
+            -0.05118713970585048
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0002",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.37229543333333,
+            150.37229543333333
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.81701130000002,
+            150.81701130000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0004",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -150.05410500000002,
+            150.05410500000002
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -153.332437,
+            153.332437
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0006",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -151.39492911666665,
+            151.39492911666665
+          ]
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "full_status": "NOT_STARTED_BATCH_STOP",
+          "control_status": "NOT_STARTED_BATCH_STOP",
+          "full_endpoint_status": null,
+          "control_endpoint_status": null,
+          "descriptive_delta": null,
+          "identification_interval": [
+            -149.07246128333333,
+            149.07246128333333
+          ]
+        }
+      ]
+    }
+  },
+  "all_predeclared_pairs_observed": false,
+  "conditional_preference_precision_candidate_n": null,
+  "formal_N": null,
+  "formal_n_decision": "Requires safety criterion, target precision, outcome distribution and resource review.",
+  "scientific_claims": "NOT_EVALUATED"
+}

@@ -1,0 +1,97 @@
+{
+  "status": "REVIEWED_PENDING_NEW_SINGLE_USE_APPROVAL",
+  "plan_sha256": "9703808b942dfaf44e7a1527470a3cc7901ef4332cc194f3693842b25388891a",
+  "slots": 29,
+  "original_units": 7,
+  "new_units": 0,
+  "prior_consumption": {
+    "source_plan_sha256": "6efe6c63fa4ada01f9e9527716669e3a035bf68b10534ac0d6bfcf09a756e7f7",
+    "source_evidence_sha256": "d8c8e1eacfaf86a0b7bfe75abfa21b057af24620fe7c66ca3866b810170e4698",
+    "source_slot_ids": [
+      "dev-cloud-v7-0002__full_history_direct",
+      "dev-cloud-v7-0002__transparent_update",
+      "dev-cloud-v7-0002__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0002__full",
+      "dev-cloud-v7-0003__fixed_profile",
+      "dev-cloud-v7-0003__full_history_direct",
+      "dev-cloud-v7-0003__transparent_update",
+      "dev-cloud-v7-0003__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0003__full",
+      "dev-cloud-v7-0004__fixed_profile",
+      "dev-cloud-v7-0004__full_history_direct",
+      "dev-cloud-v7-0004__transparent_update",
+      "dev-cloud-v7-0004__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0004__full",
+      "dev-cloud-v7-0005__fixed_profile",
+      "dev-cloud-v7-0005__full_history_direct",
+      "dev-cloud-v7-0005__transparent_update",
+      "dev-cloud-v7-0005__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0005__full",
+      "dev-cloud-v7-0006__fixed_profile",
+      "dev-cloud-v7-0006__full_history_direct",
+      "dev-cloud-v7-0006__transparent_update",
+      "dev-cloud-v7-0006__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0006__full",
+      "dev-cloud-v7-0007__fixed_profile",
+      "dev-cloud-v7-0007__full_history_direct",
+      "dev-cloud-v7-0007__transparent_update",
+      "dev-cloud-v7-0007__respond_pattern_plus_transparent",
+      "dev-cloud-v7-0007__full"
+    ],
+    "spent_attempts": 2219,
+    "spent_tokens": 6704555,
+    "spent_wall_s": 7778.346166375006
+  },
+  "budgets": {
+    "max_attempts": 17400,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 58000000,
+    "max_wall_time_s": 52200
+  },
+  "cumulative_upper_bounds": {
+    "max_attempts": 19619,
+    "max_tokens": 64704555,
+    "max_wall_time_s": 59978.346166375006
+  },
+  "original_budget": {
+    "max_attempts": 21000,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 70000000,
+    "max_wall_time_s": 63000
+  },
+  "prospective_pair_coverage": {
+    "fixed_profile": 6,
+    "full_history_direct": 7,
+    "transparent_update": 6,
+    "respond_pattern_plus_transparent": 7
+  },
+  "prospective_coverage_is_not_a_result": true,
+  "missing_failed_slots_retained": [
+    "dev-cloud-v7-0001__transparent_update",
+    "dev-cloud-v7-0002__fixed_profile"
+  ],
+  "source_bridge": {
+    "changed_files": {
+      "src/responsivegpt/application/g6_cloud_contract.py": {
+        "before": "069279d7d926215d4dedcbe304aba308c9554cf1410955699e6296658997a040",
+        "after": "7186c6ab8d658e37e69adfafaffb20481d3dca97277aebecf19cd6db89393b2f"
+      },
+      "src/responsivegpt/application/g6_host_runtime.py": {
+        "before": "b6319823a6715995a1a79ceef6cd7d26f7c817a353c500971efa5cddd8e38f21",
+        "after": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0"
+      },
+      "src/responsivegpt/interface/g6_cloud_development.py": {
+        "before": "c7b52633967e6e0d67f6f3722c3425c7b5dfa55832ae312f0bf52ccd273612d9",
+        "after": "89b4f63e0307188dcf2d20fba6ccf80d29b7005f9f79eab494ec7fe9261258dc"
+      }
+    },
+    "unchanged_files": 219,
+    "method_controller_metric_simulator_unchanged": true,
+    "description": "G6-only host power guard and exact never-started-slot selector. Algorithms, targets, feedback, metrics, clocks and per-arm inference settings retained."
+  },
+  "real_model_calls": 0,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "g6_feedback_window_r2_candidate_plan_v1",
+  "status": "SEALED",
+  "sealed_at": "2026-11-26T01:52:19.285953+08:00",
+  "files": {
+    "README.md": "fea342f1c97c80522319f8544feb3129704b6b97cfd0b6ce640db0fc73806000",
+    "design-decision.json": "159e60cdbc34f817e8d900386d9b75fe4d883b6c1813f0ec573c91bb3d9d63dc",
+    "handoff.md": "6260d56098eec9e3fdb37d44eb3ac577cef9970403ce27c744e63218be124491",
+    "method-spec-v2-candidate.md": "aade13d7b81324dd8ff10194ac0c90099ebc43f60de0c1365815ed8f56a9af8d",
+    "offline-acceptance-contract.md": "238a040081cd5c038bbdf00bb816c6ed359c326b150dae61286e2a0882d1d45e",
+    "risk-and-invalidation.md": "ec6a7a7563ba3e9282179df34fbb551f4112919d281a58fa9f1337851838948d",
+    "source-references.json": "cc81d525cd1e5a1f181e3f7d259eed1d3393f5531a07b43941fd168301de8a19"
+  },
+  "file_count": 7,
+  "candidate_adopted": false,
+  "production_source_changed": false,
+  "simulations_or_tests_run": 0,
+  "new_model_calls": 0
+}

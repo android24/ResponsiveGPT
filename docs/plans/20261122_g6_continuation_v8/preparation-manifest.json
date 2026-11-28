@@ -1,0 +1,14 @@
+{
+  "status": "PREPARED_NO_INFERENCE",
+  "files": {
+    "development-plan.json": "9703808b942dfaf44e7a1527470a3cc7901ef4332cc194f3693842b25388891a",
+    "evaluation-inputs.json": "0d4e62f7b2e488eb334a45893476da2e7abf83f7b0f71543f25bed5ac41fbf3c",
+    "run-manifest.csv": "3fd73d6ae83293b6d1643d22821d4f2beddcfe052c258b3cf3afbdc9f5a02bf6",
+    "development-split.json": "e0378ddd4bae833f1658e89e16a09042b879e499f810483ab9255c0709a7eef3",
+    "authorization-request.json": "a068e6885ae050eaa592bcf2aaa59e32020fbb5d498ffd9550d51dc30e338ef3",
+    "README.md": "296873c1324dadb4d1760b457095c045eec6a12fde7a871c5474b9972767f4c0",
+    "exposure-index.json": "0a78cea05e2f6ee890f35826c5d3211dcce4ff754b799b4ab2ebfea3eaae5a97"
+  },
+  "plan_sha256": "9703808b942dfaf44e7a1527470a3cc7901ef4332cc194f3693842b25388891a",
+  "real_model_calls": 0
+}

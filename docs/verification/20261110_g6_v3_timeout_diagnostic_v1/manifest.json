@@ -1,0 +1,15 @@
+{
+  "schema_version": "g6_v3_host_sleep_diagnostic_v1",
+  "status": "SEALED",
+  "files": {
+    "README.md": "74e4ec9824751c92866595948df09862fce105d14c45c0229edacb5e60e52137",
+    "commands.jsonl": "7ba5c7c4ddb7a23604637a27a03efd3c01db92a24e86ed17632d558e19bc1805",
+    "registry-before.json": "c481b8c57e81a4261d1d44e397201e8e514f6694aebcc3c7d4722931e94dcbe1",
+    "review_timeout.py": "7c9cdf53bff85c6ffba019ed430b920b296fd6ba305960f40f17906e3d33970e",
+    "timeout-content-review.json": "f555a50e6e7aee3e45157031b15ce39a236bd96b38d907f769cc533bb60f0732"
+  },
+  "file_count": 5,
+  "new_model_calls": 0,
+  "prior_unresolved_reservation": 26693,
+  "sealed_at": "2026-11-10T07:28:21.052965+08:00"
+}

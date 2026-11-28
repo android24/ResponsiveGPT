@@ -1,0 +1,18 @@
+{
+  "matrices": 17,
+  "nas_matrices": 11,
+  "job_slots": 460,
+  "status_counts": {
+    "completed": 377,
+    "started": 1,
+    "not_started": 9,
+    "failed": 1,
+    "dry_run": 72
+  },
+  "summary_hash_counts": {
+    "None": 84,
+    "True": 376
+  },
+  "status_changes": [],
+  "errors": []
+}

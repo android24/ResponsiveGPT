@@ -1,0 +1,650 @@
+{
+  "modules": {
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/action_contract.py": {
+      "sha256": "500da1f217b855a5a6d8f08b4a044bb71eb74b7e3f1171f45e120ae78f1c5586",
+      "lines": 103
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/baselines.py": {
+      "sha256": "6d07ca352a90cc24c0b46ad0541ec85e3c630b9871b1ccfa7014e7f69cb4ac8c",
+      "lines": 641
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/budget_governor.py": {
+      "sha256": "21b9c019cf9f527065792ad22c1e68720243e9bc0ba8b919e91e6f7961e85074",
+      "lines": 169
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/case_memory.py": {
+      "sha256": "b558c5c1d14940fb4349d4d7a70d86473702d8428c3a8dd54a0da97decff3522",
+      "lines": 381
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/dilu_baseline.py": {
+      "sha256": "73da8c4782ced308b99e2a1dfed44474f86f57c658d02414cf9e81d13c1e0da3",
+      "lines": 156
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/dilu_closed_loop.py": {
+      "sha256": "21e8a86ffef7cd486131f951d5962b6d68dc767b075200831caabefc6d3f69c3",
+      "lines": 93
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/dilu_memory.py": {
+      "sha256": "f6d64915f0b0818f475d7bcd5bc2a1eba93f809d3c409f2c4042ea0f08e4c6a0",
+      "lines": 119
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/dilu_protocol.py": {
+      "sha256": "2dfa3fc9f2f692f1260ff8eeaf2a5a49bbf138c9f7bcdcde231d43065a50729a",
+      "lines": 196
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/guardrails.py": {
+      "sha256": "80311c9cab800f5a56f62ef1d6a58a88f9a5049ec1ab4f2db436be43eb7ba077",
+      "lines": 24
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/layered_profile_learner.py": {
+      "sha256": "a530a8ff2cb9a6fd1419d25269937bcb1ae5d2596a65812ef1bb772d99d0331b",
+      "lines": 230
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/online_inputs.py": {
+      "sha256": "ab5ebeeba7b78bcaa26eca287da13943cb47ae8d1589375a7a62e72cecffb0db",
+      "lines": 50
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_context.py": {
+      "sha256": "c81396a1c652ab09d8415b9a8e87bdbf6a08298a5b4ea186f8b3a80b86de1767",
+      "lines": 196
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_formatter.py": {
+      "sha256": "97b5a96e1fb969d8f76bb6d0c2a1a7f6ca5519a31c4da1bdeab14eb3283e668f",
+      "lines": 50
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_memory.py": {
+      "sha256": "ea9ec6c840a95ff0386cf3d67d093da1c188462a9fbfef20835e0817cf850a2d",
+      "lines": 89
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_policy.py": {
+      "sha256": "d878f874db13418be5c595f89885c160f5b3d5ef50317de42c5f7338701c45eb",
+      "lines": 100
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_prompts.py": {
+      "sha256": "d93902b3eff641fd018b3426e490ea48e4fbc308d24e0d7b99eec8da856e2a22",
+      "lines": 123
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_schema.py": {
+      "sha256": "aee97de9c83be84f76de960b57dae24c5f2fa6ad6ba8df66c9c8075f476ad9a2",
+      "lines": 228
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/planning_service.py": {
+      "sha256": "aee0d6705745ad7e7ca341053f489e9f9bcf677af1786b7a1c74ab9494f9fc4e",
+      "lines": 107
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/service.py": {
+      "sha256": "e144e97b309593b7fccd5137abee1fc73959cdec41b61f111c913c4db552a2b5",
+      "lines": 467
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/trigger_manager.py": {
+      "sha256": "4553a6ea796bc651c2b196c98417f31979ce2129c2630d724b1d5cfeb661d212",
+      "lines": 283
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/application/trigger_state.py": {
+      "sha256": "9e50bd101279078acd092482d3e08b47aea196106dc6852a9c641805552660fb",
+      "lines": 56
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/evidence.py": {
+      "sha256": "766bb7c407c8f2c9ed545d32c4e871c7e18cca525c2954943652347952cdda6d",
+      "lines": 53
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/logic.py": {
+      "sha256": "84c1ef8bd5a4b61c834b631f796bbc658ac308fa0694c70096479741ec7b560d",
+      "lines": 1075
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/models.py": {
+      "sha256": "fa58336fb6195adf83a55f14eb283e09d5c8aef71b2f10c3e9e426685e88c27b",
+      "lines": 65
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/ports.py": {
+      "sha256": "fe26567cfd384f5ee9e29ccb3a8eb7a451422edc49b5023b9e9ea1fe8e47ab29",
+      "lines": 15
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/domain/triggers.py": {
+      "sha256": "b25da382882bc43e04614582e86aeffc1645e30524edf2c2e60d85d10682487c",
+      "lines": 49
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/action_benchmark.py": {
+      "sha256": "760ac5846c5d861e4c7f0e58af0ab7fbef4171d035593509b2ddf237f47e3d3a",
+      "lines": 146
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/classification.py": {
+      "sha256": "b9c5e31516386e1aa2490d2a2e677a3ed65c539c0be08cf54e96bc242e44ef9f",
+      "lines": 39
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/cross_family_actions.py": {
+      "sha256": "0d27270058b5cd6e5706d6d9cbfeb7e0e8f21421e7d566884c43209b378be95b",
+      "lines": 148
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/dilu_native_comparison.py": {
+      "sha256": "e6272e9dd16218835b61b20617af292a6f10bfd8b3918b95edb2584fa11772e9",
+      "lines": 157
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/ind_labels.py": {
+      "sha256": "921e9a5d3e5bf57d556b8b0d404b45dd1e96385f0784ceb015072c3efbe93c99",
+      "lines": 31
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/metrics.py": {
+      "sha256": "e4fee36ffdcc59153b12a599cb472d9247fa25685a1ab850cb0138e7b88cb188",
+      "lines": 40
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/planning_freshness.py": {
+      "sha256": "0c8bba112e3cd96a5a7573c4bd783cab6b57719026142320724341b2c9f3df59",
+      "lines": 37
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/planning_quality.py": {
+      "sha256": "e271bbee670bc4fa3b0bf6f81328862c5212ffddfce090dfafc36e3c0c9a4eaf",
+      "lines": 135
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/round_labels.py": {
+      "sha256": "bdcab2b1e0cdbaf0799d6ab231133decc8da7f52a3bf9c978f940bfac77e2413",
+      "lines": 35
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/run_logger.py": {
+      "sha256": "618cae432c4f754211dfda4128e7e083a4673c6377ee86f7666c66310b99507d",
+      "lines": 46
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/__init__.py": {
+      "sha256": "e70ce8b43aa89d0d52ed6732b1ae104c62e322e18f415102e87207120a14c8d7",
+      "lines": 16
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/alignment.py": {
+      "sha256": "b53556614a2de9b53c7aa9cdbaee1f17391470b5840edfd9e0a73a8b763271d9",
+      "lines": 87
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/base.py": {
+      "sha256": "2f3ea1340982e8dbb54cccf3f8087e186cb69fe5e8eeb9873f0769d16cd3755a",
+      "lines": 109
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/behavior_metrics.py": {
+      "sha256": "cc5f82ff31b8658a24e6bdc7c9e869ff72516218e799a0b9c46021602c85d6d9",
+      "lines": 102
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/episode_metrics.py": {
+      "sha256": "eb74f42dea45cea0e0bc68a4b6f4dd350c089cc4b5ac419512303fcfa1b63535",
+      "lines": 89
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/frame_metrics.py": {
+      "sha256": "2a066cc5040089bf01f09966e53ae6ca030e6d844b470d8f2703902899f8d3fa",
+      "lines": 141
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/future_risk.py": {
+      "sha256": "2930504c6172fc9c821e387096ac71f31e17f18744b729294889df64b5ea7c0d",
+      "lines": 54
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/risk_index.py": {
+      "sha256": "18235f63cd9fb203ed2709e3c03492d1e54cf59bda798fa369d6adf3c767db92",
+      "lines": 59
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/spatial_metrics.py": {
+      "sha256": "8aaed2726fe2f177af215fe7834c80a527004774b662870d7d966044ad489f57",
+      "lines": 56
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/thresholds.py": {
+      "sha256": "742a2caf7d8c05031857bb9bee10b7291d25ece47ba8a74fbcca70078f8dc4ed",
+      "lines": 84
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/safety_metrics/utils.py": {
+      "sha256": "fddacc035eee0950a4e8c34524716792b93af3311d293afee755288b3e0a3fb5",
+      "lines": 70
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/trigger_analysis.py": {
+      "sha256": "b6f1cc9fd40bde734212843dc20b656e9d20804844dd4a51b047ee0e1d477f16",
+      "lines": 175
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/evaluation/trigger_plotter.py": {
+      "sha256": "a21f3826a6cb3379220119c58785173be5e0a486f6ccce165d3909d12c031992",
+      "lines": 148
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/__init__.py": {
+      "sha256": "8da19d5a6d6b3d383933d68d5a54a714d4e477122ad78d06464a56a0bf597bb2",
+      "lines": 2
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/action_pilot.py": {
+      "sha256": "71670031ce3da75c07b62e4c3b7d6b698eec39ced6c0a48e35be41ded260560c",
+      "lines": 328
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/aggregate_runs.py": {
+      "sha256": "2d2962fc803c607574408ef42ba6dc56a968e40f45c5fae02fd731508b31134d",
+      "lines": 894
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/aggregate_shards.py": {
+      "sha256": "36a20319aaf1f0bb8ea9f9030245ab8d7c2d0db5f901196b11d95eda579e772a",
+      "lines": 409
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/analysis_provenance.py": {
+      "sha256": "62cffef3614a90c87d2134c34af68e750b206166c547176d5092a229dbf30d2a",
+      "lines": 130
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/annotation_progress.py": {
+      "sha256": "b2208e7d542a3e13698fc8fb98a6745c32e1d3ff6e5c379329641fa29788e910",
+      "lines": 117
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/audit_action_inputs.py": {
+      "sha256": "98a5718a1a5ae11339c8cf1ee487dfa5cca765246699d377439904f7e3f287ad",
+      "lines": 145
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/audit_planning_quality.py": {
+      "sha256": "1818c624c967f3991e8845a944e46cba8b4f336a06493bcd461f5a80aa6b7d85",
+      "lines": 270
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/audit_risk_inputs.py": {
+      "sha256": "e24dc609d4ab9406c5495e3f06291ce67a2db2e60418fc1376d85411ece2c6e6",
+      "lines": 113
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/backbone_profiles.py": {
+      "sha256": "cb1619afdd4777499de22c97f428ebd87ac083ac8fe6963a393f76e0b18f0232",
+      "lines": 79
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/backfill_rag_metrics.py": {
+      "sha256": "882931bfb26412abb3de5bc2a3997f775034e711209220c21ce908036a64aff8",
+      "lines": 127
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/baseline_supervision.py": {
+      "sha256": "6cf84d4a21099927370b79f5b8fa24d8e1192bf8398d672c58c5671c646089b5",
+      "lines": 38
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/build_dilu_memory.py": {
+      "sha256": "937d8c03b122cbfef5c71ac9bcb079eb0a5ef1b6d273a0b2b2a10de1212a21f6",
+      "lines": 246
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/config_loader.py": {
+      "sha256": "12fc6e146060913ac0079576059684e64333ef2f3bae1195fac6afc17c7f8309",
+      "lines": 46
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/dataset_registry.py": {
+      "sha256": "bda1bf04fbf520a52629e0cf875278e4c7004eb924a216a82859ff0eb7d849d8",
+      "lines": 29
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/dense_sparse_calibration.py": {
+      "sha256": "271e8dc884b4f95071da7fbee5c5e52fd8419e3ed944d9f96ad7c61b454a0333",
+      "lines": 302
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/episode_data_audit.py": {
+      "sha256": "613c67c9b4edcdfb9426b9b73bc99f46507a9068a8fa77941f8c7241e519a65a",
+      "lines": 340
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/experiment_content_audit.py": {
+      "sha256": "7f516f906538e1be797fe55ec61be8d76194f4aebc16ba07e32117fc9a082cdb",
+      "lines": 972
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/experiment_fingerprint.py": {
+      "sha256": "28aa74879a1b3dbe1ca0f016d2e8f87e4a185243322c9426390f63ff0f112933",
+      "lines": 348
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/experiment_matrix.py": {
+      "sha256": "f171c0949c0a2d7c39aa6d0c855626d6c5d6f98458dd408da7b4e4707a24413c",
+      "lines": 266
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/export_action_predictions.py": {
+      "sha256": "92640916a97324f5cd525e4a5cc926e7780d134bc96d5cd8ea856ce426ec5d19",
+      "lines": 168
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/export_dilu_memory.py": {
+      "sha256": "95374c0114c8e5fe91c289a258eb056d047cb5f354211be3ca7ceba852e4d7bf",
+      "lines": 59
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/fetch_dilu_reference.py": {
+      "sha256": "120ad039310df1ac0f9b8742a962f00b5ab42a8ede7dbb60a40f5579c4ad91d2",
+      "lines": 65
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/full_pool_census.py": {
+      "sha256": "97ce91d695780314b9289fe404973151de64db84c074ef73f1440fc662d5f283",
+      "lines": 284
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/full_pool_deterministic_scan.py": {
+      "sha256": "eac88231eebddf3ed7cb3281e6561613b4bc4bd7f241b74c32b05cf8167e5fe8",
+      "lines": 226
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/import_dilu_seed.py": {
+      "sha256": "bd6b3e119c9d8b24b610db5eb4fd3828694a3e368102ade7563853f97699da91",
+      "lines": 90
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/io_utils.py": {
+      "sha256": "6e81b2eba2dc1005a591fc6efaa1d6d9ce0f9b23e3366c549c25741fd3028896",
+      "lines": 65
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/job_spec.py": {
+      "sha256": "9c24ada82bcaf16e09dc266898fecd36653cf38c54a0b3554d2cbbb84644d506",
+      "lines": 34
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/make_paper_tables.py": {
+      "sha256": "b405356e0a9741579e2711d9fb1913bf2f4328245f3341b204ead7ef0018f94d",
+      "lines": 964
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/paper_figure_plotter.py": {
+      "sha256": "f60a89a66992b5b5982c141fd4bbc62e256a84263051a9e06f6d77b05eb4c4de",
+      "lines": 1281
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/prepare_action_annotations.py": {
+      "sha256": "db4fee38d9cf74a66a836a40fb758b2cb47c5d60058d52f76126f51c015b8071",
+      "lines": 220
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/prepare_action_review_ui.py": {
+      "sha256": "ee87bd1beb64bdebbce36ac4449fdfbec7085f8d30be925d6673c23fa73ed2cc",
+      "lines": 150
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/prepare_baseline_features.py": {
+      "sha256": "a3439fed5adf0ce3ed448a47be350a8ccc53517ede5acb220d98f3e5a811e5a2",
+      "lines": 124
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/probe_action_backbone.py": {
+      "sha256": "f24c8ee9ae13f9e894fd28aac0d225fa2362f0da00400c280c0fbfaceb3c231d",
+      "lines": 155
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/rag_evidence_audit.py": {
+      "sha256": "8522317f110c2c06357eaf9f3b4ad1350ca252b6faf2fc0cd427a61f22b06e86",
+      "lines": 307
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/report_writer.py": {
+      "sha256": "354f175df23c039486e340453e6aa9695979913886695d0ae51220cd75bc38a0",
+      "lines": 512
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/run_dilu_closed_loop.py": {
+      "sha256": "d8a1700fd3b83bf2e8f3f17307d6fe1602cb27f9a04aaab05684251e8966aaf1",
+      "lines": 204
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/run_dilu_native.py": {
+      "sha256": "da4fdb04296e99c96ce8da55b48fec99a80bc427f3116c69c78e5b67a6fdbc83",
+      "lines": 362
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/run_matrix.py": {
+      "sha256": "f62d5d981cfdc06e781351c27d5e1e08a7200b3956d53ab8918521f8ddd766af",
+      "lines": 480
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/sequential_evaluator.py": {
+      "sha256": "443fc997d7c97a254dcf84a8d29157db2c2eb256b4f8cc98689df07fd5f22377",
+      "lines": 291
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/sequential_stopping.py": {
+      "sha256": "bd19f03253b4ad00cc7354c34fa01c4edb9f185aa4e210fc3f7e0096d01f2c86",
+      "lines": 258
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/statistical_tests.py": {
+      "sha256": "8df11d68b9624c7dda4641971c89b5dd2822343817edcd67af026ed903220542",
+      "lines": 2081
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/stratified_sampler.py": {
+      "sha256": "cb93ab784f32a563137e52cdcfaddc14898df608074bedff730efdde3f9c29a6",
+      "lines": 332
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/train_grouped_risk_model.py": {
+      "sha256": "6303737c89f5ec62434c9915a8223c5e60566a3aa5a0635aa8ca8b62fff19413",
+      "lines": 104
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/train_simple_risk_model.py": {
+      "sha256": "9d5f87382c0f9080df054858d2ef98630c194333eacff5c6da1762012a3ce7fe",
+      "lines": 259
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/validate_runs.py": {
+      "sha256": "28e7e6af5efbb97c70273e1e7b805ec94d2767b89c4461cf59fbb1485f1e2e58",
+      "lines": 800
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/verify_dilu_legacy.py": {
+      "sha256": "af8c714671a159df5cd87ee75fd094835f97d7193841820df6bf5e173c017904",
+      "lines": 238
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/verify_dilu_reference.py": {
+      "sha256": "327c3f4fa1694b5881c936bd833a3c6ba3db21d8393b34ecb6386f1b3bdf5b4b",
+      "lines": 224
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/experiments/weighted_estimator.py": {
+      "sha256": "19e93f5d2a0c9f6c2d5f7c83a7efd3ddf84a5440414137616a9e556f57cde400",
+      "lines": 1224
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/account_config.py": {
+      "sha256": "14bfeac9ce24403b5f4f551ca317fc8e87c02331d682ffda5d50cd5495688d57",
+      "lines": 105
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/anthropic_messages.py": {
+      "sha256": "57db418a8452e73c450b97418c5918e2a1171f313098eded6460287fbae7b1e1",
+      "lines": 76
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/dilu_embedder.py": {
+      "sha256": "98dfda1e5202561c11d3fafad1ab6752f770fcb589d75100bf14623a543dd4cd",
+      "lines": 118
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/embed_ollama.py": {
+      "sha256": "755d054c9abce4e017e68d12ab8cfb09d01fdbfedeeea5a0734de3d824630b6d",
+      "lines": 187
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/hybrid_retriever.py": {
+      "sha256": "140939db6cc8e6c5ab51fca4cec593c21fc2f16e482e272c09062ec5ce00a175",
+      "lines": 495
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/json_disk_cache.py": {
+      "sha256": "6dd50f79fcf46f6ff5275974766f0c7018a6ff54a3946acf762b9b0cb9618ac0",
+      "lines": 86
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/kb_exporter.py": {
+      "sha256": "f2e2837140d1e2300b30a3fb59cd7117f6097f502d421b9bf72874cc4cceb56f",
+      "lines": 41
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/kb_json_loader.py": {
+      "sha256": "7301628befc029b8f07191f11f22dfaea589244c4f87b57d814479fb74655a51",
+      "lines": 202
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/kb_seed.py": {
+      "sha256": "b72bc965fc88bb2d0f16284695c12d9c624585ed7f1cb34494cf326a212ca356",
+      "lines": 156
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/knowledge_base.py": {
+      "sha256": "a2eda79e9f97fc96db299f07cb87031ec1a965103ed8686d69754c0e8be10dd1",
+      "lines": 31
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/llm_jiekou.py": {
+      "sha256": "8f2ab401885a43020a97b7290692ad3c3c5bab1eae2d773137a3b6759d19391e",
+      "lines": 571
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/module_factory.py": {
+      "sha256": "d34a28fa6a169449b8825e8fc2419250489c313075600a7ba5e0bfd7c8b7e62c",
+      "lines": 84
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/noop_llm.py": {
+      "sha256": "88c62ab6415bfedfc07e8e31d912950bf7b88e0b13d9cee1331752378284cb1e",
+      "lines": 69
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/null_modules.py": {
+      "sha256": "e4ae9c25e2fad591f7bbe2fdbdab58f0b93daf14506686554d3c52ecb607d24d",
+      "lines": 123
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/profile_loader.py": {
+      "sha256": "1103db5c7ceceaf0da3306efbe0d29603ffd500a5a0b63a8c807cf5a2947ab91",
+      "lines": 70
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/profile_repo.py": {
+      "sha256": "1e9665def2b8d2db81b7da219378faca8201e00cc3d33a84a1bb9d791d7b6edb",
+      "lines": 138
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/rules.py": {
+      "sha256": "d7ed7ae971148f2604986c9132de5e04850eabf3b30fec46a914971b90548bd2",
+      "lines": 39
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/infrastructure/vectorstore.py": {
+      "sha256": "c5ace2ee9c138cdf02dec9ccb43769d17c7875f14c76202fb841306ac604e339",
+      "lines": 33
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/adapter_factory.py": {
+      "sha256": "7b1ed496fb65774db29d1e986857d70cf988e06d5cf806250186ec682b437102",
+      "lines": 110
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/base_event_adapter.py": {
+      "sha256": "00dd750f1372faea0f92c072b6dfa971fafcffe7d2060a0d9e7bfc87a79456f3",
+      "lines": 50
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/base_sequence_adapter.py": {
+      "sha256": "d28edb22db6293bd13edec00e2e394df1bc64a2414f507d4da8eda8b3a1a7e3f",
+      "lines": 19
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/highd_clip_sequence_adapter.py": {
+      "sha256": "0ac26f0d6ba83735d4b90c81fa08a3165337b5312383c3b8464a2a066b92f51c",
+      "lines": 329
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/highd_event_adapter.py": {
+      "sha256": "589afee6f9718ff78188601bcecf237696b6b47e66732833581bc992b7689bfd",
+      "lines": 122
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/ind_event_adapter.py": {
+      "sha256": "978a27c349bb4479919671bf133c2fe43424c6e1edf2d0623389de8f0e40a061",
+      "lines": 140
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/ind_scene_sequence_adapter.py": {
+      "sha256": "109342e96f3fff358295afff22960f9cd2fb0eb4cbc55d247662c1c1a899ab37",
+      "lines": 224
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/round_clip_sequence_adapter.py": {
+      "sha256": "d49fddba6eb182fab018139318e6c9153da37a26f91ed83f73a998ec2e076262",
+      "lines": 193
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/round_event_adapter.py": {
+      "sha256": "df9147ae7846c5c968bdc791f2671754c4f3ef274f87a943a3ba3552dcc732b8",
+      "lines": 135
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/schema_validation.py": {
+      "sha256": "baa649edf8bad4b7aef590dfdb55683090de37d18f82f6edbd15c374886ef48f",
+      "lines": 46
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/adapters/traffic_observation.py": {
+      "sha256": "a3bdfec3a82c51157890b132134b5e1237cad737d36ecb587030717a31e0b957",
+      "lines": 49
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/cli.py": {
+      "sha256": "14e76067d656c99b8f620556496ef42ba452ac92c85576b0d72c790325b28de5",
+      "lines": 155
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/compare_experiments.py": {
+      "sha256": "f34e2f8344f4163e151ca89e7fe3cf87f85d2b9eb65a823773b69c40df10598e",
+      "lines": 216
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/compare_plotter.py": {
+      "sha256": "12cf44ba5f9e7b7343242e7a6cc055cb964b395fa56ebd0620107815e364bd62",
+      "lines": 168
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/experiment_builder.py": {
+      "sha256": "7e46f06743d24ffe8ba5e3af559471e1a194817023ff24c14c30b3458a5507a4",
+      "lines": 539
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/generate_topk_case_report.py": {
+      "sha256": "f2c6c4fbeeb0bf4c06b5b6c48dd8b5b2c2af0a2e333af44ccc25b32fa0dea3ee",
+      "lines": 300
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/generate_topk_case_report_html.py": {
+      "sha256": "aa252053154b2d8265e6150554664fd69a3be055e1107844958abd49f4985f30",
+      "lines": 411
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_batch_template.py": {
+      "sha256": "8dccfbfe5f6c56f6c344f32dab39916e2d3633855daf954a9782269ef89d02d8",
+      "lines": 456
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_highd_batch.py": {
+      "sha256": "c3f663c87171df75db2114b5d4219c4be54b60fa6aba338b7ba5d626ae0aeed6",
+      "lines": 55
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_highd_episode_batch.py": {
+      "sha256": "2a9b2d602f4e569a69f8dcddfd176098a270b91fab7959334165c146d113b742",
+      "lines": 568
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_ind_batch.py": {
+      "sha256": "417c10d02198fb05cd4a63c2a12cbb2e541aac77f70ffa138be66e369532bdaa",
+      "lines": 54
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_ind_episode_batch.py": {
+      "sha256": "1bb6b37f7f79a0c59dafd3c317f09ce7414be502e1d27fa5ca2b4418cb0ecfab",
+      "lines": 597
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_round_batch.py": {
+      "sha256": "2f3121f7172b0a30ac22cf8a85cf41b44e2003515ac2af8684cba5de875fc15c",
+      "lines": 51
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/legacy/run_round_episode_batch.py": {
+      "sha256": "234a3386208775231018efb184022760cb6d2da1bc69d004ac4fd96c07d8881f",
+      "lines": 569
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/llm_call_policy.py": {
+      "sha256": "e7bf340403cf64ba1ebf77a618bb8b9f0ba377f152ef0c0436da32e74bdaa359",
+      "lines": 194
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/run_ablation.py": {
+      "sha256": "c9dae4722c6f4ac0a9c2d9d6457110db46ece2df915e6070b011a8e57569cf29",
+      "lines": 417
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/runner_core.py": {
+      "sha256": "7b8c0a813bf7ee715270da3f5b8aa15e563804656f79cff13217360ecba21da8",
+      "lines": 3323
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/select_and_plot_topk_episodes.py": {
+      "sha256": "b0a59dbefef78941f17b1d7fbab7c256863df79fcb0953dcd53975e54f3788d4",
+      "lines": 184
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/interface/visualize_episode_timeline.py": {
+      "sha256": "0a9800d946b2ccecc7904999c1b505440d9284b3549dbdd113921012f61921b2",
+      "lines": 285
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/__init__.py": {
+      "sha256": "2b30b7fd3683511862d37f746ed66beb5cb084405908c736bbf1cf669a2b757e",
+      "lines": 10
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/evidence_pack.py": {
+      "sha256": "901d06477688adb82ffc5f69b712826a3767cb7998ce65537963f9bb69b5ddb4",
+      "lines": 129
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/evidence_reranker.py": {
+      "sha256": "72d46f2f4337d964b8d0b2b7296fad59d775f219c99e2f1f1e7ca489542ebd88",
+      "lines": 57
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/grounding_validator.py": {
+      "sha256": "975516ef0f6e9396586d22ae0d20eaa447d216a712c425ff9a517e4727b67be5",
+      "lines": 64
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/knowledge_schema.py": {
+      "sha256": "7bb3f5dfc0fa7c5a186088bff525e64632bc35d0a96117c0a462853d8e377bdc",
+      "lines": 86
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/rag_metrics.py": {
+      "sha256": "85ffbeaed20435ff38859036d1116c0379af1a55b53e1450637555f4923c22f2",
+      "lines": 85
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/rag_orchestrator.py": {
+      "sha256": "bf877ad8ead19a8b3c660bc774f988339f2ea2b2f809d91dda8e5e130a70e770",
+      "lines": 333
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/rag_query_builder.py": {
+      "sha256": "b9b8bf578b172681a8017a0fc7640deb3dc9a310e893caa487de7671ed60cdf0",
+      "lines": 96
+    },
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/src/responsivegpt/rag/scenario_inference.py": {
+      "sha256": "b8a0f71455023a06af1feaa421ac840f3a31d543f89a5874a2c9e9d843079f6b",
+      "lines": 62
+    }
+  },
+  "changed_since_20261024": [],
+  "deleted_since_20261024": []
+}

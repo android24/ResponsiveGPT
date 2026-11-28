@@ -1,0 +1,15 @@
+{
+  "endpoint": "https://api.highwayapi.ai/openai",
+  "endpoint_key": "G6_JIEKOU_BASE_URL",
+  "fixed_units": 2,
+  "formal_N": null,
+  "formal_holdout_overlap": 0,
+  "historical_development_input_reuse": true,
+  "latest_declared_raw_sources": 626,
+  "new_inference_requests": 0,
+  "old_plan_consumed": true,
+  "plan_sha256": "a65399cb18e0e24615e7dec0d2248664de956897e4df58694b9a9996260ebd15",
+  "prior_unresolved_reserved_tokens": 14387,
+  "sdk_and_probe_transport": "HTTPS direct, verified TLS, no redirects, 5 s connect per address",
+  "slots": 10
+}

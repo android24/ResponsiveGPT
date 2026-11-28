@@ -1,0 +1,8 @@
+{
+  "status": "SEALED",
+  "schema_version": "g6_window_intent_clock_plan_v1",
+  "sealed_at": "2026-11-26T23:43:58+08:00",
+  "files": {
+    "README.md": "3f4c3649ff9efa4e958c8193dcfc1ad3acf8a287ff4e9eea49f5085ca9fe9863"
+  }
+}

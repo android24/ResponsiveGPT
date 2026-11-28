@@ -1,0 +1,9 @@
+{
+  "status": "RETAINED_FAILED_TEST_ATTEMPT",
+  "tests": 618,
+  "errors": 30,
+  "failures": 0,
+  "root_cause": "First regression started before DEV02/DEV03 current-source PASS evidence was invalidated; its G6 prerequisites checks rejected three changed G6-only files.",
+  "correction": "All four affected G6 PASS records invalidated to HOLD before rerun; G0-G5 prerequisites and historical source hashes verified unchanged.",
+  "real_model_calls": 0
+}

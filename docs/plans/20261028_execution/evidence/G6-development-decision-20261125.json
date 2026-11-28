@@ -1,0 +1,29 @@
+{
+  "status": "SEALED_G6_DEVELOPMENT_NO_GO_DECISION",
+  "evidence_manifest": {
+    "path": "docs/verification/20261125_g6_decision_v1/manifest.json",
+    "sha256": "9f1a59a48a46081218c088630c876a8b396cc72598d9291fbf106a1501d5c400"
+  },
+  "plan_manifest": {
+    "path": "docs/plans/20261125_g6_decision_v1/manifest.json",
+    "sha256": "fd070c69a7c585742c3afe7d5b67a25bd937193fcccb6c2041505b098909fb5f"
+  },
+  "current_decision": "NO_GO_FORMAL_CURRENT_EVIDENCE",
+  "G6": "IN_PROGRESS",
+  "G7": "NOT_STARTED",
+  "new_model_calls": 0,
+  "production_source_changes": 0,
+  "original_statuses": {
+    "COMPLETED": 22,
+    "FAILED": 10,
+    "INTERRUPTED_OR_LAUNCH_FAILED": 3
+  },
+  "verified_historical_members": 8848,
+  "recomputed_feedback": 49,
+  "audited_physical_frames": 24510,
+  "formal_N": null,
+  "formal_protocol_frozen": false,
+  "next_work": "R1 feedback identifiability and behavior-window design review",
+  "original_cohort_unstarted_slots": 0,
+  "all_prior_results_and_unknown_reservations_retained": true
+}

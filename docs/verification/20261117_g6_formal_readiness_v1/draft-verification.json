@@ -1,0 +1,15 @@
+{
+  "status": "PASS_DRAFT_INTEGRITY",
+  "zero_cost_model_calls": 0,
+  "holdout_generated_or_executed": 0,
+  "formal_run_rows": 0,
+  "draft_command": [
+    "/opt/anaconda3/bin/python",
+    "scripts/run_g6_cloud_development.py",
+    "check",
+    "--plan",
+    "docs/verification/20261117_g6_formal_readiness_v1/protocol-draft.json"
+  ],
+  "draft_command_exit_code": 1,
+  "safety_exact_check": "Binomial CDF independently checked for 0-3 possible events and minimum N"
+}

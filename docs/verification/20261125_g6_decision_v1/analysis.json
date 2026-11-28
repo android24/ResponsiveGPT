@@ -1,0 +1,1713 @@
+{
+  "status": "RECOMPUTED_SEALED_G6_DEVELOPMENT_ANALYSIS",
+  "scientific_scope": "G6 development only; not G7/G8 acceptance",
+  "source_archives": [
+    {
+      "version": "v7",
+      "manifest": {
+        "path": "docs/verification/20261122_g6_cloud_live_v7/manifest.json",
+        "sha256": "d8c8e1eacfaf86a0b7bfe75abfa21b057af24620fe7c66ca3866b810170e4698"
+      },
+      "members": 1626
+    },
+    {
+      "version": "v8",
+      "manifest": {
+        "path": "docs/verification/20261123_g6_cloud_live_v8/manifest.json",
+        "sha256": "2d8bb90ae9c1f5e879803d5c1e98e19145ec27d7e1fad2d7c077f6db263baa3a"
+      },
+      "members": 93
+    },
+    {
+      "version": "v9",
+      "manifest": {
+        "path": "docs/verification/20261123_g6_cloud_live_v9/manifest.json",
+        "sha256": "94f01b2ed35b7e14c4c995c24ee7c84b01a95a3361b097e37a7b279a10d177cb"
+      },
+      "members": 340
+    },
+    {
+      "version": "v10",
+      "manifest": {
+        "path": "docs/verification/20261123_g6_cloud_live_v10/manifest.json",
+        "sha256": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2"
+      },
+      "members": 4995
+    },
+    {
+      "version": "v11",
+      "manifest": {
+        "path": "docs/verification/20261124_g6_cloud_live_v11/manifest.json",
+        "sha256": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3"
+      },
+      "members": 1794
+    }
+  ],
+  "source_identity_unchanged": true,
+  "source_files": 222,
+  "cohort_statuses": {
+    "COMPLETED": 22,
+    "FAILED": 10,
+    "INTERRUPTED_OR_LAUNCH_FAILED": 3
+  },
+  "by_arm_statuses": {
+    "fixed_profile": {
+      "COMPLETED": 5,
+      "INTERRUPTED_OR_LAUNCH_FAILED": 1,
+      "FAILED": 1
+    },
+    "full_history_direct": {
+      "COMPLETED": 4,
+      "INTERRUPTED_OR_LAUNCH_FAILED": 1,
+      "FAILED": 2
+    },
+    "transparent_update": {
+      "FAILED": 4,
+      "INTERRUPTED_OR_LAUNCH_FAILED": 1,
+      "COMPLETED": 2
+    },
+    "respond_pattern_plus_transparent": {
+      "COMPLETED": 5,
+      "FAILED": 2
+    },
+    "full": {
+      "COMPLETED": 6,
+      "FAILED": 1
+    }
+  },
+  "independent_declared_units": 7,
+  "complete_five_arm_units": [
+    "dev-cloud-v7-0005"
+  ],
+  "outcomes": [
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0001__fixed_profile",
+      "batch_status": "COMPLETED",
+      "source_batch": "v7",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.06699035115531773,
+      "loss_interval": [
+        0.06699035115531773,
+        0.06699035115531773
+      ],
+      "components": {
+        "following_margin_s": 0.030972111861318076,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.16999894160463513
+      },
+      "freeze_profile": {
+        "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0001",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "pending:validated": 8
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0001__full_history_direct",
+      "batch_status": "COMPLETED",
+      "source_batch": "v7",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.11129289607757892,
+      "loss_interval": [
+        0.11129289607757892,
+        0.11129289607757892
+      ],
+      "components": {
+        "following_margin_s": 0.18295218247769507,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.15092650575504168
+      },
+      "freeze_profile": {
+        "content_hash": "c8853496553f895815c83bbf849459cc4afccda0817ccc79dd55e37cc62c278a",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0001",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 22.5
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0001__transparent_update",
+      "batch_status": "FAILED",
+      "source_batch": "v7",
+      "frames": 435,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.67252831666667
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "committed:applied": 6
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__transparent_update"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0001__respond_pattern_plus_transparent",
+      "batch_status": "COMPLETED",
+      "source_batch": "v7",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.1117086863012926,
+      "loss_interval": [
+        0.1117086863012926,
+        0.1117086863012926
+      ],
+      "components": {
+        "following_margin_s": 0.1890045734024361,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.14612148550144174
+      },
+      "freeze_profile": {
+        "content_hash": "fbd23f88c4d4fc3a13695782c274da34ba4e01b9f48335175bc0237d3c8552e1",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0001",
+        "values": {
+          "comfort_jerk_mps3": 1.4,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 22.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0001__full",
+      "batch_status": "COMPLETED",
+      "source_batch": "v7",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.06052154659544212,
+      "loss_interval": [
+        0.06052154659544212,
+        0.06052154659544212
+      ],
+      "components": {
+        "following_margin_s": 0.01285367966699913,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.16871096011932724
+      },
+      "freeze_profile": {
+        "content_hash": "145e19aa4b702bb588136e9fed49f9c756445785307bb47f842abf9452cbaccb",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0001",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.5
+        },
+        "version": 1
+      },
+      "feedback_status_counts": {
+        "committed:applied": 4,
+        "held:held_uninformative": 4
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0002__fixed_profile",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "source_batch": "v7",
+      "frames": 300,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.37229543333333
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "pending:validated": 4
+      },
+      "raw_run": "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0002__fixed_profile"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0002__full_history_direct__v8",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "source_batch": "v8",
+      "frames": 5,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.37229543333333
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {},
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v8/raw/runs/dev-cloud-v7-0002__full_history_direct__v8"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0002__transparent_update__v9",
+      "batch_status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "source_batch": "v9",
+      "frames": 900,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.13021374289054344,
+        0.13021374289054344
+      ],
+      "components": null,
+      "freeze_profile": {
+        "content_hash": "774d01fb00e6076322c8fc81c84f44ea7aea3c05c832eee133cb6f57e9274504",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0002",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.3999999999999995,
+          "progress_speed_mps": 20.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v9/raw/runs/dev-cloud-v7-0002__transparent_update__v9"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.14187598468805082,
+      "loss_interval": [
+        0.14187598468805082,
+        0.14187598468805082
+      ],
+      "components": {
+        "following_margin_s": 0.35601541018277794,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.06961254388137457
+      },
+      "freeze_profile": {
+        "content_hash": "774d01fb00e6076322c8fc81c84f44ea7aea3c05c832eee133cb6f57e9274504",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0002",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.3999999999999995,
+          "progress_speed_mps": 20.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0002__full__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.16380895849380236,
+      "loss_interval": [
+        0.16380895849380236,
+        0.16380895849380236
+      ],
+      "components": {
+        "following_margin_s": 0.4138172877672237,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.07760958771418344
+      },
+      "freeze_profile": {
+        "content_hash": "5c27dc0c653b21242bc04bf0c631435522da966df1be182d86b028dea92a9e79",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0002",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "held:held_uninformative": 6,
+        "pending:validated": 2
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0003__fixed_profile__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 821,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.06530689955404902,
+        120.47381254955405
+      ],
+      "components": null,
+      "freeze_profile": {
+        "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0003",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "pending:validated": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__fixed_profile__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0003__full_history_direct__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 255,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.81701130000002
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "committed:applied": 4
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full_history_direct__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0003__transparent_update__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.04669023045045259,
+      "loss_interval": [
+        0.04669023045045259,
+        0.04669023045045259
+      ],
+      "components": {
+        "following_margin_s": 0.11096493865102947,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.029105752700328315
+      },
+      "freeze_profile": {
+        "content_hash": "294d68097f591c83a60cf5016c420d8cd0ff4e8b97eead38725c963a0843ddf8",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0003",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.3999999999999995,
+          "progress_speed_mps": 21.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.043276788409868226,
+      "loss_interval": [
+        0.043276788409868226,
+        0.043276788409868226
+      ],
+      "components": {
+        "following_margin_s": 0.0876911648182563,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.042139200411348374
+      },
+      "freeze_profile": {
+        "content_hash": "294d68097f591c83a60cf5016c420d8cd0ff4e8b97eead38725c963a0843ddf8",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0003",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.3999999999999995,
+          "progress_speed_mps": 21.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0003__full__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.12065205525494319,
+      "loss_interval": [
+        0.12065205525494319,
+        0.12065205525494319
+      ],
+      "components": {
+        "following_margin_s": 0.3125235164621243,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.0494326493027053
+      },
+      "freeze_profile": {
+        "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0003",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "held:held_uninformative": 6,
+        "pending:validated": 2
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0004__fixed_profile__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.1354240405346473,
+      "loss_interval": [
+        0.1354240405346473,
+        0.1354240405346473
+      ],
+      "components": {
+        "following_margin_s": 0.041179065760098464,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.3650930558438434
+      },
+      "freeze_profile": {
+        "content_hash": "c3daf3acad7fefccabf1d97dc2138fe31eda3162c1df5fda616215a31bd4aff1",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0004",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "pending:validated": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0004__full_history_direct__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.30000238708824173,
+      "loss_interval": [
+        0.30000238708824173,
+        0.30000238708824173
+      ],
+      "components": {
+        "following_margin_s": 0.5960363787388671,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.30397078252585813
+      },
+      "freeze_profile": {
+        "content_hash": "e7445075630c0ae4f616f32500866bed3690e80aabd05125a190dd7b6f84b157",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0004",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.9,
+          "progress_speed_mps": 17.5
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0004__transparent_update__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 111,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.05410500000002
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "committed:applied": 2
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__transparent_update__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 700,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.10470674688399817,
+        120.131759246884
+      ],
+      "components": null,
+      "freeze_profile": {
+        "content_hash": "16fa5079ed49466b845e8411d41e05aad9cf50e71367310505d1962bf5e38604",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0004",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 17.5
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__respond_pattern_plus_transparent__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0004__full__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 61,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        150.05410500000002
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "held:held_uninformative": 1
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0005__fixed_profile__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.2215974714640505,
+      "loss_interval": [
+        0.2215974714640505,
+        0.2215974714640505
+      ],
+      "components": {
+        "following_margin_s": 0.16370344776291118,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.5010889666292403
+      },
+      "freeze_profile": {
+        "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0005",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "pending:validated": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0005__full_history_direct__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.19263878843384494,
+      "loss_interval": [
+        0.19263878843384494,
+        0.19263878843384494
+      ],
+      "components": {
+        "following_margin_s": 0.1026451561838427,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.47527120911769205
+      },
+      "freeze_profile": {
+        "content_hash": "2249d41ca8119c3fb16c618f38007df806511db3a3a08f77e4fbbcfc9372bec5",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0005",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 23.5
+        },
+        "version": 7
+      },
+      "feedback_status_counts": {
+        "committed:applied": 7,
+        "held:held_stale_evidence": 1
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0005__transparent_update__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.18887470622755098,
+      "loss_interval": [
+        0.18887470622755098,
+        0.18887470622755098
+      ],
+      "components": {
+        "following_margin_s": 0.09488940551979112,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.47173471316286186
+      },
+      "freeze_profile": {
+        "content_hash": "e9691d5963c86193b77356e7e9705b20d0bc8e2dffecdb82b50c8013505cb9b8",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0005",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 24.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.19217837720906622,
+      "loss_interval": [
+        0.19217837720906622,
+        0.19217837720906622
+      ],
+      "components": {
+        "following_margin_s": 0.11096774968630493,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.46556738194089364
+      },
+      "freeze_profile": {
+        "content_hash": "e9691d5963c86193b77356e7e9705b20d0bc8e2dffecdb82b50c8013505cb9b8",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0005",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 24.0
+        },
+        "version": 8
+      },
+      "feedback_status_counts": {
+        "committed:applied": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0005",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0005__full__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.20533712619578864,
+      "loss_interval": [
+        0.20533712619578864,
+        0.20533712619578864
+      ],
+      "components": {
+        "following_margin_s": 0.12468964519877872,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.4913217333885872
+      },
+      "freeze_profile": {
+        "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0005",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.5
+        },
+        "version": 1
+      },
+      "feedback_status_counts": {
+        "committed:applied": 4,
+        "held:held_uninformative": 2,
+        "pending:validated": 2
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0006__fixed_profile__v10",
+      "batch_status": "COMPLETED",
+      "source_batch": "v10",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.14040008728763198,
+      "loss_interval": [
+        0.14040008728763198,
+        0.14040008728763198
+      ],
+      "components": {
+        "following_margin_s": 0.1832067896947303,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.23799347216816563
+      },
+      "freeze_profile": {
+        "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0006",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "pending:validated": 8
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0006__full_history_direct__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 471,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        151.39492911666665
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {
+        "committed:applied": 7
+      },
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__full_history_direct__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0006__transparent_update__v10",
+      "batch_status": "FAILED",
+      "source_batch": "v10",
+      "frames": 0,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        151.39492911666665
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {},
+      "raw_run": "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__transparent_update__v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v11",
+      "batch_status": "FAILED",
+      "source_batch": "v11",
+      "frames": 10,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        151.39492911666665
+      ],
+      "components": null,
+      "freeze_profile": null,
+      "feedback_status_counts": {},
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__respond_pattern_plus_transparent__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0006__full__v11",
+      "batch_status": "COMPLETED",
+      "source_batch": "v11",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.13124776516289519,
+      "loss_interval": [
+        0.13124776516289519,
+        0.13124776516289519
+      ],
+      "components": {
+        "following_margin_s": 0.15941255500955132,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.2343307404791343
+      },
+      "freeze_profile": {
+        "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0006",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.5
+        },
+        "version": 1
+      },
+      "feedback_status_counts": {
+        "committed:applied": 5,
+        "held:held_uninformative": 1,
+        "pending:validated": 2
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0007__fixed_profile__v11",
+      "batch_status": "COMPLETED",
+      "source_batch": "v11",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.04588279756028024,
+      "loss_interval": [
+        0.04588279756028024,
+        0.04588279756028024
+      ],
+      "components": {
+        "following_margin_s": 0.029065683359945017,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.10858270932089571
+      },
+      "freeze_profile": {
+        "content_hash": "06a04426a3deb0bd616986cc73dbac329725be72dc4e719d4089174930676d60",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0007",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "no_change:zero_direction": 2,
+        "pending:validated": 6
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0007__full_history_direct__v11",
+      "batch_status": "COMPLETED",
+      "source_batch": "v11",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.08602378810842967,
+      "loss_interval": [
+        0.08602378810842967,
+        0.08602378810842967
+      ],
+      "components": {
+        "following_margin_s": 0.16031733058973008,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.09775403373555891
+      },
+      "freeze_profile": {
+        "content_hash": "462a4148f9debdcfb3114fcc7ab47df0430062ead5356f7ce7b0729209496bbb",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0007",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 20.5
+        },
+        "version": 6
+      },
+      "feedback_status_counts": {
+        "committed:applied": 6,
+        "no_change:zero_direction": 2
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0007__transparent_update__v11",
+      "batch_status": "FAILED",
+      "source_batch": "v11",
+      "frames": 641,
+      "observed": false,
+      "frozen_loss": null,
+      "loss_interval": [
+        0.0,
+        149.07246128333333
+      ],
+      "components": null,
+      "freeze_profile": {
+        "content_hash": "462a4148f9debdcfb3114fcc7ab47df0430062ead5356f7ce7b0729209496bbb",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0007",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 20.5
+        },
+        "version": 6
+      },
+      "feedback_status_counts": {
+        "committed:applied": 6,
+        "no_change:zero_direction": 2
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__transparent_update__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v11",
+      "batch_status": "COMPLETED",
+      "source_batch": "v11",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.09260957891849364,
+      "loss_interval": [
+        0.09260957891849364,
+        0.09260957891849364
+      ],
+      "components": {
+        "following_margin_s": 0.17896894305182282,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.09885979370365812
+      },
+      "freeze_profile": {
+        "content_hash": "462a4148f9debdcfb3114fcc7ab47df0430062ead5356f7ce7b0729209496bbb",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0007",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 1.6999999999999997,
+          "progress_speed_mps": 20.5
+        },
+        "version": 6
+      },
+      "feedback_status_counts": {
+        "committed:applied": 6,
+        "no_change:zero_direction": 2
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0007__full__v11",
+      "batch_status": "COMPLETED",
+      "source_batch": "v11",
+      "frames": 900,
+      "observed": true,
+      "frozen_loss": 0.04637972218172641,
+      "loss_interval": [
+        0.04637972218172641,
+        0.04637972218172641
+      ],
+      "components": {
+        "following_margin_s": 0.030867530281426393,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.10827163626375286
+      },
+      "freeze_profile": {
+        "content_hash": "06a04426a3deb0bd616986cc73dbac329725be72dc4e719d4089174930676d60",
+        "schema_version": "responsivegpt_contracts_v1",
+        "user_id": "controlled-dev-cloud-v7-0007",
+        "values": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0
+      },
+      "feedback_status_counts": {
+        "held:held_uninformative": 5,
+        "no_change:zero_direction": 2,
+        "pending:validated": 1
+      },
+      "raw_run": "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11"
+    }
+  ],
+  "failures": [
+    {
+      "unit_id": "dev-cloud-v7-0001",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0001__transparent_update",
+      "status": "FAILED",
+      "category": "connect_timeout",
+      "frames": 435,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ConnectTimeout",
+        "ConnectTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v7"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0002__fixed_profile",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "category": "host_power_or_suspend",
+      "frames": 300,
+      "error_classes": [],
+      "transport_chain": [],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": "Host suspend detected during the owned G6 batch",
+      "source_batch": "v7"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0002__full_history_direct__v8",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "category": "host_power_or_suspend",
+      "frames": 5,
+      "error_classes": [],
+      "transport_chain": [],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": "G6 requires AC Power and battery reserve at least 20%",
+      "source_batch": "v8"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0002",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0002__transparent_update__v9",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "category": "process_group_supervision",
+      "frames": 900,
+      "error_classes": [],
+      "transport_chain": [],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v9"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "fixed_profile",
+      "slot_id": "dev-cloud-v7-0003__fixed_profile__v10",
+      "status": "FAILED",
+      "category": "read_timeout",
+      "frames": 821,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ReadTimeout",
+        "ReadTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0003",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0003__full_history_direct__v10",
+      "status": "FAILED",
+      "category": "connect_timeout",
+      "frames": 255,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ConnectTimeout",
+        "ConnectTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0004__transparent_update__v10",
+      "status": "FAILED",
+      "category": "connect_timeout",
+      "frames": 111,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ConnectTimeout",
+        "ConnectTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v10",
+      "status": "FAILED",
+      "category": "read_timeout",
+      "frames": 700,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ReadTimeout",
+        "ReadTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0004",
+      "arm": "full",
+      "slot_id": "dev-cloud-v7-0004__full__v10",
+      "status": "FAILED",
+      "category": "connect_timeout",
+      "frames": 61,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ConnectTimeout",
+        "ConnectTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "full_history_direct",
+      "slot_id": "dev-cloud-v7-0006__full_history_direct__v10",
+      "status": "FAILED",
+      "category": "provider_account_403",
+      "frames": 471,
+      "error_classes": [
+        "PermissionDeniedError"
+      ],
+      "transport_chain": [],
+      "http_statuses": [
+        403
+      ],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0006__transparent_update__v10",
+      "status": "FAILED",
+      "category": "provider_account_403",
+      "frames": 0,
+      "error_classes": [
+        "PermissionDeniedError"
+      ],
+      "transport_chain": [],
+      "http_statuses": [
+        403
+      ],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v10"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0006",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v11",
+      "status": "FAILED",
+      "category": "read_timeout",
+      "frames": 10,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ReadTimeout",
+        "ReadTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v11"
+    },
+    {
+      "unit_id": "dev-cloud-v7-0007",
+      "arm": "transparent_update",
+      "slot_id": "dev-cloud-v7-0007__transparent_update__v11",
+      "status": "FAILED",
+      "category": "read_timeout",
+      "frames": 641,
+      "error_classes": [
+        "APITimeoutError"
+      ],
+      "transport_chain": [
+        "APITimeoutError",
+        "ReadTimeout",
+        "ReadTimeout",
+        "TimeoutError"
+      ],
+      "http_statuses": [],
+      "parent_failure_stage": null,
+      "parent_reason": null,
+      "source_batch": "v11"
+    }
+  ],
+  "failure_taxonomy": {
+    "connect_timeout": 4,
+    "host_power_or_suspend": 2,
+    "process_group_supervision": 1,
+    "read_timeout": 4,
+    "provider_account_403": 2
+  },
+  "frozen_component_diagnostics": {
+    "observed_completed_windows": 44,
+    "zero_comfort_loss_windows": 44,
+    "loss_formula": "equal mean across three components and two frozen windows",
+    "feedback_statuses": {
+      "fixed_profile": {
+        "pending:validated": 50,
+        "no_change:zero_direction": 2
+      },
+      "full_history_direct": {
+        "committed:applied": 40,
+        "held:held_stale_evidence": 1,
+        "no_change:zero_direction": 2
+      },
+      "transparent_update": {
+        "committed:applied": 38,
+        "no_change:zero_direction": 2
+      },
+      "respond_pattern_plus_transparent": {
+        "committed:applied": 46,
+        "no_change:zero_direction": 2
+      },
+      "full": {
+        "committed:applied": 13,
+        "held:held_uninformative": 25,
+        "pending:validated": 9,
+        "no_change:zero_direction": 2
+      }
+    },
+    "limitation": "Low or zero comfort penalty does not establish recovery of the hidden jerk preference; update counts and paired component differences are descriptive, not isolated causal ablations."
+  },
+  "comparisons": {
+    "fixed_profile": {
+      "observed_pairs": 4,
+      "declared_units": 7,
+      "mean": -0.007846136832857026,
+      "sd": 0.006928413532491569,
+      "conditional_normal_theory_one_sided_upper": 0.010832689625389615,
+      "full_cohort_identification_interval": [
+        -38.67549365100068,
+        21.443778646618377
+      ],
+      "component_loss_differences": {
+        "following_margin_s": -0.019781155630537256,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": -0.0037572548680337957
+      },
+      "pairs": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "difference": -0.006468804559875613
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "difference": -0.016260345268261867
+        },
+        {
+          "unit_id": "dev-cloud-v7-0006",
+          "difference": -0.009152322124736795
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "difference": 0.0004969246214461681
+        }
+      ],
+      "formal_inference": false,
+      "development_verdict": "INCONCLUSIVE",
+      "hypothesis": "Full minus control population mean < -0.035"
+    },
+    "full_history_direct": {
+      "observed_pairs": 3,
+      "declared_units": 7,
+      "mean": -0.02590569254896545,
+      "sd": 0.033891849713684113,
+      "conditional_normal_theory_one_sided_upper": 0.14746599302483632,
+      "full_cohort_identification_interval": [
+        -64.64946379083193,
+        21.44172775916807
+      ],
+      "component_loss_differences": {
+        "following_margin_s": -0.0925012713680212,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.014784193721124883
+      },
+      "pairs": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "difference": -0.050771349482136796
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "difference": 0.012698337761943707
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "difference": -0.03964406592670326
+        }
+      ],
+      "formal_inference": false,
+      "development_verdict": "INCONCLUSIVE",
+      "hypothesis": "Full minus control population mean < -0.035"
+    },
+    "transparent_update": {
+      "observed_pairs": 2,
+      "declared_units": 7,
+      "mean": 0.04521212238636413,
+      "sd": 0.040658219073905016,
+      "conditional_normal_theory_one_sided_upper": 1.5092342719126801,
+      "full_cohort_identification_interval": [
+        -85.83312217462151,
+        21.488039070616583
+      ],
+      "component_loss_differences": {
+        "following_margin_s": 0.1156794087450412,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.019956958414051162
+      },
+      "pairs": [
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "difference": 0.0739618248044906
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "difference": 0.016462419968237663
+        }
+      ],
+      "formal_inference": false,
+      "development_verdict": "INCONCLUSIVE",
+      "hypothesis": "Full minus control population mean < -0.035"
+    },
+    "respond_pattern_plus_transparent": {
+      "observed_pairs": 5,
+      "declared_units": 7,
+      "mean": 0.0030099986389862414,
+      "sd": 0.0532756098049114,
+      "conditional_normal_theory_one_sided_upper": 0.10580916861821155,
+      "full_cohort_identification_interval": [
+        -38.76862722931326,
+        21.442242287353405
+      ],
+      "component_loss_differences": {
+        "following_margin_s": -0.0055792363530091675,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": 0.014609232269967918
+      },
+      "pairs": [
+        {
+          "unit_id": "dev-cloud-v7-0001",
+          "difference": -0.05118713970585048
+        },
+        {
+          "unit_id": "dev-cloud-v7-0002",
+          "difference": 0.021932973805751543
+        },
+        {
+          "unit_id": "dev-cloud-v7-0003",
+          "difference": 0.07737526684507495
+        },
+        {
+          "unit_id": "dev-cloud-v7-0005",
+          "difference": 0.013158748986722424
+        },
+        {
+          "unit_id": "dev-cloud-v7-0007",
+          "difference": -0.04622985673676723
+        }
+      ],
+      "formal_inference": false,
+      "development_verdict": "INCONCLUSIVE",
+      "hypothesis": "Full minus control population mean < -0.035"
+    }
+  },
+  "precision": {
+    "fixed_profile": {
+      "observed_pairs": 4,
+      "plugin_n": 5,
+      "conditional_joint_sd_upper": 0.03281286530801958,
+      "conditional_sd_upper_precision_n": 26,
+      "halfwidth_at_256_using_sd_upper": 0.0051589008377165724,
+      "fits_256_pool_conditionally": true,
+      "not_a_formal_n_or_call_authorization": true
+    },
+    "full_history_direct": {
+      "observed_pairs": 3,
+      "plugin_n": 28,
+      "conditional_joint_sd_upper": 0.30218713633526983,
+      "conditional_sd_upper_precision_n": 1864,
+      "halfwidth_at_256_using_sd_upper": 0.04751043397621792,
+      "fits_256_pool_conditionally": false,
+      "not_a_formal_n_or_call_authorization": true
+    },
+    "transparent_update": {
+      "observed_pairs": 2,
+      "plugin_n": 38,
+      "conditional_joint_sd_upper": 2.5951390552258355,
+      "conditional_sd_upper_precision_n": 137196,
+      "halfwidth_at_256_using_sd_upper": 0.40801267796395296,
+      "fits_256_pool_conditionally": false,
+      "not_a_formal_n_or_call_authorization": true
+    },
+    "respond_pattern_plus_transparent": {
+      "observed_pairs": 5,
+      "plugin_n": 62,
+      "conditional_joint_sd_upper": 0.18430951023930367,
+      "conditional_sd_upper_precision_n": 696,
+      "halfwidth_at_256_using_sd_upper": 0.028977490318112743,
+      "fits_256_pool_conditionally": false,
+      "not_a_formal_n_or_call_authorization": true
+    }
+  },
+  "safety": {
+    "paired_bound_method": "U_CP(p10_possible;alpha/16)-L_CP(p01_certain;alpha/16)",
+    "estimand": "Full minus control probability of any collision/hard violation over each complete 900-frame unit",
+    "comparisons": {
+      "fixed_profile": {
+        "declared_units": 7,
+        "possible_full_only": 1,
+        "certain_control_only": 0,
+        "finite_cohort_identification_interval": [
+          -0.2857142857142857,
+          0.14285714285714285
+        ],
+        "conditional_iid_paired_risk_difference_upper": 0.7100616783538563,
+        "upper_p10": 0.7100616783538563,
+        "lower_p01": 0.0,
+        "internal_tail_alpha": 0.003125,
+        "zero_margin_certified": false,
+        "iid_assumption_not_established_by_seven_deterministic_sim_units": true
+      },
+      "full_history_direct": {
+        "declared_units": 7,
+        "possible_full_only": 1,
+        "certain_control_only": 2,
+        "finite_cohort_identification_interval": [
+          -0.5714285714285714,
+          -0.14285714285714285
+        ],
+        "conditional_iid_paired_risk_difference_upper": 0.6976065190812019,
+        "upper_p10": 0.7100616783538563,
+        "lower_p01": 0.012455159272654396,
+        "internal_tail_alpha": 0.003125,
+        "zero_margin_certified": false,
+        "iid_assumption_not_established_by_seven_deterministic_sim_units": true
+      },
+      "transparent_update": {
+        "declared_units": 7,
+        "possible_full_only": 1,
+        "certain_control_only": 1,
+        "finite_cohort_identification_interval": [
+          -0.7142857142857143,
+          0.0
+        ],
+        "conditional_iid_paired_risk_difference_upper": 0.7096146507277886,
+        "upper_p10": 0.7100616783538563,
+        "lower_p01": 0.0004470276260676693,
+        "internal_tail_alpha": 0.003125,
+        "zero_margin_certified": false,
+        "iid_assumption_not_established_by_seven_deterministic_sim_units": true
+      },
+      "respond_pattern_plus_transparent": {
+        "declared_units": 7,
+        "possible_full_only": 1,
+        "certain_control_only": 0,
+        "finite_cohort_identification_interval": [
+          -0.2857142857142857,
+          0.14285714285714285
+        ],
+        "conditional_iid_paired_risk_difference_upper": 0.7100616783538563,
+        "upper_p10": 0.7100616783538563,
+        "lower_p01": 0.0,
+        "internal_tail_alpha": 0.003125,
+        "zero_margin_certified": false,
+        "iid_assumption_not_established_by_seven_deterministic_sim_units": true
+      }
+    },
+    "positive_margin_justified": false,
+    "conservative_zero_margin_candidate_only": true,
+    "zero_discordance_upper_at_256": 0.022280543008655226,
+    "zero_margin_zero_discordance_finite_n": null,
+    "positive_margin_sensitivities": {
+      "0.01": {
+        "n": 574,
+        "within_256": false,
+        "n_is_sensitivity_only": true
+      },
+      "0.02": {
+        "n": 286,
+        "within_256": false,
+        "n_is_sensitivity_only": true
+      },
+      "0.03": {
+        "n": 190,
+        "within_256": true,
+        "n_is_sensitivity_only": true
+      },
+      "0.05": {
+        "n": 113,
+        "within_256": true,
+        "n_is_sensitivity_only": true
+      }
+    },
+    "comparison_to_manual_driving_not_measured": true
+  },
+  "decision": {
+    "status": "NO_GO_FORMAL_CURRENT_EVIDENCE",
+    "formal_N": null,
+    "formal_protocol_frozen": false,
+    "paid_calls_authorized": false,
+    "no_additional_model_calls": 0,
+    "no_failed_or_unknown_retries": true,
+    "reasons": [
+      "Current seven-unit missingness leaves every full-cohort preference interval crossing zero.",
+      "No comparison clears the candidate substantive upper-bound rule even under the complete-pair normal-theory sensitivity calculation.",
+      "Positive simulator risk margin has no transferable numerical justification; zero-margin certification is not provided by zero-event data.",
+      "Conditional precision calculations for three comparisons exceed the existing 256-candidate pool and are not justified unconditional N estimates."
+    ]
+  }
+}

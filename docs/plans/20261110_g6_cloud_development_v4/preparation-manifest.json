@@ -1,0 +1,17 @@
+{
+  "execution_authorized": false,
+  "file_count": 8,
+  "files": {
+    "authorization-request.json": "1faed631b1b67a610a9be54e6017625db077936f3d519827e0d124ae06650a76",
+    "development-plan.json": "0279fdc3e8094ff8779598f47b5eff5f726d6c907e52929b3d470f3f9e20851d",
+    "development-split.json": "142fd0e6c762a43b833c5638b382bd18977f191f25c023c9ea12bfa893821f6f",
+    "evaluation-inputs.json": "f93310b21628ffdbc3cec4dc662977054dae9fe964f212a050ce6827c98b5fd3",
+    "exposure-index.json": "c181832e8f8ecc5c1add2e3984d4c4a71586af0d008a25a8857e143feb0e01c8",
+    "prepare-gate.json": "63ce1fb0239c8533d52683ebf112f9754b70582b01dea26cb1244230646883aa",
+    "revision.json": "0abc0cea8d386d9ae62af12ff2a8affe717d74321c389342bcf2c74a09b85583",
+    "run-manifest.csv": "12f395d4e1de6844930801cf2b14ea481051e92491173db8500f7adbf0db79f0"
+  },
+  "plan_sha256": "0279fdc3e8094ff8779598f47b5eff5f726d6c907e52929b3d470f3f9e20851d",
+  "real_model_calls": 0,
+  "status": "SEALED_PREPARATION_ONLY"
+}

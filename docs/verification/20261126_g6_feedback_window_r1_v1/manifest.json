@@ -1,0 +1,32 @@
+{
+  "schema_version": "g6_feedback_window_r1_evidence_v1",
+  "status": "SEALED",
+  "sealed_at": "2026-11-26T01:43:17.087495+08:00",
+  "files": {
+    "README.md": "306908f98a2e54a43b3873603faef1f31895d60f2faa8f701f071160bf6a2fca",
+    "before/acceptance-criteria.csv": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a",
+    "before/acceptance-registry.json": "ba4d24f4ad95dce74db7ddf63fcc045b40b83c0ec18dc8e4351cda9719864e5b",
+    "before/execution-README.md": "67279d76c7e974520e231fb41c10e0971684d391cd3063ea46fae5244526bede",
+    "before/execution-log.md": "524913d79e84037aced28314411bb2bd5af3fdcf1c51b0b2959ba7b9eb04218d",
+    "before/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "commands.jsonl": "95936170528ace48fcf500e37a77ff120492edea934864723b899e73cc5eac01",
+    "compare_source_identity.py": "3708ae6a6894e5fa8b27a120b47f0e21b87f90bd5b430eecb8cb6f15a2a1b069",
+    "gate-before-G6.json": "395882101fbfe75de552dd3627ab70ecc928ab6ad97305c0ad2e3b5e489d395f",
+    "gate-before-G6.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "input-integrity.json": "f9ccc1130fbb915f9ba5dab65bf1a4b3e7bc3a636d8ca247d8f33502c3551082",
+    "plan-manifest-link.json": "d5ba661d0a28d7c5d429d7cf71fe597017d2f5aca060696d9158099ffbe223f9",
+    "register.py": "d4f3bc24ef8a3c9ea2d47e4694e05f211e9170611586ef7197ea83bffd975f2e",
+    "scope.json": "0308e3e7d433ee80a3f25a1354bdf09ff970a5aee2d45dc8a1ba2ac5a557bf0f",
+    "seal_evidence.py": "1718fffb20f0d9d4ec6d65be481d7aacceb53b2684421b5879af7a15de8b8d98",
+    "seal_plan.py": "8be70bb0bc1cf4009b9e74462675577435fc4ffdbf3455845a67a2e9c2258c85",
+    "source-review.md": "1e064152f7af23d4b903f05385a241d14621521a12c128255f1bdfbc42033cbe",
+    "verification.json": "32a45b46aaed159cf21e249521730ce654db4aac8429ac56bde4285eb3af2f8b",
+    "verify_r1.initial.stderr.log": "4601ee24c702bf3dee43f8699fb3484204dfd71d9d1ffb034b1fc0af5babaeae",
+    "verify_r1.py": "314b57217d47b632f93b6cee452cb4a5905a9e07648a848bd58927d6decaceaf",
+    "visual-output.json": "c9c4c1e811e3c177551f5e5908452b6ee95d7c4eb3a4f7f79145137a48576e5e"
+  },
+  "file_count": 21,
+  "production_source_changed": false,
+  "new_model_calls": 0,
+  "decision": "R1_COMPLETE_R2_DESIGN_REQUIRED"
+}

@@ -1,0 +1,25 @@
+{
+  "plan_sha256": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+  "superseded_draft_sha256": "f5efd341d7a62da9360c82e765398d492b7c327bcdc46cd9b4381cd8b8be2174",
+  "pool_units": 256,
+  "prior_targets": 25,
+  "prior_contexts": 75,
+  "new_development_units": 1,
+  "context_count": 3,
+  "overlapping_target": false,
+  "overlapping_context": false,
+  "generator_rejections": 0,
+  "prior_mechanical_fixture_in_exposure": true,
+  "target_source": "independent controlled evaluator",
+  "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "slots": 5,
+  "public_budget": {
+    "max_attempts": 3000,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 10000000,
+    "max_wall_time_s": 9000
+  },
+  "authorized": false,
+  "real_dispatches": 0
+}

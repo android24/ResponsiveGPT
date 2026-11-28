@@ -1,0 +1,30 @@
+{
+  "schema_version": "g6_feedback_window_r2_candidate_evidence_v1",
+  "status": "SEALED",
+  "sealed_at": "2026-11-26T01:53:08.010095+08:00",
+  "files": {
+    "README.md": "0ca54761ebb8a079021e0637712f469e0cb09514225bb12a35d3ac0f491c9b80",
+    "before/acceptance-criteria.csv": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a",
+    "before/acceptance-registry.json": "2aa1de7d38ca67060212b769160e79a12489da201e0baa996d137f9b91f504f2",
+    "before/execution-README.md": "79c5c32da904b57e4448fce1603a89708970b6ef3c6dbd92bbe90dc621d4d10c",
+    "before/execution-log.md": "ed8495534a1020dd25df5478c47f06f3786ea36945b34db1a7cd66ff2010cd38",
+    "before/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "commands.jsonl": "817160ec5577a03400d814064e992b3f5c211c0cd3da8411f4236ddbd72add80",
+    "compare_source_identity.py": "489ea8a9a4f15e223cbc5c9e9cfcfd7f12381563ee5590a331b11e4b3c4c51f8",
+    "gate-before-G6.json": "395882101fbfe75de552dd3627ab70ecc928ab6ad97305c0ad2e3b5e489d395f",
+    "gate-before-G6.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "input-integrity.json": "f9ccc1130fbb915f9ba5dab65bf1a4b3e7bc3a636d8ca247d8f33502c3551082",
+    "plan-manifest-link.json": "e033e4e25d9a56620d12cd20ec4ba6f068074d7873d2c35645c583c791ae2e66",
+    "register.py": "5336434037b11072d29cdb6bfea2a6a9b181e5b97753466a9fbbd6957cbf7609",
+    "scope.json": "4f7000ef73a4053c7f208d0243cf4fcf32f1d9bac62386929d388034c12f456a",
+    "seal_evidence.py": "6d6699a20132178c76c602eee4c8724f97602295e62fcbc9c3d93fcf563c0f40",
+    "seal_plan.py": "00e46d94e9c08dedc7df3c58fcc975cb04aabf819295054b660fdf374771652d",
+    "verification.json": "2c5f5c79144ee7a0a5cfb2a856e7a28a41083f3247269635560072e0c42e2797",
+    "verify_r2.py": "d926b56bba06dd001a4f2d2f81b663a74afb9020b8d91bdd268a376b52253377"
+  },
+  "file_count": 18,
+  "candidate_adopted": false,
+  "production_source_changed": false,
+  "simulations_or_tests_run": 0,
+  "new_model_calls": 0
+}

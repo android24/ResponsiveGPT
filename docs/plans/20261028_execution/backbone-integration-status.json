@@ -1,0 +1,345 @@
+{
+  "assessed_at": "2026-11-08T17:41:04.231539+08:00",
+  "implementation_status": "ENV_AND_PROFILE_INTEGRATED",
+  "live_acceptance_status": "PASS_CURRENT_ENV_RECHECK",
+  "models": [
+    {
+      "model": "claude-sonnet-5-5",
+      "compatibility_status": "PASS",
+      "source_frames": 30,
+      "profile_version": 1
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "compatibility_status": "PASS",
+      "source_frames": 30,
+      "profile_version": 1
+    },
+    {
+      "model": "deepseek/deepseek-v4-pro",
+      "compatibility_status": "PASS",
+      "source_frames": 30,
+      "profile_version": 1
+    }
+  ],
+  "previous_acceptance_record": {
+    "assessed_at": "2026-11-08T17:05:15.541457+08:00",
+    "implementation_status": "INTEGRATED_OFFLINE_VERIFIED",
+    "live_acceptance_status": "PARTIAL_HOLD",
+    "models": [
+      {
+        "model": "claude-sonnet-5-5",
+        "compatibility_status": "HOLD_UNRESOLVED",
+        "source_frames": 1,
+        "profile_version": 0
+      },
+      {
+        "model": "qwen/qwen3.8-27b",
+        "compatibility_status": "PASS",
+        "source_frames": 30,
+        "profile_version": 1
+      },
+      {
+        "model": "deepseek/deepseek-v4-pro",
+        "compatibility_status": "PASS",
+        "source_frames": 30,
+        "profile_version": 1
+      }
+    ],
+    "artifacts": [
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/README.md",
+        "sha256": "ef5d2d4a35153752c6f743430d0237f7f99e043ac0e48f4ce3f9054f840c8654"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/source-review.json",
+        "sha256": "df1d30d6d15fcc6c9b07be7769327a623464de6e6dc954dc00db6a6e7019d413"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/integration-content-review.json",
+        "sha256": "4de2df07b971d9d76625204c9a714357a0f1aefbc526e74e132148bfb623a1d9"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/unresolved-requests.json",
+        "sha256": "525a44ae8e3503faaaeee7b5f1b416ead29623cfb80cddc8f0a8499b8fb4ca03"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/commands-final.json",
+        "sha256": "832d33c403a0cf62362a650e49e6f3e0224468b0c4aac2136266d6065822ebc0"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/remediation-revalidation.json",
+        "sha256": "c4c4151ff19be848334aca1593a4cacda3c1ec7e283dd908822da1afcf1512ac"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/development-exposure.json",
+        "sha256": "9bca3202d289c3365451fca8974454b23b04decaf89d0c5dc0542e6113291a6c"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/default-path-proof.json",
+        "sha256": "ae6ce8efd63da7a807d3e920a445b5c9db278255bd39f2d95901927d557fe1c8"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/raw-output-review.json",
+        "sha256": "8a4713911a97a6b83e360cb8d8958bbdb989657acd553be0ee8ca3bc52d84cce"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/legacy-dependency-proof.json",
+        "sha256": "704e9543d0d4ee3ae7e64654defdc16adc96969928f1eaeacce7cf3b4ac24c9c"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/immutable-inputs.json",
+        "sha256": "823488b6657b2b347d8cdfd02a2ad8517747bfb3113e589e730f0b2253445e71"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/offline-final/result.json",
+        "sha256": "e31172c85ff7cd2030afaecab33e188d40f3d0552e6cd1cb176975532afd7d90"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/offline-final/tests.log",
+        "sha256": "cfb4fdbc063a6b33890a9cea1bc4d7e67a1cb67c7eb9576dde9dc724fdd38ee4"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/test-retention.json",
+        "sha256": "29d5f572a72deeb0eff223d0284cb11d391fdf12518ed3539e0ee67fcaec628e"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/suite-plan.json",
+        "sha256": "fc12fc844f7cbda2027e739369e7c38c3d03cfcc34edd15a6d3271e2c45241f7"
+      },
+      {
+        "path": "docs/verification/20261108_cloud_pilot_v1/manifest.json",
+        "sha256": "a38d7ff2a2763320533f2d2d35e689810f1a1e0bf4746f02ed3746f556819894"
+      },
+      {
+        "path": "docs/verification/20261108_cloud_pilot_v1/native-output-review.json",
+        "sha256": "4c4a62e5973b6a8da406f0e1d103e2445139ac26ab6e193bdf5a5568a257c946"
+      },
+      {
+        "path": "docs/verification/20261108_cloud_pilot_v1/aggregate-budget-review.json",
+        "sha256": "aa5eb5fd978b2c6bfa23950a32d34f1b815be57b1df952c102143f1cab0fdaf1"
+      },
+      {
+        "path": "config/cloud_backbones_v1/qwen38_27b.json",
+        "sha256": "44418212a08c18b0d7388aee906e192dee6a585a4dadaacb40d9683d37523c48"
+      },
+      {
+        "path": "config/cloud_backbones_v1/deepseek_v4pro.json",
+        "sha256": "85e7daf2c13088e72f64456469ce393dae112beed0284af9332a987e6605abb7"
+      },
+      {
+        "path": "config/cloud_backbones_v1/README.md",
+        "sha256": "cb6abda8aa291c2cb17e330c50d8b68281c7529a01633f15043790ad66a23a65"
+      },
+      {
+        "path": "config/cloud_backbones_v1/claude_sonnet55.json",
+        "sha256": "0415f2cdde906a593f1d7b5678f65784ec7c174684b00da4247c3891c0382e55"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/claude_sonnet55/pilot-public-manifest.json",
+        "sha256": "f1120687e1f93c9e97c771b8c9f6dbf10198bfc70ca9e2e76e974a6def993b2b"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/claude_sonnet55/pilot-results.json",
+        "sha256": "0dc415d5ad6616bf876bab08961bbfbacbbeb3902ed79b2574e3a6361932be9c"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/claude_sonnet55/live-content-review.json",
+        "sha256": "eefa9335204b137c73561998ff05dc55f4e482c47ca604589eba6220c21106b3"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/qwen38_27b/pilot-public-manifest.json",
+        "sha256": "91e516fe79a9b51e6a6ddffbce101ccee8749e934e7ca8747f5d0db531a6ed52"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/qwen38_27b/pilot-results.json",
+        "sha256": "28eebdb784524a1a27396aca4829a9323161f1cf0f2ec09f2b66462bb5c98582"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/qwen38_27b/live-content-review.json",
+        "sha256": "05ab188d51474851a111d9635a60a7d6180fbff90af781059493a246bc154e4f"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/deepseek_v4pro/pilot-public-manifest.json",
+        "sha256": "f2b51cce4d3659ae443fb0849c6e64a46f1f562e90841eec8ab529e354285d55"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/deepseek_v4pro/pilot-results.json",
+        "sha256": "861f9973da3f632d5a30fa22217bda04834a4948878474cfbd3a69640849a6e9"
+      },
+      {
+        "path": "docs/verification/20261108_multimodel_integration_v1/deepseek_v4pro/live-content-review.json",
+        "sha256": "7789ea19516c1b0c85bab2a41c662849f76c8c53d1825f5eccd17ef0ff9b7ab0"
+      }
+    ],
+    "claims_supported": false
+  },
+  "historical_unresolved_attempt_preserved": "2beb28783dde448589dc4c220172c1a1",
+  "artifacts": [
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/README.md",
+      "sha256": "c210c7d02abd5e0a02ae448fb342629694eb9e95249bd977235591a5b1aacea1"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/source-review.json",
+      "sha256": "af5d6cd8496d777daeba037e7b8b4382a5051371b0c150160313fcc67dd66f85"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/integration-content-review.json",
+      "sha256": "cd889308954d0d7a52b00cf415b15d30b155bacaef3e1f1afa9da491e0ae293e"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/aggregate-budget-review.json",
+      "sha256": "2d8da3adca7977053c16e231febd8bf57464e955e6bed8e642ae29d713e1f060"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/unresolved-requests.json",
+      "sha256": "666aa05925f202e208b94515cac40e563dacd29713a878f526c6d3bf54052dce"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/commands-final.json",
+      "sha256": "ac39bf7e6e672672c3d1f34577814b8cc57321c622248aacb13da3eeeb9fa9cb"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/configuration-origin-review.json",
+      "sha256": "eb4e2ffd6370960aa3ddd05a2c9768a168738f831909e23c43bdd85aa26442f8"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/environment-edit-review.json",
+      "sha256": "7c55f316c8385a672858eb030ed3f122f4e305b9caa1d9dcc153c5e4c30f9589"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/G5-criterion-review.json",
+      "sha256": "812dbf8f8f952bb0074ee33a335c2425b9c89a4cabc688e0631f1cdea889eef3"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/remediation-revalidation.json",
+      "sha256": "71e82e299629f9d53a5e9dc60bbc0c83fbb24c19e7e43d452970d7ad67e240ab"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/development-exposure.json",
+      "sha256": "91b2f368782084b9604e31bc5083741800c7501cf2dea83e799f0603cc326fe4"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/default-path-proof.json",
+      "sha256": "551a2c7be7bb81dec73f1f38f70d9eaaf8be659c9c8e7436c375594bc737e9b4"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/raw-output-review.json",
+      "sha256": "b41f56b272777487e370df782a1d3b4574eecaeea13883456e4e9e6f263069bc"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/legacy-dependency-proof.json",
+      "sha256": "688692de7eb2da4cdfc43a975d1866b63b20e1a4fb1a5ead2cd1cc471c80fe4a"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/immutable-inputs.json",
+      "sha256": "05c0dbf67f900ad7fea94a5b5903a31adcc0b6821b98f8690f56da2edbebfc5e"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/offline-final/result.json",
+      "sha256": "1c798661488f0961b728a324be2b872b4af01b10575028a545e7346a6e9f1e4b"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/offline-final/tests.log",
+      "sha256": "79e6a480cf5924329961c13e22db1a5c2ad882e6825196dbed281526e38b5ff1"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/test-retention.json",
+      "sha256": "8e0ff44b0ecdd3dd33f5f99003c8cf6f79d75ba4f11fce97b73d863b73541556"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/suite-plan.json",
+      "sha256": "88cde7b49ef5760f6dba38fd7def451feba031c4528273ea14c4b70d639c9fee"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "139bce5aff0b4d11800d5f1d4b1dd9959478465d2951724151c5112d0f94ca95"
+    },
+    {
+      "path": "config/accounts.example.json",
+      "sha256": "1ac2ef64ffa3056ebf47c51c4668fee39bd291c7a8788b85a441c82aef777121"
+    },
+    {
+      "path": "config/cloud_pilot_targets.example.json",
+      "sha256": "d7f900254bd641cc3f5fe288146eadd5cd3c013489fa6cafb89c079fb5ab125f"
+    },
+    {
+      "path": "docs/configuration/cloud-backbones.md",
+      "sha256": "0048d3403d578a87d3eb69bb9f7ce77c18e972f70b0d54990a41ddd0f7dcb299"
+    },
+    {
+      "path": "config/cloud_backbones_v1/qwen38_27b.json",
+      "sha256": "44418212a08c18b0d7388aee906e192dee6a585a4dadaacb40d9683d37523c48"
+    },
+    {
+      "path": "config/cloud_backbones_v1/deepseek_v4pro.json",
+      "sha256": "85e7daf2c13088e72f64456469ce393dae112beed0284af9332a987e6605abb7"
+    },
+    {
+      "path": "config/cloud_backbones_v1/README.md",
+      "sha256": "a9183983cdb404f2a2bd0de826fc8c260afe7897e70e03f0fad1a662cfca09e3"
+    },
+    {
+      "path": "config/cloud_backbones_v1/claude_sonnet55.json",
+      "sha256": "0415f2cdde906a593f1d7b5678f65784ec7c174684b00da4247c3891c0382e55"
+    },
+    {
+      "path": "docs/verification/20261108_multimodel_integration_v1/manifest.json",
+      "sha256": "3987d6de4a4f141ade00357254fef97e48114e94df7801ab55b6274776c2ac02"
+    },
+    {
+      "path": "docs/verification/20261108_multimodel_integration_v1/claude-reconciliation-needed.json",
+      "sha256": "2c8bdb1cc1723825132f0fa376f6ef0e9e774e627117370b840c70ac43512969"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/pilot-public-manifest.json",
+      "sha256": "5fa285036bad8519db6ba60e40e3ef193f2c173bbf629f85302d2727fe85cb92"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/configuration-check.json",
+      "sha256": "d6495755ba540f520cf1867f59d99b70c71f6d8fe4fd01eb6b95f93b5ec64ed2"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/pilot-results.json",
+      "sha256": "71739b80609059c7e091939adf992fa5d62f470ef4f5d8296ce2a847f7c6f28b"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/live-content-review.json",
+      "sha256": "ace322b7680225f68f1fe1624c4f147e037fda7c69b62b1d6e05bff94e5e36d9"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-public-manifest.json",
+      "sha256": "ba0fc44ad7fffed7f7c924c7408950a1466c5f7f397f400b661ff04c48468fe7"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/configuration-check.json",
+      "sha256": "97cc8076077adc1ee0ea4a955542d6759f51799a88e7fcccb0412041fb7baa7d"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-results.json",
+      "sha256": "3c9b59c3186dc699c4af2d7ed2a9c5175b991b47d39f618029e08164fff736db"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/live-content-review.json",
+      "sha256": "e50e842dce084fbc54c6db01a2672d2ae2e95a4f7b7fa9fca9fc6f55a5846c08"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/pilot-public-manifest.json",
+      "sha256": "92119b88efd5b179a69871165a33afa966ca30d1ce9d8834a66b8273a0abeee0"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/configuration-check.json",
+      "sha256": "b27c4437a78eb94e78cd570a3b9496c36956b922969e722d9c88dcb44cfe774d"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/pilot-results.json",
+      "sha256": "91cb3302735184adede06f52d5241ee4a08e91823906791d148293821f022e23"
+    },
+    {
+      "path": "docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/live-content-review.json",
+      "sha256": "7ffd9cc8d8ef383cd701f117acd80dff47d7d9e5d4142edd7b27232223485a46"
+    }
+  ],
+  "claims_supported": false
+}

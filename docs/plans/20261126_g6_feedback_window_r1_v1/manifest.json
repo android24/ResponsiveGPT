@@ -1,0 +1,19 @@
+{
+  "schema_version": "g6_feedback_window_r1_plan_v1",
+  "status": "SEALED",
+  "sealed_at": "2026-11-26T00:33:01.770562+08:00",
+  "files": {
+    "README.md": "ba903e7233d0639b8d77225528ef5c40e7b81e2f4db2c3254aed9a815583f4ad",
+    "assumptions-and-risks.md": "dd8f495b6b08ddef9b213ed7c293f1b3aae211c03c33812bcf7aa89f5d33af55",
+    "claim-evidence-map.md": "d2e5226327680988ca6f582ffc3d1dbe159e40c49be4c286685a30ded7b7ea23",
+    "method-blueprint.md": "b6e9f4df29e5c70e15d5c3a14e645d36611c64184caedd5fcc0c8bfc108f66e2",
+    "phase5-handoff.md": "0f6e346a6d03286eb20c11dd1d76924f036252092cb3f4c529627d80db6f1614",
+    "progress-page.md": "3c729a6c7d9bb8c8376e8053e02c96022ca2f721db30a3a78870f5cab359e6c2",
+    "review-decision.json": "824dc785abdd57436d0906c70be3d22fb3f4ef068d992bcb77ec41df01350cf2",
+    "source-identity.json": "eb5570886b33f2f900cd6a3299d3d683fcf59d75e9b7eca29f02636b4a36eda4"
+  },
+  "file_count": 8,
+  "production_source_changed": false,
+  "new_model_calls": 0,
+  "decision": "R1_COMPLETE_R2_DESIGN_REQUIRED"
+}

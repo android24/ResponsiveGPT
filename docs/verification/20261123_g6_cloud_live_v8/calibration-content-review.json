@@ -1,0 +1,208 @@
+{
+  "status": "RECONCILED_REAL_CALIBRATION",
+  "plan_sha256": "9703808b942dfaf44e7a1527470a3cc7901ef4332cc194f3693842b25388891a",
+  "same_version_five_arm_units": [],
+  "independent_units": 7,
+  "slots_by_unit": {
+    "dev-cloud-v7-0002": [
+      {
+        "slot_id": "dev-cloud-v7-0002__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0003": [
+      {
+        "slot_id": "dev-cloud-v7-0003__fixed_profile__v8",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0004": [
+      {
+        "slot_id": "dev-cloud-v7-0004__fixed_profile__v8",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0005": [
+      {
+        "slot_id": "dev-cloud-v7-0005__fixed_profile__v8",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0006": [
+      {
+        "slot_id": "dev-cloud-v7-0006__fixed_profile__v8",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0007": [
+      {
+        "slot_id": "dev-cloud-v7-0007__fixed_profile__v8",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full_history_direct__v8",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__transparent_update__v8",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v8",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full__v8",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {},
+  "wire_contract": {
+    "dev-cloud-v7-0002__full_history_direct__v8": {
+      "reactive_parsed": 1,
+      "native_bias_only_verified": 1,
+      "complete_history_prompts": 1,
+      "planning_parsed": 1
+    }
+  },
+  "transport_errors": {},
+  "power": {
+    "sample_window": [
+      "2026-11-23T07:28:20.561977+08:00",
+      "2026-11-23T07:28:40.895236+08:00"
+    ],
+    "sleep_wake_events": [],
+    "owned_assertion_events": [
+      "2026-11-23 07:28:20 +0800 Assertions          \tPID 30271(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000876c [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 07:28:40 +0800 Assertions          \tPID 30271(caffeinate) ClientDied PreventSystemSleep \"caffeinate command-line tool\" 00:00:20  id:0x0x70000876c [System: PrevIdle DeclUser kDisp]"
+    ]
+  },
+  "totals": {
+    "attempts": 11,
+    "parsed": 10,
+    "local_attempts": 8,
+    "responses_verified": 10,
+    "reserved_tokens": 23521,
+    "local_embedding_unmetered": 8,
+    "local_embedding_reserved_tokens": 5278,
+    "chat_attempts": 3,
+    "known_prompt_tokens": 5092,
+    "known_completion_tokens": 778,
+    "known_cached_tokens": 0,
+    "known_total_tokens": 5870,
+    "dispatch_started": 1,
+    "unknown_usage_requests": 1,
+    "unresolved_requests": 1,
+    "executed_frames": 5,
+    "frozen_frames": 0
+  },
+  "elapsed_seconds": 20.333258583006682,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

@@ -1,0 +1,296 @@
+{
+  "scope": "substantive design review, not runtime behavior acceptance",
+  "reviews": [
+    {
+      "criterion_id": "MET-01",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "已实读四类结果及状态所有权：物理风险/合规/动作可行性/偏好独立，unknown保留；三维单位、边界、初值、允许更新和临时/长期状态分开。schemas及跨字段算例与该语义一致。",
+      "limits": "只审设计，不证明现有service已遵守；旧risk_sensitivity不被偷换成新三维偏好。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/task-contract.md",
+          "sha256": "197157f82820019affc96845e60327029ea5c23b0940fa54700c6361d4cebda1"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/state-feedback-contract.md",
+          "sha256": "8ad7dc5b3470955ccce01556f9be9f3fc63b4682550f9f97f414f4aa5afc46c7"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+          "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/schemas.json",
+          "sha256": "0069e1489cec1fbb41184f8e48fdbfa5b43461e52bc3f2615a44e96467d3996a"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-02",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "反馈有user/ID/目标决策/发生与到达时间/受控来源/scope/schema；去重、冲突ID、TTL、迟到版本、模型反思隔离和迁移明确。接口禁止向方法输入隐藏目标字段。",
+      "limits": "模拟来源不是人类体验；实际事务与语言归因留W4/W5验证。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/state-feedback-contract.md",
+          "sha256": "8ad7dc5b3470955ccce01556f9be9f3fc63b4682550f9f97f414f4aa5afc46c7"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/schemas.json",
+          "sha256": "0069e1489cec1fbb41184f8e48fdbfa5b43461e52bc3f2615a44e96467d3996a"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/schema-cases.json",
+          "sha256": "1d7e77ca7b0f134d6958ecdba88fab0c0011c9b8a2edfdb930dd0a1a61864cea"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/migration-contract.md",
+          "sha256": "51f3991887cbf029e9b51d8bf10fc8a64068998a33bfb545029ab166114795ac"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-03",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "已逐公式核对非负速度积分、下一步最坏制动、停止距离/时距/速度/离散jerk共同约束及缺失处理；参数有量纲和版本。UPRI仅旧诊断，DRF/RSS为已有背景，不宣称等价或继承安全保证。",
+      "limits": "模型假设局限双车一维与声明制动边界；A为空/未知只能best_effort/unknown，不能虚称安全成功。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/risk-and-constraint-contract.md",
+          "sha256": "a4b7f7c66661e94e56d9ed6ccefc5c6a46eac9c108ac4bcf0838a28f8cd5c340"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/controller-mapping.md",
+          "sha256": "7c1ae471cf4a09553660347c59054f62bb56a08f0be7f3321c17c24ae5a3962f"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+          "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/enabled-call-chain.json",
+          "sha256": "f222d5175a95571f60b122b400ea31addbd0f97d01a4063486bfc37764f6bbac"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-04",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "已逐路径审查透明单反馈更新T与候选局部可辨识/跨context共识R；给出计算g、最小不同决策/情境、冲突暂缓、容量/过期、有界delta、显式偏好/临时意图和CAS伪代码，并列反例。解析检查发现并修正平顺阈值退化。",
+      "limits": "二值门控可能仅属工程规则；算法未实现，创新和效果未证，后续与同样正确的透明方法比较。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/method-spec-frozen.md",
+          "sha256": "58a3cde90f1ad6d96f1bab30149592d68b2d485cd1f5ebcb2290251b15e22c6c"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/design-decisions.md",
+          "sha256": "376d8a2e6226d23939b6e2a045f6f66134bb179846a5375c7b013ae61ea82556"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/state-feedback-contract.md",
+          "sha256": "8ad7dc5b3470955ccce01556f9be9f3fc63b4682550f9f97f414f4aa5afc46c7"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+          "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-05",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "实际选定生成仿真而非三数据集；登记六个开发实例的程序/初态/seed/模拟身份，适配与开发评价按真实轨迹身份不重叠。旧17矩阵与既有recording保守归为曝光、不具新主结果资格；现有模块hash/角色/缺陷与未来模块明确分开。",
+      "limits": "未重新读取NAS或逐recording盘点；因为旧数据未入新主链，该限制不伪装为未见。正式候选仅namespace，未生成/未封存，G6仍需实际划分。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/enabled-call-chain.json",
+          "sha256": "f222d5175a95571f60b122b400ea31addbd0f97d01a4063486bfc37764f6bbac"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/prior-exposure-manifest.json",
+          "sha256": "475e9d1dbbeb7bf00e3ff7318e726ff29c4be6259c5b2a8bc96909cfcbfb9d36"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/task-contract.md",
+          "sha256": "197157f82820019affc96845e60327029ea5c23b0940fa54700c6361d4cebda1"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/migration-contract.md",
+          "sha256": "51f3991887cbf029e9b51d8bf10fc8a64068998a33bfb545029ab166114795ac"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-06",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "三维参数分别进入跟车项、离散舒适限幅和目标速度；候选/最终动作/实际速度变化可追溯。隐藏目标定义行为损失，舒适是上限而非要求增加jerk，评价窗预定且困难样本不得事后删；unknown不补0，源帧/秒/决策步分开。",
+      "limits": "独立评价仍有生成器依赖风险；实际env.step闭环和真实模型效果留后续，不能由解析算例替代。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/controller-mapping.md",
+          "sha256": "7c1ae471cf4a09553660347c59054f62bb56a08f0be7f3321c17c24ae5a3962f"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/evaluation-clock-and-missingness.md",
+          "sha256": "287ee26a112f9a1a5e622e4771c3bfa1d1be7feefeb87d79859956c4a3929b23"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json",
+          "sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/schemas.json",
+          "sha256": "0069e1489cec1fbb41184f8e48fdbfa5b43461e52bc3f2615a44e96467d3996a"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    },
+    {
+      "criterion_id": "MET-07",
+      "result": "PASS",
+      "scope": "G1 method/interface contract only",
+      "reviewed_by": "Codex / single-agent substantive contract review",
+      "assessed_at": "2026-11-07T11:02:16.619331+08:00",
+      "content_review": "定向核验RESPOND、DMW、SubjectiveRiskIRL、DriveCoT、DiLu、DRF、RSS原始来源；逐机制承认风险/偏好分离、长短期、记忆/CoT已有先例，候选区别限定反馈归因/有界状态整合，并给明确否定结果。",
+      "limits": "不是穷尽新颖性检索或投稿保证；所有科学主张仍NOT_EVALUATED，不新增标注/训练/近邻数值复现。",
+      "artifacts": [
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/near-neighbor-review.md",
+          "sha256": "894f623e775e62f6a2a1998540f9a42bed2b3ade8c51fb340d363977a040d2ae"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/neighbor-differences.csv",
+          "sha256": "8bfe849c085c3a60ed3190fb880a1b48992161311f99b9e146cd23a122776e4a"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/references.json",
+          "sha256": "827b67c2b6b21fa3a6b44405d00ae4548649d434c276f2989ac2da85439728ac"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/assumptions-and-risks.md",
+          "sha256": "6c7a87a554e8f4c92e1b31f10f9a2628f747bcf889c5ba9d1503189403cdfafb"
+        },
+        {
+          "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/claim-evidence-map.md",
+          "sha256": "6e58470b7d497cd9cf65c238522a716e940bebef62f45321d171067127b79817"
+        }
+      ],
+      "actual_validation_command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/validate_contracts.py",
+        "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json"
+      ],
+      "exit_code": 0,
+      "validation_artifact": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-checks-seal.json",
+        "sha256": "2f7542b5c49426b7e770a0ff2a0f82ccedc7561c6c4c339b6ef8f1901ed58a57"
+      },
+      "contract_bundle": {
+        "path": "docs/plans/20261028_execution/contracts/20261107_w0_v1/contract-bundle.json",
+        "sha256": "972bd785e37292986f6b73882e65229f9f060cc248d91bc98c4fa0f8f7e9bd9c"
+      }
+    }
+  ]
+}

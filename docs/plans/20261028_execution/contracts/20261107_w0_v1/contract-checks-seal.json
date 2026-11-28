@@ -1,0 +1,672 @@
+{
+  "scope": "W0 specification/schema examples and independent hand calculations; no runtime behavior/experiment acceptance",
+  "result": "PASS",
+  "checks": [
+    {
+      "check": "schema_meta_valid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "valid_ObservationClock",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_PreferenceState",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_FeedbackEvent",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_UpdateProposal",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_EffectiveSnapshot",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_ControlProposal",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_RiskContext",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_DecisionResult",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_RequestAttempt",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_MetricObservation",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_RunIdentity",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_SelectionManifest",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_HiddenTarget",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_TrafficObservation",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "valid_ExecutionOutcome",
+      "passed": true,
+      "detail": {
+        "expected": "valid",
+        "errors": []
+      }
+    },
+    {
+      "check": "hidden_goal_in_control_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "Additional properties are not allowed ('h_star' was unexpected)"
+        ]
+      }
+    },
+    {
+      "check": "hidden_target_family_in_snapshot_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "Additional properties are not allowed ('target_family' was unexpected)"
+        ]
+      }
+    },
+    {
+      "check": "hidden_target_values_in_feedback_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "Additional properties are not allowed ('target_values' was unexpected)"
+        ]
+      }
+    },
+    {
+      "check": "untyped_feedback_direction_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'increase' is not one of [-1, 0, 1]"
+        ]
+      }
+    },
+    {
+      "check": "empty_user_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'' is too short"
+        ]
+      }
+    },
+    {
+      "check": "out_of_bounds_bias_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "2 is greater than the maximum of 1"
+        ]
+      }
+    },
+    {
+      "check": "out_of_bounds_preference_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "10 is greater than the maximum of 3.0"
+        ]
+      }
+    },
+    {
+      "check": "negative_source_frame_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "-1 is less than the minimum of 0"
+        ]
+      }
+    },
+    {
+      "check": "boolean_frame_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "True is not of type 'integer'"
+        ]
+      }
+    },
+    {
+      "check": "unsupported_schema_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'responsivegpt_contracts_v1' was expected"
+        ]
+      }
+    },
+    {
+      "check": "invented_success_state_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'valid_low' is not one of ['valid', 'invalid_response', 'unknown']"
+        ]
+      }
+    },
+    {
+      "check": "human_feedback_source_not_current_scope",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'human' is not one of ['controlled_simulation', 'model_inference']"
+        ]
+      }
+    },
+    {
+      "check": "arbitrary_write_operation_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'overwrite' is not one of ['hold', 'temporary_override', 'propose_persistent_update', 'uncertain']"
+        ]
+      }
+    },
+    {
+      "check": "duplicate_selected_ids_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "['row-0', 'row-0'] has non-unique elements"
+        ]
+      }
+    },
+    {
+      "check": "empty_native_response_rejected",
+      "passed": true,
+      "detail": {
+        "expected": "invalid",
+        "errors": [
+          "'schema_version' is a required property",
+          "'decision_id' is a required property",
+          "'user_id' is a required property",
+          "'snapshot_hash' is a required property",
+          "'source_time_s' is a required property",
+          "'native_status' is a required property",
+          "'execution_status' is a required property",
+          "'raw_response_sha256' is a required property",
+          "'candidate_accel_mps2' is a required property",
+          "'final_accel_mps2' is a required property",
+          "'compliance' is a required property",
+          "'intervention_reasons' is a required property"
+        ]
+      }
+    },
+    {
+      "check": "semantic_example_ObservationClock",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_PreferenceState",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_FeedbackEvent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_UpdateProposal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_EffectiveSnapshot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_ControlProposal",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_RiskContext",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_DecisionResult",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_RequestAttempt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_MetricObservation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_RunIdentity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_SelectionManifest",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_HiddenTarget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_TrafficObservation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "semantic_example_ExecutionOutcome",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_risk_cannot_be_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "zero_denominator_cannot_score",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "valid_cannot_exceed_total",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_usage_cannot_be_known_zero",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_attempt_keeps_reservation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "reversed_feedback_time_rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temporary_requires_expiry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temporary_ttl_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "hold_with_nonzero_delta_rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "persistent_update_bounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "clock_consistency",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "shard_boundaries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_adaptation_evaluation_overlap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "nonfinite_numeric_rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "zero_paid_contract_mode",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "profile_content_hash_verified",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "invalid_native_not_counted_executed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fallback_needs_actual_final_action",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "response_identity_required_before_parse",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "valid_observation_cannot_hide_missing_speed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "observation_geometry_consistent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "actual_execution_matches_speed_change",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "singleton_feasible_action_is_valid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "feedback_admitted_after_realized_window",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "wrong_user_feedback",
+      "passed": true,
+      "detail": {
+        "actual": "wrong_user",
+        "expected": "wrong_user"
+      }
+    },
+    {
+      "check": "future_feedback",
+      "passed": true,
+      "detail": {
+        "actual": "future_or_predecision",
+        "expected": "future_or_predecision"
+      }
+    },
+    {
+      "check": "missing_target_feedback",
+      "passed": true,
+      "detail": {
+        "actual": "missing_target",
+        "expected": "missing_target"
+      }
+    },
+    {
+      "check": "model_reflection_not_truth",
+      "passed": true,
+      "detail": {
+        "actual": "unsupported_source",
+        "expected": "unsupported_source"
+      }
+    },
+    {
+      "check": "evaluation_readonly_contract",
+      "passed": true,
+      "detail": {
+        "actual": "frozen",
+        "expected": "frozen"
+      }
+    },
+    {
+      "check": "late_direction_not_applied_to_new_profile",
+      "passed": true,
+      "detail": {
+        "actual": "stale_evidence",
+        "expected": "stale_evidence"
+      }
+    },
+    {
+      "check": "unfinished_behavior_window",
+      "passed": true,
+      "detail": {
+        "actual": "unfinished_window",
+        "expected": "unfinished_window"
+      }
+    },
+    {
+      "check": "explicit_preference_can_arrive_during_forced_action",
+      "passed": true,
+      "detail": {
+        "actual": "admitted",
+        "expected": "admitted"
+      }
+    },
+    {
+      "check": "two_context_positive_step",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "opposed_feedback_consensus_hold",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "duplicate_id_is_one_evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_context_insufficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "comfort_local_contrast_not_permanently_suppressed",
+      "passed": true,
+      "detail": {
+        "analytic_contrast": 0.040000000000000036
+      }
+    },
+    {
+      "check": "fully_projected_actions_uninformative",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "following_margin_changes_control_term",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "progress_changes_control_term",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "external_behavior_target_distinguishes_preferences",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pooled_p95_100_not_mean_50_5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "source_frames_100_to_150",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_usage_holds_next_token_budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "one_metre_closing_has_no_safe_acceleration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "temporary_expiry_is_right_open",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "development_trajectory_identities_disjoint",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "no_formal_holdout_falsely_sealed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "legacy_matrices_all_ineligible",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "existing_call_chain_source_hashes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "planned_runtime_not_claimed_existing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all17_findings_and20_counterexamples_mapped",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "six_architecture_controls_retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "direct_neighbors_and_risk_sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all186_original_sources_tests_scripts_unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 101,
+  "total": 101,
+  "real_network_calls": 0,
+  "business_sources_changed": false
+}

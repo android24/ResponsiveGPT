@@ -1,0 +1,97 @@
+{
+  "scope": "Dependency/evidence guard behavior, not proof of business or scientific validity",
+  "cases": [
+    {
+      "case": "valid initial registry",
+      "passed": true,
+      "validation_status": "PASS",
+      "errors": [],
+      "gate_errors": []
+    },
+    {
+      "case": "G0 accepted",
+      "passed": true,
+      "validation_status": "PASS",
+      "errors": [],
+      "gate_errors": []
+    },
+    {
+      "case": "G1 entry allowed after G0",
+      "passed": true,
+      "validation_status": "PASS",
+      "errors": [],
+      "gate_errors": []
+    },
+    {
+      "case": "G2 entry blocked before G1",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [],
+      "gate_errors": [
+        "Cannot enter G2: prerequisite not PASS: G1"
+      ]
+    },
+    {
+      "case": "G1 cannot be claimed passed",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [],
+      "gate_errors": [
+        "Requested gate is not PASS: G1"
+      ]
+    },
+    {
+      "case": "forged G1 PASS rejected",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [
+        "G1: PASS without all criteria PASS",
+        "G1: required freeze flag is false",
+        "G1: unset protocol field method_version",
+        "G1: unset protocol field state_and_feedback_schema",
+        "G1: unset protocol field risk_representation_and_source",
+        "G1: unset protocol field shared_constraint_contract",
+        "G1: unset protocol field preference_dimensions_units_bounds",
+        "G1: unset protocol field candidate_update_rule",
+        "G1: unset protocol field controller_mapping_and_fallback",
+        "G1: unset protocol field endpoint_semantics",
+        "G1: unset protocol field prior_exposure_and_split_policy",
+        "G1: frozen protocol file is not evidence-hashed"
+      ],
+      "gate_errors": []
+    },
+    {
+      "case": "artifact hash tampering rejected",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [
+        "AUD-01: artifact hash mismatch /Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/audits/20261028_route_gap/inventory_summary.json"
+      ],
+      "gate_errors": []
+    },
+    {
+      "case": "acceptance criteria hash tampering rejected",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [
+        "Acceptance criteria SHA-256 changed without registry revision"
+      ],
+      "gate_errors": []
+    },
+    {
+      "case": "unsupported scientific status rejected",
+      "passed": true,
+      "validation_status": "FAIL",
+      "errors": [
+        "C1: invalid scientific outcome"
+      ],
+      "gate_errors": []
+    },
+    {
+      "case": "CLI uses nonzero exit for pending gate",
+      "passed": true,
+      "exit_code": 2
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "scripts/run_remediation_checks.py",
+      "--all",
+      "--block-network",
+      "--output-dir",
+      "docs/verification/20261108_env_flow_recheck_v1/offline-final"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "docs/verification/20261108_env_flow_recheck_v1/review_offline.py",
+      "offline-final"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "docs/verification/20261108_env_flow_recheck_v1/register_precloud.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "docs/verification/20261108_env_flow_recheck_v1/run_integration.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "docs/verification/20261108_env_flow_recheck_v1/review_integration.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "docs/verification/20261108_env_flow_recheck_v1/verify_history.py"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.prepare_cloud_pilot",
+      "--backbone",
+      "claude",
+      "--output-dir",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55",
+      "--targets-json",
+      "config/cloud_pilot_targets.example.json",
+      "--max-frames",
+      "30",
+      "--max-attempts",
+      "40",
+      "--max-tokens",
+      "110000",
+      "--authorized"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PREPARED_NO_INFERENCE\", \"model\": \"claude-sonnet-5-5\", \"manifest\": \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/pilot-public-manifest.json\", \"run_slot\": \"env_recheck\", \"inference_calls\": 0}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.run_cloud_pilot",
+      "--manifest",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/pilot-public-manifest.json",
+      "--run-slot",
+      "env_recheck",
+      "--targets-json",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/claude_sonnet55/evaluation-inputs.json",
+      "--authorized"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.prepare_cloud_pilot",
+      "--backbone",
+      "qwen",
+      "--output-dir",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b",
+      "--targets-json",
+      "config/cloud_pilot_targets.example.json",
+      "--max-frames",
+      "30",
+      "--max-attempts",
+      "40",
+      "--max-tokens",
+      "110000",
+      "--authorized"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PREPARED_NO_INFERENCE\", \"model\": \"qwen/qwen3.8-27b\", \"manifest\": \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-public-manifest.json\", \"run_slot\": \"env_recheck\", \"inference_calls\": 0}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.run_cloud_pilot",
+      "--manifest",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/pilot-public-manifest.json",
+      "--run-slot",
+      "env_recheck",
+      "--targets-json",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/qwen38_27b/evaluation-inputs.json",
+      "--authorized"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.prepare_cloud_pilot",
+      "--backbone",
+      "deepseek",
+      "--output-dir",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro",
+      "--targets-json",
+      "config/cloud_pilot_targets.example.json",
+      "--max-frames",
+      "30",
+      "--max-attempts",
+      "40",
+      "--max-tokens",
+      "110000",
+      "--authorized"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PREPARED_NO_INFERENCE\", \"model\": \"deepseek/deepseek-v4-pro\", \"manifest\": \"/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/pilot-public-manifest.json\", \"run_slot\": \"env_recheck\", \"inference_calls\": 0}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/anaconda3/bin/python",
+      "-m",
+      "responsivegpt.interface.run_cloud_pilot",
+      "--manifest",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/pilot-public-manifest.json",
+      "--run-slot",
+      "env_recheck",
+      "--targets-json",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_env_flow_recheck_v1/deepseek_v4pro/evaluation-inputs.json",
+      "--authorized"
+    ],
+    "exit_code": 0
+  }
+]

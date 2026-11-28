@@ -1,0 +1,33 @@
+{
+  "stage": "G5",
+  "result": "PASS",
+  "assessed_at": "2026-11-08T17:41:04.231539+08:00",
+  "standards_changed": false,
+  "criteria": {
+    "SIM-01": {
+      "result": "PASS",
+      "notes": "实际.env→configured_profile→prepare→不可变manifest→正式CLI→独立SDK/账本→主快层与慢任务→共同检查→实际env.step全部贯通；三模型各30帧，实际状态连续，最终加速度与执行记录一致。"
+    },
+    "SIM-02": {
+      "result": "PASS",
+      "notes": "原三维同初态行为操纵夹具/数值映射保留且公共源码未变；本轮三模型各有一次合法画像提交，完整轨迹的有效画像版本均从0进入1并被后续控制读取，不仅检查文件或末态存在。"
+    },
+    "SIM-03": {
+      "result": "PASS",
+      "notes": "控制器、风险边界、动作检查、fallback、unknown和空可行集合语义未改变；552回归及原完整资源实际结果再读，未因模型差异放宽任务validator或安全条件。"
+    },
+    "SIM-04": {
+      "result": "PASS",
+      "notes": "标准prepare读取独立受控目标，只复制到evaluation-inputs；模型授权/config和实际请求无目标值。模拟用户env-recheck与brake_recover上下文是新的明确授权开发任务；不是旧sim-A/constant未知请求的恢复。"
+    },
+    "SIM-05": {
+      "result": "PASS",
+      "notes": "本轮66次attempt（云端30、本机36），known118923+reserved30336；连同旧53次及全部预留合计119次/256603token，小于180/450000。source在IO时暂停，wall独立；旧Claude UNKNOWN和9245预留未冲销，不猜账单。"
+    },
+    "SIM-06": {
+      "result": "PASS",
+      "notes": "先552项零网络离线回归、14当前真实退出/恢复、默认完整资源/AST身份复核，再按本轮明确授权从真实.env经标准prepare入口生成新清单。Claude/Qwen/DeepSeek各30帧技术完成、快/规划/偏好原生响应均有效且新画像被执行使用。本轮无新UNKNOWN；旧UNKNOWN原封保留。短窗固定评价censored如实登记，不冒充正式效果或泛化证据。"
+    }
+  },
+  "scope": "Engineering compatibility and current-source baseline revalidation only."
+}

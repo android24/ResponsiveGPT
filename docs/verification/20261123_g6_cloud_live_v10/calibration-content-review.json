@@ -1,0 +1,488 @@
+{
+  "status": "RECONCILED_REAL_CALIBRATION",
+  "plan_sha256": "38cb4dcab551193f85ee0d55019afb869ac4c89e0dc4f8c7970584cd83e1dbe9",
+  "same_version_five_arm_units": [
+    "dev-cloud-v7-0005"
+  ],
+  "independent_units": 7,
+  "slots_by_unit": {
+    "dev-cloud-v7-0002": [
+      {
+        "slot_id": "dev-cloud-v7-0002__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0002__full__v10",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ],
+    "dev-cloud-v7-0003": [
+      {
+        "slot_id": "dev-cloud-v7-0003__fixed_profile__v10",
+        "arm": "fixed_profile",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full_history_direct__v10",
+        "arm": "full_history_direct",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__transparent_update__v10",
+        "arm": "transparent_update",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0003__full__v10",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ],
+    "dev-cloud-v7-0004": [
+      {
+        "slot_id": "dev-cloud-v7-0004__fixed_profile__v10",
+        "arm": "fixed_profile",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full_history_direct__v10",
+        "arm": "full_history_direct",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__transparent_update__v10",
+        "arm": "transparent_update",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0004__full__v10",
+        "arm": "full",
+        "status": "FAILED"
+      }
+    ],
+    "dev-cloud-v7-0005": [
+      {
+        "slot_id": "dev-cloud-v7-0005__fixed_profile__v10",
+        "arm": "fixed_profile",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full_history_direct__v10",
+        "arm": "full_history_direct",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__transparent_update__v10",
+        "arm": "transparent_update",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0005__full__v10",
+        "arm": "full",
+        "status": "COMPLETED"
+      }
+    ],
+    "dev-cloud-v7-0006": [
+      {
+        "slot_id": "dev-cloud-v7-0006__fixed_profile__v10",
+        "arm": "fixed_profile",
+        "status": "COMPLETED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full_history_direct__v10",
+        "arm": "full_history_direct",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__transparent_update__v10",
+        "arm": "transparent_update",
+        "status": "FAILED"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0006__full__v10",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ],
+    "dev-cloud-v7-0007": [
+      {
+        "slot_id": "dev-cloud-v7-0007__fixed_profile__v10",
+        "arm": "fixed_profile",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full_history_direct__v10",
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__transparent_update__v10",
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__respond_pattern_plus_transparent__v10",
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      {
+        "slot_id": "dev-cloud-v7-0007__full__v10",
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    ]
+  },
+  "frozen_evaluation_checks": {
+    "dev-cloud-v7-0002__respond_pattern_plus_transparent__v10": {
+      "store_sha256": "d37030fd4bc9a43ff0c7d7e27bc7ac385b1bdd3e62acf70c9941b51e2c55ddf8",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0002__full__v10": {
+      "store_sha256": "e7ae3c6090aaf8f1ee74856e51913de4c13a7be1c3ae66b3ea0b67733307ba9d",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0003__transparent_update__v10": {
+      "store_sha256": "6262075af0995535bc445e475e4176ab7a51aa824c68989ca29f39c4702cee98",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0003__respond_pattern_plus_transparent__v10": {
+      "store_sha256": "16a8925a4a1eb5d4247c71f661757d696248d05d32ca110d35c15f682e896620",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0003__full__v10": {
+      "store_sha256": "6bf473587ca869264b350bed49e5634310a5034d608555cc7795f7de8ed65813",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0004__fixed_profile__v10": {
+      "store_sha256": "191273e229f1a16451b1311ebdf8cbaff7ee28eb53f57388b3a12496190a4ebd",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0004__full_history_direct__v10": {
+      "store_sha256": "a16275e03c41d0fa542b2295ea596db0a30c7422c61abb8b01ebb41d5f90f166",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0005__fixed_profile__v10": {
+      "store_sha256": "08f23b1d720057848b7e95b03784564a540676a1cba8b893f96f4ef298dbd85a",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0005__full_history_direct__v10": {
+      "store_sha256": "9af231217de33a148203e644d26a64a0342331782d9946c4e5b3be1ec37066da",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0005__transparent_update__v10": {
+      "store_sha256": "d7ae3cd48f7ce000b7ee0aac9a2a4cc26dc3605d7c16cead8bd8fab9b46ca830",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0005__respond_pattern_plus_transparent__v10": {
+      "store_sha256": "6a060a4d20b37a97fedcfae6aebe6fb9ecb661833f3d57c4e4244e5c5d7eedbd",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0005__full__v10": {
+      "store_sha256": "046f82ce717667186fe5a80ee6b05a9b02dea1c19a5a2e928ae73fbdfbf8042c",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v7-0006__fixed_profile__v10": {
+      "store_sha256": "541e7cc33c07eccf63ebeb0126bcdfd07b01542db7d0fd156a6083ab390a6203",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "wire_contract": {
+    "dev-cloud-v7-0002__respond_pattern_plus_transparent__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0002__full__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 2
+    },
+    "dev-cloud-v7-0003__fixed_profile__v10": {
+      "reactive_parsed": 165,
+      "native_bias_only_verified": 165,
+      "planning_parsed": 82
+    },
+    "dev-cloud-v7-0003__full_history_direct__v10": {
+      "reactive_parsed": 51,
+      "native_bias_only_verified": 51,
+      "complete_history_prompts": 51,
+      "planning_parsed": 26,
+      "preference_parsed": 4
+    },
+    "dev-cloud-v7-0003__transparent_update__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0003__respond_pattern_plus_transparent__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0003__full__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 2
+    },
+    "dev-cloud-v7-0004__fixed_profile__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0004__full_history_direct__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "complete_history_prompts": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 8,
+      "frozen_complete_history_prompts": 60
+    },
+    "dev-cloud-v7-0004__transparent_update__v10": {
+      "reactive_parsed": 23,
+      "native_bias_only_verified": 23,
+      "planning_parsed": 11
+    },
+    "dev-cloud-v7-0004__respond_pattern_plus_transparent__v10": {
+      "reactive_parsed": 140,
+      "native_bias_only_verified": 140,
+      "planning_parsed": 70
+    },
+    "dev-cloud-v7-0004__full__v10": {
+      "reactive_parsed": 13,
+      "native_bias_only_verified": 13,
+      "planning_parsed": 6
+    },
+    "dev-cloud-v7-0005__fixed_profile__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0005__full_history_direct__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "complete_history_prompts": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 7,
+      "preference_invalid_response": 1,
+      "matching_redundant_scope": 1,
+      "frozen_complete_history_prompts": 60
+    },
+    "dev-cloud-v7-0005__transparent_update__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0005__respond_pattern_plus_transparent__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0005__full__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90,
+      "preference_parsed": 6
+    },
+    "dev-cloud-v7-0006__fixed_profile__v10": {
+      "reactive_parsed": 180,
+      "native_bias_only_verified": 180,
+      "planning_parsed": 90
+    },
+    "dev-cloud-v7-0006__full_history_direct__v10": {
+      "reactive_parsed": 95,
+      "native_bias_only_verified": 95,
+      "complete_history_prompts": 95,
+      "planning_parsed": 47,
+      "preference_parsed": 7,
+      "matching_redundant_scope": 1
+    },
+    "dev-cloud-v7-0006__transparent_update__v10": {}
+  },
+  "transport_errors": {
+    "dev-cloud-v7-0003__fixed_profile__v10": [
+      {
+        "attempt_id": "8df8182f7f794c19ab76f0895346828e",
+        "exception_classes": [
+          "APITimeoutError",
+          "ReadTimeout",
+          "ReadTimeout",
+          "TimeoutError"
+        ]
+      }
+    ],
+    "dev-cloud-v7-0003__full_history_direct__v10": [
+      {
+        "attempt_id": "90c4fb69be4d47d48b324e7e81c97ffb",
+        "exception_classes": [
+          "APITimeoutError",
+          "ConnectTimeout",
+          "ConnectTimeout",
+          "TimeoutError"
+        ]
+      }
+    ],
+    "dev-cloud-v7-0004__transparent_update__v10": [
+      {
+        "attempt_id": "ac3614bfdbea43a58fb6e3ecb4ca5b3b",
+        "exception_classes": [
+          "APITimeoutError",
+          "ConnectTimeout",
+          "ConnectTimeout",
+          "TimeoutError"
+        ]
+      }
+    ],
+    "dev-cloud-v7-0004__respond_pattern_plus_transparent__v10": [
+      {
+        "attempt_id": "ab58ca5676734930805e97e400c8b146",
+        "exception_classes": [
+          "APITimeoutError",
+          "ReadTimeout",
+          "ReadTimeout",
+          "TimeoutError"
+        ]
+      }
+    ],
+    "dev-cloud-v7-0004__full__v10": [
+      {
+        "attempt_id": "dee43d30e25346c9a777d588ff7f23af",
+        "exception_classes": [
+          "APITimeoutError",
+          "ConnectTimeout",
+          "ConnectTimeout",
+          "TimeoutError"
+        ]
+      }
+    ]
+  },
+  "power": {
+    "sample_window": [
+      "2026-11-23T20:34:35.539132+08:00",
+      "2026-11-24T03:17:38.371039+08:00"
+    ],
+    "sleep_wake_events": [],
+    "owned_assertion_events": [
+      "2026-11-23 20:34:35 +0800 Assertions          \tPID 50465(caffeinate) Created PreventSystemSleep \"caffeinate command-line tool\" 00:00:00  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:37:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:03:09  id:0x0x10000a037 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:37:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:03:09  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:52:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:18:09  id:0x0x10000a037 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 20:52:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:18:09  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:07:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:33:09  id:0x0x10000a037 [System: PrevIdle PrevDisp PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:07:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:33:09  id:0x0x70000a038 [System: PrevIdle PrevDisp PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:22:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 00:48:09  id:0x0x10000a037 [System: PrevIdle PrevDisp PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:22:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 00:48:09  id:0x0x70000a038 [System: PrevIdle PrevDisp PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:37:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:03:09  id:0x0x10000a037 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:37:44 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:03:09  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 21:49:30 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:14:54  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 21:49:30 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:14:54  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:04:30 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:29:54  id:0x0x10000a037 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 22:04:30 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:29:54  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 22:08:01 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:33:25  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:08:01 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:33:25  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:22:36 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 01:48:01  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:22:36 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 01:48:01  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:37:36 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:03:01  id:0x0x10000a037 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 22:37:36 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:03:01  id:0x0x70000a038 [System: PrevIdle PrevSleep DeclUser kCPU kDisp]",
+      "2026-11-23 22:41:55 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:07:20  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:41:55 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:07:20  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:17:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 22:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:17:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:32:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:32:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 02:47:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 02:47:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 03:02:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 03:02:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 03:17:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-23 23:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 03:17:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 03:32:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 03:32:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 03:47:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 03:47:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 04:02:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 04:02:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 04:17:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 00:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 04:17:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 04:32:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 04:32:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 04:47:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 04:47:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 05:02:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 05:02:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 05:17:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 01:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 05:17:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 05:32:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 05:32:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 05:47:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:22:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 05:47:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 06:02:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:37:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 06:02:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 06:17:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 02:52:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 06:17:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 03:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventUserIdleSystemSleep \"caffeinate command-line tool\" 06:32:37  id:0x0x10000a037 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 03:07:12 +0800 Assertions          \tPID 50465(caffeinate) Summary PreventSystemSleep \"caffeinate command-line tool\" 06:32:37  id:0x0x70000a038 [System: PrevIdle PrevSleep kCPU]",
+      "2026-11-24 03:17:38 +0800 Assertions          \tPID 50465(caffeinate) ClientDied PreventUserIdleSystemSleep \"caffeinate command-line tool\" 06:43:02  id:0x0x10000a037 [System: PrevSleep kCPU]",
+      "2026-11-24 03:17:38 +0800 Assertions          \tPID 50465(caffeinate) ClientDied PreventSystemSleep \"caffeinate command-line tool\" 06:43:02  id:0x0x70000a038 [System: No Assertions]"
+    ]
+  },
+  "totals": {
+    "attempts": 7233,
+    "parsed": 7225,
+    "local_attempts": 2950,
+    "responses_verified": 7226,
+    "reserved_tokens": 3659699,
+    "local_embedding_unmetered": 2950,
+    "local_embedding_reserved_tokens": 3561640,
+    "chat_attempts": 4283,
+    "known_prompt_tokens": 16218121,
+    "known_completion_tokens": 1145518,
+    "known_cached_tokens": 42880,
+    "known_total_tokens": 17363639,
+    "executed_frames": 14119,
+    "frozen_frames": 4221,
+    "unknown": 7,
+    "unknown_usage_requests": 7,
+    "unresolved_requests": 7,
+    "invalid_response": 1
+  },
+  "elapsed_seconds": 24182.831906584004,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

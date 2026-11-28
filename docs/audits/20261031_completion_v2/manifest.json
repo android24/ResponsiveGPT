@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "audit_id": "20261031_completion_v2",
+  "sealed_at": "2026-10-31T14:02:34.382618+08:00",
+  "policy": "Immutable audit snapshot; future reruns use a new directory. Manifest excludes only itself.",
+  "prior_failed_attempt_manifest": {
+    "path": "docs/audits/20261031_completion_v1/manifest.json",
+    "sha256": "688d20e7fca3e41de4eb0fea5115fb988871afa5ce3a907f1357835b4943fc9b"
+  },
+  "files": {
+    "README.md": "a38d3de4b99427079b14853e9fbbee822e1a0e254ed20e5150d60c88e1582b70",
+    "audit-results.json": "6d34468fd101ecf80f5f7619480890d6ecf3ef3f074b7ef40538626a487fa0ca",
+    "audit.py": "6fcdd69dba15d81496588a7a33aca7cd12ab7fb4819cda445d68a62b462f48c0",
+    "baseline-comparison.json": "72d4708513d390a454ad35cccb65ccb18e5f1cd62eeaf10d15bb1c1436c836b6",
+    "before-G1.log": "ae1b7e1a4f1b9072343d00c0c2137441cf9639b5a5579353fd7b6fbdf9730135",
+    "before-G2.log": "365bfd9a1441f03c2128af6ebcfe91da96e7cfc1adec4fc2c6a2a8fe9baa5b6a",
+    "before-G7.log": "93748f7911900ed0ba9d10bf01e49b989404053c02def5477933bc47c7499334",
+    "commands.json": "476ef852b05991ee452d8ac4b31a4a0c4664ef921021da6b3b29e1aab2c15b4c",
+    "criterion-review.csv": "9ff25cadb8ee19ae550ec8b277f26e24081979467dd4ba63daff830e3288cd2e",
+    "environment.json": "8b86746b12110753e85bf59f92373c107a60c5cfbc84a1d01b0232f38beaf7ae",
+    "finalize.py": "8f1c11d0bd7775574c4ae8f1a03a8fa7c6adc93ab531697a8e1aff9c36639e97",
+    "gate-integrity.log": "ae1b7e1a4f1b9072343d00c0c2137441cf9639b5a5579353fd7b6fbdf9730135",
+    "git-head.log": "796f63cf15e974d1d4f015c48f6d1331336631e3af587dcbbf3fe83ee72acafc",
+    "git-status-before.log": "c9d83d8c9140297df8e4b8432b1921bb3c4cab73cb2db80b7fac0d4e02d86099",
+    "input-provenance.json": "2e5000ceb23422031f10ad524022a5edc8e8e51e66799690b869840bdc75e612",
+    "inventory_summary.json": "162443dcf0ee184db8cb1dc9b518544dce3e9d7d724f9acbd0276320b3ea9fd4",
+    "mechanism_probes.json": "a8cb3cb75e292bf3cb44e65d80d6ad6a26e661d78c1ab3743a6590e7799d1518",
+    "offline_tests.json": "ca10a7dcf477484a6022abfd373d0a936edc6b9752f6fe8fe5091da7ae191355",
+    "offline_verification.log": "c86fc1c8bb2c88d8d3af19b3c69ab2c1633fe19031dfa916f6aba027f252c2a3",
+    "registration-verification.json": "529b9466fb000c824653bd2a34e8fc0d8a28b17cdc347f9226b97b2366b38a7c",
+    "require-G1.log": "a6526cac4cb689980a945d86ffa689c587074d13e094038dd9e7c94d3b3521d6",
+    "review_completion.py": "f7947ab1a86d8a9f2d15a03ded3696205d10bfe2766d2db0de3ea61dff612c4d",
+    "reviewed-sources.json": "53daddc0670ac105965601c3f984704e8e2352e64f63b93a0edb1c232ef1097b",
+    "risk-only-probe.json": "f6540cb0a1c442f391a7ddab30c45d9c69fdb453eaee28bddb0bd24377e376ba",
+    "run_inventory.json": "180110a6b2e17eec070eba1ac5035d368722f385e5ee6f5188e1995902019499",
+    "source_snapshot.json": "6ff90f32d4717f60338d9c0f89278d89354a624b8b890e4972b74cff9edf8f36",
+    "supplemental-commands.json": "d690640eea285d9255b42caec4b3a0ca645cc08f2091d224c84c190e6a05b743",
+    "test-source-hashes.json": "d298f2561479a136cef3b4741c7f942a029c31ea63f2435d6767821ae7520c2f"
+  }
+}

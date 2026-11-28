@@ -1,0 +1,34 @@
+{
+  "result": "PASS",
+  "previous_integration": {
+    "attempts": 53,
+    "local_embedding_attempts": 31,
+    "reserved_tokens": 33418,
+    "cloud_attempts": 22,
+    "known_tokens": 73926,
+    "known_plus_reserved_tokens": 107344
+  },
+  "this_recheck": {
+    "attempts": 66,
+    "local_embedding_attempts": 36,
+    "reserved_tokens": 30336,
+    "cloud_attempts": 30,
+    "known_tokens": 118923,
+    "known_plus_reserved_tokens": 149259
+  },
+  "combined": {
+    "local_embedding_attempts": 67,
+    "reserved_tokens": 63754,
+    "cloud_attempts": 52,
+    "known_plus_reserved_tokens": 256603,
+    "known_tokens": 192849,
+    "attempts": 119
+  },
+  "caps": {
+    "attempts": 180,
+    "known_plus_reserved_tokens": 450000
+  },
+  "previous_unresolved_attempt_retained": true,
+  "previous_reserved_tokens_not_refunded": true,
+  "reservation_is_invoice": false
+}

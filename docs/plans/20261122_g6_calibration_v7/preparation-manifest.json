@@ -1,0 +1,16 @@
+{
+  "status": "SEALED_PREPARATION_ONLY",
+  "model_calls": 0,
+  "plan_sha256": "6efe6c63fa4ada01f9e9527716669e3a035bf68b10534ac0d6bfcf09a756e7f7",
+  "files": {
+    "development-plan.json": "6efe6c63fa4ada01f9e9527716669e3a035bf68b10534ac0d6bfcf09a756e7f7",
+    "evaluation-inputs.json": "0d4e62f7b2e488eb334a45893476da2e7abf83f7b0f71543f25bed5ac41fbf3c",
+    "run-manifest.csv": "ac5f35de649c98018a7399a9f8afd45b1e41409d998e39a23135bc53fd8558fe",
+    "development-split.json": "e0378ddd4bae833f1658e89e16a09042b879e499f810483ab9255c0709a7eef3",
+    "authorization-request.json": "61b9ff1c8d257ee7def8c20ff07b3877cc81a21d324dc4c43372541b5eabb563",
+    "calibration-design.json": "0fe1d6d9b1be019c792b3707ecd4a8861f7ef87e9fabf515d1d3a52b1e74d8a5",
+    "exposure-index.json": "0a78cea05e2f6ee890f35826c5d3211dcce4ff754b799b4ab2ebfea3eaae5a97",
+    "prepare-gate.json": "63ce1fb0239c8533d52683ebf112f9754b70582b01dea26cb1244230646883aa"
+  },
+  "file_count": 8
+}

@@ -1,0 +1,66 @@
+{
+  "status": "REVIEWED_PENDING_NEW_SINGLE_USE_APPROVAL",
+  "plan_sha256": "b78c4f43830b8d4ab7226839980d89b58a86d94309be2e0ed1338ffff1d436bc",
+  "slots": 28,
+  "original_units": 7,
+  "new_units": 0,
+  "prior_consumption": {
+    "source_plan_sha256": "9703808b942dfaf44e7a1527470a3cc7901ef4332cc194f3693842b25388891a",
+    "source_evidence_sha256": "2d8bb90ae9c1f5e879803d5c1e98e19145ec27d7e1fad2d7c077f6db263baa3a",
+    "source_slot_ids": [
+      "dev-cloud-v7-0002__transparent_update__v8",
+      "dev-cloud-v7-0002__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0002__full__v8",
+      "dev-cloud-v7-0003__fixed_profile__v8",
+      "dev-cloud-v7-0003__full_history_direct__v8",
+      "dev-cloud-v7-0003__transparent_update__v8",
+      "dev-cloud-v7-0003__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0003__full__v8",
+      "dev-cloud-v7-0004__fixed_profile__v8",
+      "dev-cloud-v7-0004__full_history_direct__v8",
+      "dev-cloud-v7-0004__transparent_update__v8",
+      "dev-cloud-v7-0004__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0004__full__v8",
+      "dev-cloud-v7-0005__fixed_profile__v8",
+      "dev-cloud-v7-0005__full_history_direct__v8",
+      "dev-cloud-v7-0005__transparent_update__v8",
+      "dev-cloud-v7-0005__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0005__full__v8",
+      "dev-cloud-v7-0006__fixed_profile__v8",
+      "dev-cloud-v7-0006__full_history_direct__v8",
+      "dev-cloud-v7-0006__transparent_update__v8",
+      "dev-cloud-v7-0006__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0006__full__v8",
+      "dev-cloud-v7-0007__fixed_profile__v8",
+      "dev-cloud-v7-0007__full_history_direct__v8",
+      "dev-cloud-v7-0007__transparent_update__v8",
+      "dev-cloud-v7-0007__respond_pattern_plus_transparent__v8",
+      "dev-cloud-v7-0007__full__v8"
+    ],
+    "spent_attempts": 2230,
+    "spent_tokens": 6733946,
+    "spent_wall_s": 7798.6794249580125
+  },
+  "budgets": {
+    "max_attempts": 16800,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 56000000,
+    "max_wall_time_s": 50400
+  },
+  "cumulative_upper_bounds": {
+    "max_attempts": 19030,
+    "max_tokens": 62733946,
+    "max_wall_time_s": 58198.67942495801
+  },
+  "prospective_pair_coverage": {
+    "fixed_profile": 6,
+    "full_history_direct": 6,
+    "transparent_update": 6,
+    "respond_pattern_plus_transparent": 7
+  },
+  "prospective_coverage_is_not_a_result": true,
+  "real_model_calls": 0,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

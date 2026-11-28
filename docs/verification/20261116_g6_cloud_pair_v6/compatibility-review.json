@@ -1,0 +1,47 @@
+{
+  "result": "PASS_ENGINEERING_INPUT_AND_CONTROLLER_COMPATIBILITY",
+  "fixtures": [
+    {
+      "arm": "fixed_profile",
+      "frames": 900,
+      "request_bodies": 456,
+      "verified_preference_request_identities": 0,
+      "reactive_output_contract_changed": false,
+      "comparison": "identical_after_normalizing_verified_task_ids"
+    },
+    {
+      "arm": "full_history_direct",
+      "frames": 900,
+      "request_bodies": 464,
+      "verified_preference_request_identities": 8,
+      "reactive_output_contract_changed": true,
+      "comparison": "identical_after_reversing_control_output_instruction_and_normalizing_verified_task_ids"
+    },
+    {
+      "arm": "transparent_update",
+      "frames": 900,
+      "request_bodies": 456,
+      "verified_preference_request_identities": 0,
+      "reactive_output_contract_changed": false,
+      "comparison": "identical_after_normalizing_verified_task_ids"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "frames": 900,
+      "request_bodies": 456,
+      "verified_preference_request_identities": 0,
+      "reactive_output_contract_changed": true,
+      "comparison": "identical_after_reversing_control_output_instruction_and_normalizing_verified_task_ids"
+    },
+    {
+      "arm": "full",
+      "frames": 900,
+      "request_bodies": 461,
+      "verified_preference_request_identities": 5,
+      "reactive_output_contract_changed": false,
+      "comparison": "identical_after_normalizing_verified_task_ids"
+    }
+  ],
+  "limitation": "Deterministic fixtures do not establish model output distribution equivalence. Mixed revision results are feasibility evidence only.",
+  "real_model_calls": 0
+}

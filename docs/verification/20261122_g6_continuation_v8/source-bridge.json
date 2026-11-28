@@ -1,0 +1,19 @@
+{
+  "changed_files": {
+    "src/responsivegpt/application/g6_cloud_contract.py": {
+      "before": "069279d7d926215d4dedcbe304aba308c9554cf1410955699e6296658997a040",
+      "after": "7186c6ab8d658e37e69adfafaffb20481d3dca97277aebecf19cd6db89393b2f"
+    },
+    "src/responsivegpt/application/g6_host_runtime.py": {
+      "before": "b6319823a6715995a1a79ceef6cd7d26f7c817a353c500971efa5cddd8e38f21",
+      "after": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0"
+    },
+    "src/responsivegpt/interface/g6_cloud_development.py": {
+      "before": "c7b52633967e6e0d67f6f3722c3425c7b5dfa55832ae312f0bf52ccd273612d9",
+      "after": "89b4f63e0307188dcf2d20fba6ccf80d29b7005f9f79eab494ec7fe9261258dc"
+    }
+  },
+  "unchanged_files": 219,
+  "method_controller_metric_simulator_unchanged": true,
+  "description": "G6-only host power guard and exact never-started-slot selector. Algorithms, targets, feedback, metrics, clocks and per-arm inference settings retained."
+}

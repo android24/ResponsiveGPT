@@ -1,0 +1,1405 @@
+{
+  "result": "PASS",
+  "command": [
+    "docs/verification/20261108_env_flow_recheck_v1/review_offline.py",
+    "offline-final"
+  ],
+  "tests": 552,
+  "runs": [
+    {
+      "index": 0,
+      "frames": 10000,
+      "decision_ticks": 2000,
+      "closed_feedback_windows": 1932,
+      "incomplete_targets_retained": 68,
+      "fixed_evaluation_windows": {
+        "observed": 67,
+        "censored": 1
+      },
+      "contexts": {
+        "retrieval": 2006,
+        "reactive": 2000,
+        "planning": 252,
+        "preference": 1560
+      },
+      "profile_versions": {
+        "sim-A": 13,
+        "sim-B": 11
+      },
+      "feedback_statuses": {
+        "held": 640,
+        "expired_not_learned": 580,
+        "no_change": 6,
+        "committed": 638,
+        "pending": 66
+      },
+      "execution_statuses": {
+        "executed": 9995,
+        "best_effort_infeasible": 5
+      },
+      "delivery_status": {
+        "delivered": 1930,
+        "not_yet_visible_to_owner": 2
+      },
+      "intervened_frames": 99,
+      "slow_tasks": {
+        "risk_planning": 252,
+        "preference": 1560
+      },
+      "cost": {
+        "attempts": 5818,
+        "successes": 5818,
+        "failures": 0,
+        "known_tokens": 40126,
+        "total_tokens": 40126,
+        "prompt_tokens": 24878,
+        "completion_tokens": 15248,
+        "cached_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_requests": 0,
+        "unresolved_requests": 0,
+        "protocol_failures": 0
+      },
+      "rss_peak_bytes_including_worker": 386908160,
+      "output_bytes": 469906644
+    },
+    {
+      "index": 1,
+      "frames": 10000,
+      "decision_ticks": 2000,
+      "closed_feedback_windows": 1932,
+      "incomplete_targets_retained": 68,
+      "fixed_evaluation_windows": {
+        "observed": 67,
+        "censored": 1
+      },
+      "contexts": {
+        "retrieval": 2006,
+        "reactive": 2000,
+        "planning": 1000,
+        "preference": 33
+      },
+      "profile_versions": {
+        "sim-A": 18,
+        "sim-B": 14
+      },
+      "feedback_statuses": {
+        "committed": 32,
+        "held": 101,
+        "no_change": 1797
+      },
+      "execution_statuses": {
+        "executed": 10000
+      },
+      "delivery_status": {
+        "delivered": 1930,
+        "not_yet_visible_to_owner": 2
+      },
+      "intervened_frames": 20,
+      "slow_tasks": {
+        "risk_planning": 1000,
+        "preference": 33
+      },
+      "cost": {
+        "attempts": 5039,
+        "successes": 5039,
+        "failures": 0,
+        "known_tokens": 32336,
+        "total_tokens": 32336,
+        "prompt_tokens": 20204,
+        "completion_tokens": 12132,
+        "cached_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_requests": 0,
+        "unresolved_requests": 0,
+        "protocol_failures": 0
+      },
+      "rss_peak_bytes_including_worker": 244752384,
+      "output_bytes": 224674348
+    },
+    {
+      "index": 2,
+      "frames": 10000,
+      "decision_ticks": 2000,
+      "closed_feedback_windows": 1932,
+      "incomplete_targets_retained": 68,
+      "fixed_evaluation_windows": {
+        "observed": 67,
+        "censored": 1
+      },
+      "contexts": {
+        "retrieval": 2006,
+        "reactive": 2000,
+        "planning": 252,
+        "preference": 1560
+      },
+      "profile_versions": {
+        "sim-A": 13,
+        "sim-B": 11
+      },
+      "feedback_statuses": {
+        "held": 640,
+        "expired_not_learned": 580,
+        "no_change": 6,
+        "committed": 638,
+        "pending": 66
+      },
+      "execution_statuses": {
+        "executed": 9995,
+        "best_effort_infeasible": 5
+      },
+      "delivery_status": {
+        "delivered": 1930,
+        "not_yet_visible_to_owner": 2
+      },
+      "intervened_frames": 99,
+      "slow_tasks": {
+        "risk_planning": 252,
+        "preference": 1560
+      },
+      "cost": {
+        "attempts": 5818,
+        "successes": 5818,
+        "failures": 0,
+        "known_tokens": 40126,
+        "total_tokens": 40126,
+        "prompt_tokens": 24878,
+        "completion_tokens": 15248,
+        "cached_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_requests": 0,
+        "unresolved_requests": 0,
+        "protocol_failures": 0
+      },
+      "rss_peak_bytes_including_worker": 257228800,
+      "output_bytes": 469873986
+    },
+    {
+      "index": 3,
+      "frames": 10000,
+      "decision_ticks": 2000,
+      "closed_feedback_windows": 1932,
+      "incomplete_targets_retained": 68,
+      "fixed_evaluation_windows": {
+        "observed": 67,
+        "censored": 1
+      },
+      "contexts": {
+        "retrieval": 2006,
+        "reactive": 2000,
+        "planning": 1000,
+        "preference": 33
+      },
+      "profile_versions": {
+        "sim-A": 18,
+        "sim-B": 14
+      },
+      "feedback_statuses": {
+        "committed": 32,
+        "held": 101,
+        "no_change": 1797
+      },
+      "execution_statuses": {
+        "executed": 10000
+      },
+      "delivery_status": {
+        "delivered": 1930,
+        "not_yet_visible_to_owner": 2
+      },
+      "intervened_frames": 20,
+      "slow_tasks": {
+        "risk_planning": 1000,
+        "preference": 33
+      },
+      "cost": {
+        "attempts": 5039,
+        "successes": 5039,
+        "failures": 0,
+        "known_tokens": 32336,
+        "total_tokens": 32336,
+        "prompt_tokens": 20204,
+        "completion_tokens": 12132,
+        "cached_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_requests": 0,
+        "unresolved_requests": 0,
+        "protocol_failures": 0
+      },
+      "rss_peak_bytes_including_worker": 243294208,
+      "output_bytes": 224674320
+    }
+  ],
+  "crash_cases": [
+    {
+      "stage": "before_retrieval",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 42,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 42,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 73547776,
+        "run_id": "aa01bf5ed7a9448ea94cdbb558233807",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.46169912499317434
+      }
+    },
+    {
+      "stage": "prepared",
+      "context": "reactive",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 74874880,
+        "run_id": "2bbd383648784111a167157f3477db06",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.4516314170032274
+      }
+    },
+    {
+      "stage": "response_recorded",
+      "context": "retrieval",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 42,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 42,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 73924608,
+        "run_id": "c271e84123f8415a804826df945b6302",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.4638112090033246
+      }
+    },
+    {
+      "stage": "response_recorded",
+      "context": "reactive",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 47,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 47,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 74108928,
+        "run_id": "3bdd08f744ba4872a48b716b56e56b3c",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.44860550000157673
+      }
+    },
+    {
+      "stage": "parsed",
+      "context": "reactive",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 47,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 47,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 75501568,
+        "run_id": "bb8b5c8b194c47388cea30bd4831c1bb",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.43761954198998865
+      }
+    },
+    {
+      "stage": "checked",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 76533760,
+        "run_id": "709cf1f2a2df4611b9969d63773f2f25",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.44302500000048894
+      }
+    },
+    {
+      "stage": "after_env_step",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 76849152,
+        "run_id": "3064c0d514fd497d8700b3d6457d2a9e",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.4470885829941835
+      }
+    },
+    {
+      "stage": "outcome",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 75505664,
+        "run_id": "e6a9f96f8f4b40b5a2594cb33fa8369d",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.4346976669912692
+      }
+    },
+    {
+      "stage": "after_score_receipt",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 73887744,
+        "run_id": "e2f2bd5e1c8146a889f345218b8753ff",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 36,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.344710582998232
+      }
+    },
+    {
+      "stage": "after_commit",
+      "context": null,
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 73392128,
+        "run_id": "624b79275d9e4913b3e77d7c005ba6c7",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 12,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 12,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 30,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.29441524999856483
+      }
+    },
+    {
+      "stage": "response_recorded",
+      "context": "planning",
+      "worker_fault": true,
+      "first_exit": 2,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 73928704,
+        "run_id": "60541f227adb4bbc9b7ff5b275038360",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 10,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 10,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 50,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.44248050000169314
+      }
+    },
+    {
+      "stage": "response_recorded",
+      "context": "preference",
+      "worker_fault": true,
+      "first_exit": 2,
+      "resume_exit": 0,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 33,
+          "cached_tokens": 0,
+          "completion_tokens": 68,
+          "failures": 0,
+          "known_tokens": 186,
+          "prompt_tokens": 118,
+          "protocol_failures": 0,
+          "reserved_tokens": 0,
+          "successes": 33,
+          "total_tokens": 186,
+          "unknown_requests": 0,
+          "unresolved_requests": 0
+        },
+        "declared_preference_windows": [
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 45,
+              "valid_count": 36,
+              "value": null
+            },
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "episode_id": "episode:0",
+            "score": {
+              "metric_version": "controlled_feedback_and_behavior_v1",
+              "status": "censored",
+              "total_count": 75,
+              "valid_count": 0,
+              "value": null
+            },
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 48,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 48,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {
+          "collision": 0,
+          "executed": 50,
+          "normal_success": 50
+        },
+        "rss_parent_bytes": 72523776,
+        "run_id": "e639240c5175418288b8ceb327edd412",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {
+          "observed": 8
+        },
+        "slow_cache": {
+          "entries": 11,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 11,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 50,
+        "source_frames_this_invocation": 34,
+        "status": "technical_complete",
+        "technical_complete": true,
+        "wall_elapsed_s": 0.31659270799718797
+      }
+    },
+    {
+      "stage": "dispatch_started",
+      "context": "reactive",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 2,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 8,
+          "cached_tokens": 0,
+          "completion_tokens": 0,
+          "failures": 0,
+          "known_tokens": 7,
+          "prompt_tokens": 7,
+          "protocol_failures": 0,
+          "reserved_tokens": 14325,
+          "successes": 7,
+          "total_tokens": 7,
+          "unknown_requests": 1,
+          "unresolved_requests": 1
+        },
+        "declared_preference_windows": [],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 8,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 8,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {},
+        "rss_parent_bytes": 70844416,
+        "run_id": "92b9dc9f085842ed9d10b9db8cd6cbf6",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {},
+        "slow_cache": {
+          "entries": 0,
+          "peak_entries": 0
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 0,
+        "source_frames_this_invocation": 0,
+        "status": "unresolved_request_stop",
+        "technical_complete": false,
+        "wall_elapsed_s": 0.005972124999971129
+      }
+    },
+    {
+      "stage": "provider_returned",
+      "context": "reactive",
+      "worker_fault": false,
+      "first_exit": 84,
+      "resume_exit": 2,
+      "summary": {
+        "claim_supported": false,
+        "cost": {
+          "attempts": 8,
+          "cached_tokens": 0,
+          "completion_tokens": 0,
+          "failures": 0,
+          "known_tokens": 7,
+          "prompt_tokens": 7,
+          "protocol_failures": 0,
+          "reserved_tokens": 14325,
+          "successes": 7,
+          "total_tokens": 7,
+          "unknown_requests": 1,
+          "unresolved_requests": 1
+        },
+        "declared_preference_windows": [],
+        "evaluation_valid": false,
+        "fast_cache": {
+          "entries": 8,
+          "evictions": 0,
+          "max_entries": 128,
+          "peak_entries": 8,
+          "scope": "combined run-owned JSON results, embedding memory and knowledge-vector memo; raw request ledger is never evicted"
+        },
+        "feedback_source": "controlled_simulation",
+        "formal_result_eligibility": "ENGINEERING_ONLY",
+        "outcomes": {},
+        "rss_parent_bytes": 71909376,
+        "run_id": "4e1afc25d35c4108a3d2dafbff6b0c4c",
+        "schema_version": "executed_route_summary_v1",
+        "scope": "Actual ResponsiveGPT protocol pipeline + real longitudinal env.step; fixed zero-API transports, no real language effect claim",
+        "score_window_status": {},
+        "slow_cache": {
+          "entries": 0,
+          "peak_entries": 0
+        },
+        "source_clock": "5Hz integer frames; source time pauses during IO",
+        "source_frames": 0,
+        "source_frames_this_invocation": 0,
+        "status": "unresolved_request_stop",
+        "technical_complete": false,
+        "wall_elapsed_s": 0.006047500006388873
+      }
+    }
+  ],
+  "scope": "Engineering verification of actual execution with deterministic external transport only; no paid model, human feedback or scientific effect evidence."
+}

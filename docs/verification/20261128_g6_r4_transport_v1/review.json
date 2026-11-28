@@ -1,0 +1,55 @@
+{
+  "time": "2026-11-28T11:18:45+08:00",
+  "criteria": {
+    "DEV-01": "同一公开工程单位五臂 4500 帧、1500 次冻结核验和反馈截留数逐臂复算。五臂快慢日志逐笔对齐了全部 1366 个 SDK 尝试 ID，930 个嵌入请求未混入。沿用相同控制器、模型参数、反馈、风险及执行权限。",
+    "DEV-02": "复算历史曝光和开发登记两套快照。回环测试生成的配置与已登记 R4 单位相同，目标、三个环境与准备时登记的曝光和 256 单位候选池无重合；本次五臂仍使用此前已曝光的机械夹具，未执行正式单位。",
+    "DEV-03": "比较 225 项当前运行源身份，相对原 v2 只修改了云端配置契约并新增观测模块。独立评价源码未变，全部 638 项回归通过，其中三物理目标、必要制动、无效窗口和安静窗口不可辨识性夹具均通过。冻结画像与数据库未发生非预期写入。",
+    "DEV-07": "复核入口包 214 项和 R4 v2 真实批次 321 项原始哈希。旧源码清单对新运行仍拒绝。固定画像 725 帧、四槽未启动、云端未决 19629 tokens 全部保留。七个回环情形区分未来 TCP/TLS 超时并覆盖解析失败、地址回退和连接后异常，当前真实 R4 配对仍为零。"
+  },
+  "active_freeze": {
+    "path": "docs/plans/20261028_execution/protocol-freeze.json",
+    "sha256": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211"
+  },
+  "acceptance_criteria": {
+    "path": "docs/plans/20261028_execution/acceptance-criteria.csv",
+    "sha256": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a"
+  },
+  "evidence": [
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/runtime.json",
+      "sha256": "ff2820070598c049472e9d16b023ab8e0cc0c09d6ba3fd353944a073316cf30d"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/bridge-verification.json",
+      "sha256": "a008e67974eca94051b33d98b1cc6327a7d19dcf69f9636dc5f9d5c7319d73ca"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/reconciliation.json",
+      "sha256": "127fe97878d8e64de36c17b8d3119d1eaff128096b91d565552da55909c5591d"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/split-review.json",
+      "sha256": "2f0d3d028c378beeffcbbb2192bdc63f50fe60e84866ef1a042fa0f3ea1bd862"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/capability.json",
+      "sha256": "0b6d52e30e2209b1f27fb4fd49962642985bf8af04c19bc4d1116c2fbacb4604"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/full-regression/result.json",
+      "sha256": "cd916810e95e2914cb5835e102bb499f94f5c5a97cc578dfb1519f0228fbe1df"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/impact.json",
+      "sha256": "ac0ca4363812c9cb43cebe6163e7bbcd4ca0ab83549c308589b3d9cad6d8acc3"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_transport_v1/plan.md",
+      "sha256": "a08d466d77e2bf2348afa32c07ec134e2c76676ea3334a54aaade8aa16071f0a"
+    }
+  ],
+  "real_cloud_requests": 0,
+  "formal_decision": "NO_GO_FORMAL_CURRENT_EVIDENCE",
+  "formal_N": null,
+  "formal_protocol_frozen": false
+}

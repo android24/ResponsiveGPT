@@ -1,0 +1,15 @@
+{
+  "result": "PASS",
+  "old_274_files_unchanged": true,
+  "old_code_files": 274,
+  "new_files": {
+    "src/responsivegpt/application/g6_staged.py": "114c1243074ecc595d1face56596ce2d326ad6ff51451a06e7b5529767f8c278",
+    "src/responsivegpt/evaluation/staged_preference.py": "801b091060320fcde0844589dfdea3a271966890871c02cd71f551fa38c0faab",
+    "tests/test_g6_staged.py": "8d62c6aa6416cda135d301a516bea0f8d5b36769eba29d759deb20d8bfab084f",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "scripts/run_g6_staged_v3.py": "09f68c111b04e5fb6043dfbb7efe2235ac3bca1bc4cb273d224e0372014bb075"
+  },
+  "current_code_files": 279,
+  "current_tests": 584,
+  "new_scope": "Fresh staged study with identity-bound phase graph, same DB/run/ledger across read-only boundary; original production/v1/v2 behavior untouched. Actual adaptation numeric trajectories independently match v2."
+}

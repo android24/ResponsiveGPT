@@ -1,0 +1,46 @@
+{
+  "status": "REVIEWED_USER_CONTINUATION_INSTRUCTION_RECORDED_PENDING_OFFLINE_QUALIFICATION",
+  "plan_sha256": "96367114323b41a8262ff9dded23556c8abb09efafcdd94c3e3ba91ad3ab1745",
+  "slots": 7,
+  "original_units": 7,
+  "new_units": 0,
+  "prior_consumption": {
+    "source_plan_sha256": "38cb4dcab551193f85ee0d55019afb869ac4c89e0dc4f8c7970584cd83e1dbe9",
+    "source_evidence_sha256": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "source_slot_ids": [
+      "dev-cloud-v7-0006__respond_pattern_plus_transparent__v10",
+      "dev-cloud-v7-0006__full__v10",
+      "dev-cloud-v7-0007__fixed_profile__v10",
+      "dev-cloud-v7-0007__full_history_direct__v10",
+      "dev-cloud-v7-0007__transparent_update__v10",
+      "dev-cloud-v7-0007__respond_pattern_plus_transparent__v10",
+      "dev-cloud-v7-0007__full__v10"
+    ],
+    "spent_attempts": 9919,
+    "spent_tokens": 28927055,
+    "spent_wall_s": 33350.95298154204
+  },
+  "budgets": {
+    "max_attempts": 4200,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 14000000,
+    "max_wall_time_s": 12600
+  },
+  "cumulative_upper_bounds": {
+    "max_attempts": 14119,
+    "max_tokens": 42927055,
+    "max_wall_time_s": 45950.95298154204
+  },
+  "prospective_pair_coverage": {
+    "fixed_profile": 4,
+    "full_history_direct": 3,
+    "transparent_update": 3,
+    "respond_pattern_plus_transparent": 6
+  },
+  "prospective_coverage_is_not_a_result": true,
+  "historical_supervisor_failed_900_frame_slot_preserved": true,
+  "real_model_calls": 0,
+  "formal_N": null,
+  "scientific_claims": "NOT_EVALUATED"
+}

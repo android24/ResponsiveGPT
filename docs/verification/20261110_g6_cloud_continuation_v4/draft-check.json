@@ -1,0 +1,1 @@
+{"status": "VALID_DRAFT_NO_INFERENCE", "plan_sha256": "0279fdc3e8094ff8779598f47b5eff5f726d6c907e52929b3d470f3f9e20851d", "slots": 8, "budgets": {"max_attempts": 4800, "max_execution_processes": 2, "max_parallel_slots": 1, "max_tokens": 16000000, "max_wall_time_s": 14400}, "model_calls": 0}

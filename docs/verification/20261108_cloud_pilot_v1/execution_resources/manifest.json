@@ -1,0 +1,12 @@
+{
+  "scope": "Full primary longitudinal execution including source-time IO barrier, process-owned slow worker, global request ledger and 128+128 caches",
+  "contract_parameters_sha256": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e",
+  "tests_result": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/docs/verification/20261108_cloud_pilot_v1/offline-final/result.json",
+  "source_files": 259,
+  "real_api_calls": 0,
+  "independent_concurrent_runs": 4,
+  "source_frames_per_run": 10000,
+  "users_per_run": 2,
+  "max_rss_bytes_per_run_including_worker": 1073741824,
+  "max_output_bytes_per_run": 536870912
+}

@@ -1,0 +1,12 @@
+{
+  "status": "HOLD_PENDING_REPRESENTATIVE_REAL_MODEL_DEVELOPMENT",
+  "engineering_units": 4,
+  "engineering_slots": 20,
+  "formal_N": null,
+  "unused_candidate_capacity": 256,
+  "capacity_not_power_calculation": true,
+  "real_model_paired_variance": null,
+  "planned_basis": "Same frozen prior, separate predeclared development namespace, bidirectional exclusion against the unused candidate pool; paired complete-unit uncertainty and precision, physical delta/safety margin, multiplicity and actual budget.",
+  "manual_four_unit_limitation": "Feasibility/diagnostic units are not an unbiased population variance estimate; repeated versions do not add units.",
+  "failure_rule": "Retain incomplete/unknown units and identification intervals; no outcome-based complete-case filtering or post-test sample replacement."
+}

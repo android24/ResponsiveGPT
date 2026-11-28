@@ -1,0 +1,11 @@
+{
+  "sampled_at": "2026-11-22T23:02:44.547782+08:00",
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-c",
+    "from responsivegpt.application.g6_host_runtime import require_external_power; import json; print(json.dumps(require_external_power()))"
+  ],
+  "exit_code": 0,
+  "stdout": "{\"source\": \"AC Power\", \"battery_percent\": 24, \"minimum_battery_percent\": 20}\n",
+  "stderr": ""
+}

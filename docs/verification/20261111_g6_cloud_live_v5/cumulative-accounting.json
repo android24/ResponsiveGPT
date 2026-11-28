@@ -1,0 +1,57 @@
+{
+  "cumulative_v3_v4_v5": {
+    "attempts": 3792,
+    "known_plus_reserved_tokens": 10661331,
+    "wall_seconds": 13853
+  },
+  "completed_slots_by_unit": {
+    "dev-cloud-v1-0001": 1,
+    "dev-cloud-v1-0002": 3
+  },
+  "complete_same_version_paired_units": [],
+  "original_slot_statuses": {
+    "dev-cloud-v1-0001__fixed_profile": "COMPLETED",
+    "dev-cloud-v1-0001__full_history_direct": "FAILED",
+    "dev-cloud-v1-0001__transparent_update": "COMPLETED",
+    "dev-cloud-v1-0001__respond_pattern_plus_transparent": "FAILED",
+    "dev-cloud-v1-0001__full": "COMPLETED",
+    "dev-cloud-v1-0002__fixed_profile": "COMPLETED",
+    "dev-cloud-v1-0002__full_history_direct": "FAILED",
+    "dev-cloud-v1-0002__transparent_update": "COMPLETED",
+    "dev-cloud-v1-0002__respond_pattern_plus_transparent": "FAILED",
+    "dev-cloud-v1-0002__full": "COMPLETED"
+  },
+  "original_slot_status_counts": {
+    "COMPLETED": 6,
+    "FAILED": 4
+  },
+  "prior_v4_unresolved_attempt": "73f81bb957334f31ab73953866a26439",
+  "prior_v4_unresolved_reserved_tokens": 10458,
+  "prior_v3_unresolved_attempt": "054c5684c27040368db5df82dfe2e485",
+  "prior_v3_unresolved_reserved_tokens": 26693,
+  "historical_v2_unresolved_reserved_tokens": 14387,
+  "transport_errors": {},
+  "frozen_evaluation_checks": {
+    "dev-cloud-v1-0001__full": {
+      "store_sha256": "5df9981a18ed4f60d5f7cda406a8feeb2ba5d4607677cafc8776071927507faf",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v1-0002__fixed_profile": {
+      "store_sha256": "69a426b8a83436b6538278dc95c4b5d48e98eed355f4b5c59b456a930ccf5775",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v1-0002__transparent_update": {
+      "store_sha256": "09c655abc779ca7f44167c0ecafd749cb857fc8d00b27df8ec813d6ccb7710cc",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    },
+    "dev-cloud-v1-0002__full": {
+      "store_sha256": "4dcfd19c4d26585e0a7d72fca7cb435570da0dd257f11321c2bdc3ff3d38ca4b",
+      "state_checks": 300,
+      "withheld_feedback": 4
+    }
+  },
+  "scientific_support": "NOT_EVALUATED"
+}

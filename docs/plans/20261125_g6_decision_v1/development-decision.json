@@ -1,0 +1,29 @@
+{
+  "status": "NO_GO_FORMAL_CURRENT_EVIDENCE",
+  "formal_N": null,
+  "formal_protocol_frozen": false,
+  "paid_calls_authorized": false,
+  "no_additional_model_calls": 0,
+  "no_failed_or_unknown_retries": true,
+  "reasons": [
+    "Current seven-unit missingness leaves every full-cohort preference interval crossing zero.",
+    "No comparison clears the candidate substantive upper-bound rule even under the complete-pair normal-theory sensitivity calculation.",
+    "Positive simulator risk margin has no transferable numerical justification; zero-margin certification is not provided by zero-event data.",
+    "Conditional precision calculations for three comparisons exceed the existing 256-candidate pool and are not justified unconditional N estimates."
+  ],
+  "analysis": {
+    "path": "docs/verification/20261125_g6_decision_v1/analysis.json",
+    "sha256": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf"
+  },
+  "diagnostic": {
+    "path": "docs/verification/20261125_g6_decision_v1/feedback-chain-diagnostic.json",
+    "sha256": "1963fc7bcfd8f6e68dfe92c2ff477dd9f3480cd427be0686a34c44f048ac5136"
+  },
+  "safety_audit": {
+    "path": "docs/verification/20261125_g6_decision_v1/safety-frame-audit.json",
+    "sha256": "2d609be228a6dbc7702d5d8d4ac2cff2f39974ff1b7efbf7a8a1b7266d853b80"
+  },
+  "original_cohort_closed": true,
+  "remaining_never_started_slots": 0,
+  "active_route": "risk-constrained sparse-feedback own-vehicle preference adaptation"
+}

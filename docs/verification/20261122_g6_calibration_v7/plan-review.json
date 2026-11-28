@@ -1,0 +1,22 @@
+{
+  "status": "PASS_PREPARATION_AND_SCOPE",
+  "plan_sha256": "6efe6c63fa4ada01f9e9527716669e3a035bf68b10534ac0d6bfcf09a756e7f7",
+  "preparation_manifest_sha256": "c4ac63c09222bcf3c3fee0c7079a0396b945ca66d5ab6c1be0f7d8db815aa26b",
+  "slots": 35,
+  "independent_units": 7,
+  "budgets": {
+    "max_attempts": 21000,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 70000000,
+    "max_wall_time_s": 63000
+  },
+  "seed": "ResponsiveGPT|G6|same-version-calibration-v7|20261122",
+  "generation_rejections": 0,
+  "formal_target_overlap": 0,
+  "formal_context_overlap": 0,
+  "current_exposed_targets": 24,
+  "current_exposed_contexts": 65,
+  "real_model_calls": 0,
+  "unauthorized_execution_exit_code": 1
+}

@@ -1,0 +1,46 @@
+{
+  "status": "IDENTICAL_OFFLINE_RECOMPUTATION",
+  "first_output_sha256": {
+    "analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf",
+    "input-integrity.json": "01a955c9a9b4fccab5861b8bf5f7dab1a0dea1df109c7a8f6b00ba61bed8af9f",
+    "feedback-chain-diagnostic.json": "1963fc7bcfd8f6e68dfe92c2ff477dd9f3480cd427be0686a34c44f048ac5136",
+    "safety-frame-audit.json": "2d609be228a6dbc7702d5d8d4ac2cff2f39974ff1b7efbf7a8a1b7266d853b80"
+  },
+  "rerun_output_sha256": {
+    "analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf",
+    "input-integrity.json": "01a955c9a9b4fccab5861b8bf5f7dab1a0dea1df109c7a8f6b00ba61bed8af9f",
+    "feedback-chain-diagnostic.json": "1963fc7bcfd8f6e68dfe92c2ff477dd9f3480cd427be0686a34c44f048ac5136",
+    "safety-frame-audit.json": "2d609be228a6dbc7702d5d8d4ac2cff2f39974ff1b7efbf7a8a1b7266d853b80"
+  },
+  "commands": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "docs/verification/20261125_g6_decision_v1/analyze.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "docs/verification/20261125_g6_decision_v1/diagnose_feedback.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "docs/verification/20261125_g6_decision_v1/audit_safety.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "docs/verification/20261125_g6_decision_v1/verify.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "new_model_calls": 0
+}

@@ -1,0 +1,15 @@
+{
+  "changed_files": {
+    "src/responsivegpt/application/g6_cloud_contract.py": {
+      "before": "74a29f2a97bffb8a1f974f039b8f11012acc627318f2d4ea2d226eaf3becf1df",
+      "after": "6739123f6c26d7fdf24aae633004a03b0933e884488f8d32ac08e4e5f8024a82"
+    },
+    "src/responsivegpt/interface/g6_cloud_development.py": {
+      "before": "06d092831734499f5c2692c071fab868485dc1c9b80262f35977b2ae0b00bee6",
+      "after": "b03449866b2d7a8e47e1ee1f5d51639249404926aefcdbbd5e39b06134a1811a"
+    }
+  },
+  "unchanged_files": 220,
+  "method_controller_metric_simulator_unchanged": true,
+  "description": "Bounded process-group exit verification, retained child exit code, and exact 27-slot continuation. No method, metric, model, input or power-policy change."
+}

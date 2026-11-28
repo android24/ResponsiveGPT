@@ -1,0 +1,30 @@
+{
+  "budgets": {
+    "max_attempts": 4800,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 16000000,
+    "max_wall_time_s": 14400
+  },
+  "model_calls": 0,
+  "plan_path": "docs/plans/20261110_g6_cloud_development_v4/development-plan.json",
+  "plan_sha256": "0279fdc3e8094ff8779598f47b5eff5f726d6c907e52929b3d470f3f9e20851d",
+  "preparation_manifest_sha256": "151440704f8139af3c9629c2950a16e18a1e953319604913c7bc009b7c23e686",
+  "sleep_diagnosis_sha256": "375d9cf0fa431d2bf668b4dc0a95b5b7303f0673120d72358b62634bbc56e7e6",
+  "slots": 8,
+  "source_evidence_sha256": "0be9ac432e55043cfaa26fde5bc1b88d86700d8332731d66e60f3eb5bd604f03",
+  "source_plan_sha256": "a65399cb18e0e24615e7dec0d2248664de956897e4df58694b9a9996260ebd15",
+  "spent_attempts": 601,
+  "spent_tokens": 1802410,
+  "spent_wall_s": 2971,
+  "unstarted_slot_ids": [
+    "dev-cloud-v1-0001__transparent_update",
+    "dev-cloud-v1-0001__respond_pattern_plus_transparent",
+    "dev-cloud-v1-0001__full",
+    "dev-cloud-v1-0002__fixed_profile",
+    "dev-cloud-v1-0002__full_history_direct",
+    "dev-cloud-v1-0002__transparent_update",
+    "dev-cloud-v1-0002__respond_pattern_plus_transparent",
+    "dev-cloud-v1-0002__full"
+  ]
+}

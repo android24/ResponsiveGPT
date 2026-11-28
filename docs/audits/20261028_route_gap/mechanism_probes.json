@@ -1,0 +1,59 @@
+{
+  "planning_cache_cross_model_seed": {
+    "model_A_calls": 1,
+    "model_B_calls": 0,
+    "second_cache_hit": true,
+    "second_hint": "synthetic-model-A",
+    "observed_defect": true
+  },
+  "planning_evaluation_window": {
+    "assumed_source_fps_for_fixture": 25,
+    "hazard_frame": 50,
+    "forecast_seconds": 3,
+    "default_10_row_confusion": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 0
+    },
+    "sparse_source_position_50_in_3_selected_rows": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 0
+    },
+    "one_row_censored_window_confusion": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 0
+    }
+  },
+  "raw_invalid_citation_counter": {
+    "fresh_branch": {
+      "injected_invalid_native_answers": 6,
+      "reported_raw_invalid_count": 6
+    },
+    "cache_hit_branch": {
+      "injected_invalid_native_answers": 6,
+      "reported_raw_invalid_count": 0
+    }
+  },
+  "profile_base_scene_divergence": {
+    "initial_base_risk": 0.2,
+    "base_after_20_synthetic_triggers": 1.0,
+    "effective_highD_risk": 0.2,
+    "scope": "Synthetic mechanism probe, not empirical driver performance"
+  },
+  "ind_receding_actor_fallback": {
+    "description": "ego stationary at x=0; actor at x=10 moving away at +10 m/s; optional relative speed column absent",
+    "correct_signed_radial_closing_speed": -10.0,
+    "adapter_relative_speed": 10.0,
+    "reported_ttc": 1.0,
+    "unsafe_ttc": true
+  },
+  "relative_profile_path": {
+    "error": "FileNotFoundError",
+    "message": "[Errno 2] No such file or directory: ''"
+  }
+}

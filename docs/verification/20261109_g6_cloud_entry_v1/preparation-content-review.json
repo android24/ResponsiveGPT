@@ -1,0 +1,41 @@
+{
+  "result": "PASS_EXACT_PENDING_DRAFT",
+  "plan_sha256": "3d48cf59eab352c8de94ee8a18ba6c61b9a1157b184e54a4b228156bac27d962",
+  "slots": 10,
+  "independent_development_units": 2,
+  "independent_unit_is_not_slot": true,
+  "formal_N": null,
+  "formal_holdout_executions": 0,
+  "real_model_calls": 0,
+  "budgets": {
+    "max_attempts": 6000,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 20000000,
+    "max_wall_time_s": 18000
+  },
+  "full_target_overlap": 0,
+  "full_context_overlap": 0,
+  "distinct_target_vectors": 2,
+  "distinct_contexts": 6,
+  "prior_target_vectors": 15,
+  "prior_context_groups": 36,
+  "raw_declared_exposure_files": 557,
+  "prepared_exposure_files": 6,
+  "actual_sampling_namespace": "ResponsiveGPT|G6|representative-cloud-development-v1|20261109",
+  "generator_default_override_recorded": "prepare_proposal.py",
+  "namespace_reason": "Avoid early engineering input exposure; no result/feasibility filter",
+  "exposure_limit": "Early original run directories were not retained; their declared deterministic inputs were reconstructed and original capsule context hashes checked. They are explicitly not restored raw execution results.",
+  "pending_authorization": true,
+  "unauthorized_command": [
+    "/opt/anaconda3/bin/python",
+    "scripts/run_g6_cloud_development.py",
+    "execute",
+    "--plan",
+    "docs/plans/20261109_g6_cloud_development_v1/development-plan.json",
+    "--authorization",
+    "docs/plans/20261109_g6_cloud_development_v1/authorization-request.json"
+  ],
+  "unauthorized_exit": 1,
+  "actual_scope": "New independent developer units, shared known simulation program families; not unseen humans/recordings/program families"
+}
