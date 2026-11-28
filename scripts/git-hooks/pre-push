@@ -2,8 +2,6 @@
 set -eu
 
 blocked_paths='(^|/)(\.env(\..*)?|accounts\.local\.json|accounts\..*\.local\.json)$|(^|/)(\.cache|runs|\.pycache_tmp|__pycache__)(/|$)|\.pyc$|(^|/)\.DS_Store$'
-secret_assignment_pattern='^\+[^+].*(JIEKOU_API_KEY|OPENAI_API_KEY|API_KEY|ACCESS_TOKEN|AUTH_TOKEN|PASSWORD|PRIVATE_KEY)[^:=]{0,40}[:=][[:space:]]*["'\''"]?[A-Za-z0-9_./+=-]{16,}'
-private_key_pattern='^\+[^+].*BEGIN (RSA |OPENSSH |EC )?PRIVATE KEY'
 
 while read -r local_ref local_sha remote_ref remote_sha
 do
@@ -38,12 +36,7 @@ do
     exit 1
   fi
 
-  secret_hits=$(git diff -U0 "$range" | grep -E "$secret_assignment_pattern|$private_key_pattern" | sed -n '1,40p' || true)
-  if [ -n "$secret_hits" ]; then
-    echo "pre-push blocked: possible credential assignment found in pushed diff:" >&2
-    echo "$secret_hits" >&2
-    exit 1
-  fi
+  python3 "$(dirname "$0")/check_push_credentials.py" "$range"
 done
 
 exit 0
