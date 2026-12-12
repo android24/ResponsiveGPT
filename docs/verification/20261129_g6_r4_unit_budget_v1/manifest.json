@@ -1,0 +1,25 @@
+{
+  "scope": "Development-only five-slot resource accounting. No budget authorization, dispatch or protocol promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "cb7711ebc8b4c6dd1eedb2ba27351bf5fb4cb9169378ec21bd9c5c147f93ec03",
+    "budget.json": "1bcac4bfadf96104fd002a5bda1361e2594a55a523d4af9f4a71729578306105",
+    "commands.md": "3db2a2f8e4363bdb21b0e9dd5c68e2a610da949ab0d0425ff2c0b2241d0d160d",
+    "cross-check.json": "512240408a1a6d739acccaa4a60ebf277e12cb129c2ad416d28946d932b74260",
+    "results.html": "c12a44db015c8e1b6b16f0191955ef27bf4ccfb398b78f6d62ee4000f6360ce8",
+    "verify.py": "159a43b3f049cf685bc0b3887c08be4014c73369e4b175b9f4d8b8fc669ecc53"
+  },
+  "implementation": {
+    "scripts/audit_g6_r4_unit_budget.py": "dfeb1f99708563e6ea4c288361b0d33e138b3148e220965db296a04c7356e81a",
+    "tests/test_g6_r4_unit_budget.py": "b45f143d567cbca702ed6241296f6cecdd9ea8d6598e6063ad8f1dac944ad909"
+  },
+  "dependencies": {
+    "src/responsivegpt/evaluation/staged_preference.py": "801b091060320fcde0844589dfdea3a271966890871c02cd71f551fa38c0faab",
+    "src/responsivegpt/evaluation/preference_fixed_windows.py": "2f7bcc453d4ee9ceff813ae79a3c6ea28d4b5d0ba78abd3b33ff47a478eb6b5b",
+    "src/responsivegpt/simulation/longitudinal_env.py": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+    "src/responsivegpt/interface/g6_cloud_development.py": "356f0bf2987ec2b30546957af15031dde21e95a1f47bdd12739f179c4afbfe68",
+    "src/responsivegpt/infrastructure/request_ledger.py": "3c4a5ea67d4601a44b4b772345091f6b68cd01671d3593b90b6ff33be8a28ab0",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/verification/20261129_g6_mainline_calibration_v1/manifest.json": "972402eeb5987a23ab2155721eff9b2131d3ff1058ec0a1e4feea7375e09172e"
+  }
+}

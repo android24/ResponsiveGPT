@@ -1,0 +1,315 @@
+{
+  "cases": [
+    {
+      "key": "dev-cloud-v7-0001:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.0,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "key": "dev-cloud-v7-0001:frozen:605",
+      "on_minus_off": {
+        "accel": 0.3333146647693363,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "key": "dev-cloud-v7-0002:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.2975481479603254,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "key": "dev-cloud-v7-0002:frozen:605",
+      "on_minus_off": {
+        "accel": 0.0,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "key": "dev-cloud-v7-0003:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.0,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "key": "dev-cloud-v7-0003:frozen:605",
+      "on_minus_off": {
+        "accel": 0.2980879070718258,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "key": "dev-cloud-v7-0004:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.0,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "key": "dev-cloud-v7-0005:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.5637281811990407,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "key": "dev-cloud-v7-0005:frozen:605",
+      "on_minus_off": {
+        "accel": 0.36350072575999925,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "key": "dev-cloud-v7-0006:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.006807567086256183,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "key": "dev-cloud-v7-0006:frozen:605",
+      "on_minus_off": {
+        "accel": 0.2432744,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "key": "dev-cloud-v7-0007:adaptation:5",
+      "on_minus_off": {
+        "accel": 0.17040251429824377,
+        "bias": 1.0
+      },
+      "phase": "adaptation",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "key": "dev-cloud-v7-0007:frozen:605",
+      "on_minus_off": {
+        "accel": 0.2420201221592126,
+        "bias": 1.0
+      },
+      "phase": "frozen",
+      "repeat_minus_original": {
+        "accel": 0.0,
+        "bias": 0.0
+      },
+      "unit": "dev-cloud-v7-0007"
+    }
+  ],
+  "fixture": "hint-sensitive",
+  "new_model_calls": 0,
+  "panel_sha256": "8c351b55e1c41f797bbb937068cec87988b80833ce0b10a48babb4bb5a0d1605",
+  "scope": "synthetic_fixture_only",
+  "status": "complete",
+  "unavailable": [
+    {
+      "phase": "frozen",
+      "reason": "no_observed_admitted_tick",
+      "slot": "dev-cloud-v7-0004__full__v10",
+      "source_status": "FAILED",
+      "unit": "dev-cloud-v7-0004"
+    }
+  ],
+  "units": [
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.16665733238466815,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.1487740739801627,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.1490439535359129,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 1.0
+        },
+        "observed": 1
+      },
+      "planned_cases": 1,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 1
+      },
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.46361445347951996,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.1250409835431281,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "on_minus_off": {
+        "mean_abs": {
+          "accel": 0.20621131822872818,
+          "bias": 1.0
+        },
+        "observed": 2
+      },
+      "planned_cases": 2,
+      "repeat_minus_original": {
+        "mean_abs": {
+          "accel": 0.0,
+          "bias": 0.0
+        },
+        "observed": 2
+      },
+      "unit": "dev-cloud-v7-0007"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "dispatchable": false,
+  "schema": "g6_dev05_first_draw_v1",
+  "units": [
+    {
+      "adaptation_initial": {
+        "ego_speed_mps": 18.686147,
+        "gap_m": 42.383376,
+        "lead_speed_mps": 15.678325,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_initial": {
+        "ego_speed_mps": 15.70885,
+        "gap_m": 58.791357,
+        "lead_speed_mps": 15.97289,
+        "previous_accel_mps2": 0.0
+      },
+      "programs": [
+        "constant",
+        "brake_recover",
+        "pulse"
+      ],
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "adaptation_initial": {
+        "ego_speed_mps": 18.481752,
+        "gap_m": 33.772622,
+        "lead_speed_mps": 16.251284,
+        "previous_accel_mps2": 0.0
+      },
+      "evaluation_initial": {
+        "ego_speed_mps": 14.181093,
+        "gap_m": 36.07332,
+        "lead_speed_mps": 19.967318,
+        "previous_accel_mps2": 0.0
+      },
+      "programs": [
+        "constant",
+        "brake_recover",
+        "pulse"
+      ],
+      "unit": "dev05-offline-20261206-02"
+    }
+  ]
+}

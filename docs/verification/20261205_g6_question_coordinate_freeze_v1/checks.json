@@ -1,0 +1,41 @@
+{
+  "scope": "Development manifest freeze only; no simulation, model transport, run directory or G7 release.",
+  "review": "Matched seed/order/clock/budgets and separated public/evaluator inputs against the predeclared design. Whole-pair overlap screening confirmed consumed slots and nonregistered fixture are included. Frozen and independently rescanned sources reproduced the same manifest. Engineering PASS, scientific predictions not evaluated.",
+  "commands": [
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/review_g6_question_coordinate_fixture.py check",
+      "exit_code": 0,
+      "output": "Matched frames: 376 raw files: 561\n"
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_question_coordinate.py prepare",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\n"
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_question_coordinate.py check --sha256 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e",
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\n",
+      "exit_code": 0
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_question_coordinate.py check-live --sha256 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e",
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\n",
+      "exit_code": 0
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest discover -s tests -p test_g6_question_coordinate_plan.py -v",
+      "output": "test_collision_on_either_target_or_context_rejects_whole_pair (test_g6_question_coordinate_plan.QuestionPlanTests.test_collision_on_either_target_or_context_rejects_whole_pair) ... ok\ntest_pairing_privacy_and_no_execution (test_g6_question_coordinate_plan.QuestionPlanTests.test_pairing_privacy_and_no_execution) ... ok\ntest_replay_and_tamper_refusal (test_g6_question_coordinate_plan.QuestionPlanTests.test_replay_and_tamper_refusal) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.175s\n\nOK\n",
+      "exit_code": 0
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest discover -s tests -p test_g6_commit_permission_plan.py -v",
+      "output": "test_equal_window_weight_and_sign_not_gated_by_performance (test_g6_commit_permission_plan.FrozenPlanTests.test_equal_window_weight_and_sign_not_gated_by_performance) ... ok\ntest_exclusive_freeze_digest_drift_and_occupied_output (test_g6_commit_permission_plan.FrozenPlanTests.test_exclusive_freeze_digest_drift_and_occupied_output) ... ok\ntest_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain (test_g6_commit_permission_plan.FrozenPlanTests.test_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain) ... ok\ntest_missing_not_zero_wrong_owner_or_nonfinite_invalid (test_g6_commit_permission_plan.FrozenPlanTests.test_missing_not_zero_wrong_owner_or_nonfinite_invalid) ... ok\ntest_nonactivation_wrong_direction_and_off_axis_remain_observed (test_g6_commit_permission_plan.FrozenPlanTests.test_nonactivation_wrong_direction_and_off_axis_remain_observed) ... ok\ntest_read_only_known_fixture_not_used_for_selection (test_g6_commit_permission_plan.FrozenPlanTests.test_read_only_known_fixture_not_used_for_selection) ... ok\ntest_selection_only_rejects_collision_and_keeps_pair_symmetric (test_g6_commit_permission_plan.FrozenPlanTests.test_selection_only_rejects_collision_and_keeps_pair_symmetric) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.005s\n\nOK\n",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 scripts/check_route_acceptance.py --before G6",
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n",
+      "exit_code": 0
+    }
+  ]
+}

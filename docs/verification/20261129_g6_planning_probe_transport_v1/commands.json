@@ -1,0 +1,37 @@
+[
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py prepare --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT'",
+    "exit_code": 0,
+    "output": "Pending explicit approval: 1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py mock --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --scenario complete --directory runs/g6_planning_probe_http_mock_v1/complete",
+    "exit_code": 0,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"aa3e855e26231e241093d483e194e49aa370d4c21cf34fa590401048b0ea0049\", \"status\": \"complete\", \"ledger_attempts\": 39, \"parsed\": 39, \"known_tokens\": 585, \"reserved_tokens\": 0, \"unresolved\": 0, \"invalid_responses\": 0, \"cached_input_tokens\": 0, \"not_started\": 0, \"external_dispatches\": 0}"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py mock --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --scenario timeout --directory runs/g6_planning_probe_http_mock_v1/timeout",
+    "exit_code": 2,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"a1c0f4d4ceaeca20027afbd674b0ccf2c814a66b913d795744f0f85c1c1de0ce\", \"status\": \"stopped\", \"ledger_attempts\": 3, \"parsed\": 2, \"known_tokens\": 30, \"reserved_tokens\": 17631, \"unresolved\": 1, \"invalid_responses\": 0, \"cached_input_tokens\": 0, \"not_started\": 36, \"external_dispatches\": 0}"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py mock --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --scenario invalid --directory runs/g6_planning_probe_http_mock_v1/invalid",
+    "exit_code": 2,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"b4804391958ce42e23dd3cbbdea73a9266d974fae35e63a5212f9f705d7d9145\", \"status\": \"stopped\", \"ledger_attempts\": 3, \"parsed\": 2, \"known_tokens\": 45, \"reserved_tokens\": 0, \"unresolved\": 0, \"invalid_responses\": 1, \"cached_input_tokens\": 0, \"not_started\": 36, \"external_dispatches\": 0}"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py inspect --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --directory runs/g6_planning_probe_http_mock_v1/complete",
+    "exit_code": 0,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"aa3e855e26231e241093d483e194e49aa370d4c21cf34fa590401048b0ea0049\", \"status\": \"complete\", \"ledger_attempts\": 39, \"parsed\": 39, \"known_tokens\": 585, \"reserved_tokens\": 0, \"unresolved\": 0, \"invalid_responses\": 0, \"cached_input_tokens\": 0, \"not_started\": 0, \"external_dispatches\": 0}"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py inspect --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --directory runs/g6_planning_probe_http_mock_v1/timeout",
+    "exit_code": 2,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"a1c0f4d4ceaeca20027afbd674b0ccf2c814a66b913d795744f0f85c1c1de0ce\", \"status\": \"stopped\", \"ledger_attempts\": 3, \"parsed\": 2, \"known_tokens\": 30, \"reserved_tokens\": 17631, \"unresolved\": 1, \"invalid_responses\": 0, \"cached_input_tokens\": 0, \"not_started\": 36, \"external_dispatches\": 0}"
+  },
+  {
+    "command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_probe_batch.py inspect --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --directory runs/g6_planning_probe_http_mock_v1/invalid",
+    "exit_code": 2,
+    "output": "{\"scope\": \"mock\", \"plan_sha256\": \"b4804391958ce42e23dd3cbbdea73a9266d974fae35e63a5212f9f705d7d9145\", \"status\": \"stopped\", \"ledger_attempts\": 3, \"parsed\": 2, \"known_tokens\": 45, \"reserved_tokens\": 0, \"unresolved\": 0, \"invalid_responses\": 1, \"cached_input_tokens\": 0, \"not_started\": 36, \"external_dispatches\": 0}"
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "g6_dev04_paired_criteria_v1",
+  "status": "LOCKED_CRITERION_ONLY",
+  "owner_decision": {
+    "source": "project owner, current chat, 2026-12-05 Asia/Shanghai",
+    "quote": "采纳上述零额外风险政策，并接受“未证实”作为有效研究结果。",
+    "scope": "Adoption of safety margin and inconclusive reporting only; no authorization of samples, paid calls or formal access."
+  },
+  "reference": "full",
+  "controls": ["fixed_profile", "full_history_direct", "transparent_update", "respond_pattern_plus_transparent"],
+  "direction": "full_minus_control",
+  "independent_unit": "One declared simulated ego target with matched initial conditions, three 300-frame episodes, feedback budget and shared constraints across all five arms. Arms, episodes, windows, frames and repeated seeds for the same target are not independent replicates.",
+  "family": {"endpoints_per_control": 2, "upper_bounds": 8, "family_alpha": 0.05, "endpoint_alpha": 0.00625, "safety_tail_alpha": 0.003125},
+  "preference": {
+    "evaluator": "DEV-03 qualified frozen behavior, actual execution only",
+    "episode_index": 2,
+    "windows_s_half_open": [[3, 12], [42, 57]],
+    "dead_zones": [0.1, 0.1, 0.5],
+    "scales": [2.5, 2.5, 20.0],
+    "delta": 0.035,
+    "rule": "upper < -delta",
+    "rationale": "Mean normalized change of one feedback dead zone for headway error, excess RMS jerk and speed error, equal dimension/window weights. Simulator resolution, not a human MCID.",
+    "paired_envelope": "[full_lo-control_hi, full_hi-control_lo] for every declared unit; never substitute the observed-case mean",
+    "ci": "Apply a one-sided Student t upper to the paired upper endpoints across all declared units. Sampling error is separate from the finite-cohort identification interval.",
+    "preconditions": "Before formal outcomes: document independent identically sampled target-context packages and a defensible normal approximation for the distribution of paired upper endpoints at planned N, including missingness. No inference with N<2, zero SD, missing physical bounds, or unsupported assumptions."
+  },
+  "safety": {
+    "margin": 0,
+    "rule": "upper <= margin",
+    "endpoint": "Probability of at least one verified collision OR hard violation in the entire 900-frame unit, including adaptation. Report components, unknowns, interventions and infeasibility separately.",
+    "event_intervals": "Positive even if incomplete: [1,1]. Complete valid negative: [0,0]. Otherwise: [0,1]. Corrupt identity/clock: no inference for affected contrast without justified compatible bounds.",
+    "upper": "Exact one-sided binomial upper on possible full-only discordance minus exact one-sided binomial lower on certain control-only discordance, each at safety_tail_alpha.",
+    "preconditions": "Document iid paired sampling before formal access. Non-overlap of frozen development and holdout identities alone is not evidence of iid sampling."
+  },
+  "reporting": {
+    "denominator": "All declared paired units, including failures, interruptions and never-started slots; no replacement or outcome-dependent exclusion.",
+    "inconclusive": "Unavailable bound or bound not passing its own threshold: INCONCLUSIVE for the positive claim. Not equivalence, harm, or operational safety approval.",
+    "joint": "Both upper-bound rules must pass against the SAME control. Report all four contrasts; an all-four claim requires four joint successes. Preserve adverse observations even when inconclusive.",
+    "prohibited": "No post-outcome method switch, threshold relaxation, subgroup guarantee, pooling versions, real-road safety claim or reverse-direction harm inference."
+  },
+  "development_basis": {
+    "draft_v3": "bccf8d753bbecc060c5ae1416168ce9b41bc210847971c90de255490950eb81b",
+    "dev03_review": "d56c2b498f95a6b5c2f41e5c0180260401fbb88a9f0da6064984fb8e2ddb7259",
+    "dev04_review": "6f7ade9133e72cb41ebd7069891fba64cb24c72357050541c1ae4df27b5c6282"
+  },
+  "formal_N": null,
+  "formal_protocol_frozen": false,
+  "run_authorized": false
+}

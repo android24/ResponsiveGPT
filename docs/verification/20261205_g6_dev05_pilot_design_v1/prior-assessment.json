@@ -1,0 +1,30 @@
+{
+  "criterion_id": "DEV-05",
+  "result": "HOLD",
+  "assessed_at": "2026-12-05T23:13:05+08:00",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/SHA256SUMS",
+    "sha256": "43c98b4d337ab7f4de70d366141d7948e0c52460b73c1154927561cbb2bba687"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/feasibility.json",
+    "sha256": "bc25719990b858204fe3d98196ad7c97f8b3b5873a4b1e515cbd67abcbc78a62"
+  },
+  "scope": "Offline R4 design feasibility; four distinct declared target IDs, 2 five-arm designs and 2 two-arm designs; no pooling across versions or inference.",
+  "qualified_pairs": {
+    "fixed_profile": 1,
+    "full_history_direct": 0,
+    "transparent_update": 0,
+    "respond_pattern_plus_transparent": 0
+  },
+  "pending": [
+    "Comparable independent five-arm variance and missingness evidence",
+    "Prospective sampling and precision rationale",
+    "Bounded formal N, budget and non-executable-to-formal handoff"
+  ],
+  "formal_N": null,
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "model_calls": 0,
+  "new_units": 0
+}

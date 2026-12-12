@@ -1,0 +1,588 @@
+{
+  "invalid-enrollment": {
+    "batch_status_sha256": "911309b2d7398d1f6f66ca82f2f7f64e148de8a369b62be7380ab1048c4f2b64",
+    "role_claims": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "fast",
+        "5c1e9818d07d47278cbcda5403442fbf",
+        8414
+      ],
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "slow",
+        "5c1e9818d07d47278cbcda5403442fbf",
+        8420
+      ]
+    ],
+    "supervisor_pid": 8325,
+    "synthetic_charges": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        3,
+        24
+      ]
+    ],
+    "transport": {
+      "dev05-offline-20261206-01__fixed_profile": [
+        {
+          "event": "construct",
+          "pid": 8414
+        },
+        {
+          "event": "http",
+          "pid": 8414
+        },
+        {
+          "event": "construct",
+          "pid": 8420
+        },
+        {
+          "event": "http",
+          "pid": 8420
+        },
+        {
+          "event": "http",
+          "pid": 8420
+        }
+      ]
+    }
+  },
+  "success": {
+    "batch_status_sha256": "e568c8d4170b0fb97b94fc13cd6696ce92e2d1a2a95e2c6328a1b5f979301f47",
+    "role_claims": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "fast",
+        "d14cc4cee03e41bd8617514c5019ecff",
+        8328
+      ],
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "slow",
+        "d14cc4cee03e41bd8617514c5019ecff",
+        8332
+      ],
+      [
+        "dev05-offline-20261206-01__full",
+        "fast",
+        "7596644268be4c06b7e0561986a34253",
+        8357
+      ],
+      [
+        "dev05-offline-20261206-01__full",
+        "slow",
+        "7596644268be4c06b7e0561986a34253",
+        8365
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        "fast",
+        "f2e62da8418743a98340030380def01b",
+        8336
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        "slow",
+        "f2e62da8418743a98340030380def01b",
+        8340
+      ],
+      [
+        "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+        "fast",
+        "a3e3c76db5ab49cfbd8f335277c2c7af",
+        8348
+      ],
+      [
+        "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+        "slow",
+        "a3e3c76db5ab49cfbd8f335277c2c7af",
+        8352
+      ],
+      [
+        "dev05-offline-20261206-01__transparent_update",
+        "fast",
+        "0b4df820c1af4625bcbc7fe3d9806dbb",
+        8342
+      ],
+      [
+        "dev05-offline-20261206-01__transparent_update",
+        "slow",
+        "0b4df820c1af4625bcbc7fe3d9806dbb",
+        8346
+      ],
+      [
+        "dev05-offline-20261206-02__fixed_profile",
+        "fast",
+        "54d8f1f2b7a0402ab8040e54ecb7ed83",
+        8368
+      ],
+      [
+        "dev05-offline-20261206-02__fixed_profile",
+        "slow",
+        "54d8f1f2b7a0402ab8040e54ecb7ed83",
+        8371
+      ],
+      [
+        "dev05-offline-20261206-02__full",
+        "fast",
+        "38f04e4782114408b8a69b217e017c1e",
+        8402
+      ],
+      [
+        "dev05-offline-20261206-02__full",
+        "slow",
+        "38f04e4782114408b8a69b217e017c1e",
+        8406
+      ],
+      [
+        "dev05-offline-20261206-02__full_history_direct",
+        "fast",
+        "bab5eccf295149ab8ef641bc3e5fc8bb",
+        8374
+      ],
+      [
+        "dev05-offline-20261206-02__full_history_direct",
+        "slow",
+        "bab5eccf295149ab8ef641bc3e5fc8bb",
+        8379
+      ],
+      [
+        "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+        "fast",
+        "dcba59b462e3427fb6f054e1ead83515",
+        8396
+      ],
+      [
+        "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+        "slow",
+        "dcba59b462e3427fb6f054e1ead83515",
+        8400
+      ],
+      [
+        "dev05-offline-20261206-02__transparent_update",
+        "fast",
+        "ea99db29c26047d69953c359069d84ae",
+        8388
+      ],
+      [
+        "dev05-offline-20261206-02__transparent_update",
+        "slow",
+        "ea99db29c26047d69953c359069d84ae",
+        8394
+      ]
+    ],
+    "supervisor_pid": 8325,
+    "synthetic_charges": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-01__full",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-01__transparent_update",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-02__fixed_profile",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-02__full",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-02__full_history_direct",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-02__transparent_update",
+        3,
+        24
+      ]
+    ],
+    "transport": {
+      "dev05-offline-20261206-01__fixed_profile": [
+        {
+          "event": "construct",
+          "pid": 8328
+        },
+        {
+          "event": "http",
+          "pid": 8328
+        },
+        {
+          "event": "construct",
+          "pid": 8332
+        },
+        {
+          "event": "http",
+          "pid": 8332
+        },
+        {
+          "event": "http",
+          "pid": 8332
+        }
+      ],
+      "dev05-offline-20261206-01__full": [
+        {
+          "event": "construct",
+          "pid": 8357
+        },
+        {
+          "event": "http",
+          "pid": 8357
+        },
+        {
+          "event": "construct",
+          "pid": 8365
+        },
+        {
+          "event": "http",
+          "pid": 8365
+        },
+        {
+          "event": "http",
+          "pid": 8365
+        }
+      ],
+      "dev05-offline-20261206-01__full_history_direct": [
+        {
+          "event": "construct",
+          "pid": 8336
+        },
+        {
+          "event": "http",
+          "pid": 8336
+        },
+        {
+          "event": "construct",
+          "pid": 8340
+        },
+        {
+          "event": "http",
+          "pid": 8340
+        },
+        {
+          "event": "http",
+          "pid": 8340
+        }
+      ],
+      "dev05-offline-20261206-01__respond_pattern_plus_transparent": [
+        {
+          "event": "construct",
+          "pid": 8348
+        },
+        {
+          "event": "http",
+          "pid": 8348
+        },
+        {
+          "event": "construct",
+          "pid": 8352
+        },
+        {
+          "event": "http",
+          "pid": 8352
+        },
+        {
+          "event": "http",
+          "pid": 8352
+        }
+      ],
+      "dev05-offline-20261206-01__transparent_update": [
+        {
+          "event": "construct",
+          "pid": 8342
+        },
+        {
+          "event": "http",
+          "pid": 8342
+        },
+        {
+          "event": "construct",
+          "pid": 8346
+        },
+        {
+          "event": "http",
+          "pid": 8346
+        },
+        {
+          "event": "http",
+          "pid": 8346
+        }
+      ],
+      "dev05-offline-20261206-02__fixed_profile": [
+        {
+          "event": "construct",
+          "pid": 8368
+        },
+        {
+          "event": "http",
+          "pid": 8368
+        },
+        {
+          "event": "construct",
+          "pid": 8371
+        },
+        {
+          "event": "http",
+          "pid": 8371
+        },
+        {
+          "event": "http",
+          "pid": 8371
+        }
+      ],
+      "dev05-offline-20261206-02__full": [
+        {
+          "event": "construct",
+          "pid": 8402
+        },
+        {
+          "event": "http",
+          "pid": 8402
+        },
+        {
+          "event": "construct",
+          "pid": 8406
+        },
+        {
+          "event": "http",
+          "pid": 8406
+        },
+        {
+          "event": "http",
+          "pid": 8406
+        }
+      ],
+      "dev05-offline-20261206-02__full_history_direct": [
+        {
+          "event": "construct",
+          "pid": 8374
+        },
+        {
+          "event": "http",
+          "pid": 8374
+        },
+        {
+          "event": "construct",
+          "pid": 8379
+        },
+        {
+          "event": "http",
+          "pid": 8379
+        },
+        {
+          "event": "http",
+          "pid": 8379
+        }
+      ],
+      "dev05-offline-20261206-02__respond_pattern_plus_transparent": [
+        {
+          "event": "construct",
+          "pid": 8396
+        },
+        {
+          "event": "http",
+          "pid": 8396
+        },
+        {
+          "event": "construct",
+          "pid": 8400
+        },
+        {
+          "event": "http",
+          "pid": 8400
+        },
+        {
+          "event": "http",
+          "pid": 8400
+        }
+      ],
+      "dev05-offline-20261206-02__transparent_update": [
+        {
+          "event": "construct",
+          "pid": 8388
+        },
+        {
+          "event": "http",
+          "pid": 8388
+        },
+        {
+          "event": "construct",
+          "pid": 8394
+        },
+        {
+          "event": "http",
+          "pid": 8394
+        },
+        {
+          "event": "http",
+          "pid": 8394
+        }
+      ]
+    }
+  },
+  "watchdog": {
+    "batch_status_sha256": "73f9dfe0471931bd34db8e6c1c27f9806e1062d0075eab5f85a5196a205d4bbd",
+    "role_claims": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "fast",
+        "d11f434304994516991c9aa1fdca1f65",
+        8442
+      ],
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "slow",
+        "d11f434304994516991c9aa1fdca1f65",
+        8448
+      ]
+    ],
+    "supervisor_pid": 8325,
+    "synthetic_charges": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        3,
+        24
+      ]
+    ],
+    "transport": {
+      "dev05-offline-20261206-01__fixed_profile": [
+        {
+          "event": "construct",
+          "pid": 8442
+        },
+        {
+          "event": "http",
+          "pid": 8442
+        },
+        {
+          "event": "construct",
+          "pid": 8448
+        },
+        {
+          "event": "http",
+          "pid": 8448
+        },
+        {
+          "event": "http",
+          "pid": 8448
+        }
+      ]
+    }
+  },
+  "wrong-settlement": {
+    "batch_status_sha256": "970cdc1942a6c6fa97b405f1f26dcd6f7972565d9e9c90bf3aba9f77cb46bc1a",
+    "role_claims": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "fast",
+        "824a156381494126be30f99773450752",
+        8425
+      ],
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        "slow",
+        "824a156381494126be30f99773450752",
+        8433
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        "fast",
+        "8faccedb800b49a384f5e02eee54bcfb",
+        8436
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        "slow",
+        "8faccedb800b49a384f5e02eee54bcfb",
+        8440
+      ]
+    ],
+    "supervisor_pid": 8325,
+    "synthetic_charges": [
+      [
+        "dev05-offline-20261206-01__fixed_profile",
+        3,
+        24
+      ],
+      [
+        "dev05-offline-20261206-01__full_history_direct",
+        3,
+        27
+      ]
+    ],
+    "transport": {
+      "dev05-offline-20261206-01__fixed_profile": [
+        {
+          "event": "construct",
+          "pid": 8425
+        },
+        {
+          "event": "http",
+          "pid": 8425
+        },
+        {
+          "event": "construct",
+          "pid": 8433
+        },
+        {
+          "event": "http",
+          "pid": 8433
+        },
+        {
+          "event": "http",
+          "pid": 8433
+        }
+      ],
+      "dev05-offline-20261206-01__full_history_direct": [
+        {
+          "event": "construct",
+          "pid": 8436
+        },
+        {
+          "event": "http",
+          "pid": 8436
+        },
+        {
+          "event": "construct",
+          "pid": 8440
+        },
+        {
+          "event": "http",
+          "pid": 8440
+        },
+        {
+          "event": "http",
+          "pid": 8440
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+{"inventory": {"members": 1438, "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"}, "identical_studies": 5}
+{"overlap": {"contexts": 0, "targets": 0}, "plans": 7, "prior_contexts": 157, "prior_targets": 55, "raw_by_root": {"artifacts": 24, "docs": 11, "runs": 79}, "raw_contexts": 48, "raw_slots": 114, "raw_targets": 22, "source_files": 373, "status": "VERIFIED_DISCLOSED_GROUPS"}
+{"counts": [57, 163], "overlap": {"between_contexts": 0, "between_targets": 0, "prior_contexts": 0, "prior_targets": 0, "reserved_contexts": 0, "reserved_targets": 0}}

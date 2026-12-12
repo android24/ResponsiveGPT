@@ -1,0 +1,61 @@
+{
+  "scope": "Pre-specified bounded G6 fresh simulated development replication on 9 units: no formal candidates executed and no gate promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "2cc2627396c85f28b2b1417f2cdcb9668516941691d83c873eb3a7b84ed92dff",
+    "design.md": "4edb16583599b85012afdb0b33d33ede87c74abade47eba8f983b0c7d7731bdf",
+    "development-exposure.json": "1023b9cc7af26224d2fa1dc56e947274aa1372b9c2448401602a2a755f3f1f57",
+    "results.html": "9ee706f46788f5b1af93348a2d37be82a3566ea275053bcdbce12411e502c7d5",
+    "tests.json": "c1777cdcb33d4db3145697ad7f3fb5030a60904ace18523a65fcd73720d2c074",
+    "verification.json": "f0820e12745b0af54eae809f48f0773f7260a8eec102499b44bfee5b6ce4613e",
+    "verify.py": "21e2f53c21d5e49f283430f853ad543d603826b7db0ee1650a1c3224db1bd605"
+  },
+  "raw": {
+    "runs/g6_clarify_fresh_v1/plan/evaluator-only.json": "2320391caca80609e65fd15aa36deff9773e134baa8c6db21e0486b116192bfe",
+    "runs/g6_clarify_fresh_v1/plan/lock.json": "71d980e5d2004e2246ccc09550114af736505f88750757611cd61f0d331c0bbd",
+    "runs/g6_clarify_fresh_v1/plan/public.json": "739c5e9587bf03a95312170048d3ff00860148030af0f7efbc1d2d4e87f61820",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0001.json": "53a8f24be3eb6d2ea1f04f328cb5d2789b0602a645c8b26995c5c89d0337b89c",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0002.json": "1c55d4d969be46b1d77c14cc340ac021e263051dd10770d255510203dafa0fb4",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0003.json": "d4a144477eb75e3fb9f8ec442c3cc7e090f711bc7bcce17498959f88a24caa27",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0004.json": "a6ce5dab062e61e94f341e94c02511bad76fb883fd0335b57adbcd87f616f246",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0005.json": "76e3fe98329140e4f77c5d70d1f7659fdd35066126f8c4681d09ba5ead5f76d1",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0006.json": "aaa2723f1ee51d26a918e529299521192b5baef8276116319ba45e126b5140e5",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0007.json": "5b46e6e8eaa5ee96af9040aca31036caa1ae50f025d60f0a133fa1068f900d11",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0008.json": "e1d59cf23d8d26c91f904e89208a0ab0dfaecdd065aac4769b133f8ab2138a01",
+    "runs/g6_clarify_fresh_v1/execution/dev-clarify-v1-0009.json": "f42d8d9a7d7c79c5f69e86b5d42e8a737940b4adb53480bfb5b66bff7d2451ac",
+    "runs/g6_clarify_fresh_v1/execution/summary.json": "9025bf381a627c79411f59f8879ead6beeadbe4c6db0920defe5fde8a8a51802",
+    "runs/g6_clarify_fresh_v1/execution/frames.jsonl.gz": "9f04a402ff70b50f57264969949ff7ec9e28a5acec03c0693839ab9a2d09cf63"
+  },
+  "implementation": {
+    "scripts/run_g6_clarify_fresh.py": "b2ed3d289d0817c4c71c3d1bef156806555e7242d3c615860b557390be174864",
+    "tests/test_g6_clarify_fresh.py": "7aee2b3fc55d259239fef1616703ca3df0f92e14d0eaadf3a8f7f558a123657a",
+    "scripts/run_g6_clarify_once.py": "a916f61bb3523408ee36073301da0c1dd99e811ebdb12dc76f3c7388407d525a",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586"
+  },
+  "local_inputs": {
+    "docs/verification/20261126_g6_feedback_window_r3_v1/replay.py": "37d3482f0b370009e5bfb5391b4b3d731bb34cabd09c07286010b19aa271f96a",
+    "docs/verification/20261129_g6_clarify_fresh_v1/design.md": "4edb16583599b85012afdb0b33d33ede87c74abade47eba8f983b0c7d7731bdf",
+    "docs/verification/20261129_g6_clarify_once_v1/manifest.json": "71594d4438b765fde763723f82ae406265207de7dbde3d1370a9d5a6e24bea2d",
+    "runs/g6_clarify_once_v1/frames.jsonl.gz": "c8fa337d390f29bebd03ab0c94e58f37069a473ce4967b2aad9a9f46ef5fe405",
+    "scripts/audit_g6_gap_warning.py": "f46e9cdd25df689cc880322d1b3cb5644c95d4a844399c99498cfe1da3b4a704",
+    "scripts/audit_g6_held_feedback.py": "b02aa71a3f35465e854d7ca5ea9b8c0e61b06f23c788339efedbe28ff4d7d541",
+    "scripts/audit_g6_speed_opportunities.py": "5dd28ca028276878bd1ba6dc86eea3f40fb456599e48cc10328e2d58adcab403",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "scripts/run_g6_clarify_once.py": "a916f61bb3523408ee36073301da0c1dd99e811ebdb12dc76f3c7388407d525a",
+    "scripts/run_g6_dimension_query.py": "193ccb512531651a92921a5127a136cdb3267914e57eac4a69fd99f5c36af95f",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_profile_transfer.py": "61aa6a1ad9f779a5ff434e9a10e3f29f53dc07e4419d8b61c5d8144cff0d4c7a",
+    "tests/test_g6_clarify_once.py": "32864e8ed5bda780bb30e4b11db0509ef6a39e85e137d508c3fe6ff586de3536",
+    "tests/test_g6_dimension_query.py": "ee50b507c012d77060b9d5fc7517c50aa35525f5cdd067d926a8309d27e8cab7",
+    "tests/test_g6_gap_warning.py": "5112e23b426d20c89371212d08b58fde507e599e3265e6d10c6f3ca9bbc90c0d"
+  },
+  "archive_inputs": {
+    "docs/plans/20261122_g6_calibration_v7/development-split.json": "e0378ddd4bae833f1658e89e16a09042b879e499f810483ab9255c0709a7eef3",
+    "docs/plans/20261127_g6_r4_cloud_development_v2/development-plan.json": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+    "docs/plans/20261127_g6_r4_cloud_development_v2/development-split.json": "fd4c7a4314f41043a63c8efae08b9a4e39d367588e7712fe445e549039dabbf6",
+    "docs/plans/20261127_g6_r4_cloud_development_v2/exposure-index.json": "a26323a10300fb875e252a87b40417f0eae179ccd8a5c7da30540f2f396b83b8"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

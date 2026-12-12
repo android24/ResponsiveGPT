@@ -1,0 +1,53 @@
+{
+  "currency": "USD",
+  "budget_sha256": "1bcac4bfadf96104fd002a5bda1361e2594a55a523d4af9f4a71729578306105",
+  "plan_sha256": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+  "rates_sha256": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83",
+  "historical_unit": "dev-cloud-v7-0005",
+  "historical_counts": {
+    "prompt": 5379582,
+    "cached_prompt": 8448,
+    "completion": 366515
+  },
+  "r4_known_counts": {
+    "prompt": 799585,
+    "cached_prompt": 0,
+    "completion": 58689
+  },
+  "unresolved_cloud_requests": 1,
+  "unverified_invoice": true,
+  "caps": {
+    "all_attempts": 3000,
+    "total_tokens": 10000000,
+    "output_per_chat": 2048,
+    "wall_s": 9000
+  },
+  "scenarios": {
+    "displayed": {
+      "old_unit_known_usd": "13.8055646774",
+      "old_by_arm_usd": {
+        "fixed_profile": "2.6039687625",
+        "full_history_direct": "3.7562408625",
+        "transparent_update": "2.40864995",
+        "respond_pattern_plus_transparent": "2.3891455899",
+        "full": "2.6475595125"
+      },
+      "r4_partial_known_usd": "2.1098737625",
+      "conditional_new_upper_usd": "88.13"
+    },
+    "undiscounted": {
+      "old_unit_known_usd": "14.5321729",
+      "old_by_arm_usd": {
+        "fixed_profile": "2.74101975",
+        "full_history_direct": "3.95393775",
+        "transparent_update": "2.535421",
+        "respond_pattern_plus_transparent": "2.51488965",
+        "full": "2.78690475"
+      },
+      "r4_partial_known_usd": "2.22091975",
+      "conditional_new_upper_usd": "92.77"
+    }
+  },
+  "account_hard_limit_verified": false,
+  "dispatch_authorized": false
+}

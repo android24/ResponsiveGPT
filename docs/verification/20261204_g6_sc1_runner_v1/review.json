@@ -1,0 +1,191 @@
+{
+  "scope": "non-registered wiring fixture only",
+  "registered_slots_started": 0,
+  "reports": [
+    {
+      "arm": "B",
+      "run_id": "a069760ccc604143a27e2e9d6bb64e30",
+      "prefix_sha256": "6b37d3d26c7bd60887d2e810103cbdaf058e8341d99cdc593236e7f281108aff",
+      "active_frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "first_p1_sha256": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "qualified": "informative",
+      "direction": -1,
+      "audit": {
+        "complete": true,
+        "observed_frames": 15,
+        "opportunities": 15,
+        "executed_frames": 15,
+        "reasons": {
+          "qualified_p1": 15
+        }
+      },
+      "diagnostic_window": {
+        "status": "OBSERVED",
+        "loss": 3.3603238979003933,
+        "errors": {
+          "following_margin_s": 0.08577585825597156,
+          "progress_speed_mps": 3.3603238979003933
+        },
+        "mean_headway_s": 2.5857758582559716,
+        "mean_speed_mps": 17.860323897900393,
+        "jerk_rms_mps3": 0.2736184116813745,
+        "frames_seen": 15,
+        "valid_frames": 15,
+        "total_frames": 15
+      },
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "unknown": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3
+      },
+      "held_frames": 720,
+      "frozen_checks": 300,
+      "learned_deliveries": 8,
+      "withheld_deliveries": 4,
+      "confirmed_writes": 1,
+      "p2": "P2:episode:1:frame:360",
+      "models": {
+        "contract-embedding-v1": 186,
+        "contract-local-v1": 278
+      },
+      "source_frames": 900
+    },
+    {
+      "arm": "C",
+      "run_id": "0ec916a9641149c5b5db63bf2a7bcdbe",
+      "prefix_sha256": "6b37d3d26c7bd60887d2e810103cbdaf058e8341d99cdc593236e7f281108aff",
+      "active_frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "first_p1_sha256": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "qualified": "informative",
+      "direction": 1,
+      "audit": {
+        "complete": true,
+        "observed_frames": 15,
+        "opportunities": 15,
+        "executed_frames": 15,
+        "reasons": {
+          "road_direction": 15
+        }
+      },
+      "diagnostic_window": {
+        "status": "OBSERVED",
+        "loss": 3.6396761020995747,
+        "errors": {
+          "following_margin_s": 0.02584705437225754,
+          "progress_speed_mps": 3.6396761020995747
+        },
+        "mean_headway_s": 2.5258470543722575,
+        "mean_speed_mps": 18.139676102099575,
+        "jerk_rms_mps3": 0.27361841168136863,
+        "frames_seen": 15,
+        "valid_frames": 15,
+        "total_frames": 15
+      },
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "unknown": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3
+      },
+      "held_frames": 720,
+      "frozen_checks": 300,
+      "learned_deliveries": 8,
+      "withheld_deliveries": 4,
+      "confirmed_writes": 1,
+      "p2": "P2:episode:1:frame:360",
+      "models": {
+        "contract-embedding-v1": 186,
+        "contract-local-v1": 278
+      },
+      "source_frames": 900
+    },
+    {
+      "arm": "A",
+      "run_id": "c807d1fdfc7f451288969a69f7ad5846",
+      "prefix_sha256": "6b37d3d26c7bd60887d2e810103cbdaf058e8341d99cdc593236e7f281108aff",
+      "active_frames": [],
+      "first_p1_sha256": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "qualified": "informative",
+      "direction": 0,
+      "audit": {
+        "complete": true,
+        "observed_frames": 15,
+        "opportunities": 0,
+        "executed_frames": 0,
+        "reasons": {
+          "no_opportunity": 15
+        }
+      },
+      "diagnostic_window": {
+        "status": "OBSERVED",
+        "loss": 3.4999999999999893,
+        "errors": {
+          "following_margin_s": 0.05555555555555225,
+          "progress_speed_mps": 3.4999999999999893
+        },
+        "mean_headway_s": 2.5555555555555522,
+        "mean_speed_mps": 17.99999999999999,
+        "jerk_rms_mps3": 2.2932668186396042e-14,
+        "frames_seen": 15,
+        "valid_frames": 15,
+        "total_frames": 15
+      },
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "unknown": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3
+      },
+      "held_frames": 720,
+      "frozen_checks": 300,
+      "learned_deliveries": 8,
+      "withheld_deliveries": 4,
+      "confirmed_writes": 1,
+      "p2": "P2:episode:1:frame:360",
+      "models": {
+        "contract-embedding-v1": 186,
+        "contract-local-v1": 278
+      },
+      "source_frames": 900
+    }
+  ]
+}

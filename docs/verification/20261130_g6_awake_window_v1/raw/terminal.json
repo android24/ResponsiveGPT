@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-30T16:22:02.771190+00:00",
+  "result": "SAMPLED_AC_ONLY",
+  "error": null,
+  "verified_samples": 3601,
+  "guard_pid": 43857,
+  "guard_process_exited": true,
+  "exit_code": 0,
+  "model_calls": 0
+}

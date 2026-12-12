@@ -1,0 +1,39 @@
+{
+  "url": "https://api.highwayapi.ai/openai/chat/completions",
+  "method": "HEAD",
+  "credentials": false,
+  "measurement": "curl cumulative seconds since start",
+  "observations": [
+    {
+      "start_shanghai": "2026-11-29T17:06:28.498594+08:00",
+      "exit_code": 0,
+      "http_code": "404",
+      "time_namelookup": "0.010931",
+      "time_connect": "0.067477",
+      "time_appconnect": "0.186487",
+      "time_total": "0.359261",
+      "num_connects": "1"
+    },
+    {
+      "start_shanghai": "2026-11-29T17:06:30.876338+08:00",
+      "exit_code": 0,
+      "http_code": "404",
+      "time_namelookup": "0.004266",
+      "time_connect": "1.063189",
+      "time_appconnect": "1.204867",
+      "time_total": "1.408749",
+      "num_connects": "1"
+    },
+    {
+      "start_shanghai": "2026-11-29T17:06:34.306860+08:00",
+      "exit_code": 0,
+      "http_code": "404",
+      "time_namelookup": "0.005013",
+      "time_connect": "0.064361",
+      "time_appconnect": "0.245238",
+      "time_total": "0.422376",
+      "num_connects": "1"
+    }
+  ],
+  "model_calls": 0
+}

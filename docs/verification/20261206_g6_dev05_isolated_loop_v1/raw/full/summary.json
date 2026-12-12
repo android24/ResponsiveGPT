@@ -1,0 +1,67 @@
+{
+  "arrivals": [
+    {
+      "feedback_id": "P1:episode:0:frame:0",
+      "frame": 16,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:0:frame:60",
+      "frame": 76,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:0:frame:120",
+      "frame": 136,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:0:frame:180",
+      "frame": 196,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:1:frame:300",
+      "frame": 316,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:1:frame:360",
+      "frame": 376,
+      "result": "queued"
+    },
+    {
+      "feedback_id": "P1:episode:1:frame:420",
+      "frame": 436,
+      "result": "held"
+    },
+    {
+      "feedback_id": "P1:episode:1:frame:480",
+      "frame": 496,
+      "result": "queued"
+    }
+  ],
+  "cost": {
+    "attempts": 463,
+    "cached_tokens": 0,
+    "completion_tokens": 1108,
+    "failures": 0,
+    "known_tokens": 2956,
+    "prompt_tokens": 1848,
+    "protocol_failures": 0,
+    "reserved_tokens": 0,
+    "successes": 463,
+    "total_tokens": 2956,
+    "unknown_requests": 0,
+    "unresolved_requests": 0
+  },
+  "export_digest": "49b4dc2e089daa1561fc28e1fb7d45d40117310c033f60a6e6718f1a04158f87",
+  "formal_result_eligibility": "ENGINEERING_ONLY",
+  "frozen_checks": 300,
+  "run_id": "0e7bec3c6d38488fbc7e0fcd893ffe96",
+  "source_frames": 900,
+  "source_frames_this_invocation": 900,
+  "status": "technical_complete",
+  "technical_complete": true,
+  "wall_elapsed_s": 10.593847000000096
+}

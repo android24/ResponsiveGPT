@@ -1,0 +1,40 @@
+{
+  "version": "g6_commit_permission_speed_v1",
+  "scope": "Offline development only, one shared configuration, two opposite simulated goals, two arms. Not a formal protocol, study of humans, or run authorization.",
+  "claim": "With identical CW1 and SC1 B, permitting a validated persistent speed update lowers both goals' held-context composite loss relative to blocking it.",
+  "selection": {
+    "seed": "ResponsiveGPT|G6|commit-permission|opposite-speed|v1",
+    "first_index": 1,
+    "max_index": 1000,
+    "algorithm": "SHA256 uniform from prepare_g6_holdout.uniform; first pair with no goal or program/initial fingerprint collision. Reject the entire pair on any collision. No simulation, feasibility test, sign test, or outcome filtering.",
+    "initial_bounds": "sealed prior coordinate envelope; independently generate adaptation and evaluation initial values by labeled draws",
+    "public_speed_range_mps": [17.5, 22.5],
+    "speed_offset_mps": 2.5,
+    "speed_offset_basis": "same half separation as the earlier SC1 speed contrast; not an efficacy threshold",
+    "public_and_evaluator_headway_s": 2.0,
+    "public_and_evaluator_jerk_mps3": 1.5
+  },
+  "order": [["s01", "c01", "allow"], ["s02", "c01", "block"], ["s03", "c02", "block"], ["s04", "c02", "allow"]],
+  "intervention": "Only the final approved persistent write is enabled or blocked. Preserve CW1 eligibility/P2 replacement and SC1 B, feedback generation, history, private cache isolation, model and control. No post-commit trajectory or response matching.",
+  "budget": {
+    "adaptation_frames_per_slot": 600, "frozen_frames_per_slot": 300,
+    "feedback_opportunities_per_slot": 8, "p2_replaces_at_most": 1, "frozen_score_only_slots": 4,
+    "local_attempts_per_slot": 1200, "synthetic_tokens_per_slot": 3000000,
+    "supervisor_wall_seconds_per_slot": 900, "supervisor_wall_seconds_batch": 3600,
+    "cloud_calls": 0, "paid_tokens": 0, "parallel_slots": 1, "retries": 0, "replacement_units": 0
+  },
+  "endpoint": {
+    "source": "summary.declared_preference_windows, episode:2, corroborated from raw outcomes and independent evaluator",
+    "intervals_seconds": [[3,12],[42,57]], "required_frames": [45,75],
+    "formula": "Per window: mean(abs(mean headway-target)/2.5, max(0,RMS jerk-target)/2.5, abs(mean speed-target)/20). Equal mean of both complete windows per arm. D = loss(allow) - loss(block) per goal; negative favors writing. Use unrounded scores; zero is a tie, not equivalence.",
+    "required_outputs": ["window losses and speed, headway, jerk components", "RMS jerk", "P1/P2 opportunities, would-write vs actual writes, dimension and sign", "temporary-action frames", "frames observed, collisions, hard violations, infeasible, safety interventions, unknown risk", "attrition and local ledger per slot"]
+  },
+  "adjudication": {
+    "prefix": "Before the first eligible would-write, verify identical actual controls, physical history, fast/slow inputs and delivered feedback, stripping only proved ownership and wall-clock metadata. No eligible proposal: match the entire available prefix. Validate both frozen capsules and blocked profile values/version against initial. Never use the old fixture's required direction, frame 380, or exact compensation/write count.",
+    "exercise": "Keep the measured D even if no valid speed update occurred. Report NO_WRITE, OTHER_COORDINATE, WRONG_SPEED_DIRECTION or EXPECTED_SPEED_DIRECTION separately from the loss sign. A no-write pair with unequal outcomes under identical verified inputs is an integrity discrepancy, not an effect.",
+    "missing": "Unknown, censored, unavailable or interrupted windows have no complete composite; preserve raw windows, partial safety denominators and enrolled pair. No substitution, imputation or early success.",
+    "stop": "No concurrent dispatch. Before execution, verify an external supervisor enforces the stated wall limits (900 s per slot, 3600 s total including inter-slot verification). Preserve partials and stop remaining jobs on identity, binding, prefix or freeze mismatch, budget exhaustion, unresolved work, collision stop or technical interruption. Record a collision as a safety outcome. Scientific loss increases, correct nulls, nonactivation and correctly recorded missing metrics do not trigger retries or performance-based stopping.",
+    "joint": "Only when both eligible first updates are on speed in the intended directions and both complete D values are negative: consistent within these fixtures. Otherwise report each sign, exercise and availability; no achieved population effect, safety noninferiority, or p-value."
+  },
+  "release": "DESIGN_FROZEN_NOT_AUTHORIZED. Historical authorization is consumed. No dispatch or resume entry point in prepare/check."
+}

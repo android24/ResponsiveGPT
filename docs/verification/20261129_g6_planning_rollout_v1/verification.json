@@ -1,0 +1,11 @@
+{
+  "physical_steps": 10788,
+  "branches": 39,
+  "qualified_losses_recomputed": 75,
+  "non_point_windows_retained": 3,
+  "safety_counts_reconciled": true,
+  "trace_sha256": "89a43678a68d7a2a33cad320165b84c4aeaf8b8fd9bd380aef2d193be0fc4981",
+  "execution_command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_planning_rollout.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_planning_rollout_v1",
+  "execution_exit_code": 0,
+  "verification_command": "python3 docs/verification/20261129_g6_planning_rollout_v1/verify.py runs/g6_planning_rollout_v1 '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT'"
+}

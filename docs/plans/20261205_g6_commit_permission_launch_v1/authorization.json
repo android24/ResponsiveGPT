@@ -1,0 +1,6 @@
+{
+  "manifest_sha256": "965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31",
+  "release_sha256": "e32e5e62764c293f2b82a929389944bac8e7d5722b93c8db192a7a559e35ae3b",
+  "statement": "批准按清单 965711ed 和运行包 e32e5e62 顺序执行 4 个 G6 离线开发槽位",
+  "status": "AUTHORIZED_ONCE"
+}

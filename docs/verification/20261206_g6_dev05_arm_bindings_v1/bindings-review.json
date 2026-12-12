@@ -1,0 +1,179 @@
+{
+  "declared_opportunities_per_control": 2,
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "dispatchable": false,
+  "fixture_arms_with_two_simulated_roles": [
+    "fixed_profile",
+    "full_history_direct",
+    "transparent_update",
+    "respond_pattern_plus_transparent",
+    "full"
+  ],
+  "formal_N": null,
+  "historical_pair_only": {
+    "full_minus_fixed": -0.0008446010332282677,
+    "role_sends": {
+      "fixed_profile": {
+        "fast": 180,
+        "slow": 90
+      },
+      "full": {
+        "fast": 180,
+        "slow": 97
+      }
+    },
+    "scope": "G6_PRESEND_REAL_TECHNICAL_PAIR_V1_NOT_G7"
+  },
+  "native_method_and_transport_bound": 0,
+  "new_model_calls": 0,
+  "new_qualified_pairs_by_control": {
+    "fixed_profile": 0,
+    "full_history_direct": 0,
+    "respond_pattern_plus_transparent": 0,
+    "transparent_update": 0
+  },
+  "positions": [
+    {
+      "arm": "fixed_profile",
+      "arm_policy_sha256": "e798e6b2dac087c234753168266c11f23655c37d272c0785efee15a2d93c2ec4",
+      "expected_effective_method": "fixed_profile",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 1,
+      "preference_policy": "record_p1_no_persistent_write",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-01",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "full_history_direct",
+      "arm_policy_sha256": "dc57af25adc73801d9bb6f0f6bd24bde48efbb008e38388a51a042924663dc54",
+      "expected_effective_method": "full_history_direct",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 2,
+      "preference_policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-01",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "transparent_update",
+      "arm_policy_sha256": "2f639a3d9749eafc60546f0facab09f3532e36b8de861f7d700a9a80bc623264",
+      "expected_effective_method": "transparent_update",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 3,
+      "preference_policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-01",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "arm_policy_sha256": "8a2357663cc1b07fc33f43844ff3a8725139779bcaa85da03c87c5d41a02db4e",
+      "expected_effective_method": "respond_pattern_plus_transparent",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 4,
+      "preference_policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-01",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "full",
+      "arm_policy_sha256": "ed0434d847913a007fee2416154fec9235d352325718e3f28ed3787ae2d82626",
+      "expected_effective_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 5,
+      "preference_policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "reasoning_mode": "structured",
+      "unit": "dev05-offline-20261206-01",
+      "update_rule": "risk_conditioned"
+    },
+    {
+      "arm": "fixed_profile",
+      "arm_policy_sha256": "e798e6b2dac087c234753168266c11f23655c37d272c0785efee15a2d93c2ec4",
+      "expected_effective_method": "fixed_profile",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 6,
+      "preference_policy": "record_p1_no_persistent_write",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-02",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "full_history_direct",
+      "arm_policy_sha256": "dc57af25adc73801d9bb6f0f6bd24bde48efbb008e38388a51a042924663dc54",
+      "expected_effective_method": "full_history_direct",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 7,
+      "preference_policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-02",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "transparent_update",
+      "arm_policy_sha256": "2f639a3d9749eafc60546f0facab09f3532e36b8de861f7d700a9a80bc623264",
+      "expected_effective_method": "transparent_update",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 8,
+      "preference_policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-02",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "arm_policy_sha256": "8a2357663cc1b07fc33f43844ff3a8725139779bcaa85da03c87c5d41a02db4e",
+      "expected_effective_method": "respond_pattern_plus_transparent",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 9,
+      "preference_policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "reasoning_mode": "direct",
+      "unit": "dev05-offline-20261206-02",
+      "update_rule": "transparent"
+    },
+    {
+      "arm": "full",
+      "arm_policy_sha256": "ed0434d847913a007fee2416154fec9235d352325718e3f28ed3787ae2d82626",
+      "expected_effective_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "native_presend_present": false,
+      "native_study_method_present": false,
+      "position": 10,
+      "preference_policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "reasoning_mode": "structured",
+      "unit": "dev05-offline-20261206-02",
+      "update_rule": "risk_conditioned"
+    }
+  ],
+  "prospective_research_slots_run": 0,
+  "reference_transport": {
+    "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+    "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+    "roles": [
+      "fast",
+      "slow"
+    ]
+  },
+  "scientific_support": "NOT_EVALUATED",
+  "sealed_draw_receipt": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+  "status": "REVIEW_ONLY_HOLD_NO_DISPATCH"
+}

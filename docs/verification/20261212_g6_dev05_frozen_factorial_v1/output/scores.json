@@ -1,0 +1,690 @@
+{
+  "00": {
+    "free": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.1538625147067258,
+      "identification_interval": [
+        0.1538625147067258,
+        0.1538625147067258
+      ],
+      "raw_behavior_loss": 0.1538625147067258,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.2610535288715345,
+          "identification_interval": [
+            0.2610535288715345,
+            0.2610535288715345
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.2610535288715345,
+            "observed": {
+              "following_margin_s": 3.385595974446363,
+              "comfort_jerk_mps3": 0.03221179489889683,
+              "progress_speed_mps": 21.378443936721165
+            },
+            "losses": {
+              "following_margin_s": 0.7142383897785451,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.06892219683605827
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.04667150054191709,
+          "identification_interval": [
+            0.04667150054191709,
+            0.04667150054191709
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.04667150054191709,
+            "observed": {
+              "following_margin_s": 1.9499820361581643,
+              "comfort_jerk_mps3": 9.513164019184044e-05,
+              "progress_speed_mps": 19.99956625675029
+            },
+            "losses": {
+              "following_margin_s": 0.1399928144632657,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 2.168716248558411e-05
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    },
+    "following": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.04913994423110807,
+      "identification_interval": [
+        0.04913994423110807,
+        0.04913994423110807
+      ],
+      "raw_behavior_loss": 0.04913994423110807,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.046711261111146325,
+          "identification_interval": [
+            0.046711261111146325,
+            0.046711261111146325
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.046711261111146325,
+            "observed": {
+              "following_margin_s": 1.5996879156010988,
+              "comfort_jerk_mps3": 0.02201485030669299,
+              "progress_speed_mps": 17.19982100852243
+            },
+            "losses": {
+              "following_margin_s": 0.00012483375956051646,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.14000894957387847
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.05156862735106982,
+          "identification_interval": [
+            0.05156862735106982,
+            0.05156862735106982
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.05156862735106982,
+            "observed": {
+              "following_margin_s": 1.5882352939460558,
+              "comfort_jerk_mps3": 4.034329302185008e-09,
+              "progress_speed_mps": 17.000000007367365
+            },
+            "losses": {
+              "following_margin_s": 0.004705882421577723,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.14999999963163174
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    }
+  },
+  "11": {
+    "free": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.16122446006801988,
+      "identification_interval": [
+        0.16122446006801988,
+        0.16122446006801988
+      ],
+      "raw_behavior_loss": 0.16122446006801988,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.2791707523649279,
+          "identification_interval": [
+            0.2791707523649279,
+            0.2791707523649279
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.2791707523649279,
+            "observed": {
+              "following_margin_s": 3.578699279844781,
+              "comfort_jerk_mps3": 0.021027143892343836,
+              "progress_speed_mps": 20.920650903137425
+            },
+            "losses": {
+              "following_margin_s": 0.7914797119379123,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.04603254515687123
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.04327816777111187,
+          "identification_interval": [
+            0.04327816777111187,
+            0.04327816777111187
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.04327816777111187,
+            "observed": {
+              "following_margin_s": 1.9028399060176275,
+              "comfort_jerk_mps3": 0.020654581479002513,
+              "progress_speed_mps": 20.173970818125692
+            },
+            "losses": {
+              "following_margin_s": 0.12113596240705098,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.008698540906284613
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    },
+    "following": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.05411063807621587,
+      "identification_interval": [
+        0.05411063807621587,
+        0.05411063807621587
+      ],
+      "raw_behavior_loss": 0.05411063807621587,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.051162452439501814,
+          "identification_interval": [
+            0.051162452439501814,
+            0.051162452439501814
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.051162452439501814,
+            "observed": {
+              "following_margin_s": 1.5600689655414999,
+              "comfort_jerk_mps3": 0.029738009834986916,
+              "progress_speed_mps": 17.249701129297893
+            },
+            "losses": {
+              "following_margin_s": 0.015972413783400086,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.13751494353510535
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.05705882371292992,
+          "identification_interval": [
+            0.05705882371292992,
+            0.05705882371292992
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.05705882371292992,
+            "observed": {
+              "following_margin_s": 1.547058822443428,
+              "comfort_jerk_mps3": 7.3415144679018e-09,
+              "progress_speed_mps": 16.99999999767678
+            },
+            "losses": {
+              "following_margin_s": 0.021176471022628807,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.15000000011616094
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    }
+  },
+  "10": {
+    "free": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.14719917181058548,
+      "identification_interval": [
+        0.14719917181058548,
+        0.14719917181058548
+      ],
+      "raw_behavior_loss": 0.14719917181058548,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.2610535288715345,
+          "identification_interval": [
+            0.2610535288715345,
+            0.2610535288715345
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.2610535288715345,
+            "observed": {
+              "following_margin_s": 3.385595974446363,
+              "comfort_jerk_mps3": 0.03221179489889683,
+              "progress_speed_mps": 21.378443936721165
+            },
+            "losses": {
+              "following_margin_s": 0.7142383897785451,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.06892219683605827
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.03334481474963645,
+          "identification_interval": [
+            0.03334481474963645,
+            0.03334481474963645
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.03334481474963645,
+            "observed": {
+              "following_margin_s": 1.8499656999514105,
+              "comfort_jerk_mps3": 0.00018776120507485954,
+              "progress_speed_mps": 19.999036714633096
+            },
+            "losses": {
+              "following_margin_s": 0.09998627998056416,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 4.8164268345196604e-05
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    },
+    "following": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.06101447881137416,
+      "identification_interval": [
+        0.06101447881137416,
+        0.06101447881137416
+      ],
+      "raw_behavior_loss": 0.06101447881137416,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.05712699660393492,
+          "identification_interval": [
+            0.05712699660393492,
+            0.05712699660393492
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.05712699660393492,
+            "observed": {
+              "following_margin_s": 1.506266850515691,
+              "comfort_jerk_mps3": 0.03954006361613888,
+              "progress_speed_mps": 17.322245399638376
+            },
+            "losses": {
+              "following_margin_s": 0.0374932597937236,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.13388773001808119
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.0649019610188134,
+          "identification_interval": [
+            0.0649019610188134,
+            0.0649019610188134
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.0649019610188134,
+            "observed": {
+              "following_margin_s": 1.4882352927005675,
+              "comfort_jerk_mps3": 9.593510496388297e-09,
+              "progress_speed_mps": 16.999999997266656
+            },
+            "losses": {
+              "following_margin_s": 0.044705882919773024,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.1500000001366672
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    }
+  },
+  "01": {
+    "free": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.16694301274121806,
+      "identification_interval": [
+        0.16694301274121806,
+        0.16694301274121806
+      ],
+      "raw_behavior_loss": 0.16694301274121806,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.2791707523649279,
+          "identification_interval": [
+            0.2791707523649279,
+            0.2791707523649279
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.2791707523649279,
+            "observed": {
+              "following_margin_s": 3.578699279844781,
+              "comfort_jerk_mps3": 0.021027143892343836,
+              "progress_speed_mps": 20.920650903137425
+            },
+            "losses": {
+              "following_margin_s": 0.7914797119379123,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.04603254515687123
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.054715273117508255,
+          "identification_interval": [
+            0.054715273117508255,
+            0.054715273117508255
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.054715273117508255,
+            "observed": {
+              "following_margin_s": 2.0000035938389558,
+              "comfort_jerk_mps3": 0.016410462112123783,
+              "progress_speed_mps": 20.08288763633885
+            },
+            "losses": {
+              "following_margin_s": 0.16000143753558227,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.004144381816942477
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    },
+    "following": {
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "status": "observed",
+      "preference_loss": 0.05564928222286046,
+      "identification_interval": [
+        0.05564928222286046,
+        0.05564928222286046
+      ],
+      "raw_behavior_loss": 0.05564928222286046,
+      "windows": [
+        {
+          "window_s": [
+            3.0,
+            12.0
+          ],
+          "status": "observed",
+          "eligible_frames": 45,
+          "declared_frames": 45,
+          "preference_loss": 0.055024054738827065,
+          "identification_interval": [
+            0.055024054738827065,
+            0.055024054738827065
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.055024054738827065,
+            "observed": {
+              "following_margin_s": 1.6540942248222572,
+              "comfort_jerk_mps3": 0.014087499914140291,
+              "progress_speed_mps": 17.131310514248433
+            },
+            "losses": {
+              "following_margin_s": 0.02163768992890285,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.14343447428757833
+            }
+          }
+        },
+        {
+          "window_s": [
+            42.0,
+            57.0
+          ],
+          "status": "observed",
+          "eligible_frames": 75,
+          "declared_frames": 75,
+          "preference_loss": 0.05627450970689385,
+          "identification_interval": [
+            0.05627450970689385,
+            0.05627450970689385
+          ],
+          "constraint_limited_frames": 0,
+          "reasons": [],
+          "integrity_errors": [],
+          "raw_behavior": {
+            "status": "observed",
+            "value": 0.05627450970689385,
+            "observed": {
+              "following_margin_s": 1.647058823397575,
+              "comfort_jerk_mps3": 2.643268384848358e-09,
+              "progress_speed_mps": 17.000000004766967
+            },
+            "losses": {
+              "following_margin_s": 0.018823529359029933,
+              "comfort_jerk_mps3": 0.0,
+              "progress_speed_mps": 0.14999999976165163
+            }
+          }
+        }
+      ],
+      "integrity_errors": [],
+      "safety": {
+        "observed_frames": 300,
+        "declared_frames": 300,
+        "collision_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "unknown_risk_frames": 0,
+        "hard_violation_frames": 0
+      }
+    }
+  }
+}

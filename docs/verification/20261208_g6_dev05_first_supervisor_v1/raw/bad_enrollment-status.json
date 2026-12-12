@@ -1,0 +1,54 @@
+{
+  "authorization_sha256": "4aae6ff81812f59239ecc93431c70900a89ef5c8ab07d87a8192b18f86014896",
+  "dispatchable": false,
+  "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+  "purpose": "FIRST_SLOT_PRE_DISPATCH_ONLY_V1",
+  "runs": [
+    {
+      "error_type": "MoneyHold",
+      "failure_stage": "worker_exchange",
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "status": "REFUSED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "status": "STOPPED_NO_DISPATCH",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 77787
+}

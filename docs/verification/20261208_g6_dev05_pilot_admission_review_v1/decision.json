@@ -1,0 +1,53 @@
+{
+  "as_of": "2026-12-08T00:03:13+08:00",
+  "batch_authority": {
+    "display_rates_are_not_covered_funds": true,
+    "funded_cap_verified": false,
+    "live_balance_usd": null,
+    "local_money_markers": [],
+    "preferred_caps_usd": {
+      "entire_pilot": "185.53",
+      "per_slot": "18.56",
+      "per_unit": "92.77"
+    },
+    "production_release_verified": false,
+    "reviewed": "Pinned active DEV-05 receipts and money artifact names in local runs/ (excluding private folders); not a live account or external signer check.",
+    "status": "NOT_EVIDENCED_IN_REVIEWED_RECORDS"
+  },
+  "criterion": "DEV-05",
+  "criterion_status": "HOLD",
+  "decision": "NO_GO_NO_DISPATCH",
+  "external_requests": 0,
+  "formal_N": null,
+  "machine_window": {
+    "end": "2026-12-06T22:29:03+08:00",
+    "registered_remaining_seconds": 0,
+    "required_seconds": 18000,
+    "start": "2026-12-06T17:29:03+08:00",
+    "status": "EXPIRED_NO_REPLACEMENT_REGISTERED"
+  },
+  "new_draws": 0,
+  "new_frame_runs": 0,
+  "new_qualified_pairs": 0,
+  "offline_qualification_closed": true,
+  "production_path": {
+    "note": "Current supervised entry requires an offline claim, fixture power guard, local clients and a public substitute.",
+    "ordinary_denied_before_slot_config": [
+      "dev05-offline-20261206-01__fixed_profile",
+      "dev05-offline-20261206-01__full_history_direct",
+      "dev05-offline-20261206-01__transparent_update",
+      "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "dev05-offline-20261206-01__full",
+      "dev05-offline-20261206-02__fixed_profile",
+      "dev05-offline-20261206-02__full_history_direct",
+      "dev05-offline-20261206-02__transparent_update",
+      "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "dev05-offline-20261206-02__full"
+    ],
+    "qualified_public_substitute_arms": 5,
+    "status": "BLOCKED",
+    "supervised_scope": "five_isolated_studies_first_public_unit_v1"
+  },
+  "research_slots_started": 0,
+  "scientific_support": "NOT_EVALUATED"
+}

@@ -1,0 +1,85 @@
+{
+  "authorization_sha256": "4726279ce4dca872264ad0bd5e4add0f404c993b8696bb92de1135c9104ff85c",
+  "execution_kind": "OFFLINE_SDK_PROBE",
+  "external_requests": 0,
+  "pending": 0,
+  "plan_sha256": "aad1835ab5c1068ef9e69a2b05ee738dbfdd5a6db7c76dd982984be0b9476bc0",
+  "planned": 10,
+  "research_slots": 0,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_lost_reply_worker",
+        "/private/tmp/g6-supervised-loss.4SxFsvNR/final/test_ambiguous_charge_cannot_r0/dev05-offline-20261206-01__fixed_profile.sdk-probe.json",
+        "21a931cce74444debe1a445cbfab2f0bd78c32c61f96eb328835dd79d210e780",
+        "dev05-offline-20261206-01__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 1,
+        "known_tokens": 0,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 9010,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "exit_code": 1,
+      "process_group_id": 27592,
+      "process_pid": 27592,
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "status": "FAILED"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 27590,
+  "wall_elapsed_s": 1.6509803330009163
+}

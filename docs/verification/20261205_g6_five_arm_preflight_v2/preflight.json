@@ -1,0 +1,15 @@
+{
+  "status": "FIVE_NATIVE_CONFIGS_CHECKED_NOT_ADMISSION",
+  "plan_sha256": "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a",
+  "contract_sha256": "16e5b73e8b78cf6ad4c20b84bb58dafc683ecc94016d4a1636fc4210a1702464",
+  "declared_arms": 5,
+  "configs": {
+    "fixed_profile": "b2da236f84af7cee390b3bc4e49f0fce32d72f14e61ec999a808a899652df2cc",
+    "full_history_direct": "c8ad3b14c00d7222ae2975e15b0ba509ed16ea9caacff1e9ff33efc051fd6fac",
+    "transparent_update": "41e8cbacb20bae99093e29804a742d9d8ec31329a897b63136e0c695a3ef0029",
+    "respond_pattern_plus_transparent": "cfa9a77179bd88b4b83081f8181b313a1ce19f0518473de76e05b46ee7d6777d",
+    "full": "98d19dfc19f662a86150164361441bc53a1fedfdb8e15c0e84a32435e60003ea"
+  },
+  "model_calls": 0,
+  "new_samples": 0
+}

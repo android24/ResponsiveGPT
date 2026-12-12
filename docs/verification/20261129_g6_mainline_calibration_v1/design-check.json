@@ -1,0 +1,33 @@
+{
+  "status": "OFFLINE_CHECKS_PASS_NOT_GATE_PASS",
+  "conditional_variance_scenarios_not_a_sample_size_or_an_allocation": {
+    "fixed_profile": {
+      "complete_pairs_now": 4,
+      "minimum_complete_dev_pairs_if_sd_unchanged_within_capacity": 3
+    },
+    "full_history_direct": {
+      "complete_pairs_now": 3,
+      "minimum_complete_dev_pairs_if_sd_unchanged_within_capacity": 6
+    },
+    "transparent_update": {
+      "complete_pairs_now": 2,
+      "minimum_complete_dev_pairs_if_sd_unchanged_within_capacity": 7
+    },
+    "respond_pattern_plus_transparent": {
+      "complete_pairs_now": 5,
+      "minimum_complete_dev_pairs_if_sd_unchanged_within_capacity": 10
+    }
+  },
+  "censored_comparison_unit_rows_not_independent_units": 14,
+  "single_censor_exceeds_width_budget_count": 13,
+  "zero_width_censored_pairs_still_not_completed": 1,
+  "smallest_positive_censored_width_over_capacity": 0.47034572519531254,
+  "capacity_control_only_boundary_confirmed_via_binomial_survival": 14,
+  "historical_noncomplete_slot_categories": {
+    "connect_timeout": 4,
+    "host_power_or_suspend": 2,
+    "process_group_supervision": 1,
+    "read_timeout": 4,
+    "provider_account_403": 2
+  }
+}

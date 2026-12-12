@@ -1,0 +1,163 @@
+--- a/src/responsivegpt/application/g6_cloud_contract.py
++++ b/src/responsivegpt/application/g6_cloud_contract.py
+@@ -346,6 +346,9 @@
+         if sha(p)!=plan[key+'_sha256']:raise PermissionError('Development '+key+' changed')
+         return json.loads(p.read_text())
+     split=member('split');exposure=member('exposure_index');evaluation=member('targets')
++    if not qualification and (split.get('role') == presend.ROLE or any(
++            s['slot_id'].startswith(presend.PREFIX) for s in plan['slots'])):
++        raise PermissionError('Disclosed offline fixture cannot enter a research scope')
+     if real_pair:
+         technical.validate(ROOT,path,plan,split,exposure,evaluation)
+     elif qualification:
+@@ -356,10 +359,12 @@
+         second.validate(ROOT,path,plan,split,exposure,evaluation)
+     elif any(u['unit_id']==second.UNIT or u['target_fingerprint']==second.TARGET for u in split['units']):
+         raise PermissionError('Reserved second R4 unit requires its costed scope')
+-    pool_manifest=ROOT/plan['holdout_manifest']['path']
+-    if sha(pool_manifest)!=plan['holdout_manifest']['sha256'] or exposure['holdout_manifest']!=plan['holdout_manifest']:raise PermissionError('Unused pool provenance drift')
+-    if second_unit:
+-        # The pinned projection includes the complete sealed exclusion index.
++    if not qualification:
++        pool_manifest=ROOT/plan['holdout_manifest']['path']
++        if sha(pool_manifest)!=plan['holdout_manifest']['sha256'] or exposure['holdout_manifest']!=plan['holdout_manifest']:raise PermissionError('Unused pool provenance drift')
++    if second_unit or qualification:
++        # presend.validate pins the disclosed zero-unit fixture and its exact
++        # exclusion projection. It certifies no new research sample as unseen.
+         hold_t=set(exposure['holdout_target_fingerprints']);hold_c=set(exposure['holdout_context_fingerprints'])
+     else:
+         pool_index=json.loads(pool_manifest.read_text())
+--- a/src/responsivegpt/interface/g6_cloud_development.py
++++ b/src/responsivegpt/interface/g6_cloud_development.py
+@@ -93,7 +93,8 @@
+     before=gate()
+     if presend_fixture:
+         unit,binding,index=presend.fixture_inputs(ROOT)
+-        pool=json.loads((POOL/'pool.json').read_bytes())
++        disclosed=second.verified(ROOT/presend.PUBLIC_SPLIT,presend.SPLIT_SHA)
++        pool=dict(initial_prior_bounds=disclosed['prior'],target_prior=disclosed['target_prior'])
+         generated,rejected=[unit],0
+     else:
+         binding=contract.public_settings()
+--- a/src/responsivegpt/application/g6_presend_plan.py
++++ b/src/responsivegpt/application/g6_presend_plan.py
+@@ -16,6 +16,10 @@
+ POLICY = "docs/plans/20261129_g6_presend_v1/transport-policy.json"
+ REFERENCE = "runs/g6_r4_unit2_reconcile_v1/legacy-bridge-b"
+ INDEX = "docs/verification/20261109_g6_cloud_entry_v1/offline-final/fixtures/g6_cloud_raw/full_history_direct/declared-inputs/exposure-index.json"
++PUBLIC_SPLIT = "docs/plans/20261129_g6_presend_integration_v1/development-split.json"
++SPLIT_SHA = "b9247cf017f32f10b557300cbc21ab0d333595d30188bea672810de3086a1c7e"
++TARGETS_SHA = "9242ab2bc670dc3d0678afabd01f323c04a31b894ed8bf035399b9cadb257804"
++INDEX_SHA = "18405c8a901edfa57a2bc6bd299c1f90b7a387dca867b0a9cb0547dfb7c25414"
+ UID = "dev-cloud-r4-0001"
+ USER = "controlled-" + UID
+ fixture_context = ContextVar("g6_presend_fixture_context", default=None)
+@@ -35,7 +39,7 @@
+ def fixture_inputs(root):
+     declared = verified(root/REFERENCE/"declared.json", "aaaefe96f12d9843fb2026621fcc8d8a37dfa452e89e67b099704d173d570f5f")
+     cfg = verified(root/REFERENCE/"full/config.json", "5e065040a5627dc508e8388c1ceae403ea395f75bd2774a3bbdd8c70f5570052")
+-    index = verified(root/INDEX, "18405c8a901edfa57a2bc6bd299c1f90b7a387dca867b0a9cb0547dfb7c25414")
++    index = verified(root/INDEX, INDEX_SHA)
+     return declared["mechanical_inputs"], cfg["g6_binding"]["binding"], index
+ 
+ 
+@@ -43,7 +47,9 @@
+     from .g6_matched_controls_v2 import ARMS
+     original, binding, index = fixture_inputs(root)
+     unit = {k:v for k,v in original.items() if k != "simulated_target"}
+-    if (plan["presend"] != identity(root) or plan["binding"] != binding or exposure != index
++    if ((plan["split_sha256"],plan["targets_sha256"],plan["exposure_index_sha256"]) !=
++            (SPLIT_SHA,TARGETS_SHA,INDEX_SHA) or plan["holdout_manifest"] != index["holdout_manifest"]
++            or plan["presend"] != identity(root) or plan["binding"] != binding or exposure != index
+             or split["role"] != ROLE or split["independent_units"] != 0 or split["seed"] is not None
+             or split["units"] != [dict(unit,unit_id=UID,user_id=USER)]
+             or targets != {"targets_by_unit":{UID:{USER:original["simulated_target"]}}}
+--- a/scripts/g6_five_arm_fairness.py
++++ b/scripts/g6_five_arm_fairness.py
+@@ -17,13 +17,13 @@
+ from responsivegpt.evaluation.staged_preference import VERSION as METRIC, WINDOWS
+ 
+ 
+-SCHEMA = "g6_c1_r4_five_arm_fairness_draft_v1"
++SCHEMA = "g6_c1_r4_five_arm_fairness_draft_v2"
+ SCOPE = "PUBLIC_CONTRACT_ONLY_NOT_A_DEVELOPMENT_RUN"
+-DRAFT = ROOT / "docs/plans/20261205_g6_five_arm_contract_v1/fairness-draft.json"
++DRAFT = ROOT / "docs/plans/20261205_g6_fixture_admission_v1/fairness-draft.json"
+ FIXTURE = ROOT / "docs/plans/20261129_g6_presend_integration_v1"
+ PLAN_SHA = "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a"
+ STUDY_SHA = "00a9c9dee781175c467a0b2b95352b3270f85db52b13a1871db501bb49661164"
+-SOURCE_SHA = "687f07e44fb49d15ee17d1c2056c1af78a0d49385ae76263d7b1e9bd82b86701"
++SOURCE_SHA = "202627fbbeab34f0dcaa026a2e9f964bba26bcfb6071536b658cffe13724d1bd"
+ POLICIES = {
+     "fixed_profile": "record_p1_no_persistent_write",
+     "full_history_direct": "complete_owned_history_fast_and_slow_with_transparent_writer",
+--- a/tests/test_g6_five_arm_preflight.py
++++ b/tests/test_g6_five_arm_preflight.py
+@@ -71,17 +71,62 @@
+             self.reject_without_claim("full: normalized constructor input differs")
+         self.assertEqual(len(calls), 5)
+ 
+-    def test_fresh_native_admission_refuses_formal_pool_before_creating_any_slot(self):
+-        # Only public files from the same old fixture; no target sampling or pool members.
++    def copy_public_members(self):
+         for key in ("targets","split","exposure_index"):
+             name = self.raw[key]
+             (self.folder / name).write_bytes((self.fixture / name).read_bytes())
++
++    def test_fresh_native_admission_uses_sealed_public_members_without_creating_slots(self):
++        self.copy_public_members()
+         before = set(self.folder.iterdir())
+-        with patch.object(gate.native.cli, "claim_once", side_effect=AssertionError("premature claim")), \
+-                self.assertRaisesRegex(PermissionError, "formal pool read refused: manifest.json"):
+-            gate.run(self.path)
++        with gate.fixture_only(), patch.object(gate.native.cli, "claim_once", side_effect=AssertionError("premature claim")):
++            self.assertEqual(gate.native.contract.validate_plan(self.path), self.raw)
++            with self.assertRaisesRegex(PermissionError, "no cloud"):
++                gate.native.cli.authorize(self.path, approved_sha256=gate.native.contract.sha(self.path),approval_text="fixture")
+         self.assertEqual(set(self.folder.iterdir()), before)
+ 
++    def test_rehashed_target_split_and_exclusion_edits_still_fail_fixture_identity(self):
++        self.copy_public_members()
++        for field in ("targets","split","exposure_index"):
++            p = self.folder / self.raw[field]
++            original = p.read_bytes()
++            changed = json.loads(original)
++            if field == "targets":
++                targets = next(iter(changed["targets_by_unit"].values()))
++                next(iter(targets.values()))["progress_speed_mps"] -= 1
++            elif field == "split":
++                changed["independent_units"] = 1
++            else:
++                changed["holdout_target_fingerprints"].pop()
++            p.write_text(json.dumps(changed))
++            self.raw[field+"_sha256"] = gate.native.contract.sha(p)
++            self.save()
++            with self.subTest(field=field), gate.fixture_only(), self.assertRaisesRegex(PermissionError,"Pre-send fixture identity"):
++                gate.native.contract.validate_plan(self.path)
++            p.write_bytes(original)
++            self.raw[field+"_sha256"] = gate.native.contract.sha(p)
++        self.assertFalse((self.folder / "runs").exists())
++
++    def test_fixture_scope_change_is_rejected_and_research_validator_still_requires_pool(self):
++        self.copy_public_members()
++        self.raw.update(scope="G6_R4_SOURCE_TIME_WINDOW_DEVELOPMENT_V1_NOT_G7")
++        del self.raw["presend"]
++        self.save()
++        with gate.fixture_only(), self.assertRaisesRegex(PermissionError,"fixture cannot enter a research scope"):
++            gate.native.contract.validate_plan(self.path)
++        # A research-shaped plan cannot inherit the public-only exemption.
++        split = self.folder / self.raw["split"]
++        data = json.loads(split.read_bytes())
++        data["role"] = "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT"
++        split.write_text(json.dumps(data))
++        self.raw["split_sha256"] = gate.native.contract.sha(split)
++        for s in self.raw["slots"]:
++            s["slot_id"] = s["unit_id"] + "__" + s["arm"]
++        self.save()
++        with gate.fixture_only(), self.assertRaisesRegex(PermissionError,"formal pool read refused: manifest.json"):
++            gate.native.contract.validate_plan(self.path)
++        self.assertFalse((self.folder / "authorization.json").exists())
++
+     def test_original_qualified_fixture_is_never_reopened(self):
+         with patch.object(gate.native.cli, "claim_once", side_effect=AssertionError("historical claim")), \
+                 self.assertRaisesRegex(PermissionError, "historical fixture"):

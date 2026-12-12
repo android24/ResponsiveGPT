@@ -1,0 +1,20 @@
+{
+  "scope": "G6_PRESEND_REAL_TECHNICAL_PAIR_V1_NOT_G7",
+  "purpose": "Prospective transport and end-to-end completion check, not an efficacy estimate or replacement for a stopped batch.",
+  "unit_id": "dev-cloud-r4-presend-pair-0001",
+  "seed": "ResponsiveGPT|G6|presend-technical-pair-v1|20261129|first-draw",
+  "selection": "Use draw 1 from the established simulated prior. Abort on any overlap; no skip, replacement, outcome or feasibility filter.",
+  "arm_order": ["full", "fixed_profile"],
+  "programs": ["constant", "brake_recover", "pulse"],
+  "frames_per_arm": {"adaptation": 600, "frozen": 300},
+  "feedback": "Same controlled P1 simulator and opportunities, at most eight delivered adaptation feedback items per arm, no human feedback.",
+  "binding": "Use the previous real GPT-5.2 direct endpoint and installed local nomic-embed-text digest, not the mechanical embedding.",
+  "transport": "Use the qualified pre-send adapter for fast and slow. Two raw TCP dials maximum within five seconds (first deadline 2.5 seconds). No HTTP/SDK replay, fallback or redirects.",
+  "caps_per_arm": {"attempts_including_local": 600, "ledger_tokens_including_reservations": 2000000, "wall_seconds": 1800, "local_dispatch_usd": 20},
+  "caps_pair": {"attempts_including_local": 1200, "ledger_tokens_including_reservations": 4000000, "wall_seconds": 3600, "local_dispatch_usd": 40, "parallel_slots": 1},
+  "stopping": "Stop the entire pair on first incomplete, invalid terminal accounting, unknown usage, host/supervision or budget stop. Preserve partial output, do not resume, replay, reorder or replace.",
+  "technical_pass": "Both named arms complete 900 frames and 300 frozen checks, unchanged frozen state, both SDK roles observed, attempts traceable to a single logical dispatch, no unresolved cloud usage and no cap breaches. A second TCP dial is permitted, not required.",
+  "report": "Retain each terminal status, censored observations, preference loss/interval and safety separately, attempts, known versus reserved usage, wall time and connection failures. This is one new development pair; never pool it with the historical 0/4, impute fixed_profile or infer significance.",
+  "data_boundary": "Only controlled synthetic observations, public evidence and derived task/profile context to the previously bound chat endpoint. Evaluator-only target, raw trajectories, paper, local account config and authorization stay on the host.",
+  "consent": "New exact-plan approval and an available 60-minute machine window required before paid execution. Local dispatch estimates are not provider settlement limits. No inherited authority or automatic launch."
+}

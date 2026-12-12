@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_g6_window_candidate",
+    "tests.test_remediation_preference_state",
+    "tests.test_remediation_snapshot_integration",
+    "tests.test_w5_reasoning_integration"
+  ],
+  "returncode": 0,
+  "stderr_tail": [
+    "Ran 51 tests in 6.915s",
+    "",
+    "OK"
+  ]
+}

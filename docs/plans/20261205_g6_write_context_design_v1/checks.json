@@ -1,0 +1,25 @@
+{
+  "scope": "Draft contract validation only; no registered or non-registered rollouts, no target selection, no cloud.",
+  "commands": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "python3 -B docs/plans/20261205_g6_write_context_design_v1/design_check.py",
+      "exit_code": 0,
+      "output": "DRAFT: 2 simulated targets x 2 exogenous frozen contexts x 2 permissions; no inputs selected or jobs started.\n"
+    },
+    {
+      "cmd": "python3 -B docs/plans/20261205_g6_write_context_design_v1/test_design.py -v",
+      "exit_code": 0,
+      "output": "test_allocation_arms_and_context_cannot_be_duplicated (__main__.DesignTests) ... ok\ntest_complete_design (__main__.DesignTests) ... ok\ntest_counterexample_not_hidden_by_missing_or_average (__main__.DesignTests) ... ok\ntest_modulation_sign_and_fixture_only (__main__.DesignTests) ... ok\ntest_no_moving_condition_window_or_budget (__main__.DesignTests) ... ok\ntest_no_write_divergence_or_nonfinite_is_not_a_result (__main__.DesignTests) ... ok\ntest_unknown_context_never_fills_in_from_other_goal (__main__.DesignTests) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "cmd": "node /Users/gongfujun/.codex/skills/answer-me-with-html/scripts/am.mjs render docs/plans/20261205_g6_write_context_design_v1/README.md -o docs/plans/20261205_g6_write_context_design_v1/overview.html --no-open --style off",
+      "exit_code": 0,
+      "output": "✓ /Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261205_g6_write_context_design_v1/overview.html\n  doc · paper · 4 panels\n  STE check is off\n"
+    }
+  ]
+}

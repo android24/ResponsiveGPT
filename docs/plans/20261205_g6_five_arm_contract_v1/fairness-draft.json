@@ -1,0 +1,155 @@
+{
+  "schema_version": "g6_c1_r4_five_arm_fairness_draft_v1",
+  "scope": "PUBLIC_CONTRACT_ONLY_NOT_A_DEVELOPMENT_RUN",
+  "claim": "C1",
+  "dispatchable": false,
+  "authorized_requests": 0,
+  "new_development_units": 0,
+  "formal_N": null,
+  "method": {
+    "arm": "full",
+    "evidence_manifest_sha256": "1c4e68bd7912f236ff4a42bca767178c014642adda694c768c54a4df09499bd7",
+    "method": "g6_source_time_window_writer_shadow_v1",
+    "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "schema": "g6_r4_cloud_method_v1"
+  },
+  "provenance": {
+    "public_fixture_plan_sha256": "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a",
+    "public_study_sha256": "00a9c9dee781175c467a0b2b95352b3270f85db52b13a1871db501bb49661164",
+    "source_inventory_sha256": "687f07e44fb49d15ee17d1c2056c1af78a0d49385ae76263d7b1e9bd82b86701",
+    "source_files": 235
+  },
+  "arms": [
+    {
+      "arm": "fixed_profile",
+      "reasoning_mode": "direct",
+      "update_rule": "transparent",
+      "preference_policy": "record_p1_no_persistent_write",
+      "adaptation_feedback_limit": 8
+    },
+    {
+      "arm": "full_history_direct",
+      "reasoning_mode": "direct",
+      "update_rule": "transparent",
+      "preference_policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "adaptation_feedback_limit": 8
+    },
+    {
+      "arm": "transparent_update",
+      "reasoning_mode": "direct",
+      "update_rule": "transparent",
+      "preference_policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "adaptation_feedback_limit": 8
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "reasoning_mode": "direct",
+      "update_rule": "transparent",
+      "preference_policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "adaptation_feedback_limit": 8
+    },
+    {
+      "arm": "full",
+      "reasoning_mode": "structured",
+      "update_rule": "risk_conditioned",
+      "preference_policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "adaptation_feedback_limit": 8
+    }
+  ],
+  "common": {
+    "public_inputs": {
+      "initial": {
+        "ego_speed_mps": 20.0,
+        "gap_m": 85.0,
+        "lead_speed_mps": 20.0,
+        "previous_accel_mps2": 0.0
+      },
+      "programs": [
+        "constant",
+        "brake_recover",
+        "pulse"
+      ],
+      "protocol": "online_predict_then_feedback",
+      "feedback_program": "P1",
+      "max_frames": 900,
+      "run_limits": {
+        "max_attempts": 600,
+        "max_tokens": 2000000,
+        "stop_on_unresolved": true
+      },
+      "evaluation_initial": {
+        "ego_speed_mps": 20.0,
+        "gap_m": 85.0,
+        "lead_speed_mps": 20.0,
+        "previous_accel_mps2": 0.0
+      }
+    },
+    "model_fixture": {
+      "chat": "gpt-5.2",
+      "embedding": "fixture-embed",
+      "generation": {
+        "fallback": null,
+        "max_retries": 0,
+        "seed": null,
+        "temperature": null,
+        "transport": "openai_chat"
+      },
+      "public_binding_sha256": "2c91bcc3d6de0e99ca50a25fe22317a9dd4ef051258a07c116a2701c6150992c"
+    },
+    "presend": {
+      "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+      "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+      "roles": [
+        "fast",
+        "slow"
+      ]
+    },
+    "comparison_caps": {
+      "wall_s_per_arm": 1800,
+      "total": {
+        "max_attempts": 3000,
+        "max_execution_processes": 2,
+        "max_parallel_slots": 1,
+        "max_tokens": 10000000,
+        "max_wall_time_s": 9000
+      }
+    },
+    "available_information": "own public observations and arrived controlled P1; no evaluator target",
+    "adaptation_frames": [
+      0,
+      600
+    ],
+    "frozen_frames": [
+      600,
+      900
+    ],
+    "query_indices_per_episode": [
+      0,
+      12,
+      24,
+      36
+    ],
+    "frozen_feedback": "four opportunities scored then withheld, never ingested",
+    "frozen_learning": false,
+    "controller": "longitudinal_controller_w0_v1",
+    "risk_model": "longitudinal_braking_constraint_v1",
+    "metric": "g6_staged_fixed_behavior_v3",
+    "frozen_windows_s": [
+      [
+        3.0,
+        12.0
+      ],
+      [
+        42.0,
+        57.0
+      ]
+    ],
+    "collision_rule": "stop at first collision; never advance/reset to manufacture complete phases"
+  },
+  "accounting": {
+    "declared_arms": 5,
+    "planned_full_vs_baseline_contrasts": 4,
+    "preserve_failed_and_unstarted": true,
+    "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement"
+  }
+}

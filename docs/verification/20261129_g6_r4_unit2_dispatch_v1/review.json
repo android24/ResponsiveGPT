@@ -1,0 +1,31 @@
+{
+  "status": "FAILED_TERMINAL_NO_RETRY",
+  "plan_sha256": "9019bac317ab566abb7c5f84cd7ad4e534a18a24eec9315e6168d0db4bd8b79d",
+  "wall_seconds": 506.2730718340026,
+  "complete_pairs": 0,
+  "declared_pairs": 4,
+  "first_slot": {
+    "slot": "dev-cloud-r4-0002__fixed_profile",
+    "status": "FAILED",
+    "frames": 385,
+    "chat": 117,
+    "local": 84,
+    "cloud_parsed": 116,
+    "unknown_usage_cloud_reservation": 19724,
+    "known_cloud_tokens": 442084,
+    "known_cloud_usd_est": 1.152993
+  },
+  "unresolved_attempt": "500edeed550e46f8bdcb37d08d452964",
+  "dns_ms": 11.482292,
+  "tcp_ms": 5001.480875,
+  "ledger": {
+    "attempts": 201,
+    "known_tokens": 442084,
+    "local_embedding_reserved_tokens": 99130,
+    "local_embedding_unmetered": 84,
+    "reserved_tokens": 118854,
+    "unknown_usage_requests": 1,
+    "unresolved_requests": 1
+  },
+  "source_observations": "No TLS start or HTTP result for this attempt; final charge unknown."
+}

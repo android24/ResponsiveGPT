@@ -1,0 +1,74 @@
+{
+  "criterion_id": "DEV-05",
+  "result": "HOLD",
+  "assessed_at": "2026-12-06T10:37:56+08:00",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/SHA256SUMS",
+    "sha256": "43c98b4d337ab7f4de70d366141d7948e0c52460b73c1154927561cbb2bba687"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/feasibility.json",
+    "sha256": "bc25719990b858204fe3d98196ad7c97f8b3b5873a4b1e515cbd67abcbc78a62"
+  },
+  "scope": "Non-executable DEV-05 review of ten unit/arm inputs, transport selectors and frozen-score eligibility. The older real two-arm result was a checksum-bound positive control only.",
+  "qualified_pairs": {
+    "fixed_profile": 1,
+    "full_history_direct": 0,
+    "transparent_update": 0,
+    "respond_pattern_plus_transparent": 0
+  },
+  "pending": [
+    "Comparable independent five-arm variance and missingness evidence",
+    "Prospective sampling and precision rationale",
+    "Bounded formal N, budget and non-executable-to-formal handoff"
+  ],
+  "formal_N": null,
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "model_calls": 0,
+  "new_units": 2,
+  "pilot_design": {
+    "path": "docs/plans/20261205_g6_dev05_pilot_design_v1/design.json",
+    "sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e"
+  },
+  "pilot_review": {
+    "path": "docs/verification/20261205_g6_dev05_pilot_design_v1/SHA256SUMS",
+    "sha256": "2a6f72aee86bac5ef1ba094e59f72cdde2b8bf106a3402eb32b2833dbb659564"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261206_g6_dev05_arm_bindings_v1/prior-dev05.json",
+    "sha256": "1bddfa332d0e413a9a69df335d14eede1baca4c09f8d90a91b2bb4a378963aa8"
+  },
+  "pilot_status": "HOLD_NO_DISPATCH",
+  "readiness_review": {"path":"docs/verification/20261206_g6_dev05_ten_slot_readiness_v1/SHA256SUMS","sha256":"48a82a464d459396745e5f8ffd3923b6661ae98c6553e4baac5f1935c801869c","positions_bound":10,"new_draws":0,"research_slots_executed":0,"unit_overrun_s_in_probe":4,"pilot_overrun_s_in_probe":2},
+  "deadline_engineering_review": {"result":"PASS_OFFLINE_DEADLINES_ONLY","path":"docs/verification/20261206_g6_dev05_deadlines_v1/SHA256SUMS","sha256":"90e2fbbb83270060e7cbd0cd7911c9058a2e6e0e38d8cb850b868b4c79f39059","research_slots_executed":0,"new_qualified_pairs":0},
+  "arm_binding_review": {"path":"docs/verification/20261206_g6_dev05_arm_bindings_v1/SHA256SUMS","sha256":"455624c5b8b59595ff3b0adab14d76163f01d43e320a8dbe2e8ae615a3b77b0e","positions_reviewed":10,"native_method_and_transport_bound":0,"new_qualified_pairs":0,"dispatchable":false},
+  "next_decision": "Offline only: implement an explicit DEV-05 unit/arm binding resolver for the two sealed packages; verify R4 runner, per-arm writer, fast/slow pre-send and qualified frozen-score contract with inert constructors. Reject fallback, foreign receipt and missing window; no runnable plan, dispatch wiring, preflight, authorization, redraw or G7.",
+  "draws": 2,
+  "dispatchable": false,
+  "redraws": 0,
+  "units_executed": 0,
+  "complete_new_pairs": 0,
+  "offline_preparation": {
+    "evidence": {
+      "path": "docs/verification/20261206_g6_dev05_first_draw_v1/SHA256SUMS",
+      "sha256": "af04d028ac1a32d5caca5d54ebada298cb8339e4e770a0cb1d13c753f86db6ad"
+    },
+    "receipt": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/receipt.json",
+      "sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e"
+    },
+    "commitment": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/commitment.json",
+      "sha256": "f1dd073389519407eb2e60c3fc41e00c10c3d92063822f1b637960a27c70f6a8"
+    },
+    "current_development_exclusion": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/exposure-after.json",
+      "sha256": "d4b5835a48742fa39e8cec7c39f0ef5b791a5deeaa3f568080631c09fbe08dcd"
+    },
+    "coverage": {
+      "targets": 57,
+      "contexts": 163
+    }
+  }
+}

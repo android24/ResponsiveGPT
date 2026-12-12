@@ -1,0 +1,649 @@
+{
+  "cloud_calls": 0,
+  "cross_context": {
+    "s05": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        307,
+        307
+      ],
+      "first_difference_zero_based": null,
+      "partner": "s04",
+      "sequence_sha256": [
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29",
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "s06": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        307,
+        307
+      ],
+      "first_difference_zero_based": null,
+      "partner": "s03",
+      "sequence_sha256": [
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29",
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "s07": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        314,
+        314
+      ],
+      "first_difference_zero_based": null,
+      "partner": "s02",
+      "sequence_sha256": [
+        "c04637f797164be632a6063d0348552f4337418edf01e52a64eb65985f36835e",
+        "c04637f797164be632a6063d0348552f4337418edf01e52a64eb65985f36835e"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "s08": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        314,
+        314
+      ],
+      "first_difference_zero_based": null,
+      "partner": "s01",
+      "sequence_sha256": [
+        "764a03113f2b2d59ed47d3a2843e1f3896878e8ad9935bfb0d1aa55d481f820b",
+        "764a03113f2b2d59ed47d3a2843e1f3896878e8ad9935bfb0d1aa55d481f820b"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    }
+  },
+  "design": "8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+  "permissions": {
+    "s02": {
+      "common_requests": 202,
+      "pair": {
+        "allow": 0.04305046029653052,
+        "block": 0.051395818293000065,
+        "delta": -0.008345357996469543,
+        "exercise": "EXPECTED_SPEED_DIRECTION",
+        "loss_direction": "LOWER"
+      },
+      "partner": "s01",
+      "prefix_sha256": "3455c79e81d32fe995448dc10766c98fe3fc4559252367f06dad6e1f3f111981"
+    },
+    "s04": {
+      "common_requests": 457,
+      "pair": {
+        "allow": 0.32253968253966675,
+        "block": 0.32253968253966675,
+        "delta": 0.0,
+        "exercise": "NO_WRITE",
+        "loss_direction": "TIE"
+      },
+      "partner": "s03",
+      "prefix_sha256": "a242fea2dcfa327876024f0b6feea54e4d3e3e55c0bc1215087cc064b730ee45"
+    },
+    "s06": {
+      "common_requests": 457,
+      "pair": {
+        "allow": 0.04424478598543845,
+        "block": 0.04424478598543845,
+        "delta": 0.0,
+        "exercise": "NO_WRITE",
+        "loss_direction": "TIE"
+      },
+      "partner": "s05",
+      "prefix_sha256": "07851f92e0390c23a570e4400ef912806948f64682e55881ba627ff902dbca85"
+    },
+    "s08": {
+      "common_requests": 202,
+      "pair": {
+        "allow": 0.5334167909906844,
+        "block": 0.42608860075217125,
+        "delta": 0.10732819023851314,
+        "exercise": "EXPECTED_SPEED_DIRECTION",
+        "loss_direction": "HIGHER"
+      },
+      "partner": "s07",
+      "prefix_sha256": "3455c79e81d32fe995448dc10766c98fe3fc4559252367f06dad6e1f3f111981"
+    }
+  },
+  "raw_root": "artifacts/launcher-qa/write-context-v1",
+  "registered_slots_started": 0,
+  "scope": "previously exposed inputs only",
+  "slots": {
+    "s01": {
+      "attempts": 464,
+      "collision": 0,
+      "exposed_source": "write-allow-limited",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 8,
+      "raw_files": 289,
+      "reviewer_sha256": "374546c58466941a8cbd7b807482728a475a56d01f549a0d63b52714a58b6784",
+      "run_id": "eb31e5475276480d8436dea3dc66e757",
+      "synthetic_tokens": 2966,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.021183192406282813,
+              "progress_speed_mps": 0.1129101175292508
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.02779879798073372,
+              "following_margin_s": 2.447042018984293,
+              "progress_speed_mps": 16.758202350585016
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.04469776997851121
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.024248104249935665,
+              "progress_speed_mps": 0.09996134759371386
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.00018282485801248734,
+              "following_margin_s": 2.439379739375161,
+              "progress_speed_mps": 16.499226951874277
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.04140315061454984
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s02": {
+      "attempts": 464,
+      "collision": 0,
+      "exposed_source": "write-block-limited",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 8,
+      "raw_files": 289,
+      "reviewer_sha256": "51879e513774d4215ebfce6bfcdb72704fdc21374b7b2ebb826d2d060906ea39",
+      "run_id": "c1433c570e914e27a5398ba437da1f81",
+      "synthetic_tokens": 2966,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.04378467826683145,
+              "progress_speed_mps": 0.11613721790004287
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.02822967030795036,
+              "following_margin_s": 2.3905383043329214,
+              "progress_speed_mps": 16.822744358000858
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.053307298722291445
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.048491664099500474,
+              "progress_speed_mps": 0.09996134949162556
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.00018281579776870815,
+              "following_margin_s": 2.378770839751249,
+              "progress_speed_mps": 16.49922698983251
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.04948433786370868
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s03": {
+      "attempts": 457,
+      "collision": 0,
+      "exposed_source": "neutral-block-room",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 1,
+      "raw_files": 282,
+      "reviewer_sha256": "f2fcb0f4d6502e6e7ea859cdad315bf957b5a5bc98f5a7abf290516c71a870ac",
+      "run_id": "61df8b2066294f408b302713a0921cc5",
+      "synthetic_tokens": 2896,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.3199999999999987,
+              "progress_speed_mps": 0.0
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.7999999999999967,
+              "progress_speed_mps": 21.0
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.10666666666666623
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.6152380952380017,
+              "progress_speed_mps": 0.0
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 6.038095238095004,
+              "progress_speed_mps": 21.0
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.5384126984126673
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s04": {
+      "attempts": 457,
+      "collision": 0,
+      "exposed_source": "neutral-allow-room",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 1,
+      "raw_files": 282,
+      "reviewer_sha256": "3fc23a066d4d9b3b2e3ad0926bfae5d11b21d4edd3e3f3c9a41f48f411254d56",
+      "run_id": "76e3ceed915f450880dbfdf55c410678",
+      "synthetic_tokens": 2896,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.3199999999999987,
+              "progress_speed_mps": 0.0
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.7999999999999967,
+              "progress_speed_mps": 21.0
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.10666666666666623
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.6152380952380017,
+              "progress_speed_mps": 0.0
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 6.038095238095004,
+              "progress_speed_mps": 21.0
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.5384126984126673
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s05": {
+      "attempts": 457,
+      "collision": 0,
+      "exposed_source": "neutral-allow-limited",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 1,
+      "raw_files": 282,
+      "reviewer_sha256": "f9290535b657136112de000b9bcc22eb3205fc263cf8c66b790cdbe267cbedc5",
+      "run_id": "04ad2cbcdd214dfcad41b09ba0d9fe2d",
+      "synthetic_tokens": 2896,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.040575343725417226,
+              "progress_speed_mps": 0.08279836439907129
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.04344938377842445,
+              "following_margin_s": 1.898561640686457,
+              "progress_speed_mps": 19.344032712018574
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.04112456937482951
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.04210481076356878,
+              "progress_speed_mps": 0.09999019702457339
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.875093760120396e-05,
+              "following_margin_s": 1.894737973091078,
+              "progress_speed_mps": 19.000196059508532
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.04736500259604739
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s06": {
+      "attempts": 457,
+      "collision": 0,
+      "exposed_source": "neutral-block-limited",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 1,
+      "raw_files": 282,
+      "reviewer_sha256": "65746118f3463994ca2d7ccd205103e3e441fc400dbf7f81250e9b423fe40ad4",
+      "run_id": "23e7c5208284436ab80be3ed1f215237",
+      "synthetic_tokens": 2896,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.040575343725417226,
+              "progress_speed_mps": 0.08279836439907129
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.04344938377842445,
+              "following_margin_s": 1.898561640686457,
+              "progress_speed_mps": 19.344032712018574
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.04112456937482951
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.04210481076356878,
+              "progress_speed_mps": 0.09999019702457339
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.875093760120396e-05,
+              "following_margin_s": 1.894737973091078,
+              "progress_speed_mps": 19.000196059508532
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.04736500259604739
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s07": {
+      "attempts": 464,
+      "collision": 0,
+      "exposed_source": "write-block-room",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 8,
+      "raw_files": 289,
+      "reviewer_sha256": "bd68cc32a0b18e838575d438822b7f79a67d31d03e389fead2914cebeabed22b",
+      "run_id": "b53f6928e0584754a0b0a712495792bb",
+      "synthetic_tokens": 2966,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.3445775927544206,
+              "progress_speed_mps": 0.19778752518199827
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.011725912000285315,
+              "following_margin_s": 3.3614439818860515,
+              "progress_speed_mps": 18.455750503639965
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.18078837264547296
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.8141664866944054,
+              "progress_speed_mps": 0.19999999988220338
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 7.886616888156503e-10,
+              "following_margin_s": 7.035416216736014,
+              "progress_speed_mps": 18.499999997644068
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.6713888288588695
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s08": {
+      "attempts": 464,
+      "collision": 0,
+      "exposed_source": "write-allow-room",
+      "frames": 900,
+      "frozen_checks": 300,
+      "private_links": 8,
+      "raw_files": 289,
+      "reviewer_sha256": "6d1719d3a41466968f1f6c867656f476d5077036b541b9946cce0295be638dfd",
+      "run_id": "a28d17c73b434ad1bcbce8c6662c69b5",
+      "synthetic_tokens": 2966,
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.43652890984392717,
+              "progress_speed_mps": 0.17475850274867905
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.0012799131065581424,
+              "following_margin_s": 3.591322274609818,
+              "progress_speed_mps": 17.99517005497358
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.20376247086420207
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.4142133333643576,
+              "progress_speed_mps": 0.1749999999871422
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 8.618522757141234e-11,
+              "following_margin_s": 8.535533333410894,
+              "progress_speed_mps": 17.999999999742844
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.8630711111171666
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    }
+  },
+  "status": "NONREGISTERED_ENGINEERING_PASS",
+  "summary": {
+    "counterexamples": [
+      [
+        "high",
+        "limited"
+      ],
+      [
+        "high",
+        "room"
+      ],
+      [
+        "low",
+        "room"
+      ]
+    ],
+    "enrolled": 4,
+    "joint": "PREDICTION_NOT_MET",
+    "modulation": {
+      "high": 0.0,
+      "low": 0.11567354823498269
+    },
+    "observed": 4
+  }
+}

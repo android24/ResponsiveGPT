@@ -1,0 +1,62 @@
+{
+  "ledger_context": "reactive",
+  "reserved_tokens": 26497,
+  "errors": [
+    {
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "exception_classes": [
+        "APITimeoutError",
+        "ConnectTimeout",
+        "ConnectTimeout",
+        "TimeoutError"
+      ]
+    }
+  ],
+  "trace": [
+    {
+      "schema": 1,
+      "role": "fast",
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "phase": "sdk_send",
+      "event": "started",
+      "monotonic_ns": 528356919539375
+    },
+    {
+      "schema": 1,
+      "role": "fast",
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "phase": "dns",
+      "event": "started",
+      "monotonic_ns": 528356921292959
+    },
+    {
+      "schema": 1,
+      "role": "fast",
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "phase": "dns",
+      "event": "completed",
+      "monotonic_ns": 528356923388167,
+      "duration_ns": 1965333
+    },
+    {
+      "schema": 1,
+      "role": "fast",
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "phase": "tcp",
+      "event": "started",
+      "monotonic_ns": 528356923528125
+    },
+    {
+      "schema": 1,
+      "role": "fast",
+      "attempt_id": "fdf21f1716114ec8b6e5b4fb6dcda47c",
+      "phase": "tcp",
+      "event": "failed",
+      "monotonic_ns": 528361924894750,
+      "duration_ns": 5001287042
+    }
+  ],
+  "reached_tls_or_http": false,
+  "provider_charge": "unknown",
+  "retry_count": 0
+}

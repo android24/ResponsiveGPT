@@ -1,0 +1,30 @@
+{
+  "status": "VERIFIED_PRE_DISPATCH_ONLY",
+  "dispatchable": false,
+  "fast": {
+    "role": "fast",
+    "pid": 76816,
+    "run_id": "5f1f69d921b542ee9fe68c3301fcfe81",
+    "identity": "31b6eb27a8068a858ddc755b2863d4af8e0ccd8d3ec7576a1726ce22420ae567",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "release": "fd1fb5368abd1d747541163d86ad8b7d2a711ef131334afab514aeb2c51b9b59",
+    "policy": "8fabc730bd5d9ae306dedf8d960d159fda0cfa65fc72e3aae2d00d764fcdf8f7",
+    "enrollment": "46e0b2da4f20152c732103681370f6ddfbb8c3bff3ce2cc6f5f21071bc217128",
+    "evaluator_pid": 76820,
+    "owner_statement_sha256": "40a622d936b6c3143d669f269421468ad6b9febc29e1246697b1fca18228b659",
+    "dispatchable": false
+  },
+  "slow": {
+    "role": "slow",
+    "pid": 76823,
+    "run_id": "5f1f69d921b542ee9fe68c3301fcfe81",
+    "identity": "31b6eb27a8068a858ddc755b2863d4af8e0ccd8d3ec7576a1726ce22420ae567",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "release": "fd1fb5368abd1d747541163d86ad8b7d2a711ef131334afab514aeb2c51b9b59",
+    "policy": "8fabc730bd5d9ae306dedf8d960d159fda0cfa65fc72e3aae2d00d764fcdf8f7",
+    "enrollment": "46e0b2da4f20152c732103681370f6ddfbb8c3bff3ce2cc6f5f21071bc217128",
+    "evaluator_pid": 76820,
+    "owner_statement_sha256": "40a622d936b6c3143d669f269421468ad6b9febc29e1246697b1fca18228b659",
+    "dispatchable": false
+  }
+}

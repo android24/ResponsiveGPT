@@ -1,0 +1,107 @@
+{
+  "authorized_requests": 0,
+  "authorized_spend_usd": 0,
+  "design_caps_not_authorization": {
+    "accounting": "All attempts including local embeddings; charge known plus reserved ledger tokens. Separately report known cloud use, local reservations, unresolved cloud reservations and elapsed wall time. No borrowing across slots or units. Enforce outer elapsed deadline including overhead, not just summed worker time.",
+    "entire_pilot": {
+      "attempts": 6000,
+      "budget_tokens": 20000000,
+      "wall_s": 18000
+    },
+    "parallel_slots": 1,
+    "per_slot": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "per_unit": {
+      "attempts": 3000,
+      "budget_tokens": 10000000,
+      "wall_s": 9000
+    }
+  },
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "dispatchable": false,
+  "fairness_sha256": "ed86a3594e2308cf0683f6dca11e5be3f815bd2aaacf9bb9682adc710838f07e",
+  "formal_N": null,
+  "method_sha256": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "monetary_cap_usd": null,
+  "new_qualified_pairs": 0,
+  "positions": [
+    {
+      "arm": "fixed_profile",
+      "arm_policy_sha256": "e798e6b2dac087c234753168266c11f23655c37d272c0785efee15a2d93c2ec4",
+      "position": 1,
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full_history_direct",
+      "arm_policy_sha256": "dc57af25adc73801d9bb6f0f6bd24bde48efbb008e38388a51a042924663dc54",
+      "position": 2,
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "transparent_update",
+      "arm_policy_sha256": "2f639a3d9749eafc60546f0facab09f3532e36b8de861f7d700a9a80bc623264",
+      "position": 3,
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "arm_policy_sha256": "8a2357663cc1b07fc33f43844ff3a8725139779bcaa85da03c87c5d41a02db4e",
+      "position": 4,
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full",
+      "arm_policy_sha256": "ed0434d847913a007fee2416154fec9235d352325718e3f28ed3787ae2d82626",
+      "position": 5,
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "fixed_profile",
+      "arm_policy_sha256": "e798e6b2dac087c234753168266c11f23655c37d272c0785efee15a2d93c2ec4",
+      "position": 6,
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full_history_direct",
+      "arm_policy_sha256": "dc57af25adc73801d9bb6f0f6bd24bde48efbb008e38388a51a042924663dc54",
+      "position": 7,
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "transparent_update",
+      "arm_policy_sha256": "2f639a3d9749eafc60546f0facab09f3532e36b8de861f7d700a9a80bc623264",
+      "position": 8,
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "arm_policy_sha256": "8a2357663cc1b07fc33f43844ff3a8725139779bcaa85da03c87c5d41a02db4e",
+      "position": 9,
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full",
+      "arm_policy_sha256": "ed0434d847913a007fee2416154fec9235d352325718e3f28ed3787ae2d82626",
+      "position": 10,
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "unit": "dev05-offline-20261206-02"
+    }
+  ],
+  "research_slots_executed": 0,
+  "schema": "g6_dev05_readiness_review_only_v1",
+  "scientific_support": "NOT_EVALUATED",
+  "source_receipt_sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+  "status": "HOLD_NO_DISPATCH"
+}

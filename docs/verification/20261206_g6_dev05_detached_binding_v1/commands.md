@@ -1,0 +1,16 @@
+# Actual offline checks
+
+From repository root, using the existing local Python 3 environment (cryptography 42.0.5). Network, subprocesses, protected pool and prospective hidden targets are blocked by the pytest audit hook. Only test code signs, and no private key is saved.
+
+```sh
+python3 scripts/check_route_acceptance.py --before G6
+env -u RESPONSIVEGPT_TEST_EVIDENCE PYTHONPATH=.:src PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -c 'import sys,pytest; from scripts.audit_g6_dev05_evaluator_handoff import guard; sys.addaudithook(guard); sys.exit(pytest.main(sys.argv[1:]))' -p no:cacheprovider -q tests/test_g6_detached_spend_receipt.py tests/test_g6_native_spend_path.py tests/test_g6_dev05_spend_fixture.py tests/test_g6_dev05_evaluator_handoff.py tests/test_g6_dev05_native_routing_v2.py tests/test_g6_development_v2.py::MatchedTimingTests tests/test_g6_development_v2.py::PatternBaselineTests
+env -u RESPONSIVEGPT_TEST_EVIDENCE PYTHONPATH=.:src PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -c 'import sys,pytest; from scripts.audit_g6_dev05_evaluator_handoff import guard; sys.addaudithook(guard); sys.exit(pytest.main(sys.argv[1:]))' -p no:cacheprovider -q tests/test_g6_native_spend_path.py -k 'racing_native_roles or funded_roles_can_overlap'
+env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -c 'import json,sys,runpy; from scripts.audit_g6_dev05_evaluator_handoff import guard; sys.addaudithook(guard); from scripts import audit_g6_dev05_arm_bindings as r; exp=r.load(r.FOLDER+"review.json","13060409f1502ab4115028cf610cbb10bf04c803187a789bdaef899f8fb73394")["raw_inventory"]; raw=runpy.run_path(str(r.ROOT/r.FOLDER/"review.py"))["inventory"](r.FIXTURE); assert raw==exp; print(json.dumps(raw,sort_keys=True))'
+env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -c 'import hashlib,json,sys; from pathlib import Path; from scripts.audit_g6_dev05_evaluator_handoff import guard; sys.addaudithook(guard); from scripts import audit_g6_dev05_arm_bindings as r; src=r.native.source_hashes();current=r.prepared.identity(src); src.pop("src/responsivegpt/application/g6_spend_receipt.py"); src.update({p:hashlib.sha256((Path("docs/verification/20261206_g6_dev05_detached_binding_v1/before")/(Path(p).name+".txt")).read_bytes()).hexdigest() for p in ("src/responsivegpt/application/g6_native_spend.py","src/responsivegpt/application/g6_cloud_runtime.py")}); previous=r.prepared.identity(src); assert previous=="d01fd31d1a263f28caaed3733dff4c33c80d405a69627ea2d75ad84774437337";print(json.dumps(dict(previous=previous,current=current,changed=2,added=1)))'
+shasum -a 256 -c docs/verification/20261206_g6_dev05_detached_binding_v1/SHA256SUMS
+python3 scripts/check_route_acceptance.py
+python3 scripts/check_route_acceptance.py --before G7
+```
+
+The four concurrency tests were repeated in three fresh processes. After source edits and before scoped requalification, the route checker correctly invalidated three active DEV-01 pins (gate-before-review.json). Before files, the prior DEV-01 record and disclosed raw inventory are retained. G7 must refuse with exit 2. No historical score was promoted, and neither isolated tests nor signatures constitute spend permission.

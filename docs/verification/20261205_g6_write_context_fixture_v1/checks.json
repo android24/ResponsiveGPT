@@ -1,0 +1,36 @@
+{
+  "basis": "prior design a88395fb; engineering only",
+  "commands": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v1/fixture.py",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v1/verify.py record",
+      "exit_code": 0,
+      "output": "STOP_CONTEXT_ISOLATION 600 matched frames; {'counts': [314, 314], 'first_difference_zero_based': 16, 'changed_aligned': 7, 'unequal_length': False, 'by_left_context': {'preference': 7}, 'sequence_sha256': ['257055d3b3f7807f74839a230a2bf9692966ad3646646a74c073aa1c016ff4a9', 'e98edec1a25e253dce2edddcdcf7ec74e0b129b118fb131843d02c683a532e67'], 'status': 'STOP_INPUT_MISMATCH'}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest tests.test_g6_write_context_review tests.test_g6_commit_permission_plan tests.test_g6_persistent_write_contrast -q",
+      "exit_code": 0,
+      "output": "----------------------------------------------------------------------\nRan 16 tests in 0.051s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v1/verify.py check",
+      "exit_code": 0,
+      "output": "STOP_CONTEXT_ISOLATION 600 matched frames; {'counts': [314, 314], 'first_difference_zero_based': 16, 'changed_aligned': 7, 'unequal_length': False, 'by_left_context': {'preference': 7}, 'sequence_sha256': ['257055d3b3f7807f74839a230a2bf9692966ad3646646a74c073aa1c016ff4a9', 'e98edec1a25e253dce2edddcdcf7ec74e0b129b118fb131843d02c683a532e67'], 'status': 'STOP_INPUT_MISMATCH'}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v1/verify.py gate",
+      "exit_code": 2,
+      "output": "STOP_CONTEXT_ISOLATION 600 matched frames; {'counts': [314, 314], 'first_difference_zero_based': 16, 'changed_aligned': 7, 'unequal_length': False, 'by_left_context': {'preference': 7}, 'sequence_sha256': ['257055d3b3f7807f74839a230a2bf9692966ad3646646a74c073aa1c016ff4a9', 'e98edec1a25e253dce2edddcdcf7ec74e0b129b118fb131843d02c683a532e67'], 'status': 'STOP_INPUT_MISMATCH'}\n"
+    }
+  ],
+  "review_status": "STOP_CONTEXT_ISOLATION; gate exit 2 expected"
+}

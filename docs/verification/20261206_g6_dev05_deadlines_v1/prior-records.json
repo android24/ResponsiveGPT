@@ -1,0 +1,34 @@
+[
+  {
+    "criterion_id": "DEV-01",
+    "result": "PASS",
+    "assessed_at": "2026-12-05T21:15:33+08:00",
+    "reviewed_by": "Codex native offline execution and independent raw-evidence review",
+    "notes": "Disclosed five-arm engineering fairness only: equal feedback opportunities, risk and execution rights; raw 4500 frames and 1500 frozen checks matched. No paid models or new research units; C1-C5 not evaluated. Prior HOLD archived verbatim as data in prior-dev01-hold.json.",
+    "old_supervisor_pin": "2db4e4f6647e0aa0a77f696352bb5d15a9230a0795b0b4f0db09ec32ebc75479"
+  },
+  {
+    "criterion_id": "DEV-02",
+    "result": "PASS",
+    "assessed_at": "2026-12-05T21:42:27+08:00",
+    "reviewed_by": "Codex sealed split and actual phase-input reconciliation",
+    "notes": "As-of review of known controlled simulation programs only. 55 exposed targets / 157 exposed program-initial groups are disjoint from 256 / 768 reserved fingerprints, checked separately. 114 local inputs, 7 preparations, public fixture zero independent units. No new draws, formal pool reads, generalization result or formal N. Repeat the inventory check before any new draw or change of inputs.",
+    "old_supervisor_pin": "2db4e4f6647e0aa0a77f696352bb5d15a9230a0795b0b4f0db09ec32ebc75479"
+  },
+  {
+    "criterion_id": "DEV-03",
+    "result": "PASS",
+    "assessed_at": "2026-12-05T22:21:10+08:00",
+    "reviewed_by": "Codex versioned reporting-entry calibration and exact historical comparison",
+    "notes": "Qualified development report only. Evaluator-owned target; hand-calibrated physical directions, coverage, missingness and forced braking. 15 sealed slots / 30 windows and four signed contrasts unchanged. Legacy raw reports remain descriptive. No cloud or formal test.",
+    "old_supervisor_pin": "2db4e4f6647e0aa0a77f696352bb5d15a9230a0795b0b4f0db09ec32ebc75479"
+  },
+  {
+    "criterion_id": "DEV-05",
+    "result": "HOLD",
+    "assessed_at": "2026-12-06T10:07:20+08:00",
+    "reviewed_by": "Codex sealed ten-position input review and offline native supervisor fault injection",
+    "notes": "HOLD. Two previously sealed units match all ten positions; strict batch stop works for injected faults. Native supervisor allowed unit rollover at 9004 s and successful terminal accounting at 18002 s on a virtual clock. No research slot, new pair, formal N, authorization or G7.",
+    "old_supervisor_pin": "91d8666faf5e07e10b581243742ced4267f940416b13d3e803549c57829f823f"
+  }
+]

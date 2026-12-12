@@ -1,0 +1,42 @@
+{
+  "scope": "Nonregistered engineering only",
+  "run": {
+    "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/g6_question_coordinate_fixture.py fixture",
+    "exit_code": 0,
+    "output": "native completed\nspeed completed\n"
+  },
+  "review_history": [
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/review_g6_question_coordinate_fixture.py record",
+      "exit_code": 1,
+      "reason": "Reviewer initially compared the slow-worker typed subset to the entire P2 object. Raw evidence held the full-event hash but intentionally omitted raw_text from the learning payload. No rerun or raw edit."
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/review_g6_question_coordinate_fixture.py record",
+      "exit_code": 0,
+      "output": "Matched frames: 376 raw files: 561\n"
+    }
+  ],
+  "checks": [
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/review_g6_question_coordinate_fixture.py check",
+      "exit_code": 0,
+      "output": "Matched frames: 376 raw files: 561\n"
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_question_coordinate_fixture_v1/test_review.py -v",
+      "exit_code": 0,
+      "output": "test_extra_version_cannot_be_hidden_by_held_result (__main__.NegativeEvidence.test_extra_version_cannot_be_hidden_by_held_result) ... ok\ntest_frozen_reply_cannot_be_treated_as_delivered (__main__.NegativeEvidence.test_frozen_reply_cannot_be_treated_as_delivered) ... ok\ntest_generated_but_undelivered_is_not_success (__main__.NegativeEvidence.test_generated_but_undelivered_is_not_success) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.903s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/plans/20261205_g6_question_coordinate_v1/test_contrast.py -v",
+      "exit_code": 0,
+      "output": "test_off_coordinate_receipt_still_requires_binding (__main__.ContractTests.test_off_coordinate_receipt_still_requires_binding) ... ok\ntest_opportunity_is_not_created (__main__.ContractTests.test_opportunity_is_not_created) ... ok\ntest_same_coordinate_preserves_native_gate_for_both_arms (__main__.ContractTests.test_same_coordinate_preserves_native_gate_for_both_arms) ... ok\ntest_same_slot_different_question_not_a_new_candidate (__main__.ContractTests.test_same_slot_different_question_not_a_new_candidate) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    }
+  ]
+}

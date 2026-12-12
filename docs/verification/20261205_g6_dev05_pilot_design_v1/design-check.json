@@ -1,0 +1,388 @@
+{
+  "all_complete_but_one_control_score_unknown": {
+    "completed": 10,
+    "declared_pairs_per_control": 2,
+    "descriptive_sd_computable": {
+      "fixed_profile": false,
+      "full_history_direct": true,
+      "respond_pattern_plus_transparent": true,
+      "transparent_update": true
+    },
+    "first_incomplete": null,
+    "incomplete": 0,
+    "never_started": 0,
+    "qualified_pairs": {
+      "fixed_profile": 1,
+      "full_history_direct": 2,
+      "respond_pattern_plus_transparent": 2,
+      "transparent_update": 2
+    }
+  },
+  "all_complete_but_one_full_score_unknown": {
+    "completed": 10,
+    "declared_pairs_per_control": 2,
+    "descriptive_sd_computable": {
+      "fixed_profile": false,
+      "full_history_direct": false,
+      "respond_pattern_plus_transparent": false,
+      "transparent_update": false
+    },
+    "first_incomplete": null,
+    "incomplete": 0,
+    "never_started": 0,
+    "qualified_pairs": {
+      "fixed_profile": 1,
+      "full_history_direct": 1,
+      "respond_pattern_plus_transparent": 1,
+      "transparent_update": 1
+    }
+  },
+  "candidate_groups_evaluated": 0,
+  "draws": 0,
+  "exclusions_at_design_time_refresh_required": {
+    "contexts": {
+      "development": 157,
+      "reserved_public_fingerprints": 768
+    },
+    "targets": {
+      "development": 55,
+      "reserved_public_fingerprints": 256
+    }
+  },
+  "formal_N": null,
+  "g7_allowed": false,
+  "hypothetical_complete_qualified": {
+    "completed": 10,
+    "declared_pairs_per_control": 2,
+    "descriptive_sd_computable": {
+      "fixed_profile": true,
+      "full_history_direct": true,
+      "respond_pattern_plus_transparent": true,
+      "transparent_update": true
+    },
+    "first_incomplete": null,
+    "incomplete": 0,
+    "never_started": 0,
+    "qualified_pairs": {
+      "fixed_profile": 2,
+      "full_history_direct": 2,
+      "respond_pattern_plus_transparent": 2,
+      "transparent_update": 2
+    }
+  },
+  "hypothetical_first_stop": {
+    "0": {
+      "completed": 0,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": null,
+      "incomplete": 0,
+      "never_started": 10,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "1": {
+      "completed": 0,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        1,
+        "fixed_profile"
+      ],
+      "incomplete": 1,
+      "never_started": 9,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "10": {
+      "completed": 9,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        2,
+        "full"
+      ],
+      "incomplete": 1,
+      "never_started": 0,
+      "qualified_pairs": {
+        "fixed_profile": 1,
+        "full_history_direct": 1,
+        "respond_pattern_plus_transparent": 1,
+        "transparent_update": 1
+      }
+    },
+    "2": {
+      "completed": 1,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        1,
+        "full_history_direct"
+      ],
+      "incomplete": 1,
+      "never_started": 8,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "3": {
+      "completed": 2,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        1,
+        "transparent_update"
+      ],
+      "incomplete": 1,
+      "never_started": 7,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "4": {
+      "completed": 3,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        1,
+        "respond_pattern_plus_transparent"
+      ],
+      "incomplete": 1,
+      "never_started": 6,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "5": {
+      "completed": 4,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        1,
+        "full"
+      ],
+      "incomplete": 1,
+      "never_started": 5,
+      "qualified_pairs": {
+        "fixed_profile": 0,
+        "full_history_direct": 0,
+        "respond_pattern_plus_transparent": 0,
+        "transparent_update": 0
+      }
+    },
+    "6": {
+      "completed": 5,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        2,
+        "fixed_profile"
+      ],
+      "incomplete": 1,
+      "never_started": 4,
+      "qualified_pairs": {
+        "fixed_profile": 1,
+        "full_history_direct": 1,
+        "respond_pattern_plus_transparent": 1,
+        "transparent_update": 1
+      }
+    },
+    "7": {
+      "completed": 6,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        2,
+        "full_history_direct"
+      ],
+      "incomplete": 1,
+      "never_started": 3,
+      "qualified_pairs": {
+        "fixed_profile": 1,
+        "full_history_direct": 1,
+        "respond_pattern_plus_transparent": 1,
+        "transparent_update": 1
+      }
+    },
+    "8": {
+      "completed": 7,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        2,
+        "transparent_update"
+      ],
+      "incomplete": 1,
+      "never_started": 2,
+      "qualified_pairs": {
+        "fixed_profile": 1,
+        "full_history_direct": 1,
+        "respond_pattern_plus_transparent": 1,
+        "transparent_update": 1
+      }
+    },
+    "9": {
+      "completed": 8,
+      "declared_pairs_per_control": 2,
+      "descriptive_sd_computable": {
+        "fixed_profile": false,
+        "full_history_direct": false,
+        "respond_pattern_plus_transparent": false,
+        "transparent_update": false
+      },
+      "first_incomplete": [
+        2,
+        "respond_pattern_plus_transparent"
+      ],
+      "incomplete": 1,
+      "never_started": 1,
+      "qualified_pairs": {
+        "fixed_profile": 1,
+        "full_history_direct": 1,
+        "respond_pattern_plus_transparent": 1,
+        "transparent_update": 1
+      }
+    }
+  },
+  "inputs": {
+    "docs/plans/20261201_g6_presend_real_pair_0002/development-plan.json": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+    "docs/plans/20261205_g6_dev04_policy_v1/criteria.json": "f3956768919ffab9740ab1f256d07294af57b3edb348e9f545a494f8b10b20e8",
+    "docs/plans/20261205_g6_dev05_pilot_design_v1/design.json": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+    "docs/plans/20261205_g6_fixture_admission_v1/fairness-draft.json": "ed86a3594e2308cf0683f6dca11e5be3f815bd2aaacf9bb9682adc710838f07e",
+    "docs/plans/20261205_g6_write_context_manifest_v1/frozen/exposure.json": "d8f9add4e5163abb7d05bc7b5fc9b9d03b1330b7296f02b696249e96704471b1",
+    "docs/verification/20261205_g6_dev02_exposure_v1/inventory.json": "1d2c7187e50172a634a6770e2e92929c6c21f1480127102f61619eb11b28ed19",
+    "docs/verification/20261205_g6_dev05_feasibility_v1/feasibility.json": "bc25719990b858204fe3d98196ad7c97f8b3b5873a4b1e515cbd67abcbc78a62"
+  },
+  "model_calls": 0,
+  "native_plan_rejected": true,
+  "new_research_units": 0,
+  "resource_caps_not_permission": {
+    "accounting": "All attempts including local embeddings; charge known plus reserved ledger tokens. Separately report known cloud use, local reservations, unresolved cloud reservations and elapsed wall time. No borrowing across slots or units. Enforce outer elapsed deadline including overhead, not just summed worker time.",
+    "entire_pilot": {
+      "attempts": 6000,
+      "budget_tokens": 20000000,
+      "wall_s": 18000
+    },
+    "parallel_slots": 1,
+    "per_slot": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "per_unit": {
+      "attempts": 3000,
+      "budget_tokens": 10000000,
+      "wall_s": 9000
+    }
+  },
+  "scheduled_positions_only": [
+    {
+      "arm": "fixed_profile",
+      "unit_ordinal": 1
+    },
+    {
+      "arm": "full_history_direct",
+      "unit_ordinal": 1
+    },
+    {
+      "arm": "transparent_update",
+      "unit_ordinal": 1
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "unit_ordinal": 1
+    },
+    {
+      "arm": "full",
+      "unit_ordinal": 1
+    },
+    {
+      "arm": "fixed_profile",
+      "unit_ordinal": 2
+    },
+    {
+      "arm": "full_history_direct",
+      "unit_ordinal": 2
+    },
+    {
+      "arm": "transparent_update",
+      "unit_ordinal": 2
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "unit_ordinal": 2
+    },
+    {
+      "arm": "full",
+      "unit_ordinal": 2
+    }
+  ],
+  "status": "DESIGN_VERIFIED_NOT_DISPATCHABLE"
+}

@@ -1,0 +1,359 @@
+{
+  "coverage_not_pooled_for_inference": {
+    "fixed_profile": {
+      "declared_target_ids": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002",
+        "dev-cloud-r4-presend-pair-0001",
+        "dev-cloud-r4-presend-pair-0002"
+      ],
+      "missing_or_incomplete": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002",
+        "dev-cloud-r4-presend-pair-0001"
+      ],
+      "not_declared": [],
+      "qualified_target_ids": [
+        "dev-cloud-r4-presend-pair-0002"
+      ]
+    },
+    "full_history_direct": {
+      "declared_target_ids": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "missing_or_incomplete": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "not_declared": [
+        "dev-cloud-r4-presend-pair-0001",
+        "dev-cloud-r4-presend-pair-0002"
+      ],
+      "qualified_target_ids": []
+    },
+    "respond_pattern_plus_transparent": {
+      "declared_target_ids": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "missing_or_incomplete": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "not_declared": [
+        "dev-cloud-r4-presend-pair-0001",
+        "dev-cloud-r4-presend-pair-0002"
+      ],
+      "qualified_target_ids": []
+    },
+    "transparent_update": {
+      "declared_target_ids": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "missing_or_incomplete": [
+        "dev-cloud-r4-0001",
+        "dev-cloud-r4-0002"
+      ],
+      "not_declared": [
+        "dev-cloud-r4-presend-pair-0001",
+        "dev-cloud-r4-presend-pair-0002"
+      ],
+      "qualified_target_ids": []
+    }
+  },
+  "excluded": {
+    "legacy_other_method_units": 7,
+    "mechanism_slots": 8,
+    "public_fixture_slots": 5
+  },
+  "formal_N": null,
+  "formal_outcomes_read": false,
+  "g7_allowed": false,
+  "method_sha256": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "model_calls": 0,
+  "new_units": 0,
+  "next_evidence": "Design-only: two fresh complete independent five-arm development units are a mathematical floor for one SD per arm from a single five-arm protocol, not sufficient precision or run authorization.",
+  "paired_sd_by_control": {
+    "fixed_profile": null,
+    "full_history_direct": null,
+    "respond_pattern_plus_transparent": null,
+    "transparent_update": null
+  },
+  "precision": {
+    "capacity_not_formal_N": 256,
+    "design_grid": {
+      "16": {
+        "max_sd_for_halfwidth": 0.024677191697421014,
+        "safety_upper_no_discordance": 0.3026864147078185
+      },
+      "32": {
+        "max_sd_for_halfwidth": 0.03732964127197537,
+        "safety_upper_no_discordance": 0.16494695659965317
+      },
+      "64": {
+        "max_sd_for_halfwidth": 0.05444417736923565,
+        "safety_upper_no_discordance": 0.08618763227873369
+      },
+      "128": {
+        "max_sd_for_halfwidth": 0.07814012311921881,
+        "safety_upper_no_discordance": 0.04406466342055003
+      },
+      "256": {
+        "max_sd_for_halfwidth": 0.11130765272559609,
+        "safety_upper_no_discordance": 0.02228054300865528
+      }
+    },
+    "pair1_historical_partial_stress_only": {
+      "loss_difference_interval": [
+        -121.54092217451006,
+        0.08519861715660856
+      ],
+      "min_n_for_width_alone": 3476,
+      "one_interval_width": 121.62612079166666,
+      "width_budget_at_capacity": 8.96,
+      "width_contribution_at_capacity": 0.4751020343424479
+    },
+    "target_halfwidth": 0.0175
+  },
+  "resources": {
+    "fixture_simulated_chat_not_real_usage": {
+      "fixed_profile": {
+        "fast": 180,
+        "slow": 90
+      },
+      "full": {
+        "fast": 180,
+        "slow": 98
+      },
+      "full_history_direct": {
+        "fast": 180,
+        "slow": 98
+      },
+      "respond_pattern_plus_transparent": {
+        "fast": 180,
+        "slow": 90
+      },
+      "transparent_update": {
+        "fast": 180,
+        "slow": 90
+      }
+    },
+    "historical_pair_batch_wall_s": {
+      "pair1": 2372.7757217920152,
+      "pair2": 3031.2788543329807
+    },
+    "monetary_budget_authorized": null,
+    "one_serial_five_arm_reference": {
+      "attempts": 3000,
+      "budget_tokens": 10000000,
+      "wall_s": 9000
+    },
+    "other_real_stops_unsettled_cloud_tokens_separate": {
+      "r4_first": 19629,
+      "r4_second_original": 19724,
+      "r4_second_supplement": 26497
+    },
+    "per_arm_reference_not_authorization": {
+      "fixed_profile": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      },
+      "full": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      },
+      "full_history_direct": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      },
+      "respond_pattern_plus_transparent": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      },
+      "transparent_update": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      }
+    },
+    "real_two_arm_ledgers_separate": {
+      "dev-cloud-r4-presend-pair-0001": {
+        "fixed_profile": {
+          "chat": 254,
+          "cloud_reserved": 11875,
+          "embedding": 175,
+          "known_cloud": 1001514,
+          "ledger_tokens": 1227170,
+          "local_reserved": 213781,
+          "runner_wall_s": null
+        },
+        "full": {
+          "chat": 273,
+          "cloud_reserved": 0,
+          "embedding": 186,
+          "known_cloud": 1013262,
+          "ledger_tokens": 1240782,
+          "local_reserved": 227520,
+          "runner_wall_s": null
+        }
+      },
+      "dev-cloud-r4-presend-pair-0002": {
+        "fixed_profile": {
+          "chat": 270,
+          "cloud_reserved": 0,
+          "embedding": 186,
+          "known_cloud": 1058287,
+          "ledger_tokens": 1285807,
+          "local_reserved": 227520,
+          "runner_wall_s": 1483.1807297499618
+        },
+        "full": {
+          "chat": 277,
+          "cloud_reserved": 0,
+          "embedding": 186,
+          "known_cloud": 1077912,
+          "ledger_tokens": 1305432,
+          "local_reserved": 227520,
+          "runner_wall_s": 1542.8085608750116
+        }
+      }
+    },
+    "two_units_arithmetic_only": {
+      "attempts": 6000,
+      "budget_tokens": 20000000,
+      "wall_s": 18000
+    }
+  },
+  "sources": {
+    "docs/plans/20261129_g6_presend_real_pair_v1/development-plan.json": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+    "docs/plans/20261129_g6_r4_unit2_dispatch_v1/batch-status.json": "61374e3a5aa7aa515a55042cf89024743372617d1e1e12fe3239f09e163bb700",
+    "docs/plans/20261129_g6_r4_unit2_dispatch_v1/development-plan.json": "9019bac317ab566abb7c5f84cd7ad4e534a18a24eec9315e6168d0db4bd8b79d",
+    "docs/plans/20261129_g6_r4_unit2_unstarted_v1/development-plan.json": "3842bada10ff2a1ebc0ac2e935a6ac2c1c38708538290152629fe4df8c156f50",
+    "docs/plans/20261201_g6_presend_real_pair_0002/development-plan.json": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+    "docs/plans/20261205_g6_dev04_policy_v1/criteria.json": "f3956768919ffab9740ab1f256d07294af57b3edb348e9f545a494f8b10b20e8",
+    "docs/plans/20261205_g6_fixture_admission_v1/fairness-draft.json": "ed86a3594e2308cf0683f6dca11e5be3f815bd2aaacf9bb9682adc710838f07e",
+    "docs/verification/20261129_g6_mainline_calibration_v1/calibration.json": "fd30598ae61acc63cebf830a07214a271e438ec1e652ff731aaeaa8d07b46c90",
+    "docs/verification/20261129_g6_presend_real_pair_live_v1/terminal-review.json": "486afd48c47eb294b2d70d71cc057bfde09d2955ec2918484dd5714083163634",
+    "docs/verification/20261129_g6_r4_unit2_dispatch_v1/review.json": "626b2605b8f714c5023e127286365d3d40fa5e95702dcb4856be7209852f3eb8",
+    "docs/verification/20261129_g6_r4_unit2_unstarted_v1/review.json": "a8b7a73145b82058388b75e82044a3e257003959381ee58423e6c804eb488b5f",
+    "docs/verification/20261129_g6_r4_unit_budget_v1/budget.json": "1bcac4bfadf96104fd002a5bda1361e2594a55a523d4af9f4a71729578306105",
+    "docs/verification/20261201_g6_pair_0002_live_v1/terminal-review.json": "10c1e0c3fd0e7cdc21693f231913d249f8591d79130603665d7f3e06ac5b9ec7",
+    "docs/verification/20261205_g6_dev03_qualified_report_v2/review.json": "d56c2b498f95a6b5c2f41e5c0180260401fbb88a9f0da6064984fb8e2ddb7259",
+    "docs/verification/20261205_g6_fixture_admission_v1/review.json": "13060409f1502ab4115028cf610cbb10bf04c803187a789bdaef899f8fb73394"
+  },
+  "status": "DEV05_HOLD_NO_GO_FORMAL",
+  "stops": {
+    "before_start": "NO-GO without variance/precision, sampling basis, complete budget, immutable manifest and authorization",
+    "collision": "stop at first collision; never advance/reset to manufacture complete phases",
+    "declared_denominator": "Preserve failed and never-started slots; do not infer event-free missing tails.",
+    "sequential": "No interim efficacy/futility looks, sample replacement, favorable-seed extension or borrowing caps.",
+    "unresolved": "Stop, retain consumed and reserved resources; never resend an ambiguous outstanding call.",
+    "within_batch": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement"
+  },
+  "unit2_original_then_supplement": [
+    {
+      "dev-cloud-r4-0002__fixed_profile": "FAILED",
+      "dev-cloud-r4-0002__full": "NOT_STARTED_BATCH_STOP",
+      "dev-cloud-r4-0002__full_history_direct": "NOT_STARTED_BATCH_STOP",
+      "dev-cloud-r4-0002__respond_pattern_plus_transparent": "NOT_STARTED_BATCH_STOP",
+      "dev-cloud-r4-0002__transparent_update": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "dev-cloud-r4-0002__full__u1": "NOT_STARTED_BATCH_STOP",
+      "dev-cloud-r4-0002__full_history_direct__u1": "FAILED",
+      "dev-cloud-r4-0002__respond_pattern_plus_transparent__u1": "NOT_STARTED_BATCH_STOP",
+      "dev-cloud-r4-0002__transparent_update__u1": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "units_by_declared_target": {
+    "dev-cloud-r4-0001": {
+      "fixed_profile": {
+        "frames": 725,
+        "qualified": false,
+        "status": "FAILED"
+      },
+      "full": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      "full_history_direct": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      "respond_pattern_plus_transparent": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      "transparent_update": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    },
+    "dev-cloud-r4-0002": {
+      "fixed_profile": {
+        "frames": 385,
+        "qualified": false,
+        "status": "FAILED"
+      },
+      "full": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      "full_history_direct": {
+        "frames": 255,
+        "qualified": false,
+        "status": "FAILED"
+      },
+      "respond_pattern_plus_transparent": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      },
+      "transparent_update": {
+        "frames": 0,
+        "qualified": false,
+        "status": "NOT_STARTED_BATCH_STOP"
+      }
+    },
+    "dev-cloud-r4-presend-pair-0001": {
+      "fixed_profile": {
+        "frames": 841,
+        "qualified": false,
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      "full": {
+        "frames": 900,
+        "qualified": true,
+        "status": "COMPLETED"
+      }
+    },
+    "dev-cloud-r4-presend-pair-0002": {
+      "fixed_profile": {
+        "frames": 900,
+        "qualified": true,
+        "status": "COMPLETED"
+      },
+      "full": {
+        "frames": 900,
+        "qualified": true,
+        "status": "COMPLETED"
+      }
+    }
+  },
+  "unmet": [
+    "No contrast has 2 independent qualified R4 pairs; paired upper-endpoint SD not established.",
+    "No prospective iid sampling and missingness/t-approximation basis at a justified N.",
+    "Reference caps are not an authorized formal budget; operator time, rates and aggregate affordability not locked."
+  ]
+}

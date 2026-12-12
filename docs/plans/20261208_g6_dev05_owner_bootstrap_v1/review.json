@@ -1,0 +1,29 @@
+{
+  "as_of": "2026-12-08T23:46:31+08:00",
+  "status": "OWNER_IDENTIFIED_SETUP_NOT_PERFORMED",
+  "owner": "project operator (self-identified in chat)",
+  "scope": "deployment authority public key onboarding only",
+  "engineering": {
+    "command": "env PYTHONPATH=.:src PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --basetemp=/private/tmp/g6issuer.a8Wg7SC9/final tests/test_g6_dev05_issuer_setup.py",
+    "result": "6 passed in 0.22s",
+    "root_privileges_tested": false,
+    "isolated_test_material_only": true
+  },
+  "operational": {
+    "command": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m scripts.g6_dev05_issuer_setup status",
+    "exit_code": 1,
+    "result": "no installed DEV-05 production trust anchor",
+    "production_key_created_by_agent": false,
+    "sudo_invoked": false
+  },
+  "funded_grant_issued": false,
+  "release_signed": false,
+  "new_window_registered": false,
+  "external_requests": 0,
+  "research_slots_started": 0,
+  "new_qualified_pairs": 0,
+  "dev05": "HOLD",
+  "g7": "NOT_STARTED",
+  "dispatchable": false,
+  "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf"
+}

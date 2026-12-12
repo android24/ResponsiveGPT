@@ -1,0 +1,359 @@
+{
+  "aggregate_caps": {
+    "cloud_tokens": 0,
+    "frames": 10800,
+    "offline_attempts": 14400,
+    "repeat": 0,
+    "synthetic_tokens": 36000000,
+    "workspaces": 12
+  },
+  "archive_root": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+  "audit_sha256": "f984c4629a3ccd2e6b98f76f8b647e2a70a067d7651213359b2ecc2d06782e87",
+  "blockers": [
+    "fixture verifier is not a sign-neutral two-coordinate batch gate",
+    "SC1 cache namespace digest includes a random ownership run ID; not a target leak but not strictly run-ID independent",
+    "no accepted fail-stop batch command; per-slot bindings are not a launch authorization"
+  ],
+  "callable": "responsivegpt.application.g6_sc1_runner.SC1Study(root, public_config, {user: evaluator_target}, compensation_arm=arm, coordinate=coordinate, evaluation_initial=public_config['initial'], resume=False)",
+  "cw1_sha256": "375d58a29c21662d1ff8e6acfbf05cfc2d2a182c31bdc12c1ba2fad797dc0e18",
+  "dispatch_command": null,
+  "execution_authorized": false,
+  "exposure": {
+    "discovered": {
+      "archive:docs:config.json": 1164,
+      "archive:docs:development-plan.json": 115,
+      "archive:docs:targets.json": 1132,
+      "worktree:docs:config.json": 11,
+      "worktree:docs:development-plan.json": 6,
+      "worktree:docs:targets.json": 11,
+      "worktree:runs:config.json": 28,
+      "worktree:runs:targets.json": 16
+    },
+    "discovered_source_digest": "f415f92722bc601f5d7c51827e0a906045f3c8a3be768745aace1965c40f95ac",
+    "historical_source_locations": {
+      "archive": 1067
+    },
+    "historical_source_locations_digest": "848f6e8fade79530fbeb2570ed8c3424b6aa20f19eaba6778d1df847ff9ba665",
+    "history_reserved_contexts": 0,
+    "history_reserved_targets": 0,
+    "pinned": {
+      "docs/plans/20261108_g6_holdout_pool_v1/manifest.json": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+      "docs/plans/20261201_g6_presend_real_pair_0002/exposure-index.json": "627fcf6550ac25460e68b6ef93b8d6f5cc41362a1f6fe997c3f90058fb969ed8",
+      "docs/plans/20261203_g6_sc1_prereg_v1/SHA256SUMS": "573718426aef31fcab7f7d5f19acfc5449172f060585441ffc4b9097a05a77e1",
+      "docs/verification/20261108_g6_staged_v3/exposure-index-complete.json": "e24541f5c19c3043453773bdf4527576c9dc9f04a3a1052f15eaf92856602964",
+      "docs/verification/20261204_g6_sc1_runner_v1/SHA256SUMS": "8a81f710147033434eb8551e778d3ea13fb60e8af38f8f31db1d28f3835c954e"
+    },
+    "reserved_contexts": 768,
+    "reserved_targets": 256,
+    "reserved_units": 256,
+    "unique_history_contexts": 132,
+    "unique_history_targets": 44
+  },
+  "exposure_check_pass": true,
+  "interpreter": "/opt/anaconda3/bin/python",
+  "public_configurations": {
+    "H": {
+      "feedback_program": "P1",
+      "fixture_bias": 0.0,
+      "inference_mode": "offline_contract",
+      "initial": {
+        "ego_speed_mps": 19.0,
+        "gap_m": 37.0,
+        "lead_speed_mps": 19.0,
+        "previous_accel_mps2": 0.0
+      },
+      "initial_preferences": {
+        "controlled-subject": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.25
+        }
+      },
+      "max_frames": 900,
+      "programs": [
+        "constant",
+        "brake_recover",
+        "pulse"
+      ],
+      "protocol": "online_predict_then_feedback",
+      "reasoning_mode": "structured",
+      "run_limits": {
+        "max_attempts": 1200,
+        "max_tokens": 3000000,
+        "stop_on_unresolved": true
+      },
+      "schema_version": "responsivegpt_execution_w6_v1",
+      "update_rule": "risk_conditioned",
+      "users": [
+        "controlled-subject"
+      ]
+    },
+    "V": {
+      "feedback_program": "P1",
+      "fixture_bias": 0.0,
+      "inference_mode": "offline_contract",
+      "initial": {
+        "ego_speed_mps": 22.0,
+        "gap_m": 54.0,
+        "lead_speed_mps": 22.0,
+        "previous_accel_mps2": 0.0
+      },
+      "initial_preferences": {
+        "controlled-subject": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.4,
+          "progress_speed_mps": 22.5
+        }
+      },
+      "max_frames": 900,
+      "programs": [
+        "constant",
+        "brake_recover",
+        "pulse"
+      ],
+      "protocol": "online_predict_then_feedback",
+      "reasoning_mode": "structured",
+      "run_limits": {
+        "max_attempts": 1200,
+        "max_tokens": 3000000,
+        "stop_on_unresolved": true
+      },
+      "schema_version": "responsivegpt_execution_w6_v1",
+      "update_rule": "risk_conditioned",
+      "users": [
+        "controlled-subject"
+      ]
+    }
+  },
+  "python_version": "3.12.4",
+  "r4": {
+    "arm": "full",
+    "evidence_manifest_sha256": "1c4e68bd7912f236ff4a42bca767178c014642adda694c768c54a4df09499bd7",
+    "method": "g6_source_time_window_writer_shadow_v1",
+    "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "schema": "g6_r4_cloud_method_v1"
+  },
+  "registered_slots_started_by_audit": 0,
+  "run_caps": {
+    "adapt_feedback_slots": 8,
+    "adapt_frames_per_run": 600,
+    "frozen_frames_per_run": 300,
+    "frozen_score_only_slots": 4,
+    "offline_transport_attempts_per_run": 1200,
+    "p2_replaces_at_most": 1,
+    "repeat": 0,
+    "synthetic_token_cap_per_run": 3000000,
+    "workspaces": 12
+  },
+  "slot_overlap": false,
+  "slots": [
+    {
+      "arm": "A",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "6126a2b9ac03ce9ef49fec162ed846d2f43ccc35dd49cfbab11aa357f08d8df3",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h1_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/6ead2a2e1b42cc58"
+    },
+    {
+      "arm": "B",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "6126a2b9ac03ce9ef49fec162ed846d2f43ccc35dd49cfbab11aa357f08d8df3",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h1_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/8693763f05237c8e"
+    },
+    {
+      "arm": "C",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "6126a2b9ac03ce9ef49fec162ed846d2f43ccc35dd49cfbab11aa357f08d8df3",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h1_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/80b03305bc05143f"
+    },
+    {
+      "arm": "A",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "1f982b7b0fe7d02a7a30ad65affaf1672d7c95adde00555b8ae627f3e9b7de14",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h2_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/f9f2883e95af0153"
+    },
+    {
+      "arm": "B",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "1f982b7b0fe7d02a7a30ad65affaf1672d7c95adde00555b8ae627f3e9b7de14",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h2_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/e6b1bb8c0fb31f82"
+    },
+    {
+      "arm": "C",
+      "coordinate": "following_margin_s",
+      "evaluator_target_fingerprint": "1f982b7b0fe7d02a7a30ad65affaf1672d7c95adde00555b8ae627f3e9b7de14",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f3fd60a12749c483c592c0612e3160ab8d4bc86eed563a9015a2ab66aad9d725",
+        "e306ce0d95edd73e0171867596959f7c34cda4fcbedfd869c4e0247fed7f092e",
+        "f086935b6b24d98df45ae77bfc985ae637269e65e7dc72ae3017b961d04b1b8b"
+      ],
+      "public_config_sha256": "def64dbbefcc86e9d4a4f218d6edd4eab986da7fdf3796f9da77a067becf810b",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_h2_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/baad77e5e3008b6d"
+    },
+    {
+      "arm": "A",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "e3b9db1a745d21919a54f02b81dc874a7bdc4b4ed9db55788a5a010dbb2102ee",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v1_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/03c7007d91d45e25"
+    },
+    {
+      "arm": "B",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "e3b9db1a745d21919a54f02b81dc874a7bdc4b4ed9db55788a5a010dbb2102ee",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v1_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/0fef73bf5d3347eb"
+    },
+    {
+      "arm": "C",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "e3b9db1a745d21919a54f02b81dc874a7bdc4b4ed9db55788a5a010dbb2102ee",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v1_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/bdb8b50b2339647b"
+    },
+    {
+      "arm": "A",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "4e1a8b3b203deae2cefeed54e40188b8ed3af1345514049d3d3b6ed9486484d4",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v2_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/6a0934dcd7e26fb0"
+    },
+    {
+      "arm": "B",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "4e1a8b3b203deae2cefeed54e40188b8ed3af1345514049d3d3b6ed9486484d4",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v2_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/c2c1fbe00e2f6f86"
+    },
+    {
+      "arm": "C",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target_fingerprint": "4e1a8b3b203deae2cefeed54e40188b8ed3af1345514049d3d3b6ed9486484d4",
+      "historical_contexts": [],
+      "historical_target": false,
+      "phase_contexts": [
+        "f744b3772ea76d47b7e754efef28438a6055fcdd34cbd9366d2ec62d4cfbb7ec",
+        "7414779b1787c6592a1ff28809f64afcbbb8848e6b7b240d463a9c961ae92a6b",
+        "c87891dbcc7ccd53d583ed61b450b3895f7bf98d2fdcb5f65be8a8f90dff9559"
+      ],
+      "public_config_sha256": "62fc7448d5bbb8122e3de159c182ca25b1f00233113b2e8fb7957d624536675d",
+      "reserved_contexts": [],
+      "reserved_target": false,
+      "slot": "sc1_v2_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v1/98208888cc9e7e70"
+    }
+  ],
+  "source_tree_identity": "8bdb77b56e18570e602d233344e5465203b2a9275456ac831eadc8f141040e5a",
+  "status": "HOLD_NOT_DISPATCHABLE",
+  "workspace_root": "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT",
+  "workspace_root_occupied": false
+}

@@ -1,0 +1,56 @@
+{
+  "prepare_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_clarify_fresh.py prepare --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --plan runs/g6_clarify_fresh_v1/plan",
+  "run_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_clarify_fresh.py run --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --plan runs/g6_clarify_fresh_v1/plan --output runs/g6_clarify_fresh_v1/execution",
+  "summary": {
+    "clarification_status": {
+      "cleared": 1,
+      "not_needed": 1,
+      "still_ambiguous": 7
+    },
+    "directions": {
+      "better": 1,
+      "tie": 8
+    },
+    "dispositions": {
+      "ASK": {
+        "avoided_harm": 4,
+        "missed_benefit": 3,
+        "no_original_update": 1,
+        "retained": 1
+      },
+      "DEFER": {
+        "avoided_harm": 4,
+        "missed_benefit": 4,
+        "no_original_update": 1
+      }
+    },
+    "enrolled": 9,
+    "fresh_commits": 1,
+    "harmful_releases": 0,
+    "mean_complete_pair_delta": -0.0011842241332602847,
+    "observed_primary": 9,
+    "questions": 8,
+    "rescued": 1,
+    "unidentified": 0
+  },
+  "replication_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_clarify_fresh.py run --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --plan runs/g6_clarify_fresh_v1/plan --output /private/tmp/g6-clarify-fresh-20261129-reproduction-a",
+  "comparison_command": "diff -qr runs/g6_clarify_fresh_v1/execution /private/tmp/g6-clarify-fresh-20261129-reproduction-a",
+  "comparison_exit": 0,
+  "independent_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python docs/verification/20261129_g6_clarify_fresh_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --plan runs/g6_clarify_fresh_v1/plan --output runs/g6_clarify_fresh_v1/execution",
+  "independent_result": {
+    "checked": {
+      "answers": 216,
+      "arm_steps": 24300,
+      "frozen_windows": 72,
+      "reference_steps": 2700,
+      "replacement_queries": 8,
+      "rescued": 1
+    },
+    "paired_means": {
+      "ASK_minus_DEFER": -0.0011842241332602847,
+      "ASK_minus_DQ1": 0.005135983650036285,
+      "DEFER_minus_DQ1": 0.00632020778329657
+    }
+  },
+  "review": "Prospectively locked development instance test: ASK recovers one original beneficial change vs deferral; still misses three; worse mean vs DQ1. No statistical, formal or online-model claim."
+}

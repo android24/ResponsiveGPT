@@ -1,0 +1,19 @@
+{
+  "scope": "G6 same-gate reviewer ablation on existing development prefixes; no change of acceptance or scientific status",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "cf80f6b617f89ce51d82b54e39c73ccac0b34915a87bb6a608d30cb8d66b7a42",
+    "compare.py": "aa0f2702889305313d3919f6a045587cf3cfd1f3a29f472f87fd8e71bc6fefcb",
+    "comparison.html": "e9ffb94a0aebed3efda32e21c5c43c5b02c5daf457ac94c57cd984367c47952d",
+    "design.md": "71111a83d43f05ec4b181fdd2756529d7cc136296c199a2306e2e9fca142689f",
+    "r4-opportunities.json": "ceaa6923766dbeb5f8c1c753d93106ea2b979e4e27156c591f6cd3c24b1c8760",
+    "r4_opportunities.py": "978bd010e2248b6b00b43d2344fe9c6e6af4c49e94d56dcea715a01d866d9d8f",
+    "result-v2.json": "25e7ca091aea97fe811ea6f9b4096ff2e610f0ff24a71ebac0243371e2fbb9e3",
+    "result.json": "f0893c2873af504ee953da95ed6b7b8865216ba40347020e1bb67ef41113438b",
+    "tests.json": "22e6074db1d8b8f72cfc6196b846b135d768c303be4dded3fca88576b8ee6929",
+    "verification.json": "40b62970b83f86a087abf33325ef270df5fff2ed47d1202db3cecd36aa4c357a",
+    "verify.py": "d298927af7b808fcb37e0a376d5a379b8c197b4020d493809e3e74e85a7404fc"
+  },
+  "source_count": 223,
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

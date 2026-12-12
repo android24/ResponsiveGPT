@@ -1,0 +1,3 @@
+PASS: independent processes produced identical proposal.json bytes
+PASS: native reader refused budget proposal before slot or target access
+Expected CLI refusal: exit 1; Fixed offline budget review. No run, approval or provisioning mode.

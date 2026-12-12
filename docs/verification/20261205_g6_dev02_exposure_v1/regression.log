@@ -1,0 +1,12 @@
+test_cannot_open_or_list_reserved_inputs_or_network (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_duplicate_fingerprints_do_not_pad_the_denominator (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_frozen_input_reconciliation (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_missing_evaluator_input_is_not_silently_ignored (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_mutated_actual_frozen_state_is_not_hidden_by_unchanged_adapt_config (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_renamed_user_cannot_create_an_unseen_target (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+test_reserved_context_overlap_without_target_overlap (tests.test_g6_development_exposure_audit.ExposureAuditTests) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.158s
+
+OK

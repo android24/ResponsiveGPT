@@ -1,0 +1,64 @@
+{
+  "formal_N": null,
+  "independent_units": 0,
+  "no_outcome_or_feasibility_filter": true,
+  "prior": {
+    "ego_speed_mps": [
+      12.3,
+      20.2
+    ],
+    "gap_m": [
+      33.4,
+      66.1
+    ],
+    "lead_speed_mps": [
+      15.1,
+      21.2
+    ],
+    "previous_accel_mps2": [
+      0.0,
+      0.0
+    ]
+  },
+  "role": "DISCLOSED_ENGINEERING_FIXTURE_NOT_A_RESEARCH_SAMPLE",
+  "schema_version": "g6_cloud_adapt_frozen_development_v7:split",
+  "seed": null,
+  "target_prior": {
+    "comfort_jerk_mps3": [
+      0.5,
+      3.0
+    ],
+    "following_margin_s": [
+      1.0,
+      3.5
+    ],
+    "progress_speed_mps": [
+      10.0,
+      30.0
+    ]
+  },
+  "units": [
+    {
+      "adaptation_initial": {
+        "ego_speed_mps": 20.0,
+        "gap_m": 85.0,
+        "lead_speed_mps": 20.0,
+        "previous_accel_mps2": 0.0
+      },
+      "context_fingerprints": [
+        "e2303f1bb7735f1f0d0f1c6623192a09c0b51e479be94a25c8c80824b851cd12",
+        "7e60201104fd0e04d844f170735fe6a347ab9f361d1e529db02ad7fe3be508c4",
+        "ecc286fc008acf3d6c183ce517fea5567e711ad4575fa98f5416c255df51890d"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 20.0,
+        "gap_m": 85.0,
+        "lead_speed_mps": 20.0,
+        "previous_accel_mps2": 0.0
+      },
+      "target_fingerprint": "a32a642230af424a23c50832dbff1bdf94348f64875af703c55bb106fc940a8d",
+      "unit_id": "dev-cloud-r4-0001",
+      "user_id": "controlled-dev-cloud-r4-0001"
+    }
+  ]
+}

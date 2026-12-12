@@ -1,0 +1,31 @@
+{
+  "scope": "Read-only historical pre-commit headway warning diagnostic, not a new policy or independent validation.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "b2db4dc3be98d7e68c0c2602436d186fca9c63213c9083a593a16a3c91a3feb3",
+    "design.md": "2af6cf3f623b35dd0d1cbc97277349b48ecdaafbd388d7f04581b254c9354993",
+    "results.html": "5c521c57c5ceec6fd737899b9de4ee737f730c8c660033666694001085b53aee",
+    "tests.json": "1ff1327f749d420c3370dac456f83d8a072ba139e22bc154a6077e1776c6254b",
+    "verification.json": "25aa7a983cc3b505f80e545a64bd7c474421c9fa18f5dde2d6f980f8724e67f6",
+    "verify.py": "ba5ff63135d556d909335c54345510a54e1c5be25e71d10c679d3e4bcc2ad8d4"
+  },
+  "raw": {
+    "runs/g6_gap_warning_v1/packets.json": "6cdc0bb9eb23724959fc88ebee6d4cd2c1471ca316488e570d8c92ba6deb9e97",
+    "runs/g6_gap_warning_v1/predictions.json": "50455bb6160a75e2b3620b710326bc8b66dc3e044663b611e42d937f36264db3",
+    "runs/g6_gap_warning_v1/evaluation.json": "7205054eb40f84cdfb831455454d54dbd6d81e84912648e7bcb19afb4e488504"
+  },
+  "implementation": {
+    "scripts/audit_g6_gap_warning.py": "f46e9cdd25df689cc880322d1b3cb5644c95d4a844399c99498cfe1da3b4a704",
+    "tests/test_g6_gap_warning.py": "5112e23b426d20c89371212d08b58fde507e599e3265e6d10c6f3ca9bbc90c0d",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "local_inputs": {
+    "docs/verification/20261129_g6_dimension_query_v1/manifest.json": "e09534d09863dab79cef636f7d37d747c38c01d8c4d80bb9278e725bd2b60d94",
+    "docs/verification/20261129_g6_gap_warning_v1/design.md": "2af6cf3f623b35dd0d1cbc97277349b48ecdaafbd388d7f04581b254c9354993",
+    "runs/g6_dimension_query_v1/frames.jsonl.gz": "9295b14aebab588d5d5a0f041ec62c9d4e4771f79641be51fbdfabbc7bfdc59e",
+    "runs/g6_dimension_query_v1/results.json": "cd365a08d5b3cb60ae9f9b509a8cc0c70c46dc1c389feb9c3a5db3136bf5878a"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

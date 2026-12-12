@@ -1,0 +1,47 @@
+{
+  "held": [
+    "DEV-01",
+    "DEV-02",
+    "DEV-03",
+    "DEV-04",
+    "DEV-05",
+    "DEV-06",
+    "DEV-07"
+  ],
+  "empty_fields": [
+    "primary_metric_formula_direction",
+    "smallest_effect_delta_star_and_rationale",
+    "safety_margin_and_rationale",
+    "primary_comparisons_and_multiplicity",
+    "sample_size_and_independent_unit_rationale",
+    "missing_failure_exclusion_rules",
+    "model_and_generation_settings",
+    "max_model_requests",
+    "max_total_tokens",
+    "max_wall_time_seconds",
+    "split_manifest_path",
+    "run_manifest_path",
+    "source_data_kb_metric_hashes",
+    "holdout_sealed_at",
+    "formal_frozen_at"
+  ],
+  "changed_since_prior_pass": {
+    "src/responsivegpt/application/g6_cloud_contract.py": "efdf316a5cf7ed01ddcf9d50ef0723e97ae65ffb2823c1d5ecb0fecaee43f529",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "2660876827722025728c2d364f92cc0fcd0e31d6601072bd63c3d3d648a611a6",
+    "src/responsivegpt/interface/g6_cloud_development.py": "ca2cf13505574a9bb33e560c99453d388992d309626ed84a5ce68349f0af5fdf",
+    "tests/test_g6_r4_dispatch_budget.py": "84d30f037ae3e7227688d7f6d66ecb64ee83e64251b05d24574513886d720507"
+  },
+  "legacy_complete_pairs": {
+    "fixed_profile": 4,
+    "full_history_direct": 3,
+    "transparent_update": 2,
+    "respond_pattern_plus_transparent": 5
+  },
+  "fixed_minus_full": 0.0008446010332282677,
+  "write_allow_minus_block": {
+    "high:limited": -0.012371,
+    "high:room": -0.116479,
+    "low:limited": 0.005864,
+    "low:room": 0.106943
+  }
+}

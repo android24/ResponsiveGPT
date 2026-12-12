@@ -1,0 +1,14 @@
+{
+  "review": "DESIGN_PARTIAL_NOT_A_RUN_GATE",
+  "parent_design_sha256": "2a4c33cbef47ec53bba85799abdcb2726ea256a9e7ff1aedaa314441323a736e",
+  "commands": [
+    ["python3 scripts/check_route_acceptance.py", "exit 0; G6 IN_PROGRESS; G7 NOT_STARTED"],
+    ["python3 scripts/check_route_acceptance.py --before G6", "exit 0; dependency and registry checks PASS"],
+    ["shasum -a 256 -c docs/plans/20261205_g6_conflict_feedback_design_v1/SHA256SUMS", "exit 0; six parent files unchanged"],
+    ["python3 -B docs/plans/20261205_g6_conflict_feedback_design_v1/design_check.py", "exit 0; 16 symbolic cases only"],
+    ["python3 -B docs/plans/20261205_g6_conflict_menu_feasibility_v1/design_check.py", "exit 0; one-step bound 6/25, tick speed gain 1664641/1953125 and travel gain 8876741/19531250"],
+    ["python3 -B -m unittest discover -s docs/plans/20261205_g6_conflict_menu_feasibility_v1 -p test_design.py -v","exit 0; 8 static tests"]
+  ],
+  "limits": "Exact arithmetic on coefficients and abstract affine forms. No physical initial state, sampled menu, model or simulator call, historical slot trajectory, test-pool read, measured opportunity frequency, implementation qualification or new scientific outcome.",
+  "decision": "Wide-gap conflicts are possible in the mathematical observation domain. Calibration and probe within this family confound retained dimension with slower/faster action. Do not start a transfer study on this certificate."
+}

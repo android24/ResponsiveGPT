@@ -1,0 +1,43 @@
+{
+  "budget": {
+    "batch": {
+      "frames": 7200,
+      "local_attempts": 9600,
+      "slots": 8,
+      "synthetic_tokens": 24000000,
+      "wall_seconds": 7200
+    },
+    "cloud_calls": 0,
+    "paid_tokens": 0,
+    "parallel_slots": 1,
+    "per_slot": {
+      "local_attempts": 1200,
+      "synthetic_tokens": 3000000,
+      "wall_seconds": 900
+    },
+    "replacement_units": 0,
+    "retries": 0
+  },
+  "design": "8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+  "members": {
+    "scripts/review_g6_write_context_launch.py": "92035335ea6d1d0e10582d0b037844f7070ce0308f8499894cc54359ef841c7e",
+    "scripts/run_g6_commit_permission.py": "54f02fa1c107c36c84f3c16924aee1215729760a143c082161fbcee94c4f9dde",
+    "scripts/run_g6_write_context.py": "b2f0f3cc7745e26e6792b92d987abbeaed38852bd3d65673c2eed8dccf397cb1"
+  },
+  "qualification": {
+    "artifacts/launcher-qa/write-context-v1/batch.json": "e4ea7d07b9436cb54d7f0ca36cb486e2d54ed46319d72250c6f55c0ffd192167",
+    "artifacts/launcher-qa/write-context-v1/s01-review.json": "374546c58466941a8cbd7b807482728a475a56d01f549a0d63b52714a58b6784",
+    "artifacts/launcher-qa/write-context-v1/s02-review.json": "51879e513774d4215ebfce6bfcdb72704fdc21374b7b2ebb826d2d060906ea39",
+    "artifacts/launcher-qa/write-context-v1/s03-review.json": "f2fcb0f4d6502e6e7ea859cdad315bf957b5a5bc98f5a7abf290516c71a870ac",
+    "artifacts/launcher-qa/write-context-v1/s04-review.json": "3fc23a066d4d9b3b2e3ad0926bfae5d11b21d4edd3e3f3c9a41f48f411254d56",
+    "artifacts/launcher-qa/write-context-v1/s05-review.json": "f9290535b657136112de000b9bcc22eb3205fc263cf8c66b790cdbe267cbedc5",
+    "artifacts/launcher-qa/write-context-v1/s06-review.json": "65746118f3463994ca2d7ccd205103e3e441fc400dbf7f81250e9b423fe40ad4",
+    "artifacts/launcher-qa/write-context-v1/s07-review.json": "bd68cc32a0b18e838575d438822b7f79a67d31d03e389fead2914cebeabed22b",
+    "artifacts/launcher-qa/write-context-v1/s08-review.json": "6d1719d3a41466968f1f6c867656f476d5077036b541b9946cce0295be638dfd",
+    "artifacts/launcher-qa/write-context-v1/start.json": "6fb2f11c225a54a2f9c5a6a32802f0a297f9e45d65d91fe31258eeadfa9d9ec8",
+    "docs/verification/20261205_g6_write_context_launch_v1/checks.json": "7da97d145e3bc8d9e12e408ec7558211c3e45dd0c1a72a7081a6963d7ee1680e",
+    "tests/test_g6_write_context_launch.py": "586d279208be57a17e406cb2eda499a41338750d7013b3d886b0acf25ce9b432"
+  },
+  "root": "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/runs/g6_write_context_dev_v1",
+  "status": "ADMITTED_NOT_AUTHORIZED"
+}

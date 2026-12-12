@@ -1,0 +1,27 @@
+{
+  "kind": "read_only_postmortem_no_acceptance_change",
+  "batch": "g6_dev05_fb4efeb1_01",
+  "plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+  "actual_commands": [
+    "/opt/anaconda3/bin/python -I -B docs/verification/20261211_g6_dev05_tls_diag_v1/probe.py",
+    "/opt/anaconda3/bin/python -I -B docs/verification/20261211_g6_dev05_tls_diag_v1/read_incident.py",
+    "python3 scripts/check_route_acceptance.py"
+  ],
+  "incident_reader_reproduced": true,
+  "probe_http_requests": 0,
+  "probe_model_requests": 0,
+  "experiment_restarted": false,
+  "timeout_changed": false,
+  "scientific_claims": "NOT_EVALUATED",
+  "sha256": {
+    "docs/verification/20261211_g6_dev05_tls_diag_v1/read_incident.py": "b1dc8682b9e3b7916477b179ef870b155c54ef82e9597c0ce00f8360ee14df36",
+    "docs/verification/20261211_g6_dev05_tls_diag_v1/incident.json": "314f8d91629c9f50a400183826a5927a71f3ea32ae5950797440ad67669e1c76",
+    "docs/verification/20261211_g6_dev05_tls_diag_v1/probe.py": "c87bafa7dc219f4cc51e51a9337bfc0ec9cd2b118024284c7e1fb196ef73af2d",
+    "docs/verification/20261211_g6_dev05_tls_diag_v1/host-probe.json": "2b133d5870e176d97e1941c226f10a43639ea0e9294b131671ec5d2eb15a6d11",
+    "docs/verification/20261211_g6_dev05_tls_diag_v1/diagnosis.md": "05fea1549758517f7b20a2684b58d6cc3d409ad658a129c33b3232cd42cca3b7",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "6ff8c33c718ba3dea349e7278e44ad8fecb9bae6df8e9d1e2dea8e1c1c2e7735",
+    "src/responsivegpt/application/g6_transport_observer.py": "cddaa7f7166f144159037e2c8c4e9c303b738cbb74df5deb35143f98f09cf687",
+    "src/responsivegpt/application/g6_cloud_contract.py": "27eb31427336e75085b0be3f3b9677e46279023659796af6a02a9b16b12bffd8",
+    "scripts/g6_presend_transport.py": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b"
+  }
+}

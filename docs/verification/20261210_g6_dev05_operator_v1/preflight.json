@@ -1,0 +1,78 @@
+[
+  {
+    "command": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --env-file '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env'",
+    "context": "worktree",
+    "exit_code": 0,
+    "stdout": {
+      "plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+      "model": "gpt-5.2",
+      "limits": {
+        "slots": 10,
+        "parallel_slots": 1,
+        "attempts": 6000,
+        "tokens": 20000000,
+        "seconds": 18000
+      },
+      "public_keys": "MATCH",
+      "host": {
+        "power": "PASS",
+        "runtime": "PASS",
+        "model_binding": "PASS"
+      },
+      "started": false,
+      "status": "PUBLIC_PLAN_ONLY"
+    }
+  },
+  {
+    "command": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --probe --env-file '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env'",
+    "context": "network-restricted sandbox",
+    "exit_code": 2,
+    "stdout": {
+      "plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+      "model": "gpt-5.2",
+      "limits": {
+        "slots": 10,
+        "parallel_slots": 1,
+        "attempts": 6000,
+        "tokens": 20000000,
+        "seconds": 18000
+      },
+      "public_keys": "MATCH",
+      "host": {
+        "power": "PASS",
+        "runtime": "PASS",
+        "model_binding": "PASS",
+        "embedding_inventory": "ConnectionError",
+        "gateway_head": "PermissionError"
+      },
+      "started": false,
+      "status": "HOST_BLOCKED"
+    }
+  },
+  {
+    "command": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --probe --env-file '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env'",
+    "context": "host, read-only probe",
+    "exit_code": 0,
+    "stdout": {
+      "plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+      "model": "gpt-5.2",
+      "limits": {
+        "slots": 10,
+        "parallel_slots": 1,
+        "attempts": 6000,
+        "tokens": 20000000,
+        "seconds": 18000
+      },
+      "public_keys": "MATCH",
+      "host": {
+        "power": "PASS",
+        "runtime": "PASS",
+        "model_binding": "PASS",
+        "embedding_inventory": "PASS",
+        "gateway_head": "PASS"
+      },
+      "started": false,
+      "status": "PUBLIC_PLAN_ONLY"
+    }
+  }
+]

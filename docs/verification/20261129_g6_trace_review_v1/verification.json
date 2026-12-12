@@ -1,0 +1,13 @@
+{
+  "repeated_report_identical": true,
+  "negative_checks": 3,
+  "socket_calls": 0,
+  "gates": {
+    "route": "PASS",
+    "enter_G6": "PASS",
+    "enter_G7": "FAIL"
+  },
+  "g7_reason": [
+    "Cannot enter G7: prerequisite not PASS: G6"
+  ]
+}

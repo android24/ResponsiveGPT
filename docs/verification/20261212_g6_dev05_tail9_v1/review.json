@@ -1,0 +1,111 @@
+{
+  "scope": "G6 development only. A prospective single-use supplementary release on the original two simulated units; not a resumed study or nine new independent units. Original 0/10 and its MoneyHold remain terminal.",
+  "operator": "./scripts/run_g6.sh",
+  "public_plan_sha256": "de3e7cee747e4fd3a693aed157e3849aef34c6afc82c407ea566e3ec0e165374",
+  "grant": "Separate plan-bound owner grant, release purpose and signature domain. Fixed output directory. Slots 2-10 only. 4+5 unit schedule; at most 5400 attempts, 18M tokens, 16200 seconds, USD 166.97 batch cap. Unknown charge in parent not settled, retried, deleted or counted as savings.",
+  "dev01_requalification": {
+    "old_sdk_sha256": "b07b5c6241b21085bb458d1200d338f9416209e1e3ac741696d25fee38c3133d",
+    "updated_sdk_sha256": "6a189470858f8a58aaa707dd50ad36f628ef6d5fe27130cc1a3c5a009174eb98",
+    "scope": "Existing DEV-01 disclosed fairness only; no new scientific result. Replayed archived five methods/4500 frames and matrix, DEV-02 public exclusions and DEV-03 pinned scores. Legacy SDK and owner tests checked. Gate previously failed on the changed SDK pin; rebound only its active DEV-01 code reference after these rechecks."
+  },
+  "commands": [
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 docs/verification/20261209_g6_dev05_live_slot_v2/requalify.py tests/test_g6_sdk_release.py tests/test_g6_dev05_owner_setup.py tests/test_g6_dev05_native_routing_v2.py tests/test_g6_native_spend_path.py --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/compat.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_sdk_release.py --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/sdk-host.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_followup.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/tail.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_followup.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim tests/test_g6_dev05_operator.py tests/test_g6_dev05_run_credentials.py tests/test_g6_dev05_production_handoff.py -k 'not operator_to_supervisor' --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/tail-final.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_followup.py::test_separate_signed_scope --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/signed.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_production_handoff.py --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/handoff-host.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_live.py tests/test_g6_dev05_operator.py::test_operator_to_supervisor --junitxml=docs/verification/20261212_g6_dev05_tail9_v1/original.xml",
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --env-file \"$HOME/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env\"",
+    "python3 scripts/check_route_acceptance.py --before G6",
+    "python3 scripts/check_route_acceptance.py",
+    "git diff --check"
+  ],
+  "test_history": "First synthetic tail run failed at evaluator enrollment because a five-hour assertion still applied; retained tail.xml. Evaluator now compares with window from verified execution manifest. Sandbox PID checks in SDK and production handoff returned EPERM; suites rerun on host with synthetic peers. Supervisors still require live power/identity in production.",
+  "real_calls": 0,
+  "real_signatures_created": 0,
+  "actual_spend_usd": 0,
+  "research_pairs_added": 0,
+  "status": "DEV-05 HOLD; G7 not started.",
+  "observed": {
+    "handoff-host.xml": {
+      "tests": "14",
+      "errors": "0",
+      "failures": "0"
+    },
+    "signed.xml": {
+      "tests": "1",
+      "errors": "0",
+      "failures": "0"
+    },
+    "original.xml": {
+      "tests": "10",
+      "errors": "0",
+      "failures": "0"
+    },
+    "sdk-host.xml": {
+      "tests": "17",
+      "errors": "0",
+      "failures": "0"
+    },
+    "tail-final.xml": {
+      "tests": "61",
+      "errors": "14",
+      "failures": "0"
+    },
+    "test_serial_tail[True]": {
+      "status": "STOPPED",
+      "slots": 9,
+      "completed": 0,
+      "frames": 0,
+      "frozen": 0,
+      "unsettled": 1,
+      "attempts": 8,
+      "elapsed": 4.527082916989457
+    },
+    "test_serial_tail[False]": {
+      "status": "COMPLETED",
+      "slots": 9,
+      "completed": 9,
+      "frames": 8100,
+      "frozen": 2700,
+      "unsettled": 0,
+      "attempts": 4135,
+      "elapsed": 239.17055783397518
+    },
+    "tail.xml": {
+      "tests": "21",
+      "errors": "0",
+      "failures": "2"
+    },
+    "compat.xml": {
+      "tests": "110",
+      "errors": "0",
+      "failures": "10"
+    }
+  },
+  "sha256": {
+    "src/responsivegpt/application/g6_dev05_live.py": "0e74b50382923b6f258cdabfbf52fe2e843413930f43d1e6af181e556bdc8e7d",
+    "src/responsivegpt/application/g6_dev05_followup.py": "523b9833ae2cb8fe07972b463bd558c14a5f4b9edf85266e59c8e0e23a2b90b7",
+    "src/responsivegpt/application/g6_sdk_release.py": "6a189470858f8a58aaa707dd50ad36f628ef6d5fe27130cc1a3c5a009174eb98",
+    "src/responsivegpt/interface/g6_dev05_batch.py": "0d96fabfbfcbd37412a4478d907fd51e7c2e41e89dd0960a4884104bda83b8a9",
+    "src/responsivegpt/interface/g6_dev05_operator.py": "de96f64ad635988cfd992191b8a3625b28f9209e176efc5b3990b6db258326eb",
+    "scripts/inspect_g6_dev05_unstarted.py": "d33c7a9916177937b6edf7b5adf2dbae9d3876e1e4bc5785ef2d2d3fa0279a81",
+    "scripts/provision_g6_dev05_money.py": "7c238e57048d2b9351ed1477692e7823f5385a1220e281e9c71171763f24bdc9",
+    "scripts/g6_dev05_production_handoff.py": "b968cc66bbdaff49ef577b3ec4c894be813f21c5a3053b0a7e975d068b187a55",
+    "tests/test_g6_dev05_followup.py": "07736878cfafbb470c44cb5d6d33d389b1f53fa857f2732d70909f8bd72e14e4",
+    "tests/fixtures/g6_dev05_stopped_public/batch-started.json": "75cf6f68f9692ca0f72da4ab847d4b346b98d1ab70a859f38d68e9d6cda6f36b",
+    "tests/fixtures/g6_dev05_stopped_public/batch-status.json": "79fea0d33c9a10d438f8974087c6f41eaad8224b336302d9b626189881b8e650",
+    "tests/fixtures/g6_dev05_stopped_public/development-plan.json": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+    "docs/plans/20261212_g6_dev05_unstarted_nine/slots.json": "587757b91339bb5a2dc02446edfa8f3e78df9d22decbef5e3298a024a9bc2836",
+    "docs/plans/20261212_g6_dev05_unstarted_nine/supplement.md": "6c2d1ce01d9891bfeb2a2de2c4b21fe0300b74f0c09e80a362b9b4a1964d8eb8",
+    "docs/verification/20261212_g6_dev05_tail9_v1/compat.xml": "67d0f629aa59a8740d3ed7322186aa618d31539f5db2322a679dc14c36daaabe",
+    "docs/verification/20261212_g6_dev05_tail9_v1/handoff-host.xml": "27c9f80374398abd3c00b6c4534f0be011510aceff3a67bb8b49b51675af1ab7",
+    "docs/verification/20261212_g6_dev05_tail9_v1/original.xml": "a7eeb38df5ee5b700811c62d34ee2359a32a27d7a0d612721176756563ad28f1",
+    "docs/verification/20261212_g6_dev05_tail9_v1/sdk-host.xml": "6b652a060d53f5bf7720743add2299913e92c6c2de61632470007704c2c56493",
+    "docs/verification/20261212_g6_dev05_tail9_v1/signed.xml": "9f50ed38269431b3d63d8640434df34ba7902ea3be4b640506aa91c6b5c7a438",
+    "docs/verification/20261212_g6_dev05_tail9_v1/tail-final.xml": "4e8601737d65814265007beb5b7fbd9006724b73eb928a3cee09e47a7742cf8f",
+    "docs/verification/20261212_g6_dev05_tail9_v1/tail.xml": "bc97d59874e0fa6e4608c74565be6f3fb114fb460f8e3a3e31737ddacbc77d85",
+    "docs/verification/20261212_g6_dev05_tail9_v1/preview.json": "404a06d6ce2ab639bd4d61a809f314675bd3daf7b3b7c8d515ee2dcd0b7e1b01"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "model_calls": 0,
+  "research_slots": 0,
+  "runs": [
+    {
+      "roles": [
+        {
+          "identity_hash": "8ad447193d6758cc651bdbc965ce430e75791af994ee29c49861077fa3969d5c",
+          "pid": 5869,
+          "policy": "abd325025e80f99f1cc6237efa14955a4a6f91bfd23466646944b0d1c1659a4f",
+          "receipt": "8226e6d02a1a9eb91dc9742941f768a28b6b8115a3001b2d42a6b4055f78caf8",
+          "release": "ae0f87d38c37b4c8b1a7d2aa50fad6c574fc76312d6d766d0e87fa76d2613380",
+          "role": "fast",
+          "run_id": "2aa359ebcb284ae4b5e0dc54ee9ddc0e"
+        },
+        {
+          "identity_hash": "8ad447193d6758cc651bdbc965ce430e75791af994ee29c49861077fa3969d5c",
+          "pid": 5912,
+          "policy": "abd325025e80f99f1cc6237efa14955a4a6f91bfd23466646944b0d1c1659a4f",
+          "receipt": "8226e6d02a1a9eb91dc9742941f768a28b6b8115a3001b2d42a6b4055f78caf8",
+          "release": "ae0f87d38c37b4c8b1a7d2aa50fad6c574fc76312d6d766d0e87fa76d2613380",
+          "role": "slow",
+          "run_id": "2aa359ebcb284ae4b5e0dc54ee9ddc0e"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "failure_stage": "verify_slow",
+      "reason": "TimeoutError",
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "status": "HANDOFF_STOPPED"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scope": "ENGINEERING_HANDOFF_ONLY"
+}

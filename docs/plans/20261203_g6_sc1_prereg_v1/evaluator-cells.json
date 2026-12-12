@@ -1,0 +1,10 @@
+{
+  "visibility": "scorer and controlled responder only; never pass cell IDs, run IDs, paths, or this object to controller, prompt, cache or direction comparator",
+  "target_order": ["following_margin_s", "comfort_jerk_mps3", "progress_speed_mps"],
+  "cells": [
+    {"cell":"h1","context":"H","target":[1.55,2.0,19.0],"expected_p1_sign":-1,"slots":["sc1_h1_a","sc1_h1_b","sc1_h1_c"]},
+    {"cell":"h2","context":"H","target":[2.45,2.0,19.0],"expected_p1_sign":1,"slots":["sc1_h2_a","sc1_h2_b","sc1_h2_c"]},
+    {"cell":"v1","context":"V","target":[2.4,2.0,20.0],"expected_p1_sign":-1,"slots":["sc1_v1_a","sc1_v1_b","sc1_v1_c"]},
+    {"cell":"v2","context":"V","target":[2.4,2.0,25.0],"expected_p1_sign":1,"slots":["sc1_v2_a","sc1_v2_b","sc1_v2_c"]}
+  ]
+}

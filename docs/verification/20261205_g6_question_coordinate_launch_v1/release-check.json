@@ -1,0 +1,13 @@
+{
+  "seal": {
+    "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py seal",
+    "exit_code": 0,
+    "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\nADMITTED_NOT_AUTHORIZED 5b5aa9e04a270391e7a4c4406193320c5054c6218778aaf2e6afc94569a060a2\n"
+  },
+  "release_check": {
+    "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py check --release-sha256 5b5aa9e04a270391e7a4c4406193320c5054c6218778aaf2e6afc94569a060a2",
+    "exit_code": 0,
+    "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\nRelease verified; no dispatch\n"
+  },
+  "registered_runs": 0
+}

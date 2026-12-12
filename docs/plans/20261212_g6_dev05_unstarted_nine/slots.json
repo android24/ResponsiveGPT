@@ -1,0 +1,70 @@
+{
+  "kind": "dev05_untouched_slot_inventory_v1",
+  "dispatchable": false,
+  "source_batch": "g6_dev05_fb4efeb1_01",
+  "source_sha256": {
+    "development-plan.json": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+    "batch-started.json": "75cf6f68f9692ca0f72da4ab847d4b346b98d1ab70a859f38d68e9d6cda6f36b",
+    "batch-status.json": "79fea0d33c9a10d438f8974087c6f41eaad8224b336302d9b626189881b8e650"
+  },
+  "source_status": "STOPPED",
+  "excluded_failed_slot": "dev05-offline-20261206-01__fixed_profile",
+  "preserved_unresolved_requests": 1,
+  "preserved_reserved_nano_usd": 59570000,
+  "slots": [
+    {
+      "source_position": 2,
+      "unit": "dev05-offline-20261206-01",
+      "arm": "full_history_direct",
+      "slot_id": "dev05-offline-20261206-01__full_history_direct"
+    },
+    {
+      "source_position": 3,
+      "unit": "dev05-offline-20261206-01",
+      "arm": "transparent_update",
+      "slot_id": "dev05-offline-20261206-01__transparent_update"
+    },
+    {
+      "source_position": 4,
+      "unit": "dev05-offline-20261206-01",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent"
+    },
+    {
+      "source_position": 5,
+      "unit": "dev05-offline-20261206-01",
+      "arm": "full",
+      "slot_id": "dev05-offline-20261206-01__full"
+    },
+    {
+      "source_position": 6,
+      "unit": "dev05-offline-20261206-02",
+      "arm": "fixed_profile",
+      "slot_id": "dev05-offline-20261206-02__fixed_profile"
+    },
+    {
+      "source_position": 7,
+      "unit": "dev05-offline-20261206-02",
+      "arm": "full_history_direct",
+      "slot_id": "dev05-offline-20261206-02__full_history_direct"
+    },
+    {
+      "source_position": 8,
+      "unit": "dev05-offline-20261206-02",
+      "arm": "transparent_update",
+      "slot_id": "dev05-offline-20261206-02__transparent_update"
+    },
+    {
+      "source_position": 9,
+      "unit": "dev05-offline-20261206-02",
+      "arm": "respond_pattern_plus_transparent",
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent"
+    },
+    {
+      "source_position": 10,
+      "unit": "dev05-offline-20261206-02",
+      "arm": "full",
+      "slot_id": "dev05-offline-20261206-02__full"
+    }
+  ]
+}

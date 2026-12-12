@@ -1,0 +1,49 @@
+..........................................................F.          [100%]
+=================================== FAILURES ===================================
+_____________ BudgetTests.test_only_versioned_new_path_is_released _____________
+
+self = <test_g6_r4_dispatch_budget.BudgetTests testMethod=test_only_versioned_new_path_is_released>
+
+    def test_only_versioned_new_path_is_released(self):
+        root=Path(contract.ROOT)
+        # The consumed dispatch plan predates the four-unstarted entry. Audit
+        # its archived policy, but do not accept its old code hash for execution.
+        with self.assertRaisesRegex(PermissionError,"source identity drift"):
+            contract.validate_plan(root/second.DISPATCH_DEST)
+>       new=contract.validate_plan(root/second.DISPATCH_DEST,check_sources=False)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_g6_r4_dispatch_budget.py:28: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/responsivegpt/application/g6_cloud_contract.py:366: in validate_plan
+    if sha(pool_manifest)!=plan['holdout_manifest']['sha256'] or exposure['holdout_manifest']!=plan['holdout_manifest']:raise PermissionError('Unused pool provenance drift')
+       ^^^^^^^^^^^^^^^^^^
+src/responsivegpt/application/g6_cloud_contract.py:46: in sha
+    def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/pathlib.py:1019: in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.12/pathlib.py:1013: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/g6_dev05_native_factory_fixture.py:25: in guard
+    review.guard(event,args)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+event = 'open'
+args = ('/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261108_g6_holdout_pool_v1/manifest.json', 'r', 16777216)
+
+    def guard(event, args):
+        if event.startswith(("socket.", "subprocess.")):
+            raise PermissionError("no network or subprocesses in this audit")
+        if event in ("open", "os.scandir") and isinstance(args[0], (bytes, str, os.PathLike)):
+            p = Path(os.fsdecode(args[0]))
+            if RESERVED in p.parts or p.name.startswith(".env"):
+>               raise PermissionError("protected path")
+E               PermissionError: protected path
+
+scripts/audit_g6_development_exposure.py:48: PermissionError
+=========================== short test summary info ============================
+FAILED tests/test_g6_r4_dispatch_budget.py::BudgetTests::test_only_versioned_new_path_is_released
+1 failed, 59 passed, 3 subtests passed in 1.07s

@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-12-08T07:43:52+08:00",
+  "criterion": "DEV-05",
+  "engineering": "PASS_ONE_SHOT_FIRST_SLOT_PREDISPATCH_TEST_TRUST_ONLY",
+  "result": "HOLD",
+  "pilot": "NO_GO_NO_DISPATCH",
+  "formal_N": null,
+  "distinct_regression_tests": 78,
+  "new_supervisor_tests": 12,
+  "staged_scenarios": 7,
+  "stopped_scenarios": 6,
+  "before_claim_rejections": 5,
+  "later_slots_started": 0,
+  "new_research_slots": 0,
+  "external_requests": 0,
+  "new_qualified_pairs": 0,
+  "science": "NOT_EVALUATED",
+  "next_action": "The one-shot first-slot pre-dispatch supervisor is engineering-qualified with test trust. Do not repeat fixtures or consume the evaluation batch. Keep NO_GO: resolve the deployment/public trust and externally signed batch-scoped release plus attested funding and a new registered contiguous five-hour interval before considering a separately authorized execution-capable path. A readiness permit or receipt cannot start a study. No new research or G7."
+}

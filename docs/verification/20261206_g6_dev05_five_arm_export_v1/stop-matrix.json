@@ -1,0 +1,164 @@
+{
+  "declared_arms": 5,
+  "external_requests": 0,
+  "research_slots": 0,
+  "rows": [
+    {
+      "arm": "fixed_profile",
+      "evaluation_context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "frozen_frames": 300,
+      "loss": 0.14616885400532892,
+      "online_scores_replayed": 58,
+      "policy": {
+        "arm": "fixed_profile",
+        "direct_history_requests": 0,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 0,
+        "pattern_matches": 0,
+        "pattern_views": 0,
+        "profile_version": 0,
+        "run_id": "d4c62d1f95af439e97aa8760e260878b",
+        "slow_preference_tasks": 0
+      },
+      "qualified": true,
+      "run_id": "d4c62d1f95af439e97aa8760e260878b",
+      "shared_settings": "3142b33ed79b31017a38b5b0e9a5dc5ef8dd175a73b12dd713f666815137856e",
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "source_frames": 900,
+      "status": "observed",
+      "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "terminal": "COMPLETED",
+      "windows": [
+        {
+          "loss": 0.11801898544566268,
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "loss": 0.17431872256499517,
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "full_history_direct",
+      "loss": null,
+      "native_status": null,
+      "qualified": false,
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "source_frames": null,
+      "terminal": "FAILED",
+      "windows": [
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "transparent_update",
+      "loss": null,
+      "native_status": null,
+      "qualified": false,
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "source_frames": null,
+      "terminal": "NOT_STARTED_BATCH_STOP",
+      "windows": [
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "loss": null,
+      "native_status": null,
+      "qualified": false,
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "source_frames": null,
+      "terminal": "NOT_STARTED_BATCH_STOP",
+      "windows": [
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "full",
+      "loss": null,
+      "native_status": null,
+      "qualified": false,
+      "slot": "dev05-offline-20261206-01__full",
+      "source_frames": null,
+      "terminal": "NOT_STARTED_BATCH_STOP",
+      "windows": [
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "loss": null,
+          "status": "unavailable",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "scope": "first_disclosed_unit_engineering_only",
+  "verified_arms": 1
+}

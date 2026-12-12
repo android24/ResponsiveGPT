@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-06T20:57:06+08:00",
+  "controls": [
+    "fixed_profile",
+    "full_history_direct",
+    "transparent_update",
+    "respond_pattern_plus_transparent"
+  ],
+  "cost": {
+    "current_signed_cap_in_reviewed_records": null,
+    "historical_display_scenario_usd": "176.2516",
+    "live_coverage_verified": false,
+    "preferred_caps_usd": {
+      "entire_pilot": "185.53",
+      "per_slot": "18.56",
+      "per_unit": "92.77"
+    }
+  },
+  "decision": "HOLD_NO_DISPATCH",
+  "descriptive_sd_by_control": {
+    "fixed_profile": null,
+    "full_history_direct": null,
+    "respond_pattern_plus_transparent": null,
+    "transparent_update": null
+  },
+  "design_units": 2,
+  "fixture": {
+    "fully_scored_disclosed_units": 1,
+    "observed_windows": 10,
+    "second_unit": "transport only",
+    "signed_evaluator_receipts": 10
+  },
+  "formal_N": null,
+  "gates": {
+    "contiguous_window": "INSUFFICIENT",
+    "design_and_draw": "READY_FOR_DEVELOPMENT_ONLY",
+    "ordinary_research_entry": "BLOCKED",
+    "production_manifest_release_and_funding": "NOT_EVIDENCED",
+    "prospective_evaluator_binding": "NOT_VERIFIED",
+    "stop_and_safety_rules": "PRESPECIFIED"
+  },
+  "machine": {
+    "remaining_s_at_review": 5517,
+    "required_s": 18000,
+    "window_end": "2026-12-06T22:29:03+08:00"
+  },
+  "matched_slots": 10,
+  "observed_new_pairs_by_control": {
+    "fixed_profile": 0,
+    "full_history_direct": 0,
+    "respond_pattern_plus_transparent": 0,
+    "transparent_update": 0
+  },
+  "paid_requests": 0,
+  "redraws": 0,
+  "refused_slots": 10,
+  "research_slots_started": 0,
+  "scientific_support": "NOT_EVALUATED",
+  "scope": "C1 development; public evidence only"
+}

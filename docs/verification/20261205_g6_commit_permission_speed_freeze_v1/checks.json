@@ -1,0 +1,26 @@
+{
+  "scope": "prelaunch only, no registered run",
+  "manifest_sha256": "965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31",
+  "checks": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest tests.test_g6_commit_permission_plan tests.test_g6_persistent_write_contrast tests.test_g6_sc1_admission -v",
+      "exit_code": 0,
+      "output": "test_equal_window_weight_and_sign_not_gated_by_performance (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_equal_window_weight_and_sign_not_gated_by_performance) ... ok\ntest_exclusive_freeze_digest_drift_and_occupied_output (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_exclusive_freeze_digest_drift_and_occupied_output) ... ok\ntest_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain) ... ok\ntest_missing_not_zero_wrong_owner_or_nonfinite_invalid (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_missing_not_zero_wrong_owner_or_nonfinite_invalid) ... ok\ntest_nonactivation_wrong_direction_and_off_axis_remain_observed (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_nonactivation_wrong_direction_and_off_axis_remain_observed) ... ok\ntest_read_only_known_fixture_not_used_for_selection (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_read_only_known_fixture_not_used_for_selection) ... ok\ntest_selection_only_rejects_collision_and_keeps_pair_symmetric (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_selection_only_rejects_collision_and_keeps_pair_symmetric) ... ok\ntest_at_parameter_limit_does_not_manufacture_would_write (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_at_parameter_limit_does_not_manufacture_would_write) ... ok\ntest_atomic_rollback_before_receipt (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_atomic_rollback_before_receipt) ... ok\ntest_block_only_validated_write_and_consume_once (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_block_only_validated_write_and_consume_once) ... ok\ntest_cloud_resume_and_bad_arm_refused_before_allocating_run (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_cloud_resume_and_bad_arm_refused_before_allocating_run) ... ok\ntest_temporary_intent_and_zero_feedback_unchanged (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_temporary_intent_and_zero_feedback_unchanged) ... ok\ntest_context_reuse_alone_blocks_and_target_reuse_alone_blocks (tests.test_g6_sc1_admission.AdmissionTests.test_context_reuse_alone_blocks_and_target_reuse_alone_blocks) ... ok\ntest_member_rejects_changed_bytes_and_alias (tests.test_g6_sc1_admission.AdmissionTests.test_member_rejects_changed_bytes_and_alias) ... ok\ntest_public_config_has_no_evaluator_or_slot_metadata (tests.test_g6_sc1_admission.AdmissionTests.test_public_config_has_no_evaluator_or_slot_metadata) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.051s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_commit_permission.py check --sha256 965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31 0/4 slots started\n"
+    },
+    {
+      "cmd": "test ! -e runs/g6_commit_permission_speed_v1",
+      "exit_code": 0,
+      "output": ""
+    }
+  ]
+}

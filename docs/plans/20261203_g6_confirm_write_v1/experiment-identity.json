@@ -1,0 +1,10 @@
+{
+  "protocol_sha256": "8ca970d8b3cdc518bba9ca6a452f1091278dce82dd52e47cfa0be5248c6fdb79",
+  "parent_sha256": "3f698803f8a81056a3496113328affae2f05c2466e43f6f4be6c80e4234fd53a",
+  "r4": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "source_reference": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "files": {
+    "write_gate.py": "375d58a29c21662d1ff8e6acfbf05cfc2d2a182c31bdc12c1ba2fad797dc0e18",
+    "experiment.py": "2422bdbf728fff51af67657b3c4d1063431c3971754a25b2aefb85c46d15a8fd"
+  }
+}

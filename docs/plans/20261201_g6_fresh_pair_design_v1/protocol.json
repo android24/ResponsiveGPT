@@ -1,0 +1,17 @@
+{
+  "scope": "G6_PRESEND_REAL_TECHNICAL_PAIR_V1_NOT_G7",
+  "unit_id": "dev-cloud-r4-presend-pair-0002",
+  "seed": "ResponsiveGPT|G6|presend-technical-pair-0002|20261201|first-draw",
+  "source_pair_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+  "source_terminal_manifest_sha256": "157158d01b9799d7f3a2c28ebec0e4e2a5a491ae38f9bc93bdb6c4a24b6c1102",
+  "protected_host_window_manifest_sha256": "e3d924f2d70fc47a064eafc1ff02b1fc68ca205b2d826d6b43b4e866ac836d5e",
+  "selection": "One independently seeded controlled target and adaptation/evaluation initial states, from the existing prior. Exclude all prior development and sealed holdout fingerprints including pair 0001. Use first draw only; abort on overlap, no feasibility or outcome filter or replacement.",
+  "arm_order": ["full", "fixed_profile"],
+  "matching": "One new simulated user in both arms. Same initial conditions, programs constant/brake_recover/pulse, native R4 candidate, safety constraints, model endpoints, controlled P1 feedback opportunities and per-arm caps. No feedback after frame 600; at most eight adaptation feedback items. Actions may change which feedback is delivered; compare actual counts.",
+  "frames_per_arm": {"adaptation": 600, "frozen": 300},
+  "caps_per_arm": {"attempts_including_local": 600, "ledger_tokens_including_reservations": 2000000, "wall_seconds": 1800, "local_dispatch_usd": 20},
+  "caps_pair": {"attempts_including_local": 1200, "ledger_tokens_including_reservations": 4000000, "wall_seconds": 3600, "local_dispatch_usd": 40, "parallel_slots": 1},
+  "operations": "Use existing GPT-5.2 + local nomic-embed-text, native temporary awake protections and both pre-send roles. Stop entire pair on first incomplete, invalid, unresolved, host, accounting or budget failure. No resume, replay, reorder or replacement. Preserve the old 841 frames and 11875-token reservation.",
+  "endpoint": "Technical pass requires both original per-slot acceptance checks. Report loss_fixed_profile minus loss_full only when both arms pass and both frozen scores are observed with both windows intact, 300 observed safety frames and no integrity errors. Positive is lower loss for Full. Otherwise no paired point estimate; retain each loss interval, censoring and observed safety denominator. Report profile versions and actual change from initialization, safety counts, costs and times separately. The result is one descriptive system comparison, not significance, isolated attribution to one component, or a formal G7 result.",
+  "data_and_consent": "Only the previously bound controlled observations, task/profile context and public evidence may reach the chat endpoint. Evaluator targets, raw trajectory files, account settings and paper remain local. Offline preparation confers no permission for preflight or inference. Require new explicit approval bound to exact plan digest and a new available 60-minute window. Local dispatch allowance is not a provider invoice cap."
+}

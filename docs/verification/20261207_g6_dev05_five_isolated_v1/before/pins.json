@@ -1,0 +1,25 @@
+[
+  {
+    "criterion_id": "DEV-01",
+    "notes": "Prior 1438 members and five study definitions unchanged. Five native arms on one disclosed fixture matched target, context, windows, resources and feedback opportunities; engineering only.",
+    "assessed_at": "2026-12-07T23:46:01+08:00",
+    "result": "PASS",
+    "pins": {
+      "scripts/g6_dev05_sdk_supervisor.py": "7369a22696289e636e7121aff21eaa2d5a8c4822d2d19b13e1ec652eb53b1c26",
+      "tests/g6_disclosed_five_arm.py": "fcfb65e96d83b9083dc69d067a6aa20033f3ae7bed02d0b4e639ee4f1f7a45bc"
+    }
+  },
+  {
+    "criterion_id": "DEV-05",
+    "notes": "HOLD. Matched public fixed/full native runs demonstrate a feedback-to-action transition; no independent research units or production admission.",
+    "assessed_at": "2026-12-07T23:46:01+08:00",
+    "result": "HOLD",
+    "pins": {
+      "scripts/report_g6_dev05_adaptive_entry.py": "a230d05f33b4eec5d9806a60e762c0207343f92fed73412993c410eaa2358830",
+      "tests/test_g6_dev05_adaptive_entry.py": "66fa67b91590cec49b3414f0b952daf1d769c4954c2ee21225eb7e4e15e0698f",
+      "scripts/g6_dev05_research_entry.py": "254d1b6f9f2baaa0c34ef4746138abc293d057981e2c67a5c1ef6711ac1adff1",
+      "scripts/g6_dev05_sdk_supervisor.py": "7369a22696289e636e7121aff21eaa2d5a8c4822d2d19b13e1ec652eb53b1c26",
+      "tests/g6_disclosed_five_arm.py": "fcfb65e96d83b9083dc69d067a6aa20033f3ae7bed02d0b4e639ee4f1f7a45bc"
+    }
+  }
+]

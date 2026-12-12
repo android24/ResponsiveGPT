@@ -1,0 +1,11 @@
+{
+  "targets_by_unit": {
+    "dev-cloud-r4-0002": {
+      "controlled-dev-cloud-r4-0002": {
+        "comfort_jerk_mps3": 1.314634,
+        "following_margin_s": 2.124184,
+        "progress_speed_mps": 21.878781
+      }
+    }
+  }
+}

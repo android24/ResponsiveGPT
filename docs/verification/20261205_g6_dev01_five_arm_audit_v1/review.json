@@ -1,0 +1,141 @@
+{
+  "absent_from_real_pair": [
+    "full_history_direct",
+    "transparent_update",
+    "respond_pattern_plus_transparent"
+  ],
+  "current_source_count": 235,
+  "fixture": {
+    "fixed_profile": {
+      "adapt_deliveries": 8,
+      "controller_frames": 900,
+      "freeze_checks": 300,
+      "frozen_loss": 0.20333333333333317,
+      "frozen_profile_version": 0,
+      "observed_windows": 2,
+      "withheld": 4
+    },
+    "full": {
+      "adapt_deliveries": 8,
+      "controller_frames": 900,
+      "freeze_checks": 300,
+      "frozen_loss": 0.26252307117692675,
+      "frozen_profile_version": 1,
+      "observed_windows": 2,
+      "withheld": 4
+    },
+    "full_history_direct": {
+      "adapt_deliveries": 8,
+      "controller_frames": 900,
+      "freeze_checks": 300,
+      "frozen_loss": 0.2873175217482807,
+      "frozen_profile_version": 8,
+      "observed_windows": 2,
+      "withheld": 4
+    },
+    "respond_pattern_plus_transparent": {
+      "adapt_deliveries": 8,
+      "controller_frames": 900,
+      "freeze_checks": 300,
+      "frozen_loss": 0.2962723298212194,
+      "frozen_profile_version": 8,
+      "observed_windows": 2,
+      "withheld": 4
+    },
+    "transparent_update": {
+      "adapt_deliveries": 8,
+      "controller_frames": 900,
+      "freeze_checks": 300,
+      "frozen_loss": 0.2873175217482807,
+      "frozen_profile_version": 8,
+      "observed_windows": 2,
+      "withheld": 4
+    }
+  },
+  "fixture_source_delta": {
+    "added": [
+      "src/responsivegpt/application/g6_persistent_write_contrast.py",
+      "src/responsivegpt/application/g6_presend_pair.py",
+      "src/responsivegpt/application/g6_sc1.py",
+      "src/responsivegpt/application/g6_sc1_runner.py",
+      "src/responsivegpt/application/g6_sc1_runner_v2.py",
+      "src/responsivegpt/evaluation/g6_sc1_batch.py",
+      "src/responsivegpt/simulation/g6_sc1_score.py"
+    ],
+    "bound": 228,
+    "changed": [
+      "src/responsivegpt/application/g6_cloud_contract.py",
+      "src/responsivegpt/application/g6_cloud_runtime.py",
+      "src/responsivegpt/interface/g6_cloud_development.py"
+    ],
+    "removed": []
+  },
+  "historical_refusals": {
+    "fixture": "Development source identity drift",
+    "pair_0002": "Development source identity drift"
+  },
+  "historical_stopped_complete_pairs": "0/4, separate unit",
+  "real_pair_arms": [
+    "full",
+    "fixed_profile"
+  ],
+  "real_pair_source_delta": {
+    "added": [
+      "src/responsivegpt/application/g6_persistent_write_contrast.py",
+      "src/responsivegpt/application/g6_sc1.py",
+      "src/responsivegpt/application/g6_sc1_runner.py",
+      "src/responsivegpt/application/g6_sc1_runner_v2.py",
+      "src/responsivegpt/evaluation/g6_sc1_batch.py",
+      "src/responsivegpt/simulation/g6_sc1_score.py"
+    ],
+    "bound": 229,
+    "changed": [],
+    "removed": []
+  },
+  "scope": "archived mechanical fixture rescored by current code; not a new run or authorization",
+  "verdict": "PARTIAL_COVERAGE_DEV01_HOLD",
+  "verified_members": {
+    "docs/plans/20261129_g6_presend_integration_v1/development-plan.json": "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a",
+    "docs/plans/20261129_g6_presend_integration_v1/evaluation-inputs.json": "9242ab2bc670dc3d0678afabd01f323c04a31b894ed8bf035399b9cadb257804",
+    "docs/plans/20261129_g6_presend_integration_v1/offline-fixture.json": "0a760199de34472e194e2151467020be09cf05dca01a0e735a3ba9e444146b39",
+    "docs/plans/20261129_g6_presend_integration_v1/offline-status.json": "a8a5e627b1f3fb3bd833a2656bf106692df1578ac7e75061fc8e174f1e825a28",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/candidate-entry.json": "90b72b7a30340f03f65c92bd0916e6a25606cbfe2baf82fbc5b313db32f299fe",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/config.json": "684848aeb6bca711088defe5563e2ad71479a3ab52d10bbcc19182653089abdf",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/evaluation/scores.sqlite": "1febc1e37d6e4337dd177b8d99bd9f443d015893e32db5cda4cfa912a2383fdb",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/offline-frozen-score.json": "8255775db01e75f693081f97756d145e3ecd5e3ed7ad3564e4f5fba7b59b2e55",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/study.json": "00a9c9dee781175c467a0b2b95352b3270f85db52b13a1871db501bb49661164",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/summary.json": "1d6d1750aad6745c0f36f77eb39d6e3406e059a06b1bed4a1b90455429840f46",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__fixed_profile/trajectory.jsonl.gz": "c63f1e11fae8fcb10896f80745d64ea6e6aff8cc1410fd2855c504adec902323",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/candidate-entry.json": "7d0ff4409df62b4f4a337cfb3d616d1b55e0c5e84dfaafc381ae031744405a3f",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/config.json": "1df4710e28b0799c32d4ae9cd8f95693be8af2c131820cc5d1b113956726f79a",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/evaluation/scores.sqlite": "d483a9bf965adaea50a14b366f79819d3a47ad908b74b7b193f5941d15dc9093",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/offline-frozen-score.json": "a29dfb058a4449f4149583eac12bd345009bca7ca4f2efa9c396a2ef079308c0",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/study.json": "224a4e86e7f0de5f6a2f6e9611e87bfc043f0e108acbe28c1ebf31666adfcb7c",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/summary.json": "f2176c571a1a55e3fdace5973a9deff8bb7f2f3b043d482c35d1a0d77171212f",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full/trajectory.jsonl.gz": "d5a738dfdb56ee94ff46cdfea4e0de0ffa075e1a79635b896cdb2f6d9e7ad589",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/candidate-entry.json": "9f15f9ac855be52619dd19b905a3184ca138ce4c1b8ae46a054d2118fd583d7a",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/config.json": "ca9f2d554e8f6dbd54de0100dd8076dac6eab73c9e2f976a33d0f2b4753ab933",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/evaluation/scores.sqlite": "533965a5d992e8f30e6a937854966410da82f82cea4d6d340d379c3ceaf35654",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/offline-frozen-score.json": "ff2d350c09750eafb3045e2ca569b9fa932865f1098edea74a5b85eedfc96ffc",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/study.json": "5b38ecee948ef3b50d37ad5fe7cdab66a03c85b63a1059031e584c03b278f3f5",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/summary.json": "7e3bcebbe16f7e17098aa5160f4e7faf52bce1ee67ee549afb084d21fcce0772",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__full_history_direct/trajectory.jsonl.gz": "36c5846047d62e03be0b54b6f6abecb55278ff76a2046aa5565065fae5afcc8e",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/candidate-entry.json": "cd9690d39809e5190e0d563b8def6ea911b5cbbe28911f3cf82e2ad3e1b035a0",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/config.json": "1272cdf824bff1a1f86e43ab0dfc941351fb4e1e0ddf4f995bea2319c0950cc6",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/evaluation/scores.sqlite": "3c18821386cbea7427d051e7fa84ce21b63647c20e5b05ef8a00a7bf1367313c",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/offline-frozen-score.json": "b758b4290c9316743a9a56708cb1a89f53fe9b5880c8348e3533f356d9b231d4",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/study.json": "bceac45654d4382004e0b10928f733d4fb3e94370ce4f3d8b9e153641dbcb2bd",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/summary.json": "789a0ddd2cc789a7f0fc7442f65e054c20f9b1d5f009ff5d06b35582c11997d3",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent/trajectory.jsonl.gz": "ef7e21b9153c57f4420e82f782c33b869497f323d3cb64d2aa4a248897c9f9ef",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/candidate-entry.json": "ff06185d8eb81237fcbd0435125dbe3d243016c182e7e89190ac98747494b594",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/config.json": "94120b9b816958a2612999133610881e0eedbbacc1459447d3007777b107320c",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/evaluation/scores.sqlite": "0fea884466ed6480d055a7ae216d227584e57979d4126e2e56539d3cf99d518f",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/offline-frozen-score.json": "ff2d350c09750eafb3045e2ca569b9fa932865f1098edea74a5b85eedfc96ffc",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/study.json": "cac5aed86fbffc88d4daf12a29914d779d0b8f5a53558895d31bcbf748cbbea1",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/summary.json": "1abaa8086cdc4128b5e9af3d4b8817f8812402321f889e7702ed3c7c9e46b575",
+    "docs/plans/20261129_g6_presend_integration_v1/runs/dev-cloud-r4-presend-fixture__transparent_update/trajectory.jsonl.gz": "598eeda79c0f6196aad13fd757b61fe16126c6a51b0df404b2c497bd4b627e0c",
+    "docs/plans/20261201_g6_presend_real_pair_0002/development-plan.json": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+    "docs/verification/20261129_g6_presend_integration_v1/manifest.json": "6bf2cab6e33c0017e28f55eb19ad185ce2715e5aedea5f9b38874ba4c9d42571",
+    "docs/verification/20261201_g6_pair_0002_live_v1/manifest.json": "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2"
+  }
+}

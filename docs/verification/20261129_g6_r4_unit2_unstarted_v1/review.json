@@ -1,0 +1,75 @@
+{
+  "at": "2026-11-29T17:48:00+08:00",
+  "plan_sha256": "3842bada10ff2a1ebc0ac2e935a6ac2c1c38708538290152629fe4df8c156f50",
+  "supplement": [
+    {
+      "arm": "full_history_direct",
+      "slot": "dev-cloud-r4-0002__full_history_direct__u1",
+      "status": "FAILED",
+      "frames": 255,
+      "chat": 82,
+      "local": 58,
+      "cloud_parsed": 81,
+      "unknown_usage_cloud_reservation": 26497,
+      "known_cloud_tokens": 370821,
+      "known_cloud_usd_est": 0.927563,
+      "stop": "unresolved_request_stop",
+      "frozen_checks": 0,
+      "frozen_status": "censored",
+      "frozen_loss": null,
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 0,
+        "unknown_risk_frames": 0
+      }
+    },
+    {
+      "arm": "transparent_update",
+      "slot": "dev-cloud-r4-0002__transparent_update__u1",
+      "status": "NOT_STARTED_BATCH_STOP",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "slot": "dev-cloud-r4-0002__respond_pattern_plus_transparent__u1",
+      "status": "NOT_STARTED_BATCH_STOP",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    },
+    {
+      "arm": "full",
+      "slot": "dev-cloud-r4-0002__full__u1",
+      "status": "NOT_STARTED_BATCH_STOP",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    }
+  ],
+  "prior_fixed_profile": "failed_385_of_900_not_retried",
+  "parent_unknown_cloud_reservation": 19724,
+  "total_attempts_including_old": 341,
+  "known_plus_reserved_tokens_including_old": 1025276,
+  "paired_observed_full_vs": [],
+  "original_declared_comparisons": 4,
+  "scientific_support": "NOT_EVALUATED",
+  "terminal_batch": "NOT_STARTED_BATCH_STOP"
+}

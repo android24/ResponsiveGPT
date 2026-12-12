@@ -1,0 +1,49 @@
+{
+  "commands": [
+    [
+      "/opt/anaconda3/bin/python",
+      "scripts/run_g6_planning_probe.py",
+      "prepare",
+      "--archive",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+      "--panel",
+      "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpyv1h116z/panel.json"
+    ],
+    [
+      "/opt/anaconda3/bin/python",
+      "scripts/run_g6_planning_probe.py",
+      "fixture",
+      "--archive",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+      "--panel",
+      "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpyv1h116z/panel.json",
+      "--output",
+      "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpyv1h116z/null"
+    ],
+    [
+      "/opt/anaconda3/bin/python",
+      "scripts/run_g6_planning_probe.py",
+      "fixture",
+      "--archive",
+      "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+      "--panel",
+      "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpyv1h116z/panel.json",
+      "--fixture",
+      "hint-sensitive",
+      "--output",
+      "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmpyv1h116z/signal"
+    ]
+  ],
+  "stdout": [
+    "prepare: 13 states, 39 planned draws, 0 model calls",
+    "fixture: 13 states, 39 planned draws, 0 model calls",
+    "fixture: 13 states, 39 planned draws, 0 model calls"
+  ],
+  "byte_identical": {
+    "panel.json": true,
+    "null/draws.jsonl": true,
+    "null/summary.json": true,
+    "signal/draws.jsonl": true,
+    "signal/summary.json": true
+  }
+}

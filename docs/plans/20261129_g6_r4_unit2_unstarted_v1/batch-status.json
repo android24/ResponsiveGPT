@@ -1,0 +1,54 @@
+{
+  "authorization_sha256": "aae812979a630c6bee83a57cdaca41fcf5c8c2edbde779dc1c72e0f25db75c23",
+  "pending": 0,
+  "plan_sha256": "3842bada10ff2a1ebc0ac2e935a6ac2c1c38708538290152629fe4df8c156f50",
+  "planned": 4,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261129_g6_r4_unit2_unstarted_v1/development-plan.json",
+        "--authorization",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261129_g6_r4_unit2_unstarted_v1/authorization.json",
+        "--slot",
+        "dev-cloud-r4-0002__full_history_direct__u1"
+      ],
+      "cost": {
+        "attempts": 140,
+        "known_tokens": 370821,
+        "local_embedding_reserved_tokens": 67020,
+        "local_embedding_unmetered": 58,
+        "reserved_tokens": 93517,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "exit_code": 2,
+      "process_group_id": 6362,
+      "process_pid": 6362,
+      "slot_id": "dev-cloud-r4-0002__full_history_direct__u1",
+      "status": "FAILED"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev-cloud-r4-0002__transparent_update__u1",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev-cloud-r4-0002__respond_pattern_plus_transparent__u1",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev-cloud-r4-0002__full__u1",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 6342,
+  "wall_elapsed_s": 356.4595134999836
+}

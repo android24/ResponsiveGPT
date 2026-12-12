@@ -1,0 +1,20 @@
+{
+  "date_asia_shanghai": "2026-12-05",
+  "stage": "G6 development; not G7",
+  "design_sha256": "8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+  "release_sha256": "b17925df5f4f161d1af00415e9bf0f25eee32e387b9c612841ae89923b7c7d24",
+  "approval": "批准按清单 8149f355 和运行包 b17925df 顺序执行 8 个 G6 离线开发槽位",
+  "prechecks": ["python3 scripts/check_route_acceptance.py", "shasum -a 256 -c docs/verification/20261205_g6_write_context_launch_v1/SHA256SUMS"],
+  "runtime_prefix": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B",
+  "executed_after_runtime_prefix": [
+    ["scripts/run_g6_write_context.py run --release-sha256 b17925df5f4f161d1af00415e9bf0f25eee32e387b9c612841ae89923b7c7d24 --user-statement '批准按清单 8149f355 和运行包 b17925df 顺序执行 8 个 G6 离线开发槽位'", "exit 0, live design check and COMPLETED; single invocation"],
+    ["docs/verification/20261205_g6_write_context_registered_v1/reconcile.py record", "exit 0, reconstructed from eight closed raw runs; no dispatch"],
+    ["docs/verification/20261205_g6_write_context_registered_v1/reconcile.py check", "exit 0, same full-precision record; no dispatch"]
+  ],
+  "start_sha256": "9fdf70b54a99ec0c0b194d45aa213a2a205385696a8f4b98db95417c88d14de0",
+  "batch_sha256": "7b39034d7a63b90097fd59d5f01474935d66f7f450d5beaa4af5e0b41e538312",
+  "result_sha256": "2396b785b667fdd6002bea31a477c2ab02fbcec16a64fafc0970351503f40de8",
+  "engineering": "8/8 VERIFIED; SHA-256 checked for 2302 raw files against owner-bound slot receipts",
+  "scientific": "PREDICTION_NOT_MET in this development batch; hypotheses for the formal protocol remain unevaluated",
+  "resources": {"registered_slots_started":8,"verified":8,"retries":0,"replacements":0,"cloud_calls":0,"paid_tokens":0}
+}

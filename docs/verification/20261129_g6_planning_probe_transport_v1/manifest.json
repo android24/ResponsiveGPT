@@ -1,0 +1,17 @@
+{
+  "scope": "G6 gated HTTP development transport; mock evidence only; live draft pending",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "48536f5f80df3fa01df39dbaca7b0cabd384c5f80e2e47254ed7744ab6122a28",
+    "commands.json": "e5a6e18474133de418ded3a9fd128caf527297e43a141de1ed97cbbfd8641374",
+    "raw-index.json": "6c5879660fb5a012ea01e3ff0d2ee2430abab6afc95525de9a2cd42dffd4db81",
+    "tests.json": "be7d29061578022c8bbe0a0ec491f79a7cf9479439b7a2c3085314f1f8521977",
+    "transport.html": "6ff8c60b1d78876d1c19fb95bb7b4e0f7b4aeb29374df907672366d767cf5ede"
+  },
+  "implementation": {
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "tests/test_g6_planning_probe_batch.py": "4e91c4ff1604d609e97fe4592b95ce06a04ba36bfac4cee9c6c22e3faf2ee0b3",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "live_plan_sha256": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2"
+}

@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-08T07:41:52+08:00",
+  "canonical_public_anchor": "/private/etc/responsivegpt/dev05-authority.pub",
+  "installed_public_anchor_exists": false,
+  "local_runs_money_marker_names": [],
+  "registered_start": "2026-12-06T17:29:03+08:00",
+  "registered_end": "2026-12-06T22:29:03+08:00",
+  "expired": true,
+  "registered_active_authorization": null,
+  "budget_preference": "A",
+  "preferred_caps_usd": {
+    "per_slot": "18.56",
+    "per_unit": "92.77",
+    "entire_pilot": "185.53"
+  },
+  "live_caps_usd": null,
+  "account_contacted": false
+}

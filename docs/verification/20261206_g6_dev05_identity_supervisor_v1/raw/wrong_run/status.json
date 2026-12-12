@@ -1,0 +1,54 @@
+{
+  "dispatchable": false,
+  "plan_sha256": "aad1835ab5c1068ef9e69a2b05ee738dbfdd5a6db7c76dd982984be0b9476bc0",
+  "rows": [
+    {
+      "error_type": "MoneyHold",
+      "failure_stage": "verify_shared_identity",
+      "identity_hash": "554ba20c6609392da12a2cf8f0a5cb56db694c0416e0d8d9f735b8aef5e88b6c",
+      "reason": "SIGNATURE_REJECTED",
+      "run_id": "f1ee0698a8b147569eb423d80e39bbe2",
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "status": "FAILED"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "schema": "VERIFY_FIRST_IDENTITY_ONLY",
+  "status": "BATCH_STOP_NO_DISPATCH",
+  "supervisor_pid": 25557
+}

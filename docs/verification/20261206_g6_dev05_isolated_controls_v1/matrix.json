@@ -1,0 +1,421 @@
+{
+  "external_requests": 0,
+  "new_frames": 3600,
+  "new_qualified_pairs": 0,
+  "research_slots": 0,
+  "reused_frames": 900,
+  "rows": [
+    {
+      "arm": "fixed_profile",
+      "consumed_feedback": 0,
+      "feedback": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 376
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 436
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 496
+        }
+      ],
+      "frames": 900,
+      "frozen_feedback_withheld": 4,
+      "frozen_loss": 0.20878349106674904,
+      "local_calls": 456,
+      "matched_settings": "b018f009aaeeb76828cb48e97e9de708c0891481d5ff96d47740cd350a2ffd39",
+      "origin": "new_control",
+      "persistent_writes": 0,
+      "policy": {
+        "fast_requests": 180,
+        "fast_with_full_history": 0,
+        "local_approvals": 0,
+        "preference_tasks": 0
+      },
+      "run_id": "894f975820424ad1bc6c08f629a72fb7",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "window_losses": [
+        0.14806319290183617,
+        0.2695037892316619
+      ]
+    },
+    {
+      "arm": "full_history_direct",
+      "consumed_feedback": 8,
+      "feedback": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 496
+        }
+      ],
+      "frames": 900,
+      "frozen_feedback_withheld": 4,
+      "frozen_loss": 0.1556748351940187,
+      "local_calls": 464,
+      "matched_settings": "b018f009aaeeb76828cb48e97e9de708c0891481d5ff96d47740cd350a2ffd39",
+      "origin": "new_control",
+      "persistent_writes": 8,
+      "policy": {
+        "fast_requests": 180,
+        "fast_with_full_history": 180,
+        "local_approvals": 0,
+        "preference_tasks": 8
+      },
+      "run_id": "fc88f0cbd01e4325bbcdf69e96c3e4c0",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "window_losses": [
+        0.1267879220926598,
+        0.1845617482953776
+      ]
+    },
+    {
+      "arm": "transparent_update",
+      "consumed_feedback": 8,
+      "feedback": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 496
+        }
+      ],
+      "frames": 900,
+      "frozen_feedback_withheld": 4,
+      "frozen_loss": 0.1556748351940187,
+      "local_calls": 456,
+      "matched_settings": "b018f009aaeeb76828cb48e97e9de708c0891481d5ff96d47740cd350a2ffd39",
+      "origin": "new_control",
+      "persistent_writes": 8,
+      "policy": {
+        "fast_requests": 180,
+        "fast_with_full_history": 0,
+        "local_approvals": 8,
+        "preference_tasks": 8
+      },
+      "run_id": "56e3ec288b2443bc9d200680a9baa816",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "window_losses": [
+        0.1267879220926598,
+        0.1845617482953776
+      ]
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "consumed_feedback": 8,
+      "feedback": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 496
+        }
+      ],
+      "frames": 900,
+      "frozen_feedback_withheld": 4,
+      "frozen_loss": 0.15742753159555928,
+      "local_calls": 456,
+      "matched_settings": "b018f009aaeeb76828cb48e97e9de708c0891481d5ff96d47740cd350a2ffd39",
+      "origin": "new_control",
+      "persistent_writes": 8,
+      "policy": {
+        "fast_requests": 180,
+        "fast_with_full_history": 0,
+        "local_approvals": 8,
+        "pattern": {
+          "applied": 144,
+          "changed_from_native": 144,
+          "matched": 144
+        },
+        "preference_tasks": 8
+      },
+      "run_id": "e0be36a5e5d04d738db3c3492f826a61",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "window_losses": [
+        0.12198465493127343,
+        0.19287040825984514
+      ]
+    },
+    {
+      "arm": "full",
+      "consumed_feedback": 5,
+      "feedback": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "committed",
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 376
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "final_status": "held",
+          "frame": 436
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "final_status": "pending",
+          "frame": 496
+        }
+      ],
+      "frames": 900,
+      "frozen_feedback_withheld": 4,
+      "frozen_loss": 0.20109084114514572,
+      "local_calls": 463,
+      "matched_settings": "b018f009aaeeb76828cb48e97e9de708c0891481d5ff96d47740cd350a2ffd39",
+      "origin": "sealed_full",
+      "persistent_writes": 1,
+      "policy": null,
+      "run_id": "0e7bec3c6d38488fbc7e0fcd893ffe96",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "slot": "dev05-offline-20261206-01__full",
+      "window_losses": [
+        0.14601063536278402,
+        0.2561710469275074
+      ]
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "scope": "one_disclosed_substitute_only"
+}

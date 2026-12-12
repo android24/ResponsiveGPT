@@ -1,0 +1,13 @@
+{
+  "units": 7,
+  "paired": 6,
+  "branches": 18,
+  "physical_steps": 5400,
+  "windows_recomputed": 36,
+  "execution": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_profile_transfer.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_profile_transfer_v1",
+  "verification": "/opt/anaconda3/bin/python docs/verification/20261129_g6_profile_transfer_v1/verify.py runs/g6_profile_transfer_v1 '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT'",
+  "early_checks": [
+    "Initial diagnostic stopped at tuple-order equality; full serialized snapshot identity including hashes verified on final run.",
+    "System python3 lacks zip(strict=True); reran independent verifier using the experiment Python interpreter."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "criterion_id": "DEV-03",
+  "result": "PASS",
+  "assessed_at": "2026-12-05T22:21:10+08:00",
+  "scope": "Independent controlled targets and qualified frozen preference evaluation in g6_qualified_frozen_development_report_v2 only; legacy raw scores remain descriptive.",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev03_qualified_report_v2/SHA256SUMS",
+    "sha256": "67148e2c35bb55a4ded53beeae37584d415e05b95bdddfb7555788afbaa843d6"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev03_qualified_report_v2/review.json",
+    "sha256": "d56c2b498f95a6b5c2f41e5c0180260401fbb88a9f0da6064984fb8e2ddb7259"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261205_g6_dev03_qualified_report_v2/prior-assessment.json",
+    "sha256": "f6514cc060778fa8510a793ab25f161e97e6ca343ad0b02f24783650b3ff0a3c"
+  },
+  "counterexamples": {
+    "forced": {
+      "raw_behavior_loss": 0.23662273789026933,
+      "qualified_preference_loss": null,
+      "identified_interval": [
+        0,
+        152.26666666666665
+      ],
+      "constraint_limited_window_frames": 18
+    },
+    "mixed_speed": {
+      "eligible_frames": 37,
+      "declared_frames": 45,
+      "qualified_preference_loss": null
+    }
+  },
+  "historical": {
+    "slots": 15,
+    "windows": 30,
+    "window_frames": 1800,
+    "exact_window_score_changes": 0,
+    "unchanged_matched_differences": 4
+  },
+  "regressions_passed": 20,
+  "new_research_units": 0,
+  "external_model_requests": 0,
+  "scientific_claims": "NOT_EVALUATED"
+}

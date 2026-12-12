@@ -1,0 +1,20 @@
+{
+  "version":"g6_conflict_menu_feasibility_v1",
+  "status":"PAPER_ONLY_PARTIAL_CERTIFICATE_NO_DISPATCH",
+  "sources":{
+    "docs/plans/20261205_g6_conflict_feedback_design_v1/protocol.json":"0c57265a6e068c5616bd6de6a287951cec4334e3c141b323fc4c52b3b00dcd05",
+    "docs/plans/20261205_g6_conflict_feedback_design_v1/SHA256SUMS":"2a4c33cbef47ec53bba85799abdcb2726ea256a9e7ff1aedaa314441323a736e",
+    "src/responsivegpt/application/longitudinal_risk.py":"bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "src/responsivegpt/application/execution_runner.py":"efa7e75edebf581eba2ab8c15f95b93da9d9b43815b28eb36caa75ff5bd9ac94",
+    "src/responsivegpt/application/execution_service.py":"483435b69cea55338db8c69a52950ed99d49c18c0af719ddeacf87b401a5f98a",
+    "src/responsivegpt/application/control_proposal.py":"4e3d9786c2f951694b32f57dc868a8b978efc61dad96a9661d4eae06b5e6ef98",
+    "src/responsivegpt/simulation/longitudinal_env.py":"c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+    "src/responsivegpt/simulation/feedback_evaluator.py":"c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423",
+    "src/responsivegpt/domain/preference_state.py":"346a76c7d2a9f55221f153906f5715ba97acf3ae77c6bc7395cff0c5b387f57f"
+  },
+  "prediction":{"step_s":"1/5","steps":5,"speed_gain":"2/5","common_leader_travel":"[0,30*T]","outputs":["terminal_speed_error","terminal_headway_error","rms_actual_jerk"]},
+  "eligibility":{"min_speed_error_difference_mps":"1/2","min_headway_error_difference_s":"1/10","max_rms_jerk_difference_mps3":"1/10","require_zero_comfort_loss_both":true,"strict_separation":true},
+  "isolation":{"public_only":["current_observation","current_public_snapshot","clock_and_binding_validity","common_constraints"],"private":"verify rank after menu commitment; no menu selection or private veto visible to agent"},
+  "gates":{"one_step":"INSUFFICIENT_SPEED_SEPARATION","one_tick_in_model_domain":"CONDITIONALLY_FEASIBLE_WIDE_GAP","opposite_physical_order":"NOT_ESTABLISHED","opportunity_frequency":"NOT_MEASURED","realized_window_benefit":"NOT_EVALUATED"},
+  "execution":{"dispatch_argv":null,"new_inputs":0,"registered_slots":0,"model_calls":0,"holdout_access":false,"change_primary_endpoint":false}
+}

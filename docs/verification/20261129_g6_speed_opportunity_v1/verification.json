@@ -1,0 +1,16 @@
+{
+  "run_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/audit_g6_speed_opportunities.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_speed_opportunity_v1",
+  "stdout": "0002 {'qualifies': 57, 'delivery_outside_episode': 1, 'incomplete': 2} single_swap {'add': 5, 'remove': 0, 'retained_positive': 420, 'schedule': [5, 60, 120, 180, 300, 360, 420, 480]}\n0003 {'window_only': 4, 'qualifies': 53, 'delivery_outside_episode': 1, 'incomplete': 2} single_swap {'add': 20, 'remove': 0, 'retained_positive': 420, 'schedule': [20, 60, 120, 180, 300, 360, 420, 480]}\n0007 {'window_only': 1, 'qualifies': 56, 'delivery_outside_episode': 1, 'incomplete': 2} single_swap {'add': 5, 'remove': 0, 'retained_positive': 420, 'schedule': [5, 60, 120, 180, 300, 360, 420, 480]}",
+  "repeat_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/audit_g6_speed_opportunities.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output /private/tmp/g6-speed-opp-repeat-20261129-b",
+  "digest_command": "shasum -a 256 runs/g6_speed_opportunity_v1/windows.json /private/tmp/g6-speed-opp-repeat-20261129-b/windows.json",
+  "digests": "bc3a269f233eb4c0aa4e1f38fca2d955a181346f3c27552ca2f13febe30897e7  runs/g6_speed_opportunity_v1/windows.json\nbc3a269f233eb4c0aa4e1f38fca2d955a181346f3c27552ca2f13febe30897e7  /private/tmp/g6-speed-opp-repeat-20261129-b/windows.json",
+  "independent_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python docs/verification/20261129_g6_speed_opportunity_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_speed_opportunity_v1",
+  "independent_stdout": {
+    "ticks": 360,
+    "paired_windows": 342,
+    "other_context_eligible_asked_margin": 10
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "independent_exit": 0,
+  "scope": "G6 historical adaptation, no external calls or additional feedback, no formal claims."
+}

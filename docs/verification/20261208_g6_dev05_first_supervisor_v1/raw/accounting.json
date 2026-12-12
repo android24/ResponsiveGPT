@@ -1,0 +1,93 @@
+[
+  {
+    "case": "test_first_slot_only_bad_endor0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_bad_enrol0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_cleanup_0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_damaged_r0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_ok_0",
+    "status": "FIRST_SLOT_CHECK_ONLY",
+    "first": "VERIFIED_PRE_DISPATCH_ONLY",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_stale_rep0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  },
+  {
+    "case": "test_first_slot_only_timeout_0",
+    "status": "STOPPED_NO_DISPATCH",
+    "first": "REFUSED",
+    "later_not_started": 9,
+    "claim_count": 1,
+    "attempts": 0,
+    "charges": 0,
+    "consumed_enrollments": 0,
+    "sdk_role_table": 0,
+    "execution_store": false,
+    "evaluation": false
+  }
+]

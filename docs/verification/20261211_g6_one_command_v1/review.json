@@ -1,0 +1,34 @@
+{
+  "scope": "Owner CLI only; no new research units or change to stop policy, endpoints, prices or frozen outcomes.",
+  "result": "PASS_OFFLINE_ONE_COMMAND; CONSUMED_LIVE_ROSTER_REFUSED",
+  "plan_sha256": "8903e46d83c48876106fb4213de914b61181ab1a91bb2e42e7ee57cfe008424c",
+  "commands": [
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_operator.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim --junitxml=docs/verification/20261211_g6_one_command_v1/offline.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short tests/test_g6_dev05_run_credentials.py --junitxml=docs/verification/20261211_g6_one_command_v1/credentials.xml",
+    "./scripts/run_g6.sh",
+    "python3 scripts/check_route_acceptance.py --before G6",
+    "python3 scripts/check_route_acceptance.py",
+    "git diff --check"
+  ],
+  "tests": {
+    "operator_batch_admission_clock": 36,
+    "keychain_and_contention": 4,
+    "failed": 0
+  },
+  "live_invocation": {
+    "exit": 1,
+    "status": "STOPPED",
+    "reason": "development units already started; a fresh independent plan is required",
+    "model_calls": 0
+  },
+  "review": "Fresh fixture: noninteractive run obtains the three pinned identities from a simulated secret provider, signs and re-verifies a new bound release, and hands it to a recording supervisor exactly once. Missing keys, consumed units even after rename and concurrent invocation fail closed. The production supervisor's synthetic ten-slot success and separate lost-response stop/replay tests passed. macOS Keychain lookups mocked, not provisioned or accessed on the live host. Old plan and release identities do not authorize this build. DEV-05 remains HOLD; scientific claims not evaluated.",
+  "sha256": {
+    "scripts/run_g6.sh": "705421bc28adbd06d5d85b23ed6816dcb441e20858955be1e52a7d3df5b3bd14",
+    "src/responsivegpt/interface/g6_dev05_operator.py": "23506b2bd647a8641cf97b82c52e4e2d526a24472da0fa8641f9652c9cd6cca9",
+    "tests/test_g6_dev05_operator.py": "c339e562aa939e00451d7a35aa276a2ad8864545f3b8c52a0fd8239b6e9fbcb6",
+    "tests/test_g6_dev05_run_credentials.py": "9a73aaa6fc7930a2f3bebbde5a01236ae32ad4adcc2a1de6e4252761721c1797",
+    "docs/verification/20261211_g6_one_command_v1/credentials.xml": "40166136ef6b0c0708ed28fdc61e3a17b644313e43b4bfdf109e5f7b035a29a8",
+    "docs/verification/20261211_g6_one_command_v1/offline.xml": "52683c05440fea0ae3aacbc4cabac313a213748f31cab369d2f7e67cf4a7a908",
+    "runs/g6_dev05_fb4efeb1_01/batch-status.json": "79fea0d33c9a10d438f8974087c6f41eaad8224b336302d9b626189881b8e650"
+  }
+}

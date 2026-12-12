@@ -1,0 +1,25 @@
+{
+  "scope": "Prospectively specified synthetic mechanism fixtures, G6 only. Not independent sampled subjects, a paid Full replication, an efficacy estimate or G7.",
+  "predecessor_seal": "ce977536fbd8702c2f438302ae79b85e4ea74356593157c720b458225889d627",
+  "source_reference_plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "engine": "Native StagedDevelopmentRunner full + sealed R4 install, native controlled P1 and contract-model fixture, explicit offline_contract, no sockets, no real API or training. Independent fresh working store per cell, same synthetic user name. No 0002 trajectories or holdout inputs.",
+  "programs": ["constant", "brake_recover", "pulse"],
+  "initial": {"ego_speed_mps":20.0,"lead_speed_mps":20.0,"gap_m":42.0,"previous_accel_mps2":0.0},
+  "evaluation_initial": {"ego_speed_mps":20.0,"lead_speed_mps":20.0,"gap_m":42.0,"previous_accel_mps2":0.0},
+  "profile": {"following_margin_s":2.0,"comfort_jerk_mps3":1.5,"progress_speed_mps":20.0},
+  "user": "g6-p1-contrast-fixture",
+  "budget_per_cell": {"max_attempts":1200,"max_tokens":3000000,"stop_on_unresolved":true},
+  "cells": [
+    {"id":"env_reference","adapt_lead_mps":20,"target_speed_mps":20},
+    {"id":"env_slow_lead","adapt_lead_mps":15,"target_speed_mps":20},
+    {"id":"target_low","adapt_lead_mps":20,"target_speed_mps":16},
+    {"id":"target_high","adapt_lead_mps":20,"target_speed_mps":24}
+  ],
+  "matching": "Only the adaptation lead initial speed differs in the environment pair. Only the hidden evaluator progress target differs in the target pair. Both pairs share initial public profile, zero fixture bias, simulation programs, query schedule and evaluation initial conditions. Executed later trajectories may diverge. Each cell adapts 600 frames, then freezes for 300; eight scheduled adaptation opportunities, no adaptation after frame 600.",
+  "engineering_gate": "Four unique runs. Per cell: 900 source frames, 300 frozen checks and frozen store unchanged, 8 learner feedback records, no unresolved requests, no network, method binding and complete evidence. Label incomplete/invalid cells; do not score a pair containing one. Stop on unexpected execution failure; retain raw partial output and all cell dispositions. Scientific nonpasses never trigger stopping or replacements.",
+  "primary_endpoint": "Final durable progress_speed_mps at handoff. Diagnostic equality tolerance 1e-9 m/s, not a practical effect threshold. Initial setting 20.0. Other profile dimensions, feedback, qualification and causal order are secondary traces; never use frozen behavior or parameter error to redefine the primary.",
+  "environment_test": "Parameter-inference prediction: same-target final speed settings equal AND both unchanged from 20.0. Report equality (environment sensitivity) separately from a common drift. Difference at fixed target is a counterexample to invariance in these fixtures. This is not proof a behavior-compensating controller is wrong.",
+  "target_test": "Target-sensitivity prediction: final low < 20.0 < final high, beyond tolerance. Also report high-minus-low and mere ordering separately; one-sided movement alone does not pass the bidirectional check.",
+  "decision_rule": "Cross the two prespecified outcomes; do not estimate significance, expand the grid, change query timing, rerun failures, pool with 0002 or tune the method. If checks fail, trace available signed events, task gates and commits to localize the first divergence. If both pass, still no generalization claim."
+}

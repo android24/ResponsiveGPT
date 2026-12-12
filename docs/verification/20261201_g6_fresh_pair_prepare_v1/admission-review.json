@@ -1,0 +1,37 @@
+{
+  "status": "VALID_PREPARED_NOT_AUTHORIZED",
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "unit": "dev-cloud-r4-presend-pair-0002",
+  "arms": [
+    "full",
+    "fixed_profile"
+  ],
+  "exclusions": {
+    "context_fingerprints": 111,
+    "holdout_context_fingerprints": 768,
+    "holdout_target_fingerprints": 256,
+    "target_fingerprints": 37
+  },
+  "checked_parent_evidence": {
+    "docs/verification/20261129_g6_presend_real_pair_live_v1/manifest.json": {
+      "files": 6,
+      "raw": 576
+    },
+    "docs/verification/20261130_g6_awake_window_v1/manifest.json": {
+      "files": 8,
+      "raw": 5
+    }
+  },
+  "changed_execution_sources": [
+    "src/responsivegpt/application/g6_cloud_contract.py",
+    "src/responsivegpt/application/g6_presend_pair.py",
+    "src/responsivegpt/interface/g6_cloud_development.py"
+  ],
+  "matched_original_templates": true,
+  "fingerprint_overlap": false,
+  "formal_N": null,
+  "model_calls": 0,
+  "new_runs_completed": 0,
+  "paired_loss_delta": null,
+  "scientific_support": "NOT_EVALUATED"
+}

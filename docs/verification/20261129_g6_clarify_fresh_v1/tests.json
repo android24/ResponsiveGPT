@@ -1,0 +1,6 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests G6_PROBE_ARCHIVE='/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' /opt/anaconda3/bin/python -m unittest -v test_g6_clarify_fresh test_g6_clarify_once test_g6_gap_warning test_g6_dimension_query test_remediation_feedback_lifecycle",
+  "exit_code": 0,
+  "summary": "Ran 30 tests in 4.342s\n\nOK",
+  "checks": "Tamper detection even after rehash, fixed disjoint enrollment, missing vs ties, outcome attribution; prior real and synthetic workflow boundary tests."
+}

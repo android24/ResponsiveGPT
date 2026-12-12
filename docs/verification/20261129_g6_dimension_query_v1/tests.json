@@ -1,0 +1,32 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests G6_PROBE_ARCHIVE='/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' /opt/anaconda3/bin/python -m unittest -v test_g6_dimension_query test_g6_speed_opportunities test_g6_profile_transfer test_remediation_feedback_lifecycle",
+  "exit": 0,
+  "summary": "Ran 25 tests in 4.812s\n\nOK",
+  "tests": [
+    "test_archive_replay_and_readonly_freeze",
+    "test_censored_opportunity_returns_no_replacement_vote",
+    "test_same_budget_and_fixed_allocation",
+    "test_signed_with_deadzones_and_one_sided_comfort",
+    "test_keep_budget_positive_context_and_nonoverlap",
+    "test_real_archive_coverage_budget_and_no_new_feedback",
+    "test_unobservable_or_unsafe_is_not_evidence",
+    "test_window_and_delivery_must_stay_in_the_same_episode",
+    "test_missing_or_partially_identified_not_imputed",
+    "test_real_run_reproduces_and_retains_whole_cohort",
+    "test_same_coordinates_give_same_physics_without_model",
+    "test_uniform_edit_is_independent_and_bounded",
+    "test_behavior_requires_two_decisions_and_two_contexts_and_consumes_all_signs",
+    "test_bound_no_change_consumes_once_without_fake_version",
+    "test_conflict_same_context_and_unknown_contrast_hold_without_losing_evidence",
+    "test_decision_snapshot_tampering_and_wrong_store_owner_reject",
+    "test_invalid_nonfinite_input_is_retained_as_quarantine_without_state_change",
+    "test_pending_buffer_is_bounded_and_expulsion_is_recorded",
+    "test_raw_negated_positive_negative_and_ambiguous_text_has_no_learning_authority",
+    "test_same_id_replay_restart_and_changed_content_do_not_repeat_learning",
+    "test_schema_strict_types_scope_expiry_and_hidden_target_fields",
+    "test_stale_snapshot_references_and_invented_deltas_cannot_overwrite",
+    "test_temporary_conflict_uses_latest_arrival_then_id_and_never_sums",
+    "test_temporary_delta_exact_ttl_and_revoke_restore_persistent_hash",
+    "test_wrong_owner_source_future_target_and_time_are_quarantined_with_reasons"
+  ]
+}

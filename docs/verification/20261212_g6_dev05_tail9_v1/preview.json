@@ -1,0 +1,33 @@
+{
+  "plan_sha256": "de3e7cee747e4fd3a693aed157e3849aef34c6afc82c407ea566e3ec0e165374",
+  "model": "gpt-5.2",
+  "limits": {
+    "slots": 9,
+    "parallel_slots": 1,
+    "attempts": 5400,
+    "tokens": 18000000,
+    "seconds": 16200
+  },
+  "public_keys": "MATCH",
+  "host": {
+    "power": "PASS",
+    "runtime": "PASS",
+    "model_binding": "PASS"
+  },
+  "started": false,
+  "source_batch": "g6_dev05_fb4efeb1_01",
+  "selected_slots": [
+    "dev05-offline-20261206-01__full_history_direct",
+    "dev05-offline-20261206-01__transparent_update",
+    "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+    "dev05-offline-20261206-01__full",
+    "dev05-offline-20261206-02__fixed_profile",
+    "dev05-offline-20261206-02__full_history_direct",
+    "dev05-offline-20261206-02__transparent_update",
+    "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+    "dev05-offline-20261206-02__full"
+  ],
+  "excluded_started_slots": 1,
+  "batch_cap_nano_usd": 166970000000,
+  "status": "PUBLIC_PLAN_ONLY"
+}

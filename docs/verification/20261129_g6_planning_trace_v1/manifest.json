@@ -1,0 +1,18 @@
+{
+  "scope": "G6 historical Full risk-planning prompt exposure, execution and observed same-state counterfactual availability only; no formal result",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "264b9f93e63e395b967c90ce130e0829bb406ee0b277ffef3976a253bc13bd9a",
+    "audit.py": "b97c8884698cc55de72302b7c61b1b936181a3bf3ca1b8126499b9e253ee5554",
+    "design.md": "f1cd31ca96240d8ac9f175dd72c91631e01b811a7db2f90db394a94d4c2a7050",
+    "lineage.json": "948e47a244d2cf3b9ccd9aae74c6cdf235de1160e87e2ce8f1b9128cc3b41224",
+    "planning.html": "cf68b83ea861064e2d58f35bd677d659cb33ae318d973d1e17a59115323aee51",
+    "reproduce.md": "fae164273b50a40a4561845fe4976360a9973a3c32c0fafefaaa22a459e608b8",
+    "result.json": "54381fcb9bd4fad73d638503577a4b67d0d08df6711b48fbb3dcb15f4888e5cd",
+    "tests.json": "f5f358665408b422d3dbd5ca3f52e680220ca4b765641cd547c7d685fe57c0f5",
+    "verification.json": "c1c0f372e04218076a586cd0e049dcb2eb446f013eb4ee0a5a734696b3465b42",
+    "verify.py": "f32c5805c0ac69d5d1b06c5c798b40e65f2ce8c7cb437a0a2b608f3329962ca3"
+  },
+  "source_count": 223,
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

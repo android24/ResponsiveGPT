@@ -1,0 +1,209 @@
+{
+  "across_context": {
+    "neutral-allow-room": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        307,
+        307
+      ],
+      "feedback_and_capsule_equal": true,
+      "first_difference_zero_based": null,
+      "sequence_sha256": [
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29",
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "neutral-block-room": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        307,
+        307
+      ],
+      "feedback_and_capsule_equal": true,
+      "first_difference_zero_based": null,
+      "sequence_sha256": [
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29",
+        "8f2e6e4309b389220c31c722acf51f55abd37dcaacd509e2b6fbf8c929103b29"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "write-allow-room": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        314,
+        314
+      ],
+      "feedback_and_capsule_equal": true,
+      "first_difference_zero_based": null,
+      "sequence_sha256": [
+        "764a03113f2b2d59ed47d3a2843e1f3896878e8ad9935bfb0d1aa55d481f820b",
+        "764a03113f2b2d59ed47d3a2843e1f3896878e8ad9935bfb0d1aa55d481f820b"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    },
+    "write-block-room": {
+      "adaptation_frames": 600,
+      "by_left_context": {},
+      "changed_aligned": 0,
+      "counts": [
+        314,
+        314
+      ],
+      "feedback_and_capsule_equal": true,
+      "first_difference_zero_based": null,
+      "sequence_sha256": [
+        "c04637f797164be632a6063d0348552f4337418edf01e52a64eb65985f36835e",
+        "c04637f797164be632a6063d0348552f4337418edf01e52a64eb65985f36835e"
+      ],
+      "status": "MATCH",
+      "unequal_length": false
+    }
+  },
+  "fault_checks": {
+    "missing_window": "MISSING",
+    "modified_receipt": "foreign or modified private task link",
+    "proposal_mismatch": "pair histories or receipts diverged",
+    "swapped_local_receipt": "foreign or modified private task link"
+  },
+  "prior_v1": "STOP_CONTEXT_ISOLATION",
+  "registered_slots_started": 0,
+  "slots": {
+    "neutral-allow-limited": {
+      "attempts": 457,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 1,
+      "raw_files": 282,
+      "review_sha256": "82932ebbda683e299c895afaf583267f364bfc445a8d2bc5b7fdbb363e8c143b",
+      "run_id": "3cd9590ee73b46e7b4e82fb44aa30410",
+      "synthetic_tokens": 2896,
+      "unresolved": 0
+    },
+    "neutral-allow-room": {
+      "attempts": 457,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 1,
+      "raw_files": 282,
+      "review_sha256": "6e8437595561112df41aac4cfcc65eecbf444e2493831cfb370c39b91ce011f9",
+      "run_id": "313be755169148fd86a8ad5a1c83f958",
+      "synthetic_tokens": 2896,
+      "unresolved": 0
+    },
+    "neutral-block-limited": {
+      "attempts": 457,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 1,
+      "raw_files": 282,
+      "review_sha256": "12cc0be9bf3d74d731a90e66bad02981f141ed649e1b9af9eef5f6db7b40ad8d",
+      "run_id": "2aa466220ffb49339203eb63bd7aedf7",
+      "synthetic_tokens": 2896,
+      "unresolved": 0
+    },
+    "neutral-block-room": {
+      "attempts": 457,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 1,
+      "raw_files": 282,
+      "review_sha256": "3caacf9663f84a51a52db1c4234aa6720dd873476096c342eaf0f60d2111b925",
+      "run_id": "3627b1fc12b442cb86b0f458399fb374",
+      "synthetic_tokens": 2896,
+      "unresolved": 0
+    },
+    "write-allow-limited": {
+      "attempts": 464,
+      "frozen_checks": 300,
+      "frozen_version": 1,
+      "private_links": 8,
+      "raw_files": 289,
+      "review_sha256": "5debd33d531f210ec7060fbceacecd924e04dfed8b414bf0ce975a80eeddcff2",
+      "run_id": "d9fa1fa27db240a7b05534f9ab1b6d6a",
+      "synthetic_tokens": 2966,
+      "unresolved": 0
+    },
+    "write-allow-room": {
+      "attempts": 464,
+      "frozen_checks": 300,
+      "frozen_version": 1,
+      "private_links": 8,
+      "raw_files": 289,
+      "review_sha256": "c97044898d59caf0ac265cb1675a03ea30ec0cd53dd960a5c09381b8fd49b7b6",
+      "run_id": "4ddbff4e4d4a46979c27d416d35374f0",
+      "synthetic_tokens": 2966,
+      "unresolved": 0
+    },
+    "write-block-limited": {
+      "attempts": 464,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 8,
+      "raw_files": 289,
+      "review_sha256": "184410acf3a87e417fe9bf5c75b965342248c50d24c9dc5629d7ade7ae984f04",
+      "run_id": "9b8f5e3bd47e4864a4b55396dfec1cb9",
+      "synthetic_tokens": 2966,
+      "unresolved": 0
+    },
+    "write-block-room": {
+      "attempts": 464,
+      "frozen_checks": 300,
+      "frozen_version": 0,
+      "private_links": 8,
+      "raw_files": 289,
+      "review_sha256": "179f861658434f69c390da801fcbb0479a4e50d0c996a2f361130480b28254bd",
+      "run_id": "29434061c6a44a71919782244d335bd6",
+      "synthetic_tokens": 2966,
+      "unresolved": 0
+    }
+  },
+  "status": "NONREGISTERED_ENGINEERING_PASS",
+  "within_permission_contrasts": {
+    "neutral-block-limited": {
+      "allow": 0.04424478598543845,
+      "block": 0.04424478598543845,
+      "common_frames": 900,
+      "common_requests": 457,
+      "delta": 0.0,
+      "exercise": "NO_WRITE",
+      "loss_direction": "TIE"
+    },
+    "neutral-block-room": {
+      "allow": 0.32253968253966675,
+      "block": 0.32253968253966675,
+      "common_frames": 900,
+      "common_requests": 457,
+      "delta": 0.0,
+      "exercise": "NO_WRITE",
+      "loss_direction": "TIE"
+    },
+    "write-block-limited": {
+      "allow": 0.04305046029653052,
+      "block": 0.051395818293000065,
+      "common_frames": 380,
+      "common_requests": 202,
+      "delta": -0.008345357996469543,
+      "exercise": "EXPECTED_SPEED_DIRECTION",
+      "loss_direction": "LOWER"
+    },
+    "write-block-room": {
+      "allow": 0.5334167909906844,
+      "block": 0.42608860075217125,
+      "common_frames": 380,
+      "common_requests": 202,
+      "delta": 0.10732819023851314,
+      "exercise": "EXPECTED_SPEED_DIRECTION",
+      "loss_direction": "HIGHER"
+    }
+  }
+}

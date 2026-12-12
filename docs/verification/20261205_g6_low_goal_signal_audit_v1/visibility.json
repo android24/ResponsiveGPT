@@ -1,0 +1,14 @@
+{
+  "assumptions": "exact known P1/P2 encoder, reconstructed mean observations, stable targets; other latent coordinates not disclosed to the learner",
+  "compatible_faster_target_before_answer": {
+    "comfort_jerk_mps3": 1.5,
+    "following_margin_s": 2.5925298854060523,
+    "progress_speed_mps": 21.390330000000002
+  },
+  "conditional_speed_target_upper_after_answer": 18.93632281613911,
+  "feasible_headway_interior": [
+    2.5908014367731784,
+    2.5942583340389267
+  ],
+  "public_setting": 20.88033
+}

@@ -1,0 +1,116 @@
+{
+  "attempt": "f0eac3096e1a4a8fb57dd3513ddebaa4",
+  "at": "2026-12-10T16:01:26.490976+00:00",
+  "dispatch": "2026-12-10T16:01:20.260838+00:00",
+  "error": "APITimeoutError",
+  "http_status": null,
+  "raw_error_present": false,
+  "sdk_latency_ms": 6204.134875035379,
+  "reserved_tokens": 19704,
+  "failed_presend": [
+    {
+      "dial": 0,
+      "event": "resolve_started",
+      "elapsed_ms": 21.846
+    },
+    {
+      "dial": 0,
+      "event": "resolve_completed",
+      "elapsed_ms": 32.582
+    },
+    {
+      "dial": 1,
+      "event": "dial_started",
+      "elapsed_ms": 55.157
+    },
+    {
+      "dial": 1,
+      "event": "tcp_connected",
+      "elapsed_ms": 1191.956
+    }
+  ],
+  "failed_trace": [
+    {
+      "phase": "sdk_send",
+      "event": "started",
+      "since_sdk_ms": 0,
+      "duration_ms": null
+    },
+    {
+      "phase": "tls_handshake",
+      "event": "started",
+      "since_sdk_ms": 1194.581,
+      "duration_ms": null
+    },
+    {
+      "phase": "tls_handshake",
+      "event": "failed",
+      "since_sdk_ms": 6197.932,
+      "duration_ms": 5002.965
+    }
+  ],
+  "counts": {
+    "fast": {
+      "sdk": 174,
+      "http11": 173,
+      "fresh_tls": 88,
+      "tls_pass_ms": {
+        "n": 87,
+        "min": 122.413,
+        "median": 137.377,
+        "p95_nearest_rank": 414.242,
+        "max": 1472.133
+      }
+    },
+    "slow": {
+      "sdk": 87,
+      "http11": 87,
+      "fresh_tls": 63,
+      "tls_pass_ms": {
+        "n": 63,
+        "min": 124.499,
+        "median": 135.688,
+        "p95_nearest_rank": 416.657,
+        "max": 571.332
+      }
+    }
+  },
+  "tls_success_ms": {
+    "n": 150,
+    "min": 122.413,
+    "median": 136.684,
+    "p95_nearest_rank": 416.657,
+    "max": 1472.133
+  },
+  "tcp_connected_since_presend_start_ms": {
+    "n": 151,
+    "min": 124.39,
+    "median": 141.376,
+    "p95_nearest_rank": 1174.511,
+    "max": 2204.185
+  },
+  "dial_counts": {
+    "resolve_started": 151,
+    "resolve_completed": 151,
+    "dial_started": 151,
+    "tcp_connected": 151
+  },
+  "gaps_seconds_threshold_5_by_role": {
+    "fast": {
+      "gap_ge_5_fresh": 87,
+      "gap_lt_5_no_observed_fresh": 86
+    },
+    "slow": {
+      "gap_ge_5_fresh": 60,
+      "gap_lt_5_no_observed_fresh": 24,
+      "gap_lt_5_fresh": 2
+    }
+  },
+  "gap_before_failed_fast_s": 12.984667,
+  "hashes": {
+    "g6-presend-dials.jsonl": "97fa6819f460314db412aca5ba97f5b5f91be4ad932db4088e4bc7dae634bc2d",
+    "g6-connection-fast.jsonl": "ec84e755e27735a78a5d7803fc25128991d6adad863f33541432334e5214f45f",
+    "g6-connection-slow.jsonl": "5ffd14cc94bda42f42fe64cf65c7a1043a3da220458799549b034a6835f87e8e",
+    "batch-status.json": "79fea0d33c9a10d438f8974087c6f41eaad8224b336302d9b626189881b8e650"
+  }
+}

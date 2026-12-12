@@ -1,0 +1,31 @@
+{
+  "criterion_id": "DEV-02",
+  "result": "PASS",
+  "scope": "Disclosed development groups against sealed reserved fingerprints, inside known controlled longitudinal simulator programs only",
+  "specification": "Prefer exact content-based exclusion to user IDs, slot counts, seeds or frame counts; new exposures invalidate this as-of assessment.",
+  "engineering": {
+    "plans": 7,
+    "reconciled_local_configs": 114,
+    "raw_targets": 22,
+    "raw_contexts": 48,
+    "development_targets": 55,
+    "development_contexts": 157,
+    "reserved_targets": 256,
+    "reserved_contexts": 768,
+    "target_intersection": 0,
+    "context_intersection": 0
+  },
+  "new_research_units": 0,
+  "formal_N": null,
+  "formal_pool_read": false,
+  "external_inference": false,
+  "scientific_support": "NOT_EVALUATED",
+  "evidence_manifest": {
+    "path": "docs/verification/20261205_g6_dev02_exposure_v1/SHA256SUMS",
+    "sha256": "5afef9747c78c98a465d24c61b605d25aeac02cd4aebf19bbd8ed473f8789c82"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261205_g6_dev02_exposure_v1/prior-dev02-hold.json",
+    "sha256": "6abfd6179f039e31ea958ce909eb13fc975da143dbf08094ebc86bd84505a838"
+  }
+}

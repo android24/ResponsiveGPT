@@ -1,0 +1,169 @@
+{
+  "status": "DEVELOPMENT_CALIBRATION_ONLY",
+  "inputs_sha256": {
+    "docs/plans/20261125_g6_decision_v1/protocol-draft-v3.json": "bccf8d753bbecc060c5ae1416168ce9b41bc210847971c90de255490950eb81b",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/verification/20261125_g6_decision_v1/analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf",
+    "docs/plans/20261028_execution/contracts/20261107_w0_v1/evaluation-clock-and-missingness.md": "287ee26a112f9a1a5e622e4771c3bfa1d1be7feefeb87d79859956c4a3929b23",
+    "docs/verification/20261125_g6_decision_v1/safety-frame-audit.json": "2d609be228a6dbc7702d5d8d4ac2cff2f39974ff1b7efbf7a8a1b7266d853b80",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/manifest.json": "f81f32779ebf770b40e893c5593f3dae330d29622ba51cdb8ff91fe94c6fe410",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/candidate-review.json": "ceed453cc49a6b9576e4d513b1a7ad98877acecac5f32e4f56e8ae54aca8e17c",
+    "docs/verification/20261129_g6_clarify_fresh_v1/manifest.json": "0f3670f32e2bef6a4bf16537c2e3bdc63d0a9208e4d379454fe7d84b9526456d",
+    "docs/verification/20261129_g6_clarify_fresh_v1/verification.json": "f0820e12745b0af54eae809f48f0773f7260a8eec102499b44bfee5b6ce4613e"
+  },
+  "scope": {
+    "historical_full_version_units": 7,
+    "historical_slots": {
+      "COMPLETED": 22,
+      "FAILED": 10,
+      "INTERRUPTED_OR_LAUNCH_FAILED": 3
+    },
+    "r4_units": 1,
+    "r4_observed_pairs": 0,
+    "mechanism_only_units": 9,
+    "mechanism_contrasts": [
+      "ASK_minus_DEFER",
+      "ASK_minus_DQ1",
+      "DEFER_minus_DQ1"
+    ],
+    "new_primary_pairs_from_these_two_bundles": 0
+  },
+  "candidate_effect": {
+    "delta": 0.035,
+    "dead_zone_contributions": {
+      "following_margin_s": 0.013333333333333334,
+      "comfort_jerk_mps3": 0.013333333333333334,
+      "progress_speed_mps": 0.008333333333333333
+    },
+    "equivalent_single_dimension_reduction": {
+      "following_margin_s": 0.2625,
+      "comfort_jerk_mps3": 0.2625,
+      "progress_speed_mps": 2.1
+    }
+  },
+  "precision_design": {
+    "capacity_not_formal_N": 256,
+    "target_halfwidth": 0.0175,
+    "max_paired_sd_at_capacity": 0.11130765272559609,
+    "total_identification_width_budget": 8.96
+  },
+  "historical_matched": {
+    "fixed_profile": {
+      "complete_pairs": 4,
+      "mean_complete": -0.007846136832857026,
+      "complete_sd": 0.006928413532491569,
+      "conditional_sd_upper": 0.03281286530801958,
+      "conditional_halfwidth_at_capacity": 0.00515890083771657,
+      "conditional_precision_fits": true,
+      "identification_interval_all_declared": [
+        -38.67549365100067,
+        21.443778646618377
+      ],
+      "censored_pair_widths": [
+        150.37229543333333,
+        120.40850565000001,
+        150.05410500000002
+      ],
+      "single_censor_exceeds_total_width_budget": 3,
+      "possible_full_only": 1,
+      "certain_control_only": 0,
+      "conditional_safety_upper": 0.7100616783538569
+    },
+    "full_history_direct": {
+      "complete_pairs": 3,
+      "mean_complete": -0.02590569254896545,
+      "complete_sd": 0.033891849713684113,
+      "conditional_sd_upper": 0.30218713633526983,
+      "conditional_halfwidth_at_capacity": 0.04751043397621789,
+      "conditional_precision_fits": false,
+      "identification_interval_all_declared": [
+        -64.64946379083193,
+        21.441727759168074
+      ],
+      "censored_pair_widths": [
+        150.37229543333333,
+        150.81701130000002,
+        150.05410500000002,
+        151.39492911666665
+      ],
+      "single_censor_exceeds_total_width_budget": 4,
+      "possible_full_only": 1,
+      "certain_control_only": 2,
+      "conditional_safety_upper": 0.6976065190812025
+    },
+    "transparent_update": {
+      "complete_pairs": 2,
+      "mean_complete": 0.04521212238636413,
+      "complete_sd": 0.040658219073905016,
+      "conditional_sd_upper": 2.5951390552258355,
+      "conditional_halfwidth_at_capacity": 0.40801267796395274,
+      "conditional_precision_fits": false,
+      "identification_interval_all_declared": [
+        -85.83312217462151,
+        21.488039070616583
+      ],
+      "censored_pair_widths": [
+        150.67252831666667,
+        0.0,
+        300.10821000000004,
+        151.39492911666665,
+        149.07246128333333
+      ],
+      "single_censor_exceeds_total_width_budget": 4,
+      "possible_full_only": 1,
+      "certain_control_only": 1,
+      "conditional_safety_upper": 0.7096146507277893
+    },
+    "respond_pattern_plus_transparent": {
+      "complete_pairs": 5,
+      "mean_complete": 0.0030099986389862414,
+      "complete_sd": 0.0532756098049114,
+      "conditional_sd_upper": 0.18430951023930364,
+      "conditional_halfwidth_at_capacity": 0.028977490318112722,
+      "conditional_precision_fits": false,
+      "identification_interval_all_declared": [
+        -38.76862722931326,
+        21.442242287353405
+      ],
+      "censored_pair_widths": [
+        270.0811575,
+        151.39492911666665
+      ],
+      "single_censor_exceeds_total_width_budget": 2,
+      "possible_full_only": 1,
+      "certain_control_only": 0,
+      "conditional_safety_upper": 0.7100616783538569
+    }
+  },
+  "safety_design": {
+    "internal_tail_alpha": 0.003125,
+    "zero_discordance_upper_at_capacity": 0.02228054300865528,
+    "minimum_control_only_at_capacity_if_no_possible_full_only_for_upper_le_zero": 14,
+    "adopted_margin": null
+  },
+  "active_freeze_missing_required_fields": [
+    "primary_metric_formula_direction",
+    "smallest_effect_delta_star_and_rationale",
+    "safety_margin_and_rationale",
+    "primary_comparisons_and_multiplicity",
+    "sample_size_and_independent_unit_rationale",
+    "missing_failure_exclusion_rules",
+    "model_and_generation_settings",
+    "max_model_requests",
+    "max_total_tokens",
+    "max_wall_time_seconds",
+    "split_manifest_path",
+    "run_manifest_path",
+    "source_data_kb_metric_hashes",
+    "holdout_sealed_at",
+    "formal_frozen_at"
+  ],
+  "decision": {
+    "DEV-04": "HOLD",
+    "DEV-05": "HOLD",
+    "DEV-06": "HOLD",
+    "formal_N": null,
+    "formal": "NO_GO",
+    "new_external_calls": 0
+  }
+}

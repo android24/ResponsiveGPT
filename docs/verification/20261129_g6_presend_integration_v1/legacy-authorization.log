@@ -1,0 +1,58 @@
+test_all_calibration_arms_share_control_contract_and_cache_retains_snapshot_identity (tests.test_g6_cloud_development.AuthorizationTests.test_all_calibration_arms_share_control_contract_and_cache_retains_snapshot_identity) ... ok
+test_calibration_prepares_exact_seven_units_all_arms_and_retains_approval_boundary (tests.test_g6_cloud_development.AuthorizationTests.test_calibration_prepares_exact_seven_units_all_arms_and_retains_approval_boundary) ... ok
+test_continuation_binds_missing_controls_new_ids_inputs_and_caps (tests.test_g6_cloud_development.AuthorizationTests.test_continuation_binds_missing_controls_new_ids_inputs_and_caps) ... ERROR
+test_copying_plan_and_receipt_cannot_allocate_another_batch (tests.test_g6_cloud_development.AuthorizationTests.test_copying_plan_and_receipt_cannot_allocate_another_batch) ... ok
+test_development_prefix_is_independent_and_prepare_is_not_execution (tests.test_g6_cloud_development.AuthorizationTests.test_development_prefix_is_independent_and_prepare_is_not_execution) ... ok
+test_draft_requires_explicit_exact_hash_approval_and_old_pilot_stays_300 (tests.test_g6_cloud_development.AuthorizationTests.test_draft_requires_explicit_exact_hash_approval_and_old_pilot_stays_300) ... ok
+test_environment_model_endpoint_embedding_and_digest_drift_rejected (tests.test_g6_cloud_development.AuthorizationTests.test_environment_model_endpoint_embedding_and_digest_drift_rejected) ... ok
+test_model_scope_and_aggregate_budgets_cannot_expand (tests.test_g6_cloud_development.AuthorizationTests.test_model_scope_and_aggregate_budgets_cannot_expand) ... ok
+test_replay_sealed_contract_failures_and_preserve_raw_responses (tests.test_g6_cloud_development.AuthorizationTests.test_replay_sealed_contract_failures_and_preserve_raw_responses) ... ERROR
+test_source_and_target_input_drift_rejected_before_owned_run (tests.test_g6_cloud_development.AuthorizationTests.test_source_and_target_input_drift_rejected_before_owned_run) ... ok
+test_wrong_root_resume_and_hidden_target_substitution_rejected_before_files (tests.test_g6_cloud_development.AuthorizationTests.test_wrong_root_resume_and_hidden_target_substitution_rejected_before_files) ... ok
+
+======================================================================
+ERROR: test_continuation_binds_missing_controls_new_ids_inputs_and_caps (tests.test_g6_cloud_development.AuthorizationTests.test_continuation_binds_missing_controls_new_ids_inputs_and_caps)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/tests/test_g6_cloud_development.py", line 166, in test_continuation_binds_missing_controls_new_ids_inputs_and_caps
+    origin, source, slots = contract.v5_pair_completion()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/src/responsivegpt/application/g6_cloud_contract.py", line 63, in v5_pair_completion
+    source = member('raw/development-plan.json')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/src/responsivegpt/application/g6_cloud_contract.py", line 59, in member
+    if sha(path) != manifest['files'][name]:
+       ^^^^^^^^^
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/src/responsivegpt/application/g6_cloud_contract.py", line 44, in sha
+    def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/verification/20261111_g6_cloud_live_v5/raw/development-plan.json'
+
+======================================================================
+ERROR: test_replay_sealed_contract_failures_and_preserve_raw_responses (tests.test_g6_cloud_development.AuthorizationTests.test_replay_sealed_contract_failures_and_preserve_raw_responses)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/tests/test_g6_cloud_development.py", line 192, in test_replay_sealed_contract_failures_and_preserve_raw_responses
+    self.assertEqual(manifest['files'][str(source.relative_to(archive))], contract.sha(source))
+                                                                          ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/src/responsivegpt/application/g6_cloud_contract.py", line 44, in sha
+    def sha(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+                                        ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/verification/20261111_g6_cloud_live_v5/raw/runs/dev-cloud-v1-0002__full_history_direct/requests.sqlite'
+
+----------------------------------------------------------------------
+Ran 11 tests in 9.817s
+
+FAILED (errors=2)

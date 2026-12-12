@@ -1,0 +1,50 @@
+{
+  "scope": "Controlled-feedback protocol comparison only: three previously exposed simulated development users, same historical bias inputs, deterministic gate, no G7 or claim promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "c5bdc6ae411276a09ca5b3f62daaf73d0007edad296d823d9ffe1fe7df5049a5",
+    "design.md": "ec457d94eaae69adbe5a529026b9bc7c6567cecc4260b86b0bbf6b14bfb1bffb",
+    "results.html": "881b2ad562538fd27e9f35a6b68cf6f4c398676d0b4a72de79ed53cc9ed9d6a0",
+    "tests.json": "c6198cb968e69daf980520338f3abca449f26fc61629f51fa23efcaf6281e306",
+    "verification.json": "3d6ca136cdd8b1236c98735a9fc7b0233406ef8ad99ca1f3bd64858c1bc2983c",
+    "verify.py": "5dbccccefbe33dafbd2977c19e5ec789c33ab583ac0a8b2f2a00c207a9647033"
+  },
+  "raw": {
+    "runs/g6_dimension_query_v1/results.json": "cd365a08d5b3cb60ae9f9b509a8cc0c70c46dc1c389feb9c3a5db3136bf5878a",
+    "runs/g6_dimension_query_v1/frames.jsonl.gz": "9295b14aebab588d5d5a0f041ec62c9d4e4771f79641be51fbdfabbc7bfdc59e"
+  },
+  "implementation": {
+    "scripts/run_g6_dimension_query.py": "193ccb512531651a92921a5127a136cdb3267914e57eac4a69fd99f5c36af95f",
+    "tests/test_g6_dimension_query.py": "ee50b507c012d77060b9d5fc7517c50aa35525f5cdd067d926a8309d27e8cab7",
+    "scripts/audit_g6_speed_opportunities.py": "5dd28ca028276878bd1ba6dc86eea3f40fb456599e48cc10328e2d58adcab403",
+    "scripts/audit_g6_held_feedback.py": "b02aa71a3f35465e854d7ca5ea9b8c0e61b06f23c788339efedbe28ff4d7d541",
+    "scripts/run_g6_profile_transfer.py": "61aa6a1ad9f779a5ff434e9a10e3f29f53dc07e4419d8b61c5d8144cff0d4c7a",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "local_inputs": {
+    "docs/verification/20261129_g6_dimension_query_v1/design.md": "ec457d94eaae69adbe5a529026b9bc7c6567cecc4260b86b0bbf6b14bfb1bffb",
+    "docs/verification/20261129_g6_hold_evidence_v1/manifest.json": "fc76fd5986512eef3f980060a2f41d0865d09d39e4c4c9259b609109bd4b0a3c",
+    "docs/verification/20261129_g6_profile_transfer_v1/manifest.json": "9df2dd0378dbcba4f356a06e0d5f2ec51eb7c62d46b698d748e50ffd41e190e8",
+    "runs/g6_hold_evidence_v1/as-of.json": "cf23f2ebb432d35ff1b6b1011f6d2a92835cf7f259359a3141691d4ea252b0f5",
+    "runs/g6_profile_transfer_v1/results.json": "efa7a6995cb074a3714666df0ac4e608a1bb01a2907d9f3deb0756c7153dfb7a"
+  },
+  "archive_inputs": {
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/config.json": "564f08ff3222882d9ed94b8528ef363853177adb50e501c4b3d945cabd02342a",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/evaluation/targets.json": "a27eb6fd2fbc8a151ec24d8e8476ea788d214eba1d7fea197fb64fb0d9e72811",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/study.json": "32b006973c2d2c4729b834d13daf3525ca9831f00450e19ec812b1949f54971b",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/trajectory.jsonl.gz": "a02fec086bb95bd2cb8328986813f73c149be5165531002d41cfc252b7d47b6c",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/config.json": "42cc21326c9eee3113ebf80dddd7640c8c9eb0e21fc1af68496eafad7960d4fa",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/evaluation/targets.json": "c01431fd787c7c04c080f32457a011c3e59a663e4933f50d36c3ef9ddca78fdb",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/study.json": "307c1c9243ebf6d90f1c114af27138886f3b275c87e579ebb38ff7a73fdb8e78",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/trajectory.jsonl.gz": "7f14187917a72dc7a61ce98be12554292959dd0f358c257bf5d0eac59927c5ae",
+    "docs/verification/20261124_g6_cloud_live_v11/manifest.json": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/config.json": "90adac358c6e80b04cf7144b7563ba2789668e4145876f1bd4665d543dbab80b",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/evaluation/targets.json": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/study.json": "aad9c0f1c872a1ef497805620f16539fbc7a644812e470e14200f7af4ff1a1de",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/trajectory.jsonl.gz": "dcc69d2bcc0ea915b4dbecfb1cd19b5f47a546387c8f67ca9a77c8eaaff30494"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

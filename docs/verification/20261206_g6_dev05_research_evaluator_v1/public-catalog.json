@@ -1,0 +1,92 @@
+{
+  "dev05-offline-20261206-01__fixed_profile": {
+    "unit": "dev05-offline-20261206-01",
+    "arm": "fixed_profile",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "user": "audit-placeholder",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "public_slot_sha256": "960a5618d775c0499f7dac37c7f58099b60607f090b110e2e320fd227983e153"
+  },
+  "dev05-offline-20261206-01__full_history_direct": {
+    "unit": "dev05-offline-20261206-01",
+    "arm": "full_history_direct",
+    "slot": "dev05-offline-20261206-01__full_history_direct",
+    "user": "audit-placeholder",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "public_slot_sha256": "c59e7f3fcc0b8ee92d8e3d3c15ab44a9abc553e2b52f5e2dc0cd475340a43878"
+  },
+  "dev05-offline-20261206-01__transparent_update": {
+    "unit": "dev05-offline-20261206-01",
+    "arm": "transparent_update",
+    "slot": "dev05-offline-20261206-01__transparent_update",
+    "user": "audit-placeholder",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "public_slot_sha256": "d413f0fdd3f8d77d6a55fe17ac2f0861836b47574cf760f1163cb8dd9521accb"
+  },
+  "dev05-offline-20261206-01__respond_pattern_plus_transparent": {
+    "unit": "dev05-offline-20261206-01",
+    "arm": "respond_pattern_plus_transparent",
+    "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+    "user": "audit-placeholder",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "public_slot_sha256": "2f9355193bc572de120152d6ef27ef4a7caf1aac78c5293caa8d00343d4c9707"
+  },
+  "dev05-offline-20261206-01__full": {
+    "unit": "dev05-offline-20261206-01",
+    "arm": "full",
+    "slot": "dev05-offline-20261206-01__full",
+    "user": "audit-placeholder",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "public_slot_sha256": "728b20797d1f94e1d501c931b9ea08eabb126d7fe3efecda6ef06c24e1aac3a5"
+  },
+  "dev05-offline-20261206-02__fixed_profile": {
+    "unit": "dev05-offline-20261206-02",
+    "arm": "fixed_profile",
+    "slot": "dev05-offline-20261206-02__fixed_profile",
+    "user": "audit-placeholder",
+    "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+    "commitment": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+    "public_slot_sha256": "37763b6da92a0b0a0cee10b79ab6e88b612aa4df10dd9ac7281ee23aa78a53c6"
+  },
+  "dev05-offline-20261206-02__full_history_direct": {
+    "unit": "dev05-offline-20261206-02",
+    "arm": "full_history_direct",
+    "slot": "dev05-offline-20261206-02__full_history_direct",
+    "user": "audit-placeholder",
+    "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+    "commitment": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+    "public_slot_sha256": "20d5a6a6e15ecf5ceb6f7deb5765418ab37504b2b4fc88198cee449d8cddd654"
+  },
+  "dev05-offline-20261206-02__transparent_update": {
+    "unit": "dev05-offline-20261206-02",
+    "arm": "transparent_update",
+    "slot": "dev05-offline-20261206-02__transparent_update",
+    "user": "audit-placeholder",
+    "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+    "commitment": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+    "public_slot_sha256": "5182afc572da47a7b5e329ea006c6cae87f4460ed2d369bf3e7c15ca809bc0a4"
+  },
+  "dev05-offline-20261206-02__respond_pattern_plus_transparent": {
+    "unit": "dev05-offline-20261206-02",
+    "arm": "respond_pattern_plus_transparent",
+    "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+    "user": "audit-placeholder",
+    "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+    "commitment": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+    "public_slot_sha256": "c22f5e3a6f862a3c9a007eea8cdb76291d9792e230e5414ba2da52b7a3e05756"
+  },
+  "dev05-offline-20261206-02__full": {
+    "unit": "dev05-offline-20261206-02",
+    "arm": "full",
+    "slot": "dev05-offline-20261206-02__full",
+    "user": "audit-placeholder",
+    "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+    "commitment": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+    "public_slot_sha256": "ad375432c9d09929eba80f37b97828e3ec0190d138b0feda88082fb708595f39"
+  }
+}

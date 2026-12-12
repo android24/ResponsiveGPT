@@ -1,0 +1,18 @@
+test_actual_necessary_braking_is_not_labelled_preference_failure (tests.test_g6_development_v2.FixedWindowTests.test_actual_necessary_braking_is_not_labelled_preference_failure) ... ok
+test_all_three_independent_physical_targets_change_the_score (tests.test_g6_development_v2.FixedWindowTests.test_all_three_independent_physical_targets_change_the_score) ... ok
+test_emergency_safety_and_unqualified_preference_are_separate (tests.test_g6_development_v2.FixedWindowTests.test_emergency_safety_and_unqualified_preference_are_separate) ... ok
+test_missing_episode_or_corrupt_record_never_becomes_a_complete_case (tests.test_g6_development_v2.FixedWindowTests.test_missing_episode_or_corrupt_record_never_becomes_a_complete_case) ... ok
+test_original_window_and_physical_formula_exactly_preserved (tests.test_g6_development_v2.FixedWindowTests.test_original_window_and_physical_formula_exactly_preserved) ... ok
+test_quiet_comfort_caps_remain_an_explicit_nonidentifiability_case (tests.test_g6_development_v2.FixedWindowTests.test_quiet_comfort_caps_remain_an_explicit_nonidentifiability_case) ... ok
+test_missing_tail_retains_bounds_and_repeated_source_is_invalid (tests.test_g6_staged.PhaseMetricTests.test_missing_tail_retains_bounds_and_repeated_source_is_invalid) ... ok
+test_original_source_clock_and_episode_preserved_in_scoring (tests.test_g6_staged.PhaseMetricTests.test_original_source_clock_and_episode_preserved_in_scoring) ... ok
+test_hidden_targets_distinguish_executed_actions_without_reading_learned_profile (tests.test_g6_development.G6MetricTests.test_hidden_targets_distinguish_executed_actions_without_reading_learned_profile) ... ok
+test_necessary_safety_braking_is_not_a_preference_penalty (tests.test_g6_development.G6MetricTests.test_necessary_safety_braking_is_not_a_preference_penalty) ... ok
+test_unknown_censored_and_empty_feasible_sets_are_not_zero_loss (tests.test_g6_development.G6MetricTests.test_unknown_censored_and_empty_feasible_sets_are_not_zero_loss) ... ok
+test_equal_window_weight_and_sign_not_gated_by_performance (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_equal_window_weight_and_sign_not_gated_by_performance) ... ok
+test_missing_not_zero_wrong_owner_or_nonfinite_invalid (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_missing_not_zero_wrong_owner_or_nonfinite_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.327s
+
+OK

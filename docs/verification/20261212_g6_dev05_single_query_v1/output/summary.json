@@ -1,0 +1,248 @@
+{
+  "status": "COMPLETE",
+  "favorable": false,
+  "checks": {
+    "information": true,
+    "behavior": true,
+    "aggregate": false,
+    "assignment": false
+  },
+  "overall": 3.6395287236442794e-05,
+  "by_frozen": {
+    "free": 0.0018404863403235217,
+    "following": -0.001767695765850636
+  },
+  "by_order": {
+    "ABAB": 3.6395287236442794e-05,
+    "BABA": 3.6395287236442794e-05
+  },
+  "commits": {
+    "P1": {
+      "behavior_comparison": 12
+    },
+    "single_P2": {
+      "explicit_preference": 4,
+      "behavior_comparison": 10
+    }
+  },
+  "conditions": [
+    {
+      "unit": 0,
+      "order": "ABAB",
+      "question": [
+        "following_margin_s",
+        -1
+      ],
+      "versions": [
+        3,
+        3
+      ],
+      "delta": {
+        "free": 0.007361945361294087,
+        "following": 0.0049706938451078014
+      },
+      "mean_delta": 0.006166319603200944
+    },
+    {
+      "unit": 0,
+      "order": "BABA",
+      "question": [
+        "following_margin_s",
+        -1
+      ],
+      "versions": [
+        3,
+        3
+      ],
+      "delta": {
+        "free": 0.007361945361294087,
+        "following": 0.0049706938451078014
+      },
+      "mean_delta": 0.006166319603200944
+    },
+    {
+      "unit": 1,
+      "order": "ABAB",
+      "question": [
+        "following_margin_s",
+        1
+      ],
+      "versions": [
+        0,
+        1
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": -0.012041476908510346
+      },
+      "mean_delta": -0.006020738454255173
+    },
+    {
+      "unit": 1,
+      "order": "BABA",
+      "question": [
+        "following_margin_s",
+        1
+      ],
+      "versions": [
+        0,
+        1
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": -0.012041476908510346
+      },
+      "mean_delta": -0.006020738454255173
+    },
+    {
+      "unit": 2,
+      "order": "ABAB",
+      "question": [
+        "following_margin_s",
+        0
+      ],
+      "versions": [
+        0,
+        0
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "mean_delta": 0.0
+    },
+    {
+      "unit": 2,
+      "order": "BABA",
+      "question": [
+        "following_margin_s",
+        0
+      ],
+      "versions": [
+        0,
+        0
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "mean_delta": 0.0
+    },
+    {
+      "unit": 3,
+      "order": "ABAB",
+      "question": [
+        "following_margin_s",
+        0
+      ],
+      "versions": [
+        3,
+        3
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "mean_delta": 0.0
+    },
+    {
+      "unit": 3,
+      "order": "BABA",
+      "question": [
+        "following_margin_s",
+        0
+      ],
+      "versions": [
+        3,
+        3
+      ],
+      "delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "mean_delta": 0.0
+    }
+  ],
+  "discrimination": [
+    {
+      "targets": [
+        0,
+        3
+      ],
+      "order": "ABAB",
+      "answers": [
+        -1,
+        0
+      ],
+      "different_answers": true,
+      "max_abs_window_diffs": {
+        "following_margin_s": 0.1931033053984179,
+        "progress_speed_mps": 0.4577930335837408
+      },
+      "different_behavior": true,
+      "own_minus_swapped": -0.0027539969024264234
+    },
+    {
+      "targets": [
+        0,
+        3
+      ],
+      "order": "BABA",
+      "answers": [
+        -1,
+        0
+      ],
+      "different_answers": true,
+      "max_abs_window_diffs": {
+        "following_margin_s": 0.1931033053984179,
+        "progress_speed_mps": 0.4577930335837408
+      },
+      "different_behavior": true,
+      "own_minus_swapped": -0.0027539969024264234
+    },
+    {
+      "targets": [
+        1,
+        2
+      ],
+      "order": "ABAB",
+      "answers": [
+        1,
+        0
+      ],
+      "different_answers": true,
+      "max_abs_window_diffs": {
+        "following_margin_s": 0.0999999998973109,
+        "progress_speed_mps": 0.110754351605312
+      },
+      "different_behavior": true,
+      "own_minus_swapped": -3.469446951953614e-18
+    },
+    {
+      "targets": [
+        1,
+        2
+      ],
+      "order": "BABA",
+      "answers": [
+        1,
+        0
+      ],
+      "different_answers": true,
+      "max_abs_window_diffs": {
+        "following_margin_s": 0.0999999998973109,
+        "progress_speed_mps": 0.110754351605312
+      },
+      "different_behavior": true,
+      "own_minus_swapped": -3.469446951953614e-18
+    }
+  ],
+  "protocol_sha256": "0c4758b1a8147dc8897d3e008c068b5b80963f96dae23bbb54187995f048401d",
+  "runner_sha256": "cf762edab54dfffbe5ba99dfa9245fabe7e29610424d69542d30793d50fe424c",
+  "r4_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "previous_runner_sha256": "af86df7ad9b85166a17b631be74636cbc1d20fc6eef77e76fe27bb576bc640b8",
+  "artifacts": {
+    "frames.csv": "ea3d53e9ee2d70ceebbf39036cc411eca0b698b49c3d0cbd0d85f4aae6e628eb",
+    "runs.json": "8f4eb260dac41416944c4f1bc70ba52d8dd4f571b46e22710fa497200e9739d0"
+  }
+}

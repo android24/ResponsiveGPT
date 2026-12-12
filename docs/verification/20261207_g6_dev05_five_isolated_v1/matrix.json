@@ -1,0 +1,776 @@
+{
+  "external_requests": 0,
+  "matched_settings": "3f95ddae467b44cd9b540e727f803d804b1419c2c75f84f56b40599a67f34b1a",
+  "new_qualified_pairs": 0,
+  "research_slots": 0,
+  "rows": [
+    {
+      "arm": "fixed_profile",
+      "frozen_loss": 0.20878349106674904,
+      "policy": {
+        "arm": "fixed_profile",
+        "direct_history_requests": 0,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 0,
+        "pattern_matches": 0,
+        "pattern_views": 0,
+        "profile_version": 0,
+        "run_id": "946228a352af467ba285da6a7b141c85",
+        "slow_preference_tasks": 0
+      },
+      "requests": {
+        "planning": 90,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "run_id": "946228a352af467ba285da6a7b141c85",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "signals": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 376
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 436
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 496
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 616
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 676
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 736
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 796
+        }
+      ],
+      "status": "observed",
+      "updates": [],
+      "window_losses": [
+        0.14806319290183617,
+        0.2695037892316619
+      ]
+    },
+    {
+      "arm": "full_history_direct",
+      "frozen_loss": 0.1556748351940187,
+      "policy": {
+        "arm": "full_history_direct",
+        "direct_history_requests": 180,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 0,
+        "pattern_matches": 0,
+        "pattern_views": 0,
+        "profile_version": 8,
+        "run_id": "ca6f155b237c4449887bf6c11d7d2f9d",
+        "slow_preference_tasks": 8
+      },
+      "requests": {
+        "planning": 90,
+        "preference": 8,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "run_id": "ca6f155b237c4449887bf6c11d7d2f9d",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "signals": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 496
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 616
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 676
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 736
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 796
+        }
+      ],
+      "status": "observed",
+      "updates": [
+        {
+          "after": 2.1,
+          "before": 2.0,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:0"
+          ],
+          "first_used_frame": 20,
+          "version": 1
+        },
+        {
+          "after": 2.2,
+          "before": 2.1,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:60"
+          ],
+          "first_used_frame": 80,
+          "version": 2
+        },
+        {
+          "after": 2.3000000000000003,
+          "before": 2.2,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:120"
+          ],
+          "first_used_frame": 140,
+          "version": 3
+        },
+        {
+          "after": 2.4000000000000004,
+          "before": 2.3000000000000003,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:180"
+          ],
+          "first_used_frame": 200,
+          "version": 4
+        },
+        {
+          "after": 2.5000000000000004,
+          "before": 2.4000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:300"
+          ],
+          "first_used_frame": 320,
+          "version": 5
+        },
+        {
+          "after": 2.6000000000000005,
+          "before": 2.5000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:360"
+          ],
+          "first_used_frame": 380,
+          "version": 6
+        },
+        {
+          "after": 2.7000000000000006,
+          "before": 2.6000000000000005,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:420"
+          ],
+          "first_used_frame": 440,
+          "version": 7
+        },
+        {
+          "after": 20.5,
+          "before": 20.0,
+          "dimension": "progress_speed_mps",
+          "feedback_ids": [
+            "P1:episode:1:frame:480"
+          ],
+          "first_used_frame": 500,
+          "version": 8
+        }
+      ],
+      "window_losses": [
+        0.1267879220926598,
+        0.1845617482953776
+      ]
+    },
+    {
+      "arm": "transparent_update",
+      "frozen_loss": 0.1556748351940187,
+      "policy": {
+        "arm": "transparent_update",
+        "direct_history_requests": 0,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 8,
+        "pattern_matches": 0,
+        "pattern_views": 0,
+        "profile_version": 8,
+        "run_id": "72ec4397c7d34ffdb60bbdf20f8197e6",
+        "slow_preference_tasks": 8
+      },
+      "requests": {
+        "planning": 90,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "run_id": "72ec4397c7d34ffdb60bbdf20f8197e6",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "signals": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 496
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 616
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 676
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 736
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 796
+        }
+      ],
+      "status": "observed",
+      "updates": [
+        {
+          "after": 2.1,
+          "before": 2.0,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:0"
+          ],
+          "first_used_frame": 20,
+          "version": 1
+        },
+        {
+          "after": 2.2,
+          "before": 2.1,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:60"
+          ],
+          "first_used_frame": 80,
+          "version": 2
+        },
+        {
+          "after": 2.3000000000000003,
+          "before": 2.2,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:120"
+          ],
+          "first_used_frame": 140,
+          "version": 3
+        },
+        {
+          "after": 2.4000000000000004,
+          "before": 2.3000000000000003,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:180"
+          ],
+          "first_used_frame": 200,
+          "version": 4
+        },
+        {
+          "after": 2.5000000000000004,
+          "before": 2.4000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:300"
+          ],
+          "first_used_frame": 320,
+          "version": 5
+        },
+        {
+          "after": 2.6000000000000005,
+          "before": 2.5000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:360"
+          ],
+          "first_used_frame": 380,
+          "version": 6
+        },
+        {
+          "after": 2.7000000000000006,
+          "before": 2.6000000000000005,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:420"
+          ],
+          "first_used_frame": 440,
+          "version": 7
+        },
+        {
+          "after": 20.5,
+          "before": 20.0,
+          "dimension": "progress_speed_mps",
+          "feedback_ids": [
+            "P1:episode:1:frame:480"
+          ],
+          "first_used_frame": 500,
+          "version": 8
+        }
+      ],
+      "window_losses": [
+        0.1267879220926598,
+        0.1845617482953776
+      ]
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "frozen_loss": 0.15742753159555928,
+      "policy": {
+        "arm": "respond_pattern_plus_transparent",
+        "direct_history_requests": 0,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 8,
+        "pattern_matches": 144,
+        "pattern_proposals": {
+          "applied": 144,
+          "changed_from_native": 144,
+          "matched": 144
+        },
+        "pattern_views": 180,
+        "profile_version": 8,
+        "run_id": "4e49ed61de3e4070a471a220a6465051",
+        "slow_preference_tasks": 8
+      },
+      "requests": {
+        "planning": 90,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "run_id": "4e49ed61de3e4070a471a220a6465051",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "signals": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 376
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 436
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 496
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 616
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 676
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 736
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 796
+        }
+      ],
+      "status": "observed",
+      "updates": [
+        {
+          "after": 2.1,
+          "before": 2.0,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:0"
+          ],
+          "first_used_frame": 20,
+          "version": 1
+        },
+        {
+          "after": 2.2,
+          "before": 2.1,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:60"
+          ],
+          "first_used_frame": 80,
+          "version": 2
+        },
+        {
+          "after": 2.3000000000000003,
+          "before": 2.2,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:120"
+          ],
+          "first_used_frame": 140,
+          "version": 3
+        },
+        {
+          "after": 2.4000000000000004,
+          "before": 2.3000000000000003,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:180"
+          ],
+          "first_used_frame": 200,
+          "version": 4
+        },
+        {
+          "after": 2.5000000000000004,
+          "before": 2.4000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:300"
+          ],
+          "first_used_frame": 320,
+          "version": 5
+        },
+        {
+          "after": 2.6000000000000005,
+          "before": 2.5000000000000004,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:360"
+          ],
+          "first_used_frame": 380,
+          "version": 6
+        },
+        {
+          "after": 2.7000000000000006,
+          "before": 2.6000000000000005,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:1:frame:420"
+          ],
+          "first_used_frame": 440,
+          "version": 7
+        },
+        {
+          "after": 20.5,
+          "before": 20.0,
+          "dimension": "progress_speed_mps",
+          "feedback_ids": [
+            "P1:episode:1:frame:480"
+          ],
+          "first_used_frame": 500,
+          "version": 8
+        }
+      ],
+      "window_losses": [
+        0.12198465493127343,
+        0.19287040825984514
+      ]
+    },
+    {
+      "arm": "full",
+      "frozen_loss": 0.20109084114514572,
+      "policy": {
+        "arm": "full",
+        "direct_history_requests": 0,
+        "fast_requests": 180,
+        "feedback_delivered": 8,
+        "frozen_withheld": 4,
+        "local_approvals": 0,
+        "pattern_matches": 0,
+        "pattern_views": 0,
+        "profile_version": 1,
+        "run_id": "7b2a4d6a582d4591b41bd43eacc53fe0",
+        "slow_preference_tasks": 7
+      },
+      "requests": {
+        "planning": 90,
+        "preference": 7,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "run_id": "7b2a4d6a582d4591b41bd43eacc53fe0",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "signals": [
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 16
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 76
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 136
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 196
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 316
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 376
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 436
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 496
+        },
+        {
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "frame": 616
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 676
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 736
+        },
+        {
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "frame": 796
+        }
+      ],
+      "status": "observed",
+      "updates": [
+        {
+          "after": 2.1,
+          "before": 2.0,
+          "dimension": "following_margin_s",
+          "feedback_ids": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:60",
+            "P1:episode:0:frame:120",
+            "P1:episode:0:frame:180",
+            "P1:episode:1:frame:300"
+          ],
+          "first_used_frame": 320,
+          "version": 1
+        }
+      ],
+      "window_losses": [
+        0.14601063536278402,
+        0.2561710469275074
+      ]
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "source_frames": 4500,
+  "workload": "five_isolated_studies_first_public_unit_v1"
+}

@@ -1,0 +1,15 @@
+{
+  "review_date_asia_shanghai": "2026-12-06",
+  "model": "gpt-5.2",
+  "endpoint_in_gateway_example": "https://api.highwayapi.ai/openai",
+  "gateway_model_page": "https://jiekou.ai/models-console/model-detail/gpt-5.2",
+  "gateway_evidence": "Publicly indexed model page: model name, endpoint example and two columns of prices. The retrieved page was marked crawled six months ago; the review date is not the tariff effective date.",
+  "upstream_standard_rate_crosscheck": "https://developers.openai.com/api/docs/models/gpt-5.2",
+  "currency_per_million_text_tokens": "USD",
+  "lower_display": {"input": "1.6625", "cached_read": "0.1662", "output": "13.3"},
+  "higher_display": {"input": "1.75", "cached_read": "0.175", "output": "14.00"},
+  "basis": "Use higher input/output for proposed ceilings, with no cache discount. No batch API discount or provider substitution. Lower display is sensitivity only.",
+  "account_tariff_verified": false,
+  "settlement_currency_fees_taxes_discounts_verified": false,
+  "live_preflight": false
+}

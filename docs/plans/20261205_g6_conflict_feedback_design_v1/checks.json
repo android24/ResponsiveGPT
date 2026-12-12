@@ -1,0 +1,14 @@
+{
+  "review": "STATIC_DESIGN_CHECK_PASS_NOT_EXECUTABLE",
+  "observed_scientific_results": null,
+  "parent_audit_sha256": "46710438dcd6382cf6e3b81c8f8d45e2c88db1a53ab493e0763a8fd4af90a9cb",
+  "commands": [
+    ["python3 scripts/check_route_acceptance.py", "exit 0; G6 IN_PROGRESS, G7 NOT_STARTED"],
+    ["python3 scripts/check_route_acceptance.py --before G6", "exit 0; dependencies PASS"],
+    ["shasum -a 256 -c docs/verification/20261205_g6_speed_headway_audit_v1/SHA256SUMS", "exit 0; historical evidence unchanged"],
+    ["python3 -B docs/plans/20261205_g6_conflict_feedback_design_v1/design_check.py", "exit 0; 16 symbolic cases, 0 registered units or runs"],
+    ["python3 -B -m unittest discover -s docs/plans/20261205_g6_conflict_feedback_design_v1 -p test_design.py -v", "exit 0; 8 static contract tests"]
+  ],
+  "limits": "Checks prove only stated symbolic invariants, source identity, and inherited budgets/windows. There is no physical menu generator, calibrated separation tolerance, validated sidecar, dispatch manifest, model score, behavior benefit, or safety result.",
+  "decision": "Retain registered counterexamples. Next design-only gate is causal menu feasibility and prospective eligibility tolerances, not new sampling or execution."
+}

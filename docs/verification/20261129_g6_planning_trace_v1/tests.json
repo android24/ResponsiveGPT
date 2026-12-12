@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_w5_reasoning_integration",
+    "tests.test_remediation_snapshot_integration",
+    "tests.test_planning_freshness",
+    "tests.test_planning_quality_audit"
+  ],
+  "PYTHONPATH": "src:tests",
+  "exit_code": 0,
+  "stderr_tail": [
+    "Ran 73 tests in 4.425s",
+    "",
+    "OK"
+  ],
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]",
+  "prior_test_invocation": "PYTHONPATH=src: module loading failed for test_planning_freshness (test_action_workflow not on path); fixed environment only."
+}

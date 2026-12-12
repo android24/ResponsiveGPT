@@ -1,0 +1,1012 @@
+{
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "source_seals": [
+    "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2",
+    "06e88b2b4a8b5654e4bb62cdf0e700b003c4ee899c8fc04f631bb067d5a8090f"
+  ],
+  "scope": "G6 development only; no dispatch",
+  "arms": {
+    "full": {
+      "records": [
+        {
+          "id": "P1:episode:0:frame:0",
+          "source_frames": [
+            0,
+            14
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "0955ed9ae42f1219e0e27a31f39be5a17d1ad421af6a02b93f1a9cebd01106f7",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 2.3995927723749872,
+            "comfort_jerk_mps3": 1.073726343721983,
+            "progress_speed_mps": 15.95380839517707
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 3.0,
+          "arrival_s": 3.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0,
+            "source_frame": 0,
+            "source_time_s": 0.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "queued",
+          "final_status": "committed",
+          "final_reason": "applied",
+          "consumed_version": 1,
+          "task_id": "4aabeb42b2ef65de2de97c1955807dc8cec24576cf200845a6cfab849c0b1a78",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:0:frame:0"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        },
+        {
+          "id": "P1:episode:0:frame:60",
+          "source_frames": [
+            60,
+            74
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "681e0a5bd6208e150593227d610b13aa8f272c59546b851c545ad2d267be7c55",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8782241785539362,
+            "comfort_jerk_mps3": 0.13658806843089755,
+            "progress_speed_mps": 18.03948271198889
+          },
+          "dimension": "following_margin_s",
+          "direction": 0,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 15.0,
+          "arrival_s": 15.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 18.105227978279277,
+            "gap_m": 34.08503862469357,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": -0.071067604921,
+            "source_frame": 60,
+            "source_time_s": 12.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "no_change",
+          "final_status": "no_change",
+          "final_reason": "zero_direction",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:0:frame:120",
+          "source_frames": [
+            120,
+            134
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "c4543cf4c7874608d9a6e69684d5a1487f0cff0505645f1068ba99f0a8f0d505",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8629804248272446,
+            "comfort_jerk_mps3": 0.4793345014523951,
+            "progress_speed_mps": 18.002914594681847
+          },
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 27.0,
+          "arrival_s": 27.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 17.901529498710573,
+            "gap_m": 33.643319284851145,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.007684736908,
+            "source_frame": 120,
+            "source_time_s": 24.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "queued",
+          "final_status": "held",
+          "final_reason": "held_stale_evidence",
+          "consumed_version": null,
+          "task_id": "14d837c22db50d6d25891bc0499595babdfd1826d4e66662e04225089386c96b",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:0:frame:120"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        },
+        {
+          "id": "P1:episode:0:frame:180",
+          "source_frames": [
+            180,
+            194
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "570c301a9aa1e7d33641dc28a69812359b17da31b4de6fa4c07403b7595e1479",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8895220534553756,
+            "comfort_jerk_mps3": 0.3917331582464324,
+            "progress_speed_mps": 17.86142255873631
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 39.0,
+          "arrival_s": 39.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 17.912290326853494,
+            "gap_m": 33.67563406466297,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.005652422422,
+            "source_frame": 180,
+            "source_time_s": 36.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "queued",
+          "final_status": "committed",
+          "final_reason": "applied",
+          "consumed_version": 1,
+          "task_id": "add56b30dea4898e1c728b52811041ab44f7dc2efc0a1d6e3040a8f0c3bc05c2",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:180"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        },
+        {
+          "id": "P1:episode:1:frame:300",
+          "source_frames": [
+            300,
+            314
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "e9b1cbc5bce67a3521a9a6721b7e020af99e131297a73b564cf4200e757adc21",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 2.396916422507856,
+            "comfort_jerk_mps3": 1.065855748622458,
+            "progress_speed_mps": 15.97179902045707
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 63.0,
+          "arrival_s": 63.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0,
+            "source_frame": 300,
+            "source_time_s": 60.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "queued",
+          "final_status": "committed",
+          "final_reason": "applied",
+          "consumed_version": 1,
+          "task_id": "c9e4146b469a71c7939694ac9029cbbb3cd8fe5fc51d7981fa8355a1538960ea",
+          "eligibility": "permitted",
+          "context_count": 2,
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:180",
+            "P1:episode:1:frame:300"
+          ],
+          "allowed_delta": 0.5,
+          "proposed_delta": 0.5,
+          "proposal_result": "committed"
+        },
+        {
+          "id": "P1:episode:1:frame:360",
+          "source_frames": [
+            360,
+            374
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "54d9ab7ee008851d63662ea497fd786b69642785875b89774ebc8bfaa254dee2",
+          "source_version": 1,
+          "observed": {
+            "following_margin_s": 1.7966863444276753,
+            "comfort_jerk_mps3": 0.4515750084084999,
+            "progress_speed_mps": 18.05582130904906
+          },
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 75.0,
+          "arrival_s": 75.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 18.126191261638244,
+            "gap_m": 32.707925456082506,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": -0.179307805247,
+            "source_frame": 360,
+            "source_time_s": 72.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "queued",
+          "final_status": "pending",
+          "final_reason": "window_informative",
+          "consumed_version": null,
+          "task_id": "2fe929a5775f748571540634cda730ec0ca1ed24e094e5fac2ebe7e8d786483c",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:1:frame:360"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        },
+        {
+          "id": "P1:episode:1:frame:420",
+          "source_frames": [
+            420,
+            434
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "e1749945a5e4c6ef537ea2fc86482615fcd60a9b7fabb63179128fcd4ba3b70c",
+          "source_version": 1,
+          "observed": {
+            "following_margin_s": 0.9986770918490993,
+            "comfort_jerk_mps3": 0.6105285404346046,
+            "progress_speed_mps": 12.13898722024373
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 87.0,
+          "arrival_s": 87.2,
+          "source_setting": 20.5,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 12.008975552759065,
+            "gap_m": 11.767179442207237,
+            "lead_speed_mps": 11.925388,
+            "previous_accel_mps2": -0.119410789656,
+            "source_frame": 420,
+            "source_time_s": 84.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            12.125388,
+            12.325387999999998,
+            12.525387999999998,
+            12.725387999999997,
+            12.925387999999996,
+            13.125387999999996,
+            13.325387999999995,
+            13.525387999999994,
+            13.725387999999993
+          ],
+          "immediate": "queued",
+          "final_status": "pending",
+          "final_reason": "window_informative",
+          "consumed_version": null,
+          "task_id": "ac116ad0c4ecba4c1a26554748b80d303b90595d8566e364067a35a88f527572",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:1:frame:420"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        },
+        {
+          "id": "P1:episode:1:frame:480",
+          "source_frames": [
+            480,
+            494
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "a9c46a52216e524bba92b39323a0617965d07d5ec53813e93a4f92bf29026144",
+          "source_version": 1,
+          "observed": {
+            "following_margin_s": 1.7729994226626105,
+            "comfort_jerk_mps3": 0.1514404198141527,
+            "progress_speed_mps": 17.656344647170958
+          },
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 99.0,
+          "arrival_s": 99.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 17.420258600378858,
+            "gap_m": 30.77567691907393,
+            "lead_speed_mps": 17.92538799999998,
+            "previous_accel_mps2": 0.235454179534,
+            "source_frame": 480,
+            "source_time_s": 96.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998
+          ],
+          "immediate": "queued",
+          "final_status": "pending",
+          "final_reason": "window_informative",
+          "consumed_version": null,
+          "task_id": "5947dae901b419e04bc717c9b5dc4bc2b5d624d6e79dcdabf775a6703dc05350",
+          "eligibility": "insufficient_independent_contexts",
+          "context_count": 1,
+          "evidence": [
+            "P1:episode:1:frame:360",
+            "P1:episode:1:frame:480"
+          ],
+          "allowed_delta": 0.0,
+          "proposed_delta": 0.0,
+          "proposal_result": "held"
+        }
+      ],
+      "withheld_frozen": [
+        "P1:episode:2:frame:600",
+        "P1:episode:2:frame:660",
+        "P1:episode:2:frame:720",
+        "P1:episode:2:frame:780"
+      ],
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.5
+        }
+      },
+      "first_frame_by_state": [
+        [
+          0,
+          0
+        ],
+        [
+          320,
+          1
+        ]
+      ]
+    },
+    "fixed_profile": {
+      "records": [
+        {
+          "id": "P1:episode:0:frame:0",
+          "source_frames": [
+            0,
+            14
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "0955ed9ae42f1219e0e27a31f39be5a17d1ad421af6a02b93f1a9cebd01106f7",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 2.3995927723749872,
+            "comfort_jerk_mps3": 1.073726343721983,
+            "progress_speed_mps": 15.95380839517707
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 3.0,
+          "arrival_s": 3.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0,
+            "source_frame": 0,
+            "source_time_s": 0.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:0:frame:60",
+          "source_frames": [
+            60,
+            74
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "681e0a5bd6208e150593227d610b13aa8f272c59546b851c545ad2d267be7c55",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8783132846655604,
+            "comfort_jerk_mps3": 0.02716632102948324,
+            "progress_speed_mps": 18.04597618147467
+          },
+          "dimension": "following_margin_s",
+          "direction": 0,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 15.0,
+          "arrival_s": 15.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 18.164811967823287,
+            "gap_m": 34.14473797761653,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": -0.110574668273,
+            "source_frame": 60,
+            "source_time_s": 12.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "no_change",
+          "final_status": "no_change",
+          "final_reason": "zero_direction",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:0:frame:120",
+          "source_frames": [
+            120,
+            134
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "c4543cf4c7874608d9a6e69684d5a1487f0cff0505645f1068ba99f0a8f0d505",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.880081755384858,
+            "comfort_jerk_mps3": 4.470068619590536e-05,
+            "progress_speed_mps": 17.924670752105953
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 27.0,
+          "arrival_s": 27.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 17.92424906032511,
+            "gap_m": 33.69847835691468,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.000297234047,
+            "source_frame": 120,
+            "source_time_s": 24.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:0:frame:180",
+          "source_frames": [
+            180,
+            194
+          ],
+          "episode": "episode:0",
+          "program": "constant",
+          "context": "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+          "snapshot_hash": "570c301a9aa1e7d33641dc28a69812359b17da31b4de6fa4c07403b7595e1479",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8659386308174883,
+            "comfort_jerk_mps3": 0.3928452166334852,
+            "progress_speed_mps": 17.94676888949321
+          },
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 39.0,
+          "arrival_s": 39.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 17.866609747898067,
+            "gap_m": 33.53446712705363,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.013334712095,
+            "source_frame": 180,
+            "source_time_s": 36.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:1:frame:300",
+          "source_frames": [
+            300,
+            314
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "e9b1cbc5bce67a3521a9a6721b7e020af99e131297a73b564cf4200e757adc21",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 2.3942592838397068,
+            "comfort_jerk_mps3": 1.0738799331267286,
+            "progress_speed_mps": 15.98978964573707
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 63.0,
+          "arrival_s": 63.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0,
+            "source_frame": 300,
+            "source_time_s": 60.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:1:frame:360",
+          "source_frames": [
+            360,
+            374
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "68cc4616c916abcf693a7b22adaa5afdf6fc6b0fe2378209dbdc8b22e2773054",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8611203890278214,
+            "comfort_jerk_mps3": 0.394996230376407,
+            "progress_speed_mps": 18.07549256453983
+          },
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 75.0,
+          "arrival_s": 75.2,
+          "source_setting": 2.0,
+          "evaluator_only_target": 1.970745,
+          "initial_observation": {
+            "ego_speed_mps": 18.150532258826555,
+            "gap_m": 33.96404860685189,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": -0.140533548978,
+            "source_frame": 360,
+            "source_time_s": 72.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388,
+            17.925388
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:1:frame:420",
+          "source_frames": [
+            420,
+            434
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "e37d80d3880296f9dfef616387f321adcac8cfcda822ada8f5c4770254f37716",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.0207264934613423,
+            "comfort_jerk_mps3": 0.7047265733141447,
+            "progress_speed_mps": 12.083661223242357
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 87.0,
+          "arrival_s": 87.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 12.316181845856018,
+            "gap_m": 12.012944476684822,
+            "lead_speed_mps": 11.925388,
+            "previous_accel_mps2": -0.558276922651,
+            "source_frame": 420,
+            "source_time_s": 84.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            11.925388,
+            12.125388,
+            12.325387999999998,
+            12.525387999999998,
+            12.725387999999997,
+            12.925387999999996,
+            13.125387999999996,
+            13.325387999999995,
+            13.525387999999994,
+            13.725387999999993
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        },
+        {
+          "id": "P1:episode:1:frame:480",
+          "source_frames": [
+            480,
+            494
+          ],
+          "episode": "episode:1",
+          "program": "brake_recover",
+          "context": "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+          "snapshot_hash": "992ba5d1545133dcb599bb161b77ba7d000ffc25cdf43c8b82b055a8c19b0f55",
+          "source_version": 0,
+          "observed": {
+            "following_margin_s": 1.8646454643082255,
+            "comfort_jerk_mps3": 0.6480011067375191,
+            "progress_speed_mps": 17.590125039624166
+          },
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "scope": "persistent",
+          "kind": "behavior_comparison",
+          "at_s": 99.0,
+          "arrival_s": 99.2,
+          "source_setting": 20.0,
+          "evaluator_only_target": 18.437867,
+          "initial_observation": {
+            "ego_speed_mps": 17.30358479045134,
+            "gap_m": 32.15777727852014,
+            "lead_speed_mps": 17.92538799999998,
+            "previous_accel_mps2": 0.194094188342,
+            "source_frame": 480,
+            "source_time_s": 96.0,
+            "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+          },
+          "lead_speed_series": [
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998,
+            17.92538799999998
+          ],
+          "immediate": "pending",
+          "final_status": "pending",
+          "final_reason": "validated",
+          "consumed_version": null
+        }
+      ],
+      "withheld_frozen": [
+        "P1:episode:2:frame:600",
+        "P1:episode:2:frame:660",
+        "P1:episode:2:frame:720",
+        "P1:episode:2:frame:780"
+      ],
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        }
+      },
+      "first_frame_by_state": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}

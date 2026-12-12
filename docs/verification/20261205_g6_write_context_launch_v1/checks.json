@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "decision": "NONREGISTERED_ENGINEERING_PASS",
+  "registered_slots_started": 0,
+  "historical_approval_reused": false,
+  "runtime_prefix": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B",
+  "commands_after_runtime_prefix": [
+    ["scripts/prepare_g6_write_context.py check-live --sha256 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04", "exit 0: frozen manifest reproduced"],
+    ["scripts/run_g6_write_context.py fixture", "exit 0: COMPLETED, eight previously exposed fixtures in frozen slot order"],
+    ["-m pytest -q tests/test_g6_write_context_launch.py tests/test_g6_commit_permission_launch.py", "exit 0: 17 passed"],
+    ["-m pytest -q tests/test_g6_write_context_launch.py tests/test_g6_write_context_manifest.py tests/test_g6_write_context_evidence.py tests/test_g6_write_context_review.py tests/test_g6_commit_permission_launch.py", "exit 0: 33 passed (includes preceding 17)"],
+    ["docs/verification/20261205_g6_write_context_launch_v1/verify.py record", "exit 0: 8 native reviews, 4 permission and 4 context comparisons; reproduced previously exposed control receipts"],
+    ["docs/verification/20261205_g6_write_context_launch_v1/verify.py check", "exit 0: repeat read-only reconstruction equals saved record"]
+  ],
+  "native_evidence_sha256": {
+    "artifacts/launcher-qa/write-context-v1/batch.json": "e4ea7d07b9436cb54d7f0ca36cb486e2d54ed46319d72250c6f55c0ffd192167",
+    "docs/verification/20261205_g6_write_context_launch_v1/review.json": "1a22ff2b9751ae4583aa24e5deaf38be8576ad4556b9f6016d1452cd5dfb99ac",
+    "docs/verification/20261205_g6_write_context_launch_v1/verify.py": "a9409a120078f9ef460bac7ac228ae92a9a5c0b545aee2edaf45e4eb9878e8be"
+  },
+  "scope": "Realized control outcomes: improvement, worsening and two no-write ties. Missing windows, input/owner/receipt faults and deadlines were exercised by tests, not observed in the eight completed controls. Offline contract transport, not remote inference or human evidence."
+}

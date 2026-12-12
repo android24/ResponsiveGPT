@@ -1,0 +1,14 @@
+Native setup and first qualification: 3 passed in 35.73s.
+Final SDK/supervisor regression: 225 passed in 72.57s (0:01:12)
+Legacy supervisor (disclosed caps): 29 passed, 5 deselected in 0.50s
+DEV-01: {"inventory": {"members": 1438, "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"}, "identical_studies": 5}
+DEV-02: {"overlap": {"contexts": 0, "targets": 0}, "plans": 7, "prior_contexts": 157, "prior_targets": 55, "raw_by_root": {"artifacts": 24, "docs": 11, "runs": 79}, "raw_contexts": 48, "raw_slots": 114, "raw_targets": 22, "source_files": 373, "status": "VERIFIED_DISCLOSED_GROUPS"}
+Public draw: {"counts": [57, 163], "overlap": {"between_contexts": 0, "between_targets": 0, "prior_contexts": 0, "prior_targets": 0, "reserved_contexts": 0, "reserved_targets": 0}}
+DEV-02 regression: .......
+----------------------------------------------------------------------
+Ran 7 tests in 0.176s
+
+OK
+DEV-03: 20 tests passed; sealed v2 eight-slot-report.json diff exit 0.
+Historical exact source verifier refused the new source (exit 1): ValueError: changed member: /Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/src/responsivegpt/interface/g6_cloud_development.py
+Current scorer against sealed historical outputs: {"historical_slots_windows_frames": [15, 30, 1800], "score_changes": 0}

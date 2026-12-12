@@ -1,0 +1,30 @@
+{
+  "criterion_id": "DEV-04",
+  "result": "PASS",
+  "assessed_at": "2026-12-05T23:01:48+08:00",
+  "scope": "Prespecification of paired criteria for the controlled simulation only; not scientific support or a formal run freeze.",
+  "policy": {
+    "path": "docs/plans/20261205_g6_dev04_policy_v1/criteria.json",
+    "sha256": "f3956768919ffab9740ab1f256d07294af57b3edb348e9f545a494f8b10b20e8"
+  },
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev04_policy_lock_v1/SHA256SUMS",
+    "sha256": "a1b65bac618eaffacc118a063e3a53165f27758227332ba653b76fc9ee12420b"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev04_policy_lock_v1/design-check.json",
+    "sha256": "e9e380cbd0c4eee17e448287a955073090b9f6eac7433e66e0fc404b715fd1c8"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261205_g6_dev04_policy_lock_v1/prior-assessment.json",
+    "sha256": "27cc0be626122c38ddf9894659173a0cfd502483262d227508d44499be9b0eae"
+  },
+  "owner_safety_margin": 0,
+  "inconclusive_valid": true,
+  "operational_delta": 0.035,
+  "formal_N": null,
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "new_units": 0,
+  "model_calls": 0
+}

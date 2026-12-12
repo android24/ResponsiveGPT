@@ -1,0 +1,6 @@
+Success fixture and scope isolation: ..                                                                       [100%]
+2 passed in 97.86s (0:01:37)
+Targeted regression, including wrong second arm and legacy single-full path: 118 passed in 87.69s
+Additional pattern matched/applied/changed distinction: 1 passed in 0.14s
+Distinct test cases: 121. Archive replays: both compared byte-for-byte (exit 0).
+Historical DEV-01: {"inventory": {"members": 1438, "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"}, "identical_studies": 5}

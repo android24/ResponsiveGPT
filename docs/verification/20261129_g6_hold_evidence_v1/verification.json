@@ -1,0 +1,13 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/audit_g6_held_feedback.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_hold_evidence_v1",
+  "stdout": "Reconciled 24 feedback records and 5 archived reviewer calls; no new calls.",
+  "readback_command": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python docs/verification/20261129_g6_hold_evidence_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_hold_evidence_v1",
+  "readback": {
+    "held": 17,
+    "no_change": 2,
+    "pending": 5,
+    "reviewed": 5
+  },
+  "gate_effect": "development diagnostic only; no gate promotion",
+  "negative_outcome": "One eligible speed context per user. Same evidence support pattern, not identical numeric observations. Does not establish which user should receive the long-term update."
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "Public USD rate review, local development spend estimate only; no personal budget, appointment or dispatch authorization inferred.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "ef828a1d8bd9cbb987b74b844e5d1879c7d3182a5084db266ad783d584169868",
+    "commands.md": "2d9dd9dd8dd751eef07f0d05c70da210d5a8c6fd09e953c33dc0a6217fdd5d0d",
+    "estimate.json": "174697216bb03bbd27ba030a643ac45af69d3326fc6619d1559c6b4a55462afb",
+    "price.py": "1af73a56eb8c325a178ade90791ff8e5e2b5fe72f8c81c10e1604d9b65b0b0ba",
+    "rates.json": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83",
+    "results.html": "73a81e3c473e3d74720c3786fa14da7bae2ec1fc9443b46f015a1177c871b31d",
+    "test_price.py": "063548eee1734e4f77ebf60c517985e7b2b9bd81e57c114f347141be90ef8c4a"
+  },
+  "dependencies": {
+    "docs/verification/20261129_g6_r4_unit_budget_v1/manifest.json": "a59ef52f98aa518f6cf0c8724d6e6660ccbe9f6dba7c842966a00f93c88e4e1c",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "f8cbfe9f8ec8b7b39c364479e3a528a9e93fcb78814bacadfbffe8ec5f0a542d"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "criterion": "DEV-05",
+  "scope": "Budget evidence only; not a runtime tariff, settled invoice, or permission to spend.",
+  "reviewed_at": "2026-12-06T17:48:06+08:00",
+  "source": {
+    "kind": "Operator-supplied logged-in marketplace screenshot",
+    "sha256": "54109dee054388712ffb72d0482c82e2687b931e33dfc8c4044315f05afe5554",
+    "image_archived": false,
+    "resource": "official",
+    "model": "gpt-5.2"
+  },
+  "display_usd_per_million_text_tokens": {
+    "input": "1.6625",
+    "output": "13.3",
+    "cached_read": "0.1663"
+  },
+  "crossed_out_usd_per_million": {
+    "input": "1.75",
+    "output": "14",
+    "cached_read": "0.175"
+  },
+  "display_verified": true,
+  "settlement": {
+    "fees": null,
+    "taxes": null,
+    "tiering": null,
+    "discount_duration": null,
+    "final_effective_rates_verified": false
+  },
+  "cost_basis": {
+    "path": "docs/verification/20261206_g6_dev05_funding_proposal_v1/proposal.json",
+    "sha256": "37fc9597c12fad2e73b479bfacfffdc964b3d9f8736dcd13007d387a6a400564",
+    "formula": "(input_tokens * 1.6625 + output_tokens * 13.3) / 1000000; assumes no cache discount, fees or rate change",
+    "historical_five_slot_volume_times_two_usd": "27.63640915",
+    "frozen_high_usage_usd": {
+      "slot": "17.62516",
+      "unit": "88.1258",
+      "batch": "176.2516"
+    },
+    "balance_snapshot_comparison": "Above historical-volume extrapolation; below high-usage scenario and selected batch ceiling. Snapshot is not reserved credit or an enforced cap."
+  },
+  "budget_preference": "A_UNCHANGED",
+  "runtime_changes": false,
+  "paid_requests": 0,
+  "research_slots_started": 0,
+  "decision": "HOLD_NO_DISPATCH"
+}

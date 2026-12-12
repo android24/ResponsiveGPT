@@ -1,0 +1,26 @@
+{
+  "dispatchable": false,
+  "error": "RuntimeError",
+  "failed_at": "fast",
+  "identity_hash": "b285543c94ff034bb053743908b5e30e80c95b6fa371b3d711ebdd438c6589bf",
+  "identity_receipt": {
+    "dispatchable": false,
+    "run_id": "8c70a83daae242cab1b16ce70683db65",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "statement_sha256": "551559209943f143d9f135b56aa0c03633a0e093b3753324fc28fd6b305d89af",
+    "status": "IDENTITY_MATCHED_NO_DISPATCH"
+  },
+  "ports": {
+    "evaluator": {
+      "observed": {
+        "open_disclosed_p1": "P1"
+      },
+      "pid": 26695,
+      "run": "8c70a83daae242cab1b16ce70683db65"
+    }
+  },
+  "run_id": "8c70a83daae242cab1b16ce70683db65",
+  "scope": "DISCLOSED_PORT_CHECK_ONLY",
+  "status": "STOP_NO_DISPATCH",
+  "supervisor_pid": 26679
+}

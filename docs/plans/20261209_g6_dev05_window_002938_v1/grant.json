@@ -1,0 +1,14 @@
+{
+  "batch_cap": 185530000000,
+  "covered_nano_usd": 185530000000,
+  "enrollment_public_key": "57541685a30ea06be8bc8af9dddb33e84fb2b014394c8998b52bcfc4fe192370",
+  "expires_at": 1796765378,
+  "input_rate": 1750,
+  "not_before": 1796747378,
+  "output_rate": 14000,
+  "plan_path": "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/runs/g6_dev05_20261209_002938/development-plan.json",
+  "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+  "purpose": "prepare_money_book_only_v1",
+  "slot_cap": 18560000000,
+  "unit_cap": 92770000000
+}

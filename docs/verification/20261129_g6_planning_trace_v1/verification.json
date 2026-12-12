@@ -1,0 +1,52 @@
+{
+  "repeat_bytes_identical": true,
+  "negative_controls_rejected": [
+    "expired",
+    "foreign_user",
+    "altered_plan"
+  ],
+  "gate_before_g6": "PASS",
+  "gate_before_g7": "DENIED",
+  "full_units": 7,
+  "all_arm_slots": 35,
+  "physical_frames": 5461,
+  "reactive_calls": 1093,
+  "planning_attempts": 547,
+  "planning_states": {
+    "parsed": 546,
+    "unknown": 1
+  },
+  "planning_injection_counts": {
+    "0": 1,
+    "1": 546
+  },
+  "admission": {
+    "missing": 13,
+    "admitted": 546,
+    "stale_suppressed": 534
+  },
+  "suppression": {
+    "no_prior": 13,
+    "expired": 525,
+    "expired+snapshot_changed": 9
+  },
+  "age_frames": {
+    "5": 546
+  },
+  "endpoint_distinguishable": 535,
+  "observed_strict_off_requests": 0,
+  "relaxed_off_hits_all_units_ignoring_scope": [],
+  "scanned_fast_attempts": {
+    "parsed": 4906,
+    "unknown": 5,
+    "dispatch_started": 1
+  },
+  "planning_usage": {
+    "prompt_tokens": 1347374,
+    "completion_tokens": 417678,
+    "cached_tokens": 6784,
+    "total_tokens": 1765052
+  },
+  "planning_unknown_reservation": 9960,
+  "new_model_calls": 0
+}

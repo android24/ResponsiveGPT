@@ -1,0 +1,18 @@
+First end-to-end iteration: 4 passed in 58.68s (before frozen-receipt replay was added; not added to final count).
+Final combined run: 136 passed, 10 failed in 113.25s. All ten setup failures were in tests/test_g6_sdk_release.py at RoleLease.check / os.kill(self.supervisor, 0): PermissionError [Errno 1] Operation not permitted. This direct invocation did not supply the repository's owned Python parent. Failure IDs:
+FAILED tests/test_g6_sdk_release.py::test_fast_and_persistent_slow_sdk_use_same_process_as_claim
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[release_after_first]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[deadline_after_first]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[cap] - ...
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[replay]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[late_budget_stop]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[out_of_order]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[plan_at_sdk]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[authority_at_sdk]
+FAILED tests/test_g6_sdk_release.py::test_atomic_stop_before_next_sdk[role_at_sdk]
+Recheck of the entire affected file, same code, owned Python parent and offline guard:
+.................                                                        [100%]
+17 passed in 4.00s
+Distinct cases passing across these runs: 146, not 153. No credentials, prospective targets or external requests.
+Historical five-arm compatibility:
+{"inventory": {"members": 1438, "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"}, "identical_studies": 5}

@@ -1,0 +1,22 @@
+{
+  "scope": "Single-physical-step G6 development rollout; fixed neutral continuation; no new calls or formal claim",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "463748048f24a05aefc705a47e520b3ed4f4ade1a0949fc9650e30954267f42c",
+    "design.md": "c11dac1c98e6b08cd5c03ce300177e8f330a571591623f7d299338f3b5a67ffa",
+    "results.html": "0c37304b742f5ce3e2be611824ccada62ff240526e5224bbb446a8b4543e80ae",
+    "tests.json": "c7a0ce17c2141dbbc11bc93f4615b9f464470eb71291eeb1acc5ff5c4b3220a8",
+    "verification.json": "9c4143a2b5782759e4fcce2c0e3912d405efaff4c397645188ae3a5b54ea761c",
+    "verify.py": "8ffc107ad05d1fc1813bda9a71058fa252e3a7da2971fdf51f60f560e0e3e20b"
+  },
+  "raw": {
+    "runs/g6_planning_rollout_v1/analysis.json": "1499341ab7580597f3a6a32d9cc511fa75c03243f4795b3dd459fb264f7c579c",
+    "runs/g6_planning_rollout_v1/frames.jsonl.gz": "89a43678a68d7a2a33cad320165b84c4aeaf8b8fd9bd380aef2d193be0fc4981"
+  },
+  "implementation": {
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "tests/test_g6_planning_rollout.py": "85fcc90e5122b32409b25210f5bfef31a14e846349e71426cc2af99881da6a38"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "upstream_real_probe": "a971b00f3ea2bcc4e24585060aa0e4422f437c9c8c00431a357d12bbe92d2f22"
+}

@@ -1,0 +1,46 @@
+{
+  "reviewed_on": "2026-11-29",
+  "scope": "Public documentation and offline verification only. No credentialed provider inspection, new authorization or dispatch.",
+  "sources": {
+    "team_budget": "https://docs.jiekou.ai/docs/support/budgets",
+    "billing": "https://docs.jiekou.ai/docs/support/faq_billing",
+    "invoice": "https://docs.jiekou.ai/docs/support/faq_invoice",
+    "model": "https://jiekou.ai/models/model-detail/gpt-5.2"
+  },
+  "account_type": "personal",
+  "account_type_source": "user_reported",
+  "team_member_quota_applicable": false,
+  "account_configuration_verified": false,
+  "final_all_in_cap_verified": false,
+  "commands": [
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/bin/python scripts/run_g6_cloud_development.py check --plan docs/plans/20261129_g6_r4_unit2_admission_v1/development-plan.json",
+      "exit": 0,
+      "result": {
+        "status": "OFFLINE_ADMITTED_DISPATCH_BLOCKED",
+        "plan_sha256": "144554ca692194c149fb3f90f6a8562c5d2b542b7df00074537d64c3a72be0f2",
+        "slots": 5,
+        "admission": {
+          "conditional_upper_usd": "92.77",
+          "design_sha256": "fdc772e161430a863bfa8586358055ceb2041c9a827e08e972a5515f1299cc3f",
+          "dispatch_status": "HOLD_UNVERIFIED_ACCOUNT_LIMIT",
+          "rate_card_sha256": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83",
+          "usd_cap": "100.00"
+        },
+        "model_calls": 0
+      }
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=.:src /opt/anaconda3/bin/python -m unittest -q tests.test_g6_r4_unit2_admission",
+      "exit": 0,
+      "output": "----------------------------------------------------------------------\nRan 6 tests in 0.054s\n\nOK"
+    },
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G7",
+      "exit": 2,
+      "reason": [
+        "Cannot enter G7: prerequisite not PASS: G6"
+      ]
+    }
+  ]
+}

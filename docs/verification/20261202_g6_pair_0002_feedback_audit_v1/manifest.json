@@ -1,0 +1,17 @@
+{
+  "scope": "offline G6 P1 provenance, single unit; not G7",
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "source_manifests": [
+    "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2",
+    "06e88b2b4a8b5654e4bb62cdf0e700b003c4ee899c8fc04f631bb067d5a8090f"
+  ],
+  "files": {
+    "audit.py": "6e4a0a6f238afd8d4f799c68315324a09e0c9598d000589b883f3a6d06ce3bf1",
+    "test_audit.py": "a43849e016d59d0477c4f18b99365010dfec98aa9febb0521754b155452dac46",
+    "seal.py": "9dd2b612527af162915d73b95c1d910ce598541e2a875777561df0e9abd2d1d0",
+    "feedback-trace.json": "ef2a845f3db84323020a7562c943185c6ef2c197068463161e07bb4f85fd14c6",
+    "README.md": "ff2b65e17eae99a4c05fe2337a992ba07de8efee5a3243584f9f9107f0948076",
+    "results.html": "c03508109a1a643f87f0dfce7debd9a22be4dcbb9fc240ea1624c176968ad506"
+  },
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e"
+}

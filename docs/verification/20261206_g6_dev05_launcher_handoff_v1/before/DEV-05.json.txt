@@ -1,0 +1,88 @@
+{
+  "criterion_id": "DEV-05",
+  "result": "HOLD",
+  "assessed_at": "2026-12-06T18:11:03+08:00",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/SHA256SUMS",
+    "sha256": "43c98b4d337ab7f4de70d366141d7948e0c52460b73c1154927561cbb2bba687"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/feasibility.json",
+    "sha256": "bc25719990b858204fe3d98196ad7c97f8b3b5873a4b1e515cbd67abcbc78a62"
+  },
+  "scope": "Owner-side offline preparation and signed enrollment compatibility; no real batch provisioned or dispatched.",
+  "qualified_pairs": {
+    "fixed_profile": 1,
+    "full_history_direct": 0,
+    "transparent_update": 0,
+    "respond_pattern_plus_transparent": 0
+  },
+  "pending": [
+    "Comparable independent five-arm variance and missingness evidence",
+    "Prospective sampling and precision rationale",
+    "Bounded formal N, budget and non-executable-to-formal handoff"
+  ],
+  "formal_N": null,
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "model_calls": 0,
+  "new_units": 2,
+  "pilot_design": {
+    "path": "docs/plans/20261205_g6_dev05_pilot_design_v1/design.json",
+    "sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e"
+  },
+  "pilot_review": {
+    "path": "docs/verification/20261205_g6_dev05_pilot_design_v1/SHA256SUMS",
+    "sha256": "2a6f72aee86bac5ef1ba094e59f72cdde2b8bf106a3402eb32b2833dbb659564"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261206_g6_dev05_owner_setup_v1/prior-dev05.json",
+    "sha256": "2ddc362c2f61c819a878ed103c50b010a44e75cedac5b2e88bb469e534314561"
+  },
+  "pilot_status": "HOLD_NO_DISPATCH",
+  "start_window_v1": {"path":"docs/verification/20261206_g6_dev05_start_window_v1/window-review.json","sha256":"f62deccec532818393f5908ed32d467008839a43f086633517df8f416a01b85c","research_slots_started":0,"blocked":10},
+  "readiness_review": {"path":"docs/verification/20261206_g6_dev05_ten_slot_readiness_v1/SHA256SUMS","sha256":"48a82a464d459396745e5f8ffd3923b6661ae98c6553e4baac5f1935c801869c","positions_bound":10,"new_draws":0,"research_slots_executed":0,"unit_overrun_s_in_probe":4,"pilot_overrun_s_in_probe":2},
+  "deadline_engineering_review": {"result":"PASS_OFFLINE_DEADLINES_ONLY","path":"docs/verification/20261206_g6_dev05_deadlines_v1/SHA256SUMS","sha256":"90e2fbbb83270060e7cbd0cd7911c9058a2e6e0e38d8cb850b868b4c79f39059","research_slots_executed":0,"new_qualified_pairs":0},
+  "arm_binding_review": {"path":"docs/verification/20261206_g6_dev05_arm_bindings_v1/SHA256SUMS","sha256":"455624c5b8b59595ff3b0adab14d76163f01d43e320a8dbe2e8ae615a3b77b0e","positions_reviewed":10,"native_method_and_transport_bound":0,"new_qualified_pairs":0,"dispatchable":false},
+  "offline_resolver": {"result":"PASS_CONSTRUCTOR_FIXTURE_ONLY","path":"docs/verification/20261206_g6_dev05_offline_resolver_v1/SHA256SUMS","sha256":"67ecd859e3c6721c4d3483ad1c41f70980170ceea3fe0d201b766455ddaa8b9a","explicit_positions":10,"role_ports":20,"synthetic_paired_contracts":8,"new_qualified_pairs":0,"dispatchable":false},
+  "native_factory_compatibility": {"result":"PASS_DISCLOSED_FACTORY_COMPATIBILITY_ONLY","path":"docs/verification/20261206_g6_dev05_native_factory_v1/SHA256SUMS","sha256":"7242dca1d6814950e4b13c52a2af44453801ebcc6b920db140b40a8c682df7df","positive_positions":10,"positive_role_observations":20,"original_score_fixtures":5,"truncated_point_scores":0,"new_qualified_pairs":0,"native_admission_verified":false,"dispatchable":false},
+  "pilot_admission_decision": {"decision":"HOLD_NO_DISPATCH","path":"docs/verification/20261206_g6_dev05_pilot_decision_v1/SHA256SUMS","sha256":"bb579e42774fd360b5cf026dbd9fc20331ce7aa4a3f23f9644c0732c18a05f9a","native_double_bindings":0,"positions":10,"authorized_usd":0,"settlement_cap_usd":null,"archived_conditional_usd":"185.53","research_slots_executed":0,"new_qualified_pairs":0},
+  "native_admission_diff": {"result":"HOLD_NO_DISPATCH","path":"docs/verification/20261206_g6_dev05_native_admission_diff_v1/SHA256SUMS","sha256":"7edbd701dcaad1c5a0cf8f57da11ed356c232c055a947979530cdee206e1807e","positions_checked":10,"positions_admitted":0,"full_writer_gaps":2,"tests_passed":45,"research_slots":0,"new_qualified_pairs":0},
+  "native_routing_v2": {"result":"PASS_METHOD_ROUTING_ONLY","path":"docs/verification/20261206_g6_dev05_native_routing_v2/SHA256SUMS","sha256":"de18b04774d98f2fa7a2d338e1c1a0ed66ffd0200467bb5466a1794951ec8949","positions_matched":10,"positions_dispatchable":0,"full_writer_install_calls_in_fixture":2,"control_writer_install_calls_in_fixture":0,"model_calls":0,"new_qualified_pairs":0},
+  "spend_fixture_v1": {"result":"PASS_SYNTHETIC_RESERVATION_ONLY","path":"docs/verification/20261206_g6_dev05_spend_fixture_v1/SHA256SUMS","sha256":"e519d0935c566fcf16781d1555f90edc52d45711af017fa997780a4d178df8da","fixture_scenarios":6,"independent_rebuilds":20,"targeted_tests_passed":75,"authorized_usd":0,"actual_pilot_usd_cap":null,"native_spend_dispatch_enabled":false,"new_qualified_pairs":0},
+  "evaluator_handoff_v1": {"result":"PASS_DISCLOSED_HISTORICAL_HANDOFF_ONLY","path":"docs/verification/20261206_g6_dev05_evaluator_handoff_v1/SHA256SUMS","sha256":"f5d4319a63337d724e87d7d4bf963004ba194bfd341e27c2837615b57fc88dd3","historical_qualified":1,"historical_planned":2,"prospective_qualified":0,"prospective_pair_opportunities":8,"research_slots_executed":0,"targeted_tests_passed":99,"v1_setup_errors_on_v2_source":17},
+  "native_spend_path_v1": {"result":"PASS_NATIVE_PATH_OFFLINE_ONLY","path":"docs/verification/20261206_g6_dev05_native_spend_path_v1/SHA256SUMS","sha256":"1a1941238592b5e533c333cc17405e3be804b8c36da1ddff70c8e1c8e4c7b423","targeted_tests_passed":127,"new_path_tests_passed":22,"extra_race_trials":18,"model_calls":0,"prospective_slots":0,"actual_budget_usd":null,"authorized_usd":0,"dispatchable":false},
+  "funding_proposal_v1": {"result":"PROPOSAL_ONLY_HOLD","path":"docs/verification/20261206_g6_dev05_funding_proposal_v1/SHA256SUMS","sha256":"dc07bbcd206bae46c0029f7546ad21e53769b54c2eea1c57cb091783a16a6af3","proposed_batch_usd":["185.53","100.00"],"selected_option":null,"account_rate_verified":false,"account_cap_usd":null,"authorized_usd":0,"new_model_calls":0},
+  "detached_binding_v2": {"result":"PASS_SYNTHETIC_OWNER_BINDING_ONLY","path":"docs/verification/20261206_g6_dev05_detached_binding_v1/SHA256SUMS","sha256":"9cc33270daad563ed195acedffc1444e7fbe3e2d16aa67062eeee218d8fd0311","targeted_tests_passed":156,"selected_option":null,"dispatchable":false,"authorized_usd":0,"research_slots_executed":0,"new_model_calls":0},
+  "funding_preference_v1": {"path":"docs/verification/20261206_g6_dev05_funding_preference_v1/preference.json","sha256":"6c7c7ae28d1832aa6cc1d3183b7519d819070d886323b741f9d0060cb816e53d","selected_option":"A","machine_window_asia_shanghai":null,"authorized_usd":0,"authorized_requests":0,"dispatchable":false},
+  "account_display_v1": {"path":"docs/verification/20261206_g6_dev05_account_display_v1/display-review.json","sha256":"38400873075b92bd2b27e924195411d93eb871b52ac1fd01804d0a39845ea6ba","decision":"HOLD_NO_DISPATCH"},
+  "owner_setup_v1": {"result":"PASS_OFFLINE_OWNER_SETUP_ONLY","path":"docs/verification/20261206_g6_dev05_owner_setup_v1/SHA256SUMS","sha256":"af49d703bffbcdae273b4bbea53637465d099b6ba96267df2ae4c7b97521bd1e","positions_in_interop_test":10,"local_sdk_replies_in_interop_test":20,"targeted_tests_passed":188,"production_book_created":false,"paid_requests":0},
+  "next_decision": "Owner-side provisioning and detached enrollment now pass offline against the native money gate. Next: stage a fresh native owner/journal without SDK clients and bind an independently trusted release/policy to both spawned roles; exercise first-stop/deadline failures without network. No paid preflight, reusing the availability window past expiry, or G7. Real authority, covered funds and exact released batch still required.",
+  "draws": 2,
+  "dispatchable": false,
+  "redraws": 0,
+  "units_executed": 0,
+  "complete_new_pairs": 0,
+  "offline_preparation": {
+    "evidence": {
+      "path": "docs/verification/20261206_g6_dev05_first_draw_v1/SHA256SUMS",
+      "sha256": "af04d028ac1a32d5caca5d54ebada298cb8339e4e770a0cb1d13c753f86db6ad"
+    },
+    "receipt": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/receipt.json",
+      "sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e"
+    },
+    "commitment": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/commitment.json",
+      "sha256": "f1dd073389519407eb2e60c3fc41e00c10c3d92063822f1b637960a27c70f6a8"
+    },
+    "current_development_exclusion": {
+      "path": "docs/plans/20261206_g6_dev05_first_draw_v1/exposure-after.json",
+      "sha256": "d4b5835a48742fa39e8cec7c39f0ef5b791a5deeaa3f568080631c09fbe08dcd"
+    },
+    "coverage": {
+      "targets": 57,
+      "contexts": 163
+    }
+  }
+}

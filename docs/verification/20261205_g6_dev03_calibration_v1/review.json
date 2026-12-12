@@ -1,0 +1,415 @@
+{
+  "criterion": "DEV-03",
+  "assessment": "HOLD",
+  "issues": [
+    "RAW_REPORT_ACCEPTS_CONSTRAINT_LIMITED_PREFERENCE",
+    "MIXED_LOW_SPEED_COVERAGE_UNDERCOUNT"
+  ],
+  "challenges": {
+    "signed_target_losses": {
+      "following_margin_s:-0.5": 0.06666666666666667,
+      "following_margin_s:+0.5": 0.06666666666666667,
+      "progress_speed_mps:-2": 0.03333333333333333,
+      "progress_speed_mps:+2": 0.03333333333333333
+    },
+    "mean_jerk_losses_at_caps_05_15_30": [
+      0.7533094998647702,
+      0.3533094998647702,
+      0.0
+    ],
+    "profile_invariant": true,
+    "missing_risk": {
+      "status": "unknown",
+      "valid": 44,
+      "expected": 45
+    },
+    "tail": "censored",
+    "duplicate": "invalid",
+    "forced": {
+      "projected_window_frames": 18,
+      "qualified_value": null,
+      "qualified_interval": [
+        0.0,
+        152.26666666666665
+      ],
+      "raw_development_reducer_value": 0.23662273789026933
+    },
+    "mixed_speed": {
+      "physically_valid": 37,
+      "reported_valid": 0,
+      "expected_frames": 45,
+      "raw_status": "unknown"
+    }
+  },
+  "sealed_development": {
+    "public_five": {
+      "dev-cloud-r4-presend-fixture__fixed_profile": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.25,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.15666666666666634,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "dev-cloud-r4-presend-fixture__full": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.21265866668281408,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.3123874756710394,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "dev-cloud-r4-presend-fixture__full_history_direct": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.18463875829879506,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.3899962851977663,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.19588176542896274,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.39666289421347606,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "dev-cloud-r4-presend-fixture__transparent_update": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.18463875829879506,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.3899962851977663,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ]
+    },
+    "real_pair_0002": {
+      "dev-cloud-r4-presend-pair-0002__fixed_profile": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.04485406187452897,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.11338322507407823,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "dev-cloud-r4-presend-pair-0002__full": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.03343895124485913,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.12310913363729152,
+          "comfort_loss": 0.0047128732129557704,
+          "constraint_frames": 0
+        }
+      ]
+    },
+    "write_eight": {
+      "s01": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.27525289883357357,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.01620131612728658,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s02": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.25565507841974094,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.024070572861789125,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s03": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.4884202195920336,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.945773811861082,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s04": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.45073243977895144,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.7505029946857644,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s05": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.24279535202499658,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.09859971855155146,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s06": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.27540491907750225,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.09073274127886005,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s07": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.46867037893427227,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 0.9457738108095611,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ],
+      "s08": [
+        {
+          "window": [
+            3.0,
+            12.0
+          ],
+          "qualified": "observed",
+          "frames": 45,
+          "loss": 0.49361665183550874,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        },
+        {
+          "window": [
+            42.0,
+            57.0
+          ],
+          "qualified": "observed",
+          "frames": 75,
+          "loss": 1.1347141462844683,
+          "comfort_loss": 0.0,
+          "constraint_frames": 0
+        }
+      ]
+    }
+  },
+  "new_research_units": 0,
+  "model_calls": 0,
+  "scientific_claims": "NOT_EVALUATED"
+}

@@ -1,0 +1,289 @@
+{
+  "at": "2026-11-30T00:01:38+08:00",
+  "arms": [
+    {
+      "arm": "full",
+      "status": "COMPLETED",
+      "frames": 900,
+      "chat": 273,
+      "local": 186,
+      "cloud_parsed": 273,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 1013262,
+      "known_cloud_usd_est": 2.675274,
+      "cost": {
+        "attempts": 459,
+        "known_tokens": 1013262,
+        "reserved_tokens": 227520,
+        "unresolved_requests": 0,
+        "unknown_usage_requests": 0,
+        "local_embedding_unmetered": 186,
+        "local_embedding_reserved_tokens": 227520
+      },
+      "supervisor_reason": null,
+      "failure_stage": null,
+      "observed_only_rescore": {
+        "status": "observed",
+        "value": 0.14013240061667365,
+        "identification_interval": [
+          0.14013240061667365,
+          0.14013240061667365
+        ],
+        "safety": {
+          "observed_frames": 300,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "window_count": 2,
+        "observed_window_count": 2
+      },
+      "runner_status": "technical_complete",
+      "frozen_checks": 300,
+      "frozen_status": "observed",
+      "frozen_value": 0.14013240061667365,
+      "frozen_interval": [
+        0.14013240061667365,
+        0.14013240061667365
+      ],
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "technical_review": {
+        "technical_pass": true,
+        "checks": {
+          "complete": true,
+          "frozen": true,
+          "ledger": true,
+          "cloud_accounting": true,
+          "planning_observed": true,
+          "spend_cap": true,
+          "fast": true,
+          "slow": true,
+          "pre_send": true
+        },
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 93
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED"
+      },
+      "profile_at_freeze": {
+        "at": 600,
+        "feedback": 8,
+        "initial": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "frozen": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.5
+        },
+        "version": 1,
+        "writer_token_revoked": true
+      },
+      "tcp": {
+        "fresh": 133,
+        "first_timeouts": 0,
+        "second_connected": 0
+      },
+      "recovered_attempts": [],
+      "cloud_without_known_usage": []
+    },
+    {
+      "arm": "fixed_profile",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED",
+      "frames": 841,
+      "chat": 254,
+      "local": 175,
+      "cloud_parsed": 253,
+      "unknown_usage_cloud_reservation": 11875,
+      "known_cloud_tokens": 1001514,
+      "known_cloud_usd_est": 2.57863,
+      "cost": {
+        "attempts": 429,
+        "known_tokens": 1001514,
+        "reserved_tokens": 225656,
+        "unresolved_requests": 1,
+        "unknown_usage_requests": 1,
+        "local_embedding_unmetered": 175,
+        "local_embedding_reserved_tokens": 213781
+      },
+      "supervisor_reason": "G6 requires AC Power and battery reserve at least 20%",
+      "failure_stage": "wait_slot",
+      "observed_only_rescore": {
+        "status": "censored",
+        "value": null,
+        "identification_interval": [
+          0.05493378346006509,
+          121.68105457512674
+        ],
+        "safety": {
+          "observed_frames": 241,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "window_count": 2,
+        "observed_window_count": 1
+      },
+      "profile_at_freeze": {
+        "at": 600,
+        "feedback": 8,
+        "initial": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "frozen": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0,
+        "writer_token_revoked": true
+      },
+      "tcp": {
+        "fresh": 124,
+        "first_timeouts": 1,
+        "second_connected": 1
+      },
+      "recovered_attempts": [
+        {
+          "attempt_id": "564825e413554b48af28391f15296b3c",
+          "context": "reactive",
+          "state": "parsed",
+          "usage_status": "known",
+          "connected_elapsed_ms": 2675.202,
+          "dials": [
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 0,
+              "event": "resolve_started",
+              "elapsed_ms": 50.534
+            },
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 0,
+              "event": "resolve_completed",
+              "elapsed_ms": 54.167
+            },
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 1,
+              "event": "dial_started",
+              "elapsed_ms": 104.073
+            },
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 1,
+              "event": "tcp_timeout_before_stream",
+              "elapsed_ms": 2501.569
+            },
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 2,
+              "event": "dial_started",
+              "elapsed_ms": 2559.594
+            },
+            {
+              "attempt_id": "564825e413554b48af28391f15296b3c",
+              "dial": 2,
+              "event": "tcp_connected",
+              "elapsed_ms": 2675.202
+            }
+          ],
+          "dispatch_count": 1,
+          "sends": [
+            [
+              "fast",
+              "sdk_send"
+            ],
+            [
+              "fast",
+              "http11_exchange"
+            ]
+          ]
+        }
+      ],
+      "cloud_without_known_usage": [
+        {
+          "attempt_id": "b6a4c6a393084594bd4d6cabbdca6c92",
+          "context": "planning",
+          "state": "dispatch_started",
+          "reservation": 11875,
+          "response_absent": true,
+          "dial_events": [
+            [
+              0,
+              "resolve_started"
+            ],
+            [
+              0,
+              "resolve_completed"
+            ],
+            [
+              1,
+              "dial_started"
+            ],
+            [
+              1,
+              "tcp_connected"
+            ]
+          ],
+          "trace": [
+            [
+              "slow",
+              "sdk_send",
+              "started"
+            ],
+            [
+              "slow",
+              "tls_handshake",
+              "started"
+            ],
+            [
+              "slow",
+              "tls_handshake",
+              "completed"
+            ],
+            [
+              "slow",
+              "http11_exchange",
+              "started"
+            ]
+          ],
+          "exception_types": []
+        }
+      ]
+    }
+  ],
+  "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+  "authorization_sha256": "5814fd1844353790eab73c04cbad5f12d409d2ea2ca2106d05fe3b4397a930c2",
+  "batch_sha256": "585da11d7e216333178b1bd513bb3d671c2e951e6dc3c765fea617330127387c",
+  "wall_elapsed_s": 2372.7757217920152,
+  "completed_arms": [
+    "full"
+  ],
+  "technical_pair_pass": false,
+  "formal_N": null,
+  "historical_completed_pairs": "0/4 (separate)",
+  "scientific_support": "NOT_EVALUATED"
+}

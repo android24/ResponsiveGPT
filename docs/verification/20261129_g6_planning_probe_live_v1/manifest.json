@@ -1,0 +1,27 @@
+{
+  "scope": "Real single-use G6 planning same-state development probe; 39 completed; no formal efficacy or gate promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "9c8416b9cc2391dce35d9c6df9cbf87a65a4b7c321544de428968e7ecaac4487",
+    "analysis.json": "02d30744823f1aca69944bd5d9ceb612cbecab856e6e406a4506e8a3918b60d4",
+    "results.html": "9db41d5a17373bd4dae271bb8a8235f430fd0ab43c48ee60de0d6d9ed12c936c",
+    "verification.json": "5e2b89a16267dedc7bb83231c976c86d0bcf3128b839df149482bc543bc94eb0",
+    "verify.py": "b9bbc19ccd42fc13f8d73929913d08d81c785601ac2a826cd53abdc53f985477"
+  },
+  "raw": {
+    "runs/g6_planning_probe_live_v1/plan.json": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2",
+    "runs/g6_planning_probe_live_v1/authorization.json": "b60a95ad720319d71122d84f8b2c3fd38dd322b8aa2ac3519b17e86daea4b0ba",
+    "runs/g6_planning_probe_live_v1/batch/claim.json": "b0df4e3c35b4f6f0ec52613386d5e03393025b6b1453128110b5b7ec7d12ef48",
+    "runs/g6_planning_probe_live_v1/batch/requests.sqlite": "85fd83192cbf41c3bcbb4f3587386871a09a34d48cc757abeddc83f8309f83eb",
+    "runs/g6_planning_probe_live_v1/batch/summary.json": "46106bc0a92bbff9160cfc66fb6968f2ef365616ebc942f7d58033e732546c2a",
+    "runs/g6_planning_probe_live_v1/batch/terminal.json": "76f020d4c50c6e48709803fdac1bc94d02aa847e82a3814c2e1b4d377ecbe3f4"
+  },
+  "closed_db_wal_active_bytes": 0,
+  "previous_transport_manifest": "eada66ec5319ab5e879234a57e26c578412219ce000cae2bb375c6115d82dafb",
+  "implementation": {
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "tests/test_g6_planning_probe_batch.py": "4e91c4ff1604d609e97fe4592b95ce06a04ba36bfac4cee9c6c22e3faf2ee0b3",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

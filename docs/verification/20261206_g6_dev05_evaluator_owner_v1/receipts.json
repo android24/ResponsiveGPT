@@ -1,0 +1,306 @@
+{
+  "authority_key": "ad334506c1c625895009ff42a8ae1eeaff2328b1d3f97fc244c437018103f4be",
+  "delegation_message": "526573706f6e736976654750542f44455630352f646973636c6f7365642d6576616c7561746f722d6f6e6c792f76310064656c6567617465007b2264726177223a2234636336313632386364356463363036326639633730353935393133376139303334313262393036643738316564326666376462646164356331383131633165222c226576616c7561746f725f6b6579223a2263333437306233643632343661613032616132653837396431373164313264663331643332383334373532663336663066616161656538653165343532373131222c22676f616c73223a7b2264657630352d6f66666c696e652d32303236313230362d3031223a2232633461656465353636383038636131393933613431353035623537636165323936396365333737346430323462386331666364353033623233393564663639222c2264657630352d6f66666c696e652d32303236313230362d3032223a2236353836353962626431393466653734393631623431376633613136316663303532343565363032386566663831643466323262653937326663393934303365227d2c226772616e74223a2232396435366232386330623662373862356463313730653963383865353231393333353465616362393661643633653862323561393063303832613361313335222c2272656c65617365223a2233373265326331326263383832363439366339643430393533306364663361616363383734666232666136346364306237303933323531343839383730343730222c227665726966696572223a2233376130313239306436653536613636393063613930616239396333363536663132656331313162323632356361343463633538313361626565303839303662227d",
+  "rows": [
+    {
+      "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "receipt": {
+        "body": {
+          "arm": "fixed_profile",
+          "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "2c4aede566808ca1993a41505b57cae2969ce3774d024b8c1fcd503b2395df69",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "636ed4cbbae01b45b4d2a5adb9ac3bc7a4331392cd7cde1f1c4d8ef329e15ead",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "abc877bbe5e9413facd40a45af4f55c1",
+          "run_identity": "28e4b11828227148a2d53438226dcf035e63d385bbf6425ce056fecc1a5c547c",
+          "slot": "dev05-offline-20261206-01__fixed_profile",
+          "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+          "unit": "dev05-offline-20261206-01",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "a35ec91ca0e0f6a720e4bd11fe5834642bb25bf2ea84c3265b51a054132532ca497ce719d650e1a883a6155e8e7ba51a8ce3289912eedc5e3ea0c6ef86a2d205"
+      },
+      "run": "abc877bbe5e9413facd40a45af4f55c1",
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "synthetic_loss": 5.921189464667501e-17
+    },
+    {
+      "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "receipt": {
+        "body": {
+          "arm": "full_history_direct",
+          "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "2c4aede566808ca1993a41505b57cae2969ce3774d024b8c1fcd503b2395df69",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "6ee13f72d12052239df87b24420a949b4587dfaeb92327652753d59710982c7b",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "01838a15481640fa8c3ca71469c410a4",
+          "run_identity": "5f9539185446df3b8fa9f649e38897a95dd882328391aa9c43de1c6a8ad83c06",
+          "slot": "dev05-offline-20261206-01__full_history_direct",
+          "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+          "unit": "dev05-offline-20261206-01",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "cf7f98d88bbaa6d42c071430cafbe82976f5b298b84a8f5ae8b655f70b21ca1feedabd6db227fd71a4adb00ad1c2816cfd21f745a90675a2c1392fc79955b401"
+      },
+      "run": "01838a15481640fa8c3ca71469c410a4",
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "synthetic_loss": 5.921189464667501e-17
+    },
+    {
+      "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "receipt": {
+        "body": {
+          "arm": "transparent_update",
+          "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "2c4aede566808ca1993a41505b57cae2969ce3774d024b8c1fcd503b2395df69",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "d61e9293e1109fc56c096cce304e1d737690ad2188d6614cf08f5dc8e4aaeaa1",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "b6623e843ef644acb8debfb89fad2e17",
+          "run_identity": "ad08bb57d6828cf84253fabd30309768a5c12800fa2a3f2e264611576829d524",
+          "slot": "dev05-offline-20261206-01__transparent_update",
+          "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+          "unit": "dev05-offline-20261206-01",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "c9774c6c3bcedd456329e48505304291fb1407d7a8ca9f72ef05b7e35a6f33b34676fc1b421ccc59013b0532a5363aed6754398bdbe2e999eeb16a764b7e5308"
+      },
+      "run": "b6623e843ef644acb8debfb89fad2e17",
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "synthetic_loss": 5.921189464667501e-17
+    },
+    {
+      "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "receipt": {
+        "body": {
+          "arm": "respond_pattern_plus_transparent",
+          "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "2c4aede566808ca1993a41505b57cae2969ce3774d024b8c1fcd503b2395df69",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "e11927b8cdefe0e8b05ab0c0a6582972073a8c2150b8c72f32d1c32ea498f95e",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "cb639e03690d40aa80a3b4a808677394",
+          "run_identity": "d74fe984e93c429c62639da8bdb5e854a7bb9ca48fe6759de36d472fbf65028f",
+          "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+          "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+          "unit": "dev05-offline-20261206-01",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "6de01142af38906730939c57c55bf132e79ded57bb8aae2370e04540a5f7693daba08397582a42bf6737805b5ee7eeba70bbedae767669e8cc1472631ba9e80d"
+      },
+      "run": "cb639e03690d40aa80a3b4a808677394",
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "synthetic_loss": 5.921189464667501e-17
+    },
+    {
+      "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+      "identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+      "receipt": {
+        "body": {
+          "arm": "full",
+          "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "2c4aede566808ca1993a41505b57cae2969ce3774d024b8c1fcd503b2395df69",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "91999c51c1eaf2ca1e631f7be1b60562fa5ef6eaeb3a2ae8430231fa7ce47082",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "2818794c6952450ca061903b7eef5210",
+          "run_identity": "cab68c8562fb963a38d565e80ed1cdaf00b566f02acb446a35f9a4ddbc860758",
+          "slot": "dev05-offline-20261206-01__full",
+          "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e",
+          "unit": "dev05-offline-20261206-01",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "02f84c183cd428e6223e67b1b7196182cc8eb7d57d410c4996f94eb9a8fdd53d21314bf8ea47bd0585fa519f3c239420d20abc121a9adc430aafd00aec9cfc06"
+      },
+      "run": "2818794c6952450ca061903b7eef5210",
+      "slot": "dev05-offline-20261206-01__full",
+      "synthetic_loss": 5.921189464667501e-17
+    },
+    {
+      "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+      "identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+      "receipt": {
+        "body": {
+          "arm": "fixed_profile",
+          "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "658659bbd194fe74961b417f3a161fc05245e6028eff81d4f22be972fc99403e",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "f052b3448f3e15881789245426abcb6de29575c5d1bd2ba5a4323c2a2f047024",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "0dcaf156ea3c4f3eb3c93dbf52ec76ec",
+          "run_identity": "75c825d338343d1dd9409142cf7e86df0d92a614d623cb05deae41aaa8caa0bc",
+          "slot": "dev05-offline-20261206-02__fixed_profile",
+          "target_identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+          "unit": "dev05-offline-20261206-02",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "c637b28d2d992fda149ca22eee47f3786a2a8507f2350c516ba1b694494891a3b54f2c9866bd2fdad85e714c0d5cee1d9d2bae0105b46107f92af957c574b50f"
+      },
+      "run": "0dcaf156ea3c4f3eb3c93dbf52ec76ec",
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "synthetic_loss": 0.3033333333333334
+    },
+    {
+      "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+      "identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+      "receipt": {
+        "body": {
+          "arm": "full_history_direct",
+          "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "658659bbd194fe74961b417f3a161fc05245e6028eff81d4f22be972fc99403e",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "9e5d06e42dda28beb5eccac96a9376037fbee482bead416e8634e2c363d5f1b4",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "23425c73129543e79af34daa465b932b",
+          "run_identity": "9edd4e3415a3d102dafff53fbca0f9261397d1fe63691c8ce16a5c257d00cd05",
+          "slot": "dev05-offline-20261206-02__full_history_direct",
+          "target_identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+          "unit": "dev05-offline-20261206-02",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "ba6280aabc3d536159c66596573be29c6c160569c7caf7a5106cb44e0cf623a0ff416832a6d6040ddfdd40d7665fd5853b48dc0bc4bb48dad9168968cd986506"
+      },
+      "run": "23425c73129543e79af34daa465b932b",
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "synthetic_loss": 0.3033333333333334
+    },
+    {
+      "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+      "identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+      "receipt": {
+        "body": {
+          "arm": "transparent_update",
+          "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "658659bbd194fe74961b417f3a161fc05245e6028eff81d4f22be972fc99403e",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "7052c27175d18d50d7f6fc7e6b13c4695b238fc60213ad7a4de3b595f7ced114",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "ba00a4d54def40c998bcab5f2c286e0b",
+          "run_identity": "cabd46c5a9442c2643d4a15de438190f235176a5d3d0e75754be2805fe4eb01d",
+          "slot": "dev05-offline-20261206-02__transparent_update",
+          "target_identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+          "unit": "dev05-offline-20261206-02",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "a0bcfb68e36e076b57eeac14d4ce96e29ca8fb04b060effc74a586bbb1f557d2cdabb4746d01a668de8b6d10bf29351b96b62fcb247a31863f1c5dd92846f309"
+      },
+      "run": "ba00a4d54def40c998bcab5f2c286e0b",
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "synthetic_loss": 0.3033333333333334
+    },
+    {
+      "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+      "identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+      "receipt": {
+        "body": {
+          "arm": "respond_pattern_plus_transparent",
+          "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "658659bbd194fe74961b417f3a161fc05245e6028eff81d4f22be972fc99403e",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "f16f06cb194c7ecdda755bc00531b594df24133e7e238b603d79d41228439ba3",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "79493ff4036a49a6b918cf29f35f85ca",
+          "run_identity": "d36018b4fe75c2feb189ae1fbb5abdcaea21689d1187b9924c16945adb0517d5",
+          "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+          "target_identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+          "unit": "dev05-offline-20261206-02",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "f4648226d135b47b7ee6e70cedcf78ff705a7e5706a197fb79e1e469bbc4bfa64cd854ba1b7e130dcd411f34887f95134845e016178ce1a8f69166b1830fe30b"
+      },
+      "run": "79493ff4036a49a6b918cf29f35f85ca",
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "synthetic_loss": 0.3033333333333334
+    },
+    {
+      "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+      "identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+      "receipt": {
+        "body": {
+          "arm": "full",
+          "context": "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6",
+          "draw": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+          "fixture_commitment": "658659bbd194fe74961b417f3a161fc05245e6028eff81d4f22be972fc99403e",
+          "grant": "29d56b28c0b6b78b5dc170e9c88e52193354eacb96ad63e8b25a90c082a3a135",
+          "marker_sha256": "6b2eeeda9950d1ddebe58a813612cd8f1f67554d02db7ef72072bc7ce6b97510",
+          "plan": "18fca65ff356e168a76a15cb5ed5950d63b28040abd0e1f1e75f8f5cf735cd1c",
+          "program": "P1",
+          "purpose": "disclosed_evaluator_only",
+          "release": "372e2c12bc8826496c9d409530cdf3aacc874fb2fa64cd0b7093251489870470",
+          "run_id": "a6ef2d6e16c740d782d742ddff51e732",
+          "run_identity": "cd15d8501666cd13c79143d8b350c0912f961a998cb203d74a21229b80a4e202",
+          "slot": "dev05-offline-20261206-02__full",
+          "target_identity": "25a4c335839767390f5fe030a14f05616132dbc82c0e4209faf5c5767612b517",
+          "unit": "dev05-offline-20261206-02",
+          "user": "audit-placeholder"
+        },
+        "delegation_signature": "f053a58dfe21c7cac49c4cb1d3bcc9be38a52d92a738034daf9f18f257aa394386ce46f4ada632b1333b1bcbcef4c0e99300506414d7162d388be52f3e568702",
+        "evaluator_key": "c3470b3d6246aa02aa2e879d171d12df31d32834752f36f0faaaee8e1e452711",
+        "signature": "5f95e08f79ac015d0931c8f583a85449acf95ff47706aac9c8f1d2140d9fdd2b9f178902579cc13259326b4646c1a9d5dcdaefc31fc1dd7a913bcb19c5296a06"
+      },
+      "run": "a6ef2d6e16c740d782d742ddff51e732",
+      "slot": "dev05-offline-20261206-02__full",
+      "synthetic_loss": 0.3033333333333334
+    }
+  ]
+}

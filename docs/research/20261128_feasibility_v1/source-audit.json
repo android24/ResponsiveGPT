@@ -1,0 +1,224 @@
+{
+  "as_of": "2026-11-28 Asia/Shanghai",
+  "scope": "targeted primary-source literature and static source audit; no exhaustive-coverage claim",
+  "local_branches": {
+    "main": "245c2c8174022ec93c3a68ff7285f10fdea37116",
+    "current": {
+      "branch": "codex/pre-refactor-baseline",
+      "commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e"
+    }
+  },
+  "repositories": [
+    {
+      "repo": "PurdueDigitalTwin/Talk2Drive",
+      "commit": "87c81103d37ccf4fa1e46104b3facb5518da6ef4",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "dbl_llm/dbl_llm.py",
+          "url": "https://github.com/PurdueDigitalTwin/Talk2Drive/blob/87c81103d37ccf4fa1e46104b3facb5518da6ef4/dbl_llm/dbl_llm.py",
+          "git_blob_sha": "3d6f7edf68feaaf79d7aac46d9beee9b10237a69",
+          "total_lines": 125,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "gisgrid/RESPOND",
+      "commit": "3c0e394c9448d4a57be147c35b21a1d84872c453",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/gisgrid/RESPOND/blob/3c0e394c9448d4a57be147c35b21a1d84872c453/README.md",
+          "inspected": true
+        },
+        {
+          "path": "configs/respond.example.yaml",
+          "url": "https://github.com/gisgrid/RESPOND/blob/3c0e394c9448d4a57be147c35b21a1d84872c453/configs/respond.example.yaml",
+          "git_blob_sha": "c65800095a00bd63f1d97b466fc8e8db3a54ffde",
+          "total_lines": 36,
+          "inspected": true
+        },
+        {
+          "path": "run_RESPOND.py",
+          "url": "https://github.com/gisgrid/RESPOND/blob/3c0e394c9448d4a57be147c35b21a1d84872c453/run_RESPOND.py",
+          "git_blob_sha": "545968e859b2f84260601b91654c27250166d10e",
+          "total_lines": 1409,
+          "inspected": true
+        },
+        {
+          "path": "respond/agent/driverAgent.py",
+          "url": "https://github.com/gisgrid/RESPOND/blob/3c0e394c9448d4a57be147c35b21a1d84872c453/respond/agent/driverAgent.py",
+          "git_blob_sha": "aa6ede86a7fb728ebd42793cab8aa7afd16e1fab",
+          "total_lines": 449,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "tasl-lab/DMW",
+      "commit": "3046bd4c4a0b86994d502adbe7def135c2b81356",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/tasl-lab/DMW/blob/3046bd4c4a0b86994d502adbe7def135c2b81356/README.md",
+          "git_blob_sha": "3ca4863ed7fdbbd5f9f8c62c110e370bbf6bcb88",
+          "total_lines": 232,
+          "inspected": true
+        },
+        {
+          "path": "team_code/long_term_preference.py",
+          "url": "https://github.com/tasl-lab/DMW/blob/3046bd4c4a0b86994d502adbe7def135c2b81356/team_code/long_term_preference.py",
+          "git_blob_sha": "5b0ad4299ae4ec629b9b3c7e4271b4f4fe83fe0e",
+          "total_lines": 1226,
+          "inspected": true
+        },
+        {
+          "path": "models/models/driving.py",
+          "url": "https://github.com/tasl-lab/DMW/blob/3046bd4c4a0b86994d502adbe7def135c2b81356/models/models/driving.py",
+          "git_blob_sha": "813c8634cd75a7e02e4ca4c5575116a4c9001b29",
+          "total_lines": 731,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "AIR-THU/StyleDrive",
+      "commit": "6bf7448568be7d7ff2cd582af30fb9b871612b4e",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/AIR-THU/StyleDrive/blob/6bf7448568be7d7ff2cd582af30fb9b871612b4e/README.md",
+          "inspected": true
+        },
+        {
+          "path": "docs/train_eval.md",
+          "url": "https://github.com/AIR-THU/StyleDrive/blob/6bf7448568be7d7ff2cd582af30fb9b871612b4e/docs/train_eval.md",
+          "git_blob_sha": "20878a3cad0ae60be9403c180cf50d04afe50787",
+          "total_lines": 60,
+          "inspected": true
+        },
+        {
+          "path": "navsim/evaluate/pdm_score.py",
+          "url": "https://github.com/AIR-THU/StyleDrive/blob/6bf7448568be7d7ff2cd582af30fb9b871612b4e/navsim/evaluate/pdm_score.py",
+          "git_blob_sha": "f697ba12d18f43deae74587b68cc056435634910",
+          "total_lines": 146,
+          "inspected": true
+        },
+        {
+          "path": "navsim/planning/simulation/planner/pdm_planner/scoring/pdm_scorer.py",
+          "url": "https://github.com/AIR-THU/StyleDrive/blob/6bf7448568be7d7ff2cd582af30fb9b871612b4e/navsim/planning/simulation/planner/pdm_planner/scoring/pdm_scorer.py",
+          "git_blob_sha": "0d2b4bfd65bd1cd7c6a9c6b75df5d410f070a966",
+          "total_lines": 568,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "ftgTUGraz/LLM-Personalized-Driving",
+      "commit": "d8babe8336a3050008717427d7375cc1ecafaf97",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/ftgTUGraz/LLM-Personalized-Driving/blob/d8babe8336a3050008717427d7375cc1ecafaf97/README.md",
+          "inspected": true
+        },
+        {
+          "path": "system_test_demo/code/src/llm_style/llm_parser.py",
+          "url": "https://github.com/ftgTUGraz/LLM-Personalized-Driving/blob/d8babe8336a3050008717427d7375cc1ecafaf97/system_test_demo/code/src/llm_style/llm_parser.py",
+          "git_blob_sha": "37feb42eaef1d9a3a6aad00ef404c67ccdba4dfa",
+          "total_lines": 311,
+          "inspected": true
+        },
+        {
+          "path": "system_test_demo/code/src/postprocess/filter.py",
+          "url": "https://github.com/ftgTUGraz/LLM-Personalized-Driving/blob/d8babe8336a3050008717427d7375cc1ecafaf97/system_test_demo/code/src/postprocess/filter.py",
+          "git_blob_sha": "bfe53fbea01bd98dbb4ca23a20acf74dab1bce3a",
+          "total_lines": 34,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "LiYun0607/PrefDrive",
+      "commit": "0ae05cb7dccbfc28cd9205ddcb49312e36fdc488",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/LiYun0607/PrefDrive/blob/0ae05cb7dccbfc28cd9205ddcb49312e36fdc488/README.md",
+          "inspected": true
+        },
+        {
+          "path": "training.py",
+          "url": "https://github.com/LiYun0607/PrefDrive/blob/0ae05cb7dccbfc28cd9205ddcb49312e36fdc488/training.py",
+          "git_blob_sha": "812a30fd4a88c7d7e59e73ad8ed3be67fa123ec1",
+          "total_lines": 358,
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "repo": "CarlDegio/STAGE",
+      "commit": "2c1d1c21a1303d970304934eaec3fe9f1a2d7f53",
+      "official_status": "author-linked implementation",
+      "execution": "static inspection only; not installed or run",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "https://github.com/CarlDegio/STAGE/blob/2c1d1c21a1303d970304934eaec3fe9f1a2d7f53/README.md",
+          "git_blob_sha": "dc33634350f16daa0f3809fba7b43ccb6a5ce95a",
+          "total_lines": 79,
+          "inspected": true
+        },
+        {
+          "path": "policy.py",
+          "url": "https://github.com/CarlDegio/STAGE/blob/2c1d1c21a1303d970304934eaec3fe9f1a2d7f53/policy.py",
+          "git_blob_sha": "298507a36ff357b0552768a7cdec16dbb8f03b5b",
+          "total_lines": 217,
+          "inspected": true
+        },
+        {
+          "path": "detr/models/detr_vae.py",
+          "url": "https://github.com/CarlDegio/STAGE/blob/2c1d1c21a1303d970304934eaec3fe9f1a2d7f53/detr/models/detr_vae.py",
+          "git_blob_sha": "f8d593790d4eaead2e0013e6615216b2f7aed52a",
+          "total_lines": 358,
+          "inspected": true
+        },
+        {
+          "path": "metadrive_util/extract_data_pair.py",
+          "url": "https://github.com/CarlDegio/STAGE/blob/2c1d1c21a1303d970304934eaec3fe9f1a2d7f53/metadrive_util/extract_data_pair.py",
+          "git_blob_sha": "f1bc9d867e9547101744d18b769f93e14b50c19d",
+          "total_lines": 56,
+          "inspected": true
+        }
+      ]
+    }
+  ],
+  "person2drive": {
+    "repo": "dongxr77/Person2Drive",
+    "commit": "3346a5a0f340da71bf8392301ca4b3ea41ed458f",
+    "tree_files": [
+      "README.md"
+    ],
+    "status": "placeholder-only at inspected commit"
+  },
+  "access_limits": [
+    "DMW recursive tree transport failed twice; used GitHub contents and pinned files successfully",
+    "CVF CP-ACC full PDF and CVPR 2026 DMW page returned 403; DMW arXiv full text and official repo were available",
+    "Multi-PrefDrive project Code and arXiv links resolved to placeholders; no executable release verified",
+    "CP-ACC, TrajHF, SubjectiveRiskIRL, preferential BO and preference-adaptive control: no official executable repository verified in this audit",
+    "SAGE SI-GPR paper: abstract only, full text restricted"
+  ],
+  "authorization": "Research and local report only; no model inference, training, production edits, retries, or gate/protocol mutations"
+}

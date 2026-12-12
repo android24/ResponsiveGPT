@@ -1,0 +1,42 @@
+[
+  {
+    "criterion_id": "DEV-01",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T20:34:01+08:00",
+    "notes": "Prior 1438 members and five study definitions unchanged. Five native arms on one disclosed fixture matched target, context, windows, resources and feedback opportunities; engineering only.",
+    "code_sha256": {
+      "scripts/g6_dev05_sdk_supervisor.py": "c674756717db3f6d845b544adcc8a48ed802ac558c6edaa3b3f6376406f756aa",
+      "src/responsivegpt/interface/g6_cloud_development.py": "2eedc19fd0b8df3bb6535603ef876a36de644130084368c739fe5b0c40b609ed"
+    }
+  },
+  {
+    "criterion_id": "DEV-02",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T18:50:51+08:00",
+    "notes": "Seven disclosed plans and 114 inputs reconciled; first-draw exclusion counts remain 57/163 with zero overlap. No prospective targets or holdout accessed.",
+    "code_sha256": {
+      "src/responsivegpt/interface/g6_cloud_development.py": "2eedc19fd0b8df3bb6535603ef876a36de644130084368c739fe5b0c40b609ed"
+    }
+  },
+  {
+    "criterion_id": "DEV-03",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T18:50:51+08:00",
+    "notes": "Current scorer rechecked 15 sealed slots, 30 windows and 1800 eligible frames. Zero historical score changes; eight-slot report unchanged. No new research score.",
+    "code_sha256": {
+      "src/responsivegpt/interface/g6_cloud_development.py": "2eedc19fd0b8df3bb6535603ef876a36de644130084368c739fe5b0c40b609ed"
+    }
+  },
+  {
+    "criterion_id": "DEV-05",
+    "result": "HOLD",
+    "assessed_at": "2026-12-06T22:35:18+08:00",
+    "notes": "First-slot supervised mock response loss: same native run and fast request; one local delivery, 9010 tokens reserved, 11058 synthetic nano-USD retained, actual unknown, nine slots stopped. No real target, provider costs, new research pairs or G7. Pilot decision NO_GO_NO_DISPATCH.",
+    "code_sha256": {
+      "scripts/g6_dev05_frame_evaluation.py": "c2f3bdfb9d5c5cf42d70bddf0ced646e4ada500c72502e9d1191c46c4a5290cb",
+      "scripts/g6_dev05_isolated_loop.py": "6406520b9a98ccb4cdbcaa5080d5dbfe77a64dd2e3d123b115e9ef9ba30a9f79",
+      "scripts/g6_dev05_sdk_supervisor.py": "c674756717db3f6d845b544adcc8a48ed802ac558c6edaa3b3f6376406f756aa",
+      "src/responsivegpt/interface/g6_cloud_development.py": "2eedc19fd0b8df3bb6535603ef876a36de644130084368c739fe5b0c40b609ed"
+    }
+  }
+]

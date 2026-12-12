@@ -1,0 +1,22 @@
+{
+  "criterion_id": "DEV-04",
+  "result": "HOLD",
+  "assessed_at": "2026-12-05T22:32:50+08:00",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev04_criteria_v1/SHA256SUMS",
+    "sha256": "d1df9850eae1f0196457b2d7c7ec10344788ffae9b2338d27f232613f3fbe94d"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev04_criteria_v1/review.json",
+    "sha256": "6f7ade9133e72cb41ebd7069891fba64cb24c72357050541c1ae4df27b5c6282"
+  },
+  "scope": "Sealed development audit only: 15 whole-run event intervals and 4 historical all-declared-unit contrasts; no pooled cross-version sample.",
+  "pending": [
+    "Explicit prespecified safety policy or independent quantitative margin rationale",
+    "Final ratification of practical effect, comparison family, unit-level CI assumptions and no-inference fallback before formal use"
+  ],
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "new_units": 0,
+  "model_calls": 0
+}

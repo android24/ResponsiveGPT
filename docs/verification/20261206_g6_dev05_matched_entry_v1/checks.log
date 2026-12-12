@@ -1,0 +1,3 @@
+.......................................
+39 passed in 0.34s
+Prior harness attempts: pytest capture attempted a temporary file; then logging attempted a writable file. Both stopped before test execution under the read-only audit hook. Re-ran with capture, logging, faulthandler and cache provider disabled; same hook remained installed.

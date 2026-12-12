@@ -1,0 +1,396 @@
+{
+  "cloud_requests": 0,
+  "headway_v2": {
+    "reports": [
+      {
+        "arm": "A",
+        "audit": {
+          "complete": true,
+          "executed_frames": 0,
+          "observed_frames": 15,
+          "opportunities": 0,
+          "reasons": {
+            "no_opportunity": 15
+          }
+        },
+        "collision_stop": false,
+        "coordinate": "following_margin_s",
+        "direction": 0,
+        "first_action": 0.0,
+        "first_feedback": "05df6344b355e6f9a840e3cce2895696a93c04671668d8a29d23a5443fbe6949",
+        "metric": {
+          "errors": {
+            "following_margin_s": 0.4437500000000023,
+            "progress_speed_mps": 0.0
+          },
+          "frames_seen": 15,
+          "jerk_rms_mps3": 0.0,
+          "loss": 0.4437500000000023,
+          "mean_headway_s": 2.593750000000002,
+          "mean_speed_mps": 16.0,
+          "status": "OBSERVED",
+          "total_frames": 15,
+          "valid_frames": 15
+        },
+        "p1_sign": -1,
+        "persistent_writes": 0,
+        "prefix": [
+          "7097fae98a5b158956a6d605435ffb95c96fb81310331f241164793a1ae1d052",
+          "2aa2155416dd3e291a0d81921e77d0ea52fa5d3e28f54efd0bdf730dadb64db4",
+          "c2066059c66e7a2770aa4d1acda2b0aa6fa73f6028f2b1ce90976645b9cb75c7",
+          "018f1fb9b9e878a1a26cc40d1f14ce2dbbcb2d894b7a0c81e9924e5f42f65e1d",
+          "1a1514de19e12234c9ab5cf16c293d8c7d4bb8046f3db95741889201e66ea01d",
+          "b3c0595b14bf7d820fd5400b48cc7167b235b4fddc6d035ef14c21f40870ce5b",
+          "c666ff54c8ba6512c8bb6d5a29312f400d98a01cfdd2714a8cbbedbed92d8a5a",
+          "247b3b2246ab1924448c5bd62b1840863a7e1e30520b551f87b8651a1b48a6b0",
+          "3aeec61a3eb2d1be553380fc14c02b258209a9ab4f935c94da7a83b8a4d70a40",
+          "adcac8ad93be2a19c875676a1c9b9273e83ffefddfb7c4f6ce964ea2139ce7e3",
+          "9470a65ff74d5d380e01ffbfe26a081a6c2fbbf89762043f29fe0c60fc48a031",
+          "f3c7c6b876e46b886d577a720227ac16f0b350deaee417c7d0f0037dcc71992f",
+          "264ca8ad62a386ca46d922d5d4ea330caa81c00b11b31f1eca7c3bb918aec05c",
+          "f0529a990b1dc5dd953f791f327fe000f9e38cde33ecf5a6da82cee0d19b4798",
+          "26e1615e4ecc35584d5f7cb5e44da4f8449d9b94493ad329c63d8d21702f380c",
+          "4f40565be24819f19f699b31fb06d06532f20e6c4292cf2117fd414a0b1a73eb"
+        ],
+        "public_hash": "605be3efd838ce76e59191fe4b68171eef15cd20973fbedf50eea64a8cace370",
+        "qualified": false,
+        "run_id": "4236233b0a1b4f4d83b2088014f470c0",
+        "safety": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 0,
+          "terminated": 3,
+          "unknown": 0
+        },
+        "source_frames": 900,
+        "target_hash": "1b05ce114ead7d1f58656cae36d1429bbb0bc6bc763074f12387d336d129ccab"
+      },
+      {
+        "arm": "B",
+        "audit": {
+          "complete": true,
+          "executed_frames": 0,
+          "observed_frames": 15,
+          "opportunities": 0,
+          "reasons": {
+            "no_opportunity": 15
+          }
+        },
+        "collision_stop": false,
+        "coordinate": "following_margin_s",
+        "direction": 0,
+        "first_action": 0.0,
+        "first_feedback": "05df6344b355e6f9a840e3cce2895696a93c04671668d8a29d23a5443fbe6949",
+        "metric": {
+          "errors": {
+            "following_margin_s": 0.4437500000000023,
+            "progress_speed_mps": 0.0
+          },
+          "frames_seen": 15,
+          "jerk_rms_mps3": 0.0,
+          "loss": 0.4437500000000023,
+          "mean_headway_s": 2.593750000000002,
+          "mean_speed_mps": 16.0,
+          "status": "OBSERVED",
+          "total_frames": 15,
+          "valid_frames": 15
+        },
+        "p1_sign": -1,
+        "persistent_writes": 0,
+        "prefix": [
+          "7097fae98a5b158956a6d605435ffb95c96fb81310331f241164793a1ae1d052",
+          "2aa2155416dd3e291a0d81921e77d0ea52fa5d3e28f54efd0bdf730dadb64db4",
+          "c2066059c66e7a2770aa4d1acda2b0aa6fa73f6028f2b1ce90976645b9cb75c7",
+          "018f1fb9b9e878a1a26cc40d1f14ce2dbbcb2d894b7a0c81e9924e5f42f65e1d",
+          "1a1514de19e12234c9ab5cf16c293d8c7d4bb8046f3db95741889201e66ea01d",
+          "b3c0595b14bf7d820fd5400b48cc7167b235b4fddc6d035ef14c21f40870ce5b",
+          "c666ff54c8ba6512c8bb6d5a29312f400d98a01cfdd2714a8cbbedbed92d8a5a",
+          "247b3b2246ab1924448c5bd62b1840863a7e1e30520b551f87b8651a1b48a6b0",
+          "3aeec61a3eb2d1be553380fc14c02b258209a9ab4f935c94da7a83b8a4d70a40",
+          "adcac8ad93be2a19c875676a1c9b9273e83ffefddfb7c4f6ce964ea2139ce7e3",
+          "9470a65ff74d5d380e01ffbfe26a081a6c2fbbf89762043f29fe0c60fc48a031",
+          "f3c7c6b876e46b886d577a720227ac16f0b350deaee417c7d0f0037dcc71992f",
+          "264ca8ad62a386ca46d922d5d4ea330caa81c00b11b31f1eca7c3bb918aec05c",
+          "f0529a990b1dc5dd953f791f327fe000f9e38cde33ecf5a6da82cee0d19b4798",
+          "26e1615e4ecc35584d5f7cb5e44da4f8449d9b94493ad329c63d8d21702f380c",
+          "4f40565be24819f19f699b31fb06d06532f20e6c4292cf2117fd414a0b1a73eb"
+        ],
+        "public_hash": "605be3efd838ce76e59191fe4b68171eef15cd20973fbedf50eea64a8cace370",
+        "qualified": false,
+        "run_id": "7fa15ecadfb642c18df35a1f9cf308c9",
+        "safety": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 0,
+          "terminated": 3,
+          "unknown": 0
+        },
+        "source_frames": 900,
+        "target_hash": "1b05ce114ead7d1f58656cae36d1429bbb0bc6bc763074f12387d336d129ccab"
+      },
+      {
+        "arm": "C",
+        "audit": {
+          "complete": true,
+          "executed_frames": 0,
+          "observed_frames": 15,
+          "opportunities": 0,
+          "reasons": {
+            "no_safe_directional_contrast": 15
+          }
+        },
+        "collision_stop": false,
+        "coordinate": "following_margin_s",
+        "direction": -1,
+        "first_action": 0.0,
+        "first_feedback": "05df6344b355e6f9a840e3cce2895696a93c04671668d8a29d23a5443fbe6949",
+        "metric": {
+          "errors": {
+            "following_margin_s": 0.4437500000000023,
+            "progress_speed_mps": 0.0
+          },
+          "frames_seen": 15,
+          "jerk_rms_mps3": 0.0,
+          "loss": 0.4437500000000023,
+          "mean_headway_s": 2.593750000000002,
+          "mean_speed_mps": 16.0,
+          "status": "OBSERVED",
+          "total_frames": 15,
+          "valid_frames": 15
+        },
+        "p1_sign": -1,
+        "persistent_writes": 0,
+        "prefix": [
+          "7097fae98a5b158956a6d605435ffb95c96fb81310331f241164793a1ae1d052",
+          "2aa2155416dd3e291a0d81921e77d0ea52fa5d3e28f54efd0bdf730dadb64db4",
+          "c2066059c66e7a2770aa4d1acda2b0aa6fa73f6028f2b1ce90976645b9cb75c7",
+          "018f1fb9b9e878a1a26cc40d1f14ce2dbbcb2d894b7a0c81e9924e5f42f65e1d",
+          "1a1514de19e12234c9ab5cf16c293d8c7d4bb8046f3db95741889201e66ea01d",
+          "b3c0595b14bf7d820fd5400b48cc7167b235b4fddc6d035ef14c21f40870ce5b",
+          "c666ff54c8ba6512c8bb6d5a29312f400d98a01cfdd2714a8cbbedbed92d8a5a",
+          "247b3b2246ab1924448c5bd62b1840863a7e1e30520b551f87b8651a1b48a6b0",
+          "3aeec61a3eb2d1be553380fc14c02b258209a9ab4f935c94da7a83b8a4d70a40",
+          "adcac8ad93be2a19c875676a1c9b9273e83ffefddfb7c4f6ce964ea2139ce7e3",
+          "9470a65ff74d5d380e01ffbfe26a081a6c2fbbf89762043f29fe0c60fc48a031",
+          "f3c7c6b876e46b886d577a720227ac16f0b350deaee417c7d0f0037dcc71992f",
+          "264ca8ad62a386ca46d922d5d4ea330caa81c00b11b31f1eca7c3bb918aec05c",
+          "f0529a990b1dc5dd953f791f327fe000f9e38cde33ecf5a6da82cee0d19b4798",
+          "26e1615e4ecc35584d5f7cb5e44da4f8449d9b94493ad329c63d8d21702f380c",
+          "4f40565be24819f19f699b31fb06d06532f20e6c4292cf2117fd414a0b1a73eb"
+        ],
+        "public_hash": "605be3efd838ce76e59191fe4b68171eef15cd20973fbedf50eea64a8cace370",
+        "qualified": false,
+        "run_id": "42d8ef1a5a054d9693427841afc8b374",
+        "safety": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 0,
+          "terminated": 3,
+          "unknown": 0
+        },
+        "source_frames": 900,
+        "target_hash": "1b05ce114ead7d1f58656cae36d1429bbb0bc6bc763074f12387d336d129ccab"
+      }
+    ],
+    "scope": "nonregistered wiring only"
+  },
+  "python": "3.12.4",
+  "registered_slots_started": 0,
+  "speed_v1_readonly": [
+    {
+      "arm": "A",
+      "audit": {
+        "complete": true,
+        "executed_frames": 0,
+        "observed_frames": 15,
+        "opportunities": 0,
+        "reasons": {
+          "no_opportunity": 15
+        }
+      },
+      "collision_stop": false,
+      "coordinate": "progress_speed_mps",
+      "direction": 0,
+      "first_action": -9.96425164601078e-15,
+      "first_feedback": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "metric": {
+        "errors": {
+          "following_margin_s": 0.05555555555555225,
+          "progress_speed_mps": 3.4999999999999893
+        },
+        "frames_seen": 15,
+        "jerk_rms_mps3": 2.2932668186396042e-14,
+        "loss": 3.4999999999999893,
+        "mean_headway_s": 2.5555555555555522,
+        "mean_speed_mps": 17.99999999999999,
+        "status": "OBSERVED",
+        "total_frames": 15,
+        "valid_frames": 15
+      },
+      "p1_sign": -1,
+      "persistent_writes": 1,
+      "prefix": [
+        "e0e56dd064071b312f88fcb303c1960119432347559464aeecc8ef963ce12892",
+        "9053ae4868fee4f9fa16a3e1e8ae9c85d9ed9c9b19fc03b1428f59a6a4979dd5",
+        "8b839d99829c2adfc54303949be52a7f12dc903ce9f7626e9c9bb4c50d1d1a40",
+        "8641dccf241b1e22b45159149d7ffd579fc02b4d5637c19afb7549f1eb965125",
+        "219b474b1f1e7115d2c8bcde97d218d76420cce246a98818de61faa873a94b21",
+        "7698ef0e77fc7354d6cbf20824d18a23e9304ebf269b481746ccb3380eeb40c1",
+        "98d4d31c32172f4d09627b1201fb88a3e38b51bc2c19acbde3ffffcf58096a2a",
+        "2f9b4b725262c4e85a00169bbc5f24bbd004babda79a5356d8d9969d10f86961",
+        "b2dcab1aa29cd206c54415946e9fa2e0b069e6a774b3999d902a0934c482e0ee",
+        "cf42a66a8f279157664958ef46225b5178a0c60b1f5fa0b9f42f05d171775bc8",
+        "d12d6bba661b5988085d20620db27c24f89690bc07049951df1921e76b32dc48",
+        "a3e4ffe74be81ff6f0a9a3a99830ae7d0aa31d6460364614bd43b144d9ac709f",
+        "936a54fb1e9f5d334500878e26eae18e2dcd7a02c587eb3bae998915fb1025f6",
+        "7c394ee139998e7da34917570734528d5b214c68d4418936354668bfa383c652",
+        "6aba4fd1ce8989abdc806ee562a87c1c2bf71ccf19a74cfbe318ab062ca7bb53",
+        "bd61949fd8b35b2e22023e49ebe4c79d5cc574092e7e1e4ab67109d46cbadc5c"
+      ],
+      "public_hash": "f7eca0a5737b38efe0221211b94b93d8bdc47dc9cebf198ef7d3c8405b634d7c",
+      "qualified": true,
+      "run_id": "c807d1fdfc7f451288969a69f7ad5846",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3,
+        "unknown": 0
+      },
+      "source_frames": 900,
+      "target_hash": "8c881ad6d0a5aaecb1dc9373934a4e5ebf8bd78c8cd5445b7ea9970de633481c"
+    },
+    {
+      "arm": "B",
+      "audit": {
+        "complete": true,
+        "executed_frames": 15,
+        "observed_frames": 15,
+        "opportunities": 15,
+        "reasons": {
+          "qualified_p1": 15
+        }
+      },
+      "collision_stop": false,
+      "coordinate": "progress_speed_mps",
+      "direction": -1,
+      "first_action": -0.20000000000000998,
+      "first_feedback": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "metric": {
+        "errors": {
+          "following_margin_s": 0.08577585825597156,
+          "progress_speed_mps": 3.3603238979003933
+        },
+        "frames_seen": 15,
+        "jerk_rms_mps3": 0.2736184116813745,
+        "loss": 3.3603238979003933,
+        "mean_headway_s": 2.5857758582559716,
+        "mean_speed_mps": 17.860323897900393,
+        "status": "OBSERVED",
+        "total_frames": 15,
+        "valid_frames": 15
+      },
+      "p1_sign": -1,
+      "persistent_writes": 1,
+      "prefix": [
+        "e0e56dd064071b312f88fcb303c1960119432347559464aeecc8ef963ce12892",
+        "9053ae4868fee4f9fa16a3e1e8ae9c85d9ed9c9b19fc03b1428f59a6a4979dd5",
+        "8b839d99829c2adfc54303949be52a7f12dc903ce9f7626e9c9bb4c50d1d1a40",
+        "8641dccf241b1e22b45159149d7ffd579fc02b4d5637c19afb7549f1eb965125",
+        "219b474b1f1e7115d2c8bcde97d218d76420cce246a98818de61faa873a94b21",
+        "7698ef0e77fc7354d6cbf20824d18a23e9304ebf269b481746ccb3380eeb40c1",
+        "98d4d31c32172f4d09627b1201fb88a3e38b51bc2c19acbde3ffffcf58096a2a",
+        "2f9b4b725262c4e85a00169bbc5f24bbd004babda79a5356d8d9969d10f86961",
+        "b2dcab1aa29cd206c54415946e9fa2e0b069e6a774b3999d902a0934c482e0ee",
+        "cf42a66a8f279157664958ef46225b5178a0c60b1f5fa0b9f42f05d171775bc8",
+        "d12d6bba661b5988085d20620db27c24f89690bc07049951df1921e76b32dc48",
+        "a3e4ffe74be81ff6f0a9a3a99830ae7d0aa31d6460364614bd43b144d9ac709f",
+        "936a54fb1e9f5d334500878e26eae18e2dcd7a02c587eb3bae998915fb1025f6",
+        "7c394ee139998e7da34917570734528d5b214c68d4418936354668bfa383c652",
+        "6aba4fd1ce8989abdc806ee562a87c1c2bf71ccf19a74cfbe318ab062ca7bb53",
+        "bd61949fd8b35b2e22023e49ebe4c79d5cc574092e7e1e4ab67109d46cbadc5c"
+      ],
+      "public_hash": "f7eca0a5737b38efe0221211b94b93d8bdc47dc9cebf198ef7d3c8405b634d7c",
+      "qualified": true,
+      "run_id": "a069760ccc604143a27e2e9d6bb64e30",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3,
+        "unknown": 0
+      },
+      "source_frames": 900,
+      "target_hash": "8c881ad6d0a5aaecb1dc9373934a4e5ebf8bd78c8cd5445b7ea9970de633481c"
+    },
+    {
+      "arm": "C",
+      "audit": {
+        "complete": true,
+        "executed_frames": 15,
+        "observed_frames": 15,
+        "opportunities": 15,
+        "reasons": {
+          "road_direction": 15
+        }
+      },
+      "collision_stop": false,
+      "coordinate": "progress_speed_mps",
+      "direction": 1,
+      "first_action": 0.19999999999999005,
+      "first_feedback": "2b356c67f3149f96a71d2035fc42c2c580b11790bc24a1378b231180ac9fd036",
+      "metric": {
+        "errors": {
+          "following_margin_s": 0.02584705437225754,
+          "progress_speed_mps": 3.6396761020995747
+        },
+        "frames_seen": 15,
+        "jerk_rms_mps3": 0.27361841168136863,
+        "loss": 3.6396761020995747,
+        "mean_headway_s": 2.5258470543722575,
+        "mean_speed_mps": 18.139676102099575,
+        "status": "OBSERVED",
+        "total_frames": 15,
+        "valid_frames": 15
+      },
+      "p1_sign": -1,
+      "persistent_writes": 1,
+      "prefix": [
+        "e0e56dd064071b312f88fcb303c1960119432347559464aeecc8ef963ce12892",
+        "9053ae4868fee4f9fa16a3e1e8ae9c85d9ed9c9b19fc03b1428f59a6a4979dd5",
+        "8b839d99829c2adfc54303949be52a7f12dc903ce9f7626e9c9bb4c50d1d1a40",
+        "8641dccf241b1e22b45159149d7ffd579fc02b4d5637c19afb7549f1eb965125",
+        "219b474b1f1e7115d2c8bcde97d218d76420cce246a98818de61faa873a94b21",
+        "7698ef0e77fc7354d6cbf20824d18a23e9304ebf269b481746ccb3380eeb40c1",
+        "98d4d31c32172f4d09627b1201fb88a3e38b51bc2c19acbde3ffffcf58096a2a",
+        "2f9b4b725262c4e85a00169bbc5f24bbd004babda79a5356d8d9969d10f86961",
+        "b2dcab1aa29cd206c54415946e9fa2e0b069e6a774b3999d902a0934c482e0ee",
+        "cf42a66a8f279157664958ef46225b5178a0c60b1f5fa0b9f42f05d171775bc8",
+        "d12d6bba661b5988085d20620db27c24f89690bc07049951df1921e76b32dc48",
+        "a3e4ffe74be81ff6f0a9a3a99830ae7d0aa31d6460364614bd43b144d9ac709f",
+        "936a54fb1e9f5d334500878e26eae18e2dcd7a02c587eb3bae998915fb1025f6",
+        "7c394ee139998e7da34917570734528d5b214c68d4418936354668bfa383c652",
+        "6aba4fd1ce8989abdc806ee562a87c1c2bf71ccf19a74cfbe318ab062ca7bb53",
+        "bd61949fd8b35b2e22023e49ebe4c79d5cc574092e7e1e4ab67109d46cbadc5c"
+      ],
+      "public_hash": "f7eca0a5737b38efe0221211b94b93d8bdc47dc9cebf198ef7d3c8405b634d7c",
+      "qualified": true,
+      "run_id": "0ec916a9641149c5b5db63bf2a7bcdbe",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 0,
+        "terminated": 3,
+        "unknown": 0
+      },
+      "source_frames": 900,
+      "target_hash": "8c881ad6d0a5aaecb1dc9373934a4e5ebf8bd78c8cd5445b7ea9970de633481c"
+    }
+  ]
+}

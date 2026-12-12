@@ -1,0 +1,40 @@
+{
+  "plan_sha256": "144554ca692194c149fb3f90f6a8562c5d2b542b7df00074537d64c3a72be0f2",
+  "review": "OFFLINE_ADMISSION_ONLY",
+  "arms": {
+    "fixed_profile": {
+      "physical_rows": 900,
+      "frozen_checks": 300,
+      "cloud_fixture": 270,
+      "local_fixture": 186
+    },
+    "full_history_direct": {
+      "physical_rows": 900,
+      "frozen_checks": 300,
+      "cloud_fixture": 278,
+      "local_fixture": 186
+    },
+    "transparent_update": {
+      "physical_rows": 900,
+      "frozen_checks": 300,
+      "cloud_fixture": 270,
+      "local_fixture": 186
+    },
+    "respond_pattern_plus_transparent": {
+      "physical_rows": 900,
+      "frozen_checks": 300,
+      "cloud_fixture": 270,
+      "local_fixture": 186
+    },
+    "full": {
+      "physical_rows": 900,
+      "frozen_checks": 300,
+      "cloud_fixture": 278,
+      "local_fixture": 186
+    }
+  },
+  "old_real_frames": 725,
+  "old_real_unresolved_tokens": 19629,
+  "new_unit_executed": false,
+  "new_external_calls": 0
+}

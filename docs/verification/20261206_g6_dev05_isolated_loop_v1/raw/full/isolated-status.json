@@ -1,0 +1,13 @@
+{
+  "external_requests": 0,
+  "research_slots": 0,
+  "rows": [
+    {
+      "export_digest": "49b4dc2e089daa1561fc28e1fb7d45d40117310c033f60a6e6718f1a04158f87",
+      "run_id": "0e7bec3c6d38488fbc7e0fcd893ffe96",
+      "slot": "dev05-offline-20261206-01__full",
+      "status": "COMPLETED"
+    }
+  ],
+  "scope": "OFFLINE_SUBSTITUTE_ONLY"
+}

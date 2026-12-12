@@ -1,0 +1,7 @@
+test_continuation_binds_missing_controls_new_ids_inputs_and_caps (tests.test_g6_cloud_development.AuthorizationTests.test_continuation_binds_missing_controls_new_ids_inputs_and_caps) ... ok
+test_replay_sealed_contract_failures_and_preserve_raw_responses (tests.test_g6_cloud_development.AuthorizationTests.test_replay_sealed_contract_failures_and_preserve_raw_responses) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 1.990s
+
+OK

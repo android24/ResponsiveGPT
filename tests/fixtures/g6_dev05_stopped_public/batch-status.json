@@ -1,0 +1,75 @@
+{
+  "authorization_sha256": "4ef32a6a48802c04e8ae3dd62209fd626508e28eaaf3cb4f62d805000d443ae8",
+  "elapsed_s": 1427.7883523750352,
+  "error_type": "MoneyHold",
+  "execution_kind": "dev05_committed_study_metered_v2",
+  "failure_stage": "slot_execution_and_reconciliation",
+  "formal_result": false,
+  "plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+  "retry_allowed": false,
+  "runs": [
+    {
+      "batch_stop": true,
+      "cost": {
+        "attempts": 441,
+        "cloud_known_tokens": 1022542,
+        "cloud_reserved_tokens": 19704,
+        "known_tokens": 1022542,
+        "local_embedding_reserved_tokens": 215850,
+        "local_embedding_unmetered": 180,
+        "local_known_tokens": 0,
+        "local_reserved_tokens": 215850,
+        "reserved_tokens": 235554,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "elapsed_s": 1427.6004742910154,
+      "metered_nano_usd": 2653575750,
+      "reserved_nano_usd": 59570000,
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "started_wall_s": 369790.6844415,
+      "status": "FAILED",
+      "unsettled": 1
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "status": "STOPPED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 47721
+}

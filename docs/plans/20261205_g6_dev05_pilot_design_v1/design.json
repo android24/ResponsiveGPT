@@ -1,0 +1,61 @@
+{
+  "schema_version": "g6_dev05_design_only_v1",
+  "scope": "C1_SIMULATED_PREFERENCE_VARIABILITY_DEVELOPMENT_ONLY",
+  "status": "PROPOSAL_NOT_A_RUN_MANIFEST",
+  "dispatchable": false,
+  "draw_authorized": false,
+  "authorized_requests": 0,
+  "authorized_spend_usd": 0,
+  "proposed_monetary_cap_usd": null,
+  "formal_N": null,
+  "method_sha256": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "criteria_sha256": "f3956768919ffab9740ab1f256d07294af57b3edb348e9f545a494f8b10b20e8",
+  "fairness_sha256": "ed86a3594e2308cf0683f6dca11e5be3f815bd2aaacf9bb9682adc710838f07e",
+  "question": "For each of four fixed contrasts, do two newly declared R4 targets yield two qualified paired differences, and what descriptive spread, missingness and resource use do we observe?",
+  "unit_count": 2,
+  "order_within_each_unit": ["fixed_profile", "full_history_direct", "transparent_update", "respond_pattern_plus_transparent", "full"],
+  "sampling": {
+    "unit": "One hidden simulated target plus three matched program/initial-state contexts. Use ordinals only at design time; never count arms, frames, windows or repeated contexts as independent.",
+    "future_first_draw": "After a separate offline-only decision and refreshed exclusions, commit one newly generated independent local entropy value once, before inspecting candidates. Apply the registered coordinate-wise uniform prior, existing six-decimal sampler and distinct indices 1 and 2, without retries. No entropy, targets or initial states are materialized here.",
+    "target_limits": {"following_margin_s": [1.0, 3.5], "comfort_jerk_mps3": [0.5, 3.0], "progress_speed_mps": [10.0, 30.0]},
+    "initial_limits": {"ego_speed_mps": [12.3, 20.2], "gap_m": [33.4, 66.1], "lead_speed_mps": [15.1, 21.2], "previous_accel_mps2": [0.0, 0.0]},
+    "programs": ["constant", "brake_recover", "pulse"],
+    "context_mapping": ["adaptation", "adaptation", "evaluation"],
+    "isolation": "Five arms share target and three contexts within a unit, not mutable caches, learned profiles or agent memory. Across the two units require two distinct three-coordinate target fingerprints and six distinct program/physical-initial fingerprints. Reject overlap with either cumulative development exposure or public reserved fingerprints.",
+    "abort": "Stale/missing exclusions, overlap, malformed group, reroll or outcome/feasibility filtering: hold the whole proposed draw; no replacement or favorable-seed search. Fingerprint disjointness is not proof of iid sampling."
+  },
+  "observation": {
+    "frames_per_arm": 900, "adaptation": [0,600], "frozen": [600,900],
+    "feedback_program": "P1", "adaptation_opportunities_max": 8,
+    "windows_s_half_open": [[3,12],[42,57]],
+    "real_model_reference": {
+      "chat_model": "gpt-5.2",
+      "embedding_model": "nomic-embed-text",
+      "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+      "max_completion_tokens": 2048,
+      "generation": {"fallback":null,"max_retries":0,"seed":null,"temperature":null,"transport":"openai_chat"}
+    },
+    "matching": "Same R4 five-arm contract, hidden goal, inputs, controller, constraints, fast/slow opportunity and caps. Freeze writes at frame 600. Share opportunities, not necessarily delivered feedback or realized actions.",
+    "transport": "Existing real R4 chat and local embedding binding; no stub as research evidence. Before any later dispatch pin runtime, model/generation, native two-role transport and evaluator identities. No provider or model substitution."
+  },
+  "limits_not_permission": {
+    "per_slot": {"attempts":600,"budget_tokens":2000000,"wall_s":1800},
+    "per_unit": {"attempts":3000,"budget_tokens":10000000,"wall_s":9000},
+    "entire_pilot": {"attempts":6000,"budget_tokens":20000000,"wall_s":18000},
+    "parallel_slots":1,
+    "accounting":"All attempts including local embeddings; charge known plus reserved ledger tokens. Separately report known cloud use, local reservations, unresolved cloud reservations and elapsed wall time. No borrowing across slots or units. Enforce outer elapsed deadline including overhead, not just summed worker time."
+  },
+  "stopping": {
+    "method":"Sequential slots, first unit then second. First incomplete, invalid, unresolved, host/power, integrity or budget stop halts all remaining work, including the second unit. Preserve declared 10 slots, 2 opportunities per contrast and all adverse/censored observations.",
+    "collision":"Stop trajectory at first collision; do not reset to fill 900 frames. Verified positive retained even in a partial run. A hardware/ledger/identity problem is not a negative outcome.",
+    "no_retry":"No restart of an interrupted slot, resending an ambiguous request, replacement target, reordering, early efficacy/futility look or extension until two successes. Do not mistake native bounded pre-send connection handling for permission to replay.",
+    "qualifying":"Native per-slot acceptance and both DEV-03 frozen scores required for a paired point. No normality, independence, significance, personalized safety or superiority claim from this pilot."
+  },
+  "reporting": {
+    "effects":"Full minus the SAME control within each target; list qualified points, all physical identification intervals or explicit unavailability. Never substitute zero, fill from another arm/version or discard intended units.",
+    "spread":"Two qualified differences: report both and descriptive sample SD = abs(d1-d2)/sqrt(2); 0 or 1: SD=null. A computed SD of zero is not a population variance or permission for a zero-width CI.",
+    "safety":"900-frame OR of verified collision/hard violation with DEV-04 interval rules; report arm-specific event components, interventions, unknowns, censoring, and provenance. No change to zero margin or its eight-bound family.",
+    "decision":"Report paired spread, completeness and costs for development only. Even ten successful slots do not fix formal N or clear G7. Inconclusive is valid."
+  },
+  "promotion": "Offline design approval, a traceable draw and group review, a separate immutable run manifest, verified price/caps/time, resource supervision and exact new owner authorization are distinct. No paid preflight, formal pool reading, training or deployment is authorized here."
+}

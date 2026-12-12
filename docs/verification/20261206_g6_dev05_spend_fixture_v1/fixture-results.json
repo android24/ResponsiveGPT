@@ -1,0 +1,85 @@
+{
+  "actual_pilot_usd_cap": null,
+  "authorized_requests": 0,
+  "authorized_usd": 0,
+  "dispatchable": false,
+  "formal_N": null,
+  "input_rate": 2,
+  "limits_by_scenario": {
+    "concurrent_roles": [
+      60,
+      90,
+      150
+    ],
+    "known_plus_held_at_cap": [
+      40,
+      80,
+      80
+    ],
+    "pilot_cap": [
+      45,
+      65,
+      75
+    ],
+    "unit_cap": [
+      50,
+      75,
+      140
+    ],
+    "unknown_after_reopen": [
+      50,
+      100,
+      200
+    ],
+    "unreconciled_worker_loss": [
+      50,
+      100,
+      200
+    ]
+  },
+  "model_calls": 0,
+  "new_qualified_pairs": 0,
+  "output_rate": 5,
+  "research_slots": 0,
+  "result": "PASS_SYNTHETIC_RESERVATION_ONLY",
+  "scenarios": {
+    "concurrent_roles": {
+      "attempts": 1,
+      "known": 0,
+      "reserved": 40,
+      "stop": "slot_cap"
+    },
+    "known_plus_held_at_cap": {
+      "attempts": 2,
+      "known": 15,
+      "reserved": 25,
+      "stop": null
+    },
+    "pilot_cap": {
+      "attempts": 1,
+      "known": 0,
+      "reserved": 40,
+      "stop": "pilot_cap"
+    },
+    "unit_cap": {
+      "attempts": 1,
+      "known": 0,
+      "reserved": 40,
+      "stop": "unit_cap"
+    },
+    "unknown_after_reopen": {
+      "attempts": 1,
+      "known": 0,
+      "reserved": 40,
+      "stop": "unresolved_usage"
+    },
+    "unreconciled_worker_loss": {
+      "attempts": 1,
+      "known": 0,
+      "reserved": 40,
+      "stop": "unresolved_usage"
+    }
+  },
+  "schema": "g6_dev05_synthetic_spend_v1",
+  "unit_of_account": "synthetic_nano_USD"
+}

@@ -1,0 +1,39 @@
+{
+  "dispatchable": false,
+  "identity_hash": "0116e21467f9cfec682dd3bd1b28ae54d4875cb9ce562f657c5c24f5dcccf092",
+  "identity_receipt": {
+    "dispatchable": false,
+    "run_id": "2f0165cdf7a44d35a640574b2a33538f",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "statement_sha256": "ce3169661fa35a2b6a7062216be23c7f74ac85fb632327cae7a82f407e4106d3",
+    "status": "IDENTITY_MATCHED_NO_DISPATCH"
+  },
+  "ports": {
+    "evaluator": {
+      "observed": {
+        "open_disclosed_p1": "P1"
+      },
+      "pid": 26687,
+      "run": "2f0165cdf7a44d35a640574b2a33538f"
+    },
+    "fast": {
+      "observed": {
+        "reactive": "262bdbec2e46dfa77018727cfb796be1300eeccf7d56b1b29c6097b4ff55cf8b"
+      },
+      "pid": 26679,
+      "run": "2f0165cdf7a44d35a640574b2a33538f"
+    },
+    "slow": {
+      "observed": {
+        "planning": "4c455be2625492688ce827c02e9f70c63610fd4d9216aa42ec6f629d46917e4e",
+        "preference": "f7c2a47d9b47df85fafb66d6288228bcf92c817f708182806b9179d08e75e308"
+      },
+      "pid": 26689,
+      "run": "2f0165cdf7a44d35a640574b2a33538f"
+    }
+  },
+  "run_id": "2f0165cdf7a44d35a640574b2a33538f",
+  "scope": "DISCLOSED_PORT_CHECK_ONLY",
+  "status": "VERIFIED_NO_DISPATCH",
+  "supervisor_pid": 26679
+}

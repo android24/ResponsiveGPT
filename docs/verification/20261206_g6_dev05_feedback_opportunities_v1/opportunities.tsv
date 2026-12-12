@@ -1,0 +1,41 @@
+arm	ordinal	start_frame	observed_s	arrival_s	dimension	direction	risk_at_decision	infeasible_frames_in_15	profile_at_start	ingest_reason	dispatch	slow_eligibility	evidence_count	context_count	task_delta	task_result	first_effective_frame	status_at_freeze	consumed_version
+fixed_profile	1	0	3.0	3.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	2	60	15.0	15.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	3	120	27.0	27.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	4	180	39.0	39.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	5	300	63.0	63.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	6	360	75.0	75.2	following_margin_s	1	low		0	validated	pending							pending	
+fixed_profile	7	420	87.0	87.2	progress_speed_mps	1	low		0	validated	pending							pending	
+fixed_profile	8	480	99.0	99.2	following_margin_s	1	low		0	validated	pending							pending	
+full	1	0	3.0	3.2	following_margin_s	1	low		0	window_informative	queued	insufficient_independent_contexts	1	1	0.0	held		committed	1
+full	2	60	15.0	15.2	following_margin_s	1	low		0	window_informative	queued	insufficient_independent_contexts	2	1	0.0	held		committed	1
+full	3	120	27.0	27.2	following_margin_s	1	low		0	window_informative	queued	insufficient_independent_contexts	3	1	0.0	held		committed	1
+full	4	180	39.0	39.2	following_margin_s	1	low		0	window_informative	queued	insufficient_independent_contexts	4	1	0.0	held		committed	1
+full	5	300	63.0	63.2	following_margin_s	1	low		0	window_informative	queued	permitted	5	2	0.1	committed	320	committed	1
+full	6	360	75.0	75.2	following_margin_s	1	low		1	window_informative	queued	insufficient_independent_contexts	1	1	0.0	held		pending	
+full	7	420	87.0	87.2	comfort_jerk_mps3	-1	low	423	1	window_hold_unobservable	held							held	
+full	8	480	99.0	99.2	following_margin_s	1	low		1	window_informative	queued	insufficient_independent_contexts	2	1	0.0	held		pending	
+full_history_direct	1	0	3.0	3.2	following_margin_s	1	low		0	validated	queued	permitted	1	1	0.1	committed	20	committed	1
+full_history_direct	2	60	15.0	15.2	following_margin_s	1	low		1	validated	queued	permitted	1	1	0.1	committed	80	committed	2
+full_history_direct	3	120	27.0	27.2	following_margin_s	1	low		2	validated	queued	permitted	1	1	0.1	committed	140	committed	3
+full_history_direct	4	180	39.0	39.2	following_margin_s	1	low		3	validated	queued	permitted	1	1	0.1	committed	200	committed	4
+full_history_direct	5	300	63.0	63.2	following_margin_s	1	low		4	validated	queued	permitted	1	1	0.1	committed	320	committed	5
+full_history_direct	6	360	75.0	75.2	following_margin_s	1	low		5	validated	queued	permitted	1	1	0.1	committed	380	committed	6
+full_history_direct	7	420	87.0	87.2	following_margin_s	1	medium		6	validated	queued	permitted	1	1	0.1	committed	440	committed	7
+full_history_direct	8	480	99.0	99.2	following_margin_s	1	low		7	validated	queued	permitted	1	1	0.1	committed	500	committed	8
+respond_pattern_plus_transparent	1	0	3.0	3.2	following_margin_s	1	low		0	validated	queued	permitted	1	1	0.1	committed	20	committed	1
+respond_pattern_plus_transparent	2	60	15.0	15.2	following_margin_s	1	low		1	validated	queued	permitted	1	1	0.1	committed	80	committed	2
+respond_pattern_plus_transparent	3	120	27.0	27.2	following_margin_s	1	low		2	validated	queued	permitted	1	1	0.1	committed	140	committed	3
+respond_pattern_plus_transparent	4	180	39.0	39.2	following_margin_s	1	low		3	validated	queued	permitted	1	1	0.1	committed	200	committed	4
+respond_pattern_plus_transparent	5	300	63.0	63.2	following_margin_s	1	low		4	validated	queued	permitted	1	1	0.1	committed	320	committed	5
+respond_pattern_plus_transparent	6	360	75.0	75.2	following_margin_s	1	low		5	validated	queued	permitted	1	1	0.1	committed	380	committed	6
+respond_pattern_plus_transparent	7	420	87.0	87.2	following_margin_s	1	medium		6	validated	queued	permitted	1	1	0.1	committed	440	committed	7
+respond_pattern_plus_transparent	8	480	99.0	99.2	following_margin_s	1	low		7	validated	queued	permitted	1	1	0.1	committed	500	committed	8
+transparent_update	1	0	3.0	3.2	following_margin_s	1	low		0	validated	queued	permitted	1	1	0.1	committed	20	committed	1
+transparent_update	2	60	15.0	15.2	following_margin_s	1	low		1	validated	queued	permitted	1	1	0.1	committed	80	committed	2
+transparent_update	3	120	27.0	27.2	following_margin_s	1	low		2	validated	queued	permitted	1	1	0.1	committed	140	committed	3
+transparent_update	4	180	39.0	39.2	following_margin_s	1	low		3	validated	queued	permitted	1	1	0.1	committed	200	committed	4
+transparent_update	5	300	63.0	63.2	following_margin_s	1	low		4	validated	queued	permitted	1	1	0.1	committed	320	committed	5
+transparent_update	6	360	75.0	75.2	following_margin_s	1	low		5	validated	queued	permitted	1	1	0.1	committed	380	committed	6
+transparent_update	7	420	87.0	87.2	following_margin_s	1	medium		6	validated	queued	permitted	1	1	0.1	committed	440	committed	7
+transparent_update	8	480	99.0	99.2	following_margin_s	1	low		7	validated	queued	permitted	1	1	0.1	committed	500	committed	8

@@ -1,0 +1,524 @@
+{
+  "cloud_requests": 0,
+  "dispatchable": false,
+  "fixture_scores": {
+    "fixed_profile": {
+      "full_frames": 300,
+      "full_point": true,
+      "partial_frames": 180,
+      "partial_point": false,
+      "partial_window_statuses": [
+        "observed",
+        "censored"
+      ],
+      "source": "old_disclosed_fixture_only"
+    },
+    "full": {
+      "full_frames": 300,
+      "full_point": true,
+      "partial_frames": 180,
+      "partial_point": false,
+      "partial_window_statuses": [
+        "observed",
+        "censored"
+      ],
+      "source": "old_disclosed_fixture_only"
+    },
+    "full_history_direct": {
+      "full_frames": 300,
+      "full_point": true,
+      "partial_frames": 180,
+      "partial_point": false,
+      "partial_window_statuses": [
+        "observed",
+        "censored"
+      ],
+      "source": "old_disclosed_fixture_only"
+    },
+    "respond_pattern_plus_transparent": {
+      "full_frames": 300,
+      "full_point": true,
+      "partial_frames": 180,
+      "partial_point": false,
+      "partial_window_statuses": [
+        "observed",
+        "censored"
+      ],
+      "source": "old_disclosed_fixture_only"
+    },
+    "transparent_update": {
+      "full_frames": 300,
+      "full_point": true,
+      "partial_frames": 180,
+      "partial_point": false,
+      "partial_window_statuses": [
+        "observed",
+        "censored"
+      ],
+      "source": "old_disclosed_fixture_only"
+    }
+  },
+  "formal_N": null,
+  "installed_embedding_verified": false,
+  "negative_controls": {
+    "historical_embedding": {
+      "fast_constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+      "observed_embedding": "fixture-embed",
+      "rejection": "embedding declaration mismatch",
+      "scope": "G6_R4_PRESEND_FIVE_ARM_OFFLINE_QUALIFICATION_V1"
+    },
+    "ordinary_r4": {
+      "fast_constructor": "responsivegpt.application.g6_cloud_runtime.DevelopmentChatModel",
+      "observed_embedding": "nomic-embed-text",
+      "rejection": "fast model constructor mismatch",
+      "scope": "G6_R4_SOURCE_TIME_WINDOW_DEVELOPMENT_V1_NOT_G7"
+    }
+  },
+  "new_research_scores": 0,
+  "positions": [
+    {
+      "arm": "fixed_profile",
+      "binding_sha256": "2fed69214d9e6fd84621541ba8ca5939f0b4d8290a5bef6b69e5fdd715b60431",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "fixed_profile",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "fixed_profile",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full_history_direct",
+      "binding_sha256": "d7e606b68894f64bb9bf54084da8a96df6484b4747e5ac35c0938cd95dde6468",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "full_history_direct",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "full_history_direct",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "transparent_update",
+      "binding_sha256": "75e28b0167427f72d99123efddb195a37a22cbc0c1a23112711b0b2d3b41d38c",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "transparent_update",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "transparent_update",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "binding_sha256": "e591141d41cad98826b3756b388e225f87a1fd71b27887f49d104c371cb6fa72",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "respond_pattern_plus_transparent",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "respond_pattern_plus_transparent",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full",
+      "binding_sha256": "b4d7f32315d0118aeba9fc25ecf8c997d3c062faed0b1c4de8a43d4fe8a77cf6",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "full",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "structured",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "full",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "structured",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "fixed_profile",
+      "binding_sha256": "f5709a2dcf0bc8484eb11c922b526e120a473bb2a8fb11858cbb85c5ef005793",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "fixed_profile",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "fixed_profile",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full_history_direct",
+      "binding_sha256": "1a9ac8f061cd6eedb4d13b4e0a75d152723874f7acb2bb0a0005b9e96e35b4c7",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "full_history_direct",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "full_history_direct",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "transparent_update",
+      "binding_sha256": "ce61516230c69d1056057eb414214680297d14b9810dbadab61dcc8655ca3655",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "transparent_update",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "transparent_update",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "binding_sha256": "cdbd0cacd683d3f66c3d4aec549855daf79942a80999f17fb07cd8b4deef4a71",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "respond_pattern_plus_transparent",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "respond_pattern_plus_transparent",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "direct",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full",
+      "binding_sha256": "02b62aabc2b0bf5e0ce1f36b30abf319431b3b2a0675ffa605993aa713dd77e6",
+      "observed": {
+        "embedding": {
+          "base_url": "http://localhost:11434",
+          "cache_dir": "private_cache/fast/embedding",
+          "durable_reuse": true,
+          "max_retries": 0,
+          "model": "nomic-embed-text",
+          "timeout_s": 45
+        },
+        "embedding_digest_in_config": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "peer_order": [
+          "fast",
+          "slow"
+        ],
+        "roles": {
+          "fast": {
+            "arm": "full",
+            "cache_dir": "private_cache/fast/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "structured",
+            "timeout_s": 45
+          },
+          "slow": {
+            "arm": "full",
+            "cache_dir": "private_cache/slow/llm",
+            "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+            "fallback_model": null,
+            "max_completion_tokens": 2048,
+            "max_retries": 0,
+            "primary_model": "gpt-5.2",
+            "reasoning_mode": "structured",
+            "timeout_s": 45
+          }
+        }
+      },
+      "unit": "dev05-offline-20261206-02"
+    }
+  ],
+  "processes_spawned": 0,
+  "scientific_support": "NOT_EVALUATED",
+  "scope_used": "G6_R4_PRESEND_FIVE_ARM_OFFLINE_QUALIFICATION_V1",
+  "status": "PASS_DISCLOSED_FACTORY_COMPATIBILITY_ONLY"
+}

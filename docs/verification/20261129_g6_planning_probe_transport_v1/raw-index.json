@@ -1,0 +1,23 @@
+{
+  "raw_sha256": {
+    "runs/g6_planning_probe_http_mock_v1/complete/batch/claim.json": "baee4673a25f63b9e651127defd4a4defea4471f44daf37a15a02de0ea938d25",
+    "runs/g6_planning_probe_http_mock_v1/complete/batch/requests.sqlite": "50f878d864385d34da81de943667db78ba9556461c0f1fd608c3913321d28020",
+    "runs/g6_planning_probe_http_mock_v1/complete/batch/summary.json": "0b20023164e06843e67baae618861f263adf2dd76c5e2bb7880789b3a3db7dc8",
+    "runs/g6_planning_probe_http_mock_v1/complete/batch/terminal.json": "76f020d4c50c6e48709803fdac1bc94d02aa847e82a3814c2e1b4d377ecbe3f4",
+    "runs/g6_planning_probe_http_mock_v1/complete/plan.json": "aa3e855e26231e241093d483e194e49aa370d4c21cf34fa590401048b0ea0049",
+    "runs/g6_planning_probe_http_mock_v1/invalid/batch/claim.json": "9ffc3c67f3b4f7d9113f8c68db3de9dce145c75d4605b8f32dc1a539f98f4093",
+    "runs/g6_planning_probe_http_mock_v1/invalid/batch/requests.sqlite": "3814369adb84a2a73ac00bc7a393b45b7fab72594548fcd731e85c6a57640e8b",
+    "runs/g6_planning_probe_http_mock_v1/invalid/batch/summary.json": "cd35c5523a9793d8c668bd84d698639ab4d9d6616c8d4e063630ab8c4a8cd221",
+    "runs/g6_planning_probe_http_mock_v1/invalid/batch/terminal.json": "839591dbe6c33bf1192857444458ea75459590af75e57aae1ac9c9b454b7b03d",
+    "runs/g6_planning_probe_http_mock_v1/invalid/plan.json": "b4804391958ce42e23dd3cbbdea73a9266d974fae35e63a5212f9f705d7d9145",
+    "runs/g6_planning_probe_http_mock_v1/timeout/batch/claim.json": "25d37bdc9aeb16c9828d67ec48901a0e9d9d1d2efd9f23ac9a5d080d0611338b",
+    "runs/g6_planning_probe_http_mock_v1/timeout/batch/g6-transport-errors.jsonl": "088a1e5ed82c76593b658a9f4f631d07eab50691d5977353e4152e1e83ed8904",
+    "runs/g6_planning_probe_http_mock_v1/timeout/batch/requests.sqlite": "884bce55b4bf1868562c724e8980fb4327afd02bcf3a01e520172f7af3323900",
+    "runs/g6_planning_probe_http_mock_v1/timeout/batch/summary.json": "8ec3813caa5e3483849b76c8e9fe128dcbf9c532d45c81d6367f786871a3984a",
+    "runs/g6_planning_probe_http_mock_v1/timeout/batch/terminal.json": "4a2278961ae56a9be0550441e45810168bc6b727c9e1548e8a434e67bb23e3c6",
+    "runs/g6_planning_probe_http_mock_v1/timeout/plan.json": "a1c0f4d4ceaeca20027afbd674b0ccf2c814a66b913d795744f0f85c1c1de0ce",
+    "runs/g6_planning_probe_live_v1/plan.json": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2"
+  },
+  "live_scope": "Draft only. No authorization, batch claim or requests.",
+  "source_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e"
+}

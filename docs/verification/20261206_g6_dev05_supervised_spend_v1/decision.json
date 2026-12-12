@@ -1,0 +1,23 @@
+{
+  "actual_test_nano_usd": null,
+  "as_of": "2026-12-06T22:33:34+08:00",
+  "blockers": [
+    "No admitted production path joining the owner-only research evaluator to both metered roles",
+    "No batch-specific production release and funded book evidenced in the reviewed records",
+    "Registered continuous window expired; no replacement assumed"
+  ],
+  "engineering": "PASS_FIRST_FAST_LOST_REPLY_OFFLINE_ONLY",
+  "external_requests": 0,
+  "formal_N": null,
+  "later_slots_not_started": 9,
+  "local_transport_deliveries": 1,
+  "new_qualified_pairs": 0,
+  "ordinary_research_entries_refused": 10,
+  "pilot_decision": "NO_GO_NO_DISPATCH",
+  "required_window_s": 18000,
+  "research_slots_started": 0,
+  "reserved_test_nano_usd": 11058,
+  "reserved_tokens": 9010,
+  "scientific_support": "NOT_EVALUATED",
+  "window_end": "2026-12-06T22:29:03+08:00"
+}

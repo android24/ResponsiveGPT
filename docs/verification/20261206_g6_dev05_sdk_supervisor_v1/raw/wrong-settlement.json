@@ -1,0 +1,98 @@
+{
+  "authorization_sha256": "754092de35f6d8feba3655ab3afc08a7c3d66dd6c30644f40dc637d2acc05f77",
+  "execution_kind": "OFFLINE_SDK_PROBE",
+  "external_requests": 0,
+  "pending": 0,
+  "plan_sha256": "475a8134d7e6de7dc44fc96b2367eab4e73b43fb8e0ac0784e3f924b62030c39",
+  "planned": 10,
+  "research_slots": 0,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-supervisor.vfQaUklR/final/test_native_supervisor_sequent2/dev05-offline-20261206-01__fixed_profile.sdk-probe.json",
+        "c4a6423805a1ba5bd3ab4ccfd75db60e2deaf92e1c94569ec83573f8bc74ef97",
+        "dev05-offline-20261206-01__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 8425,
+      "process_pid": 8425,
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "status": "COMPLETED"
+    },
+    {
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "error_type": "MoneyHold",
+      "exit_code": 0,
+      "failure_stage": "verify_offline_slot_exit",
+      "process_group_id": 8436,
+      "process_pid": 8436,
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED_BATCH_STOP"
+    },
+    {
+      "exit_code": null,
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED_BATCH_STOP"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 8325,
+  "wall_elapsed_s": 6.308866040999419
+}

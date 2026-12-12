@@ -1,0 +1,52 @@
+{
+  "version": "g6_conflict_feedback_design_v1",
+  "status": "DESIGN_ONLY_NOT_AUTHORIZED",
+  "dispatch_argv": null,
+  "basis": {
+    "docs/verification/20261205_g6_speed_headway_audit_v1/SHA256SUMS": "46710438dcd6382cf6e3b81c8f8d45e2c88db1a53ab493e0763a8fd4af90a9cb",
+    "docs/verification/20261205_g6_write_context_registered_v1/SHA256SUMS": "01370c474f19e31b7c5bd5dccdb4df0d29324a03847a7881a7dd433d6256e08f",
+    "docs/plans/20261205_g6_write_context_design_v1/protocol.json": "c6d68c8566f8cd61b925ec2cb0076a83ea57b8520dfadfcfa75cd4d46a2805f8",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/score.py": "5921b15b5ab983fd3a7a759973dc42b6ffd10cfed3392ea8f786a26b4e481218",
+    "src/responsivegpt/domain/feedback.py": "5d506ffa6468804aa495f1e53112996f36b76be2911e69e860ca8ccb65787911",
+    "docs/verification/20261203_g6_confirm_write_v1/write_gate.py": "375d58a29c21662d1ff8e6acfbf05cfc2d2a182c31bdc12c1ba2fad797dc0e18",
+    "src/responsivegpt/simulation/feedback_evaluator.py": "c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423",
+    "src/responsivegpt/application/longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211"
+  },
+  "twins": {
+    "private_priority": ["speed_first", "headway_first"],
+    "identical": ["three_target_values", "public_snapshot", "prior_feedback", "physical_history", "menu", "clock", "seed", "safety", "feedback_budget"],
+    "condition": ["revealed", "withheld"],
+    "priority_source": "independent_simulator_only",
+    "shared_scope": "matched diagnostic tradeoffs in this run only"
+  },
+  "offer": {
+    "calibration_tokens": ["A", "B"],
+    "probe_tokens": ["X", "Y"],
+    "order_at_each_offer": ["speed_closer_first", "headway_closer_first"],
+    "visible_reply_fields": ["choice"],
+    "withheld_token": "undisclosed",
+    "requires": ["two_distinct_safe_feasible_alternatives", "strictly_opposed_speed_and_headway_rank", "jerk_matched", "known_current_observation"],
+    "blind": ["priority", "condition", "evaluator_target", "future_outcomes", "owner_id", "slot_id", "private_digest"],
+    "priority_write_authority": false,
+    "reuse_as_numeric_P2": false
+  },
+  "budget": {"adaptation_frames":600,"frozen_frames":300,"feedback_opportunities":8,"max_p2_replacements":1,"extra_feedback":0,"frozen_feedback_to_agent":0},
+  "comparators": ["native_controller", "one_receipt_rule", "candidate_agent"],
+  "endpoint": {
+    "windows":[[3,12],[42,57]], "counts":[45,75], "window_weights":[0.5,0.5],
+    "component_weights":"unchanged_equal_thirds",
+    "behavior_contrast":"future candidate minus matched native; not historical allow minus block",
+    "diagnostic":"committed probe choice before outcome, abstention and within-twin discrimination; separate from behavior loss",
+    "independent_unit":"fresh matched simulated twin block; frames, windows, option permutations and arms are not independent units"
+  },
+  "adjudication": {
+    "no_information":"expect explicit abstention, same native fallback; preserve any unsupported guess",
+    "no_opportunity":"NOT_EXERCISED; keep enrolled block, no substitute",
+    "incomplete_window":"MISSING_BEHAVIOR_LOSS; no imputation",
+    "invalid_provenance":"STOP_INTEGRITY; do not score",
+    "collision":"stop and retain partial safety record",
+    "priority_response_expiry":"after the independent probe or end of this run, whichever comes first"
+  },
+  "execution":{"authorized_slots":0,"new_inputs_selected":0,"paid_calls":0,"training":false,"holdout_access":false,"formal_protocol_frozen":false}
+}

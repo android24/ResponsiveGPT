@@ -1,0 +1,29 @@
+{
+  "scope": "historical host power attribution and local passive diagnostics only",
+  "files": {
+    "README.md": "91abb1572d6e8cefbe2e446260c5560979e37b7e47dcea00e8e55fb3feb40a35",
+    "commands.md": "3950f758e97fc8f7c3a782c82ab18bb35ed093674fec5bf12857b66fb2ad4180",
+    "current-samples.jsonl": "30b0c9b92a77c4f00f3d5f0a754dc8738c574889d135c552736bdda2fc64902c",
+    "pmset.json": "1e65b5f27679699278d2bbe1a9bb8f90b01732d00fbde101a7790b660fd9bdba",
+    "powerd-terms.json": "df65947c6721f0733ffe190f427598adae7a491c4c268b82a8e403236732ce4f",
+    "powerd-v2.json": "f5e3910f7903965b79a29d2fc032547f887aa0aa2e785c926e814e6859cc09b9",
+    "powerd.json": "f5e3910f7903965b79a29d2fc032547f887aa0aa2e785c926e814e6859cc09b9",
+    "regression.log": "35d6e06e60847dab8ac531027e8328a9afadb1c1d1120b04b2183273a4764370",
+    "results.html": "1c77d054744222069b44bfc48420a3993932ae1aee267ea4915999715c2d4087",
+    "review.json": "4b89e7f257626f7423e1b949dac6347c5ef321a2cb4c4286f771d110d70755c2",
+    "review.py": "1d238b788a918fb59e209830a39c382a5123a87eca76b8a0921aa13b92a10f45",
+    "seal.py": "854ab3ecbec014cbd1277534ae24850ede0c797a8548ca1535e53b9ee509b629"
+  },
+  "inputs": {
+    "scripts/g6_power_trace.py": "e8b6873fef8b1cde4ba49e42efe584b44808bd7933d5013e82e418f9adeecaa8",
+    "tests/test_g6_power_trace.py": "23b6664593979d5f16c7e437a02852a654583897d967148e5ed3aa226c53290d",
+    "tests/test_g6_power_continuation.py": "7a7eb349054923a64fb74050587fca3fccabd23234c91697b97b80a5bfc6ba31",
+    "tests/test_g6_presend_pair.py": "139738078575da65a567f4e86075265a79b5c2c061968bb71f76a0bb24b1e0ec",
+    "src/responsivegpt/application/g6_host_runtime.py": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0",
+    "docs/verification/20261129_g6_presend_real_pair_live_v1/manifest.json": "157158d01b9799d7f3a2c28ebec0e4e2a5a491ae38f9bc93bdb6c4a24b6c1102"
+  },
+  "prior_terminal_sha256": "157158d01b9799d7f3a2c28ebec0e4e2a5a491ae38f9bc93bdb6c4a24b6c1102",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "method_or_protection_changed": false,
+  "cloud_model_calls": 0
+}

@@ -1,0 +1,247 @@
+{
+  "model_calls": 0,
+  "research_slots": 0,
+  "runs": [
+    {
+      "roles": [
+        {
+          "identity_hash": "9f27acff0dd2dd72039a248a73250ded50a27502bbe8f1904ccc3a1bdab00257",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "8cd7f69bceff26b5e3d1b04fc16e69149984231cd59651880fd7d3c9c3711ff9",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "24020b4360a6432292c578d6706c0277"
+        },
+        {
+          "identity_hash": "9f27acff0dd2dd72039a248a73250ded50a27502bbe8f1904ccc3a1bdab00257",
+          "pid": 5874,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "8cd7f69bceff26b5e3d1b04fc16e69149984231cd59651880fd7d3c9c3711ff9",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "24020b4360a6432292c578d6706c0277"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "f9db22ea3afc33063521c15de02d76d2fed8d2ea62a20968e62f8f67b5009cb0",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "5e9e6261d59411e3e4a7c5b7cb07eba7945ad3ce48c74de15db3469daef0b23a",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "b094d710cfbc4086af0cd04c61762cf3"
+        },
+        {
+          "identity_hash": "f9db22ea3afc33063521c15de02d76d2fed8d2ea62a20968e62f8f67b5009cb0",
+          "pid": 5877,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "5e9e6261d59411e3e4a7c5b7cb07eba7945ad3ce48c74de15db3469daef0b23a",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "b094d710cfbc4086af0cd04c61762cf3"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "28fd045e4110f208d3364c809d4392816135db00631eae60b104c8d9327e698a",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "684a3b0237aff741c5f016a3b4f71c2f588911f043345a64e2f09d1625774919",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "ccc39edbd11c4e04885dba6678da7521"
+        },
+        {
+          "identity_hash": "28fd045e4110f208d3364c809d4392816135db00631eae60b104c8d9327e698a",
+          "pid": 5879,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "684a3b0237aff741c5f016a3b4f71c2f588911f043345a64e2f09d1625774919",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "ccc39edbd11c4e04885dba6678da7521"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "f0b74c2c70f1f133a8eaf5b462c574ebc1571df443f9b1f1ac64c978cdf39480",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "3fe64d14d4185a18b9204fe301098a13c982b1131fd444ff3ffb67bfb19216c8",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "6f9f9d3861e242b5841dbbf42b90334c"
+        },
+        {
+          "identity_hash": "f0b74c2c70f1f133a8eaf5b462c574ebc1571df443f9b1f1ac64c978cdf39480",
+          "pid": 5884,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "3fe64d14d4185a18b9204fe301098a13c982b1131fd444ff3ffb67bfb19216c8",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "6f9f9d3861e242b5841dbbf42b90334c"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "d99d8af6fb7a5cd82f9df6633955694c93f7c9bc6ea61629bf5becd4f0b2d18a",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "a293950d37779886135d9e6e8e0b05cf0198cad54ffabcba80aa1bfd954913f7",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "d2201cea778f404989fa512f450950cc"
+        },
+        {
+          "identity_hash": "d99d8af6fb7a5cd82f9df6633955694c93f7c9bc6ea61629bf5becd4f0b2d18a",
+          "pid": 5886,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "a293950d37779886135d9e6e8e0b05cf0198cad54ffabcba80aa1bfd954913f7",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "d2201cea778f404989fa512f450950cc"
+        }
+      ],
+      "slot": "dev05-offline-20261206-01__full",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "3c5ce4b6116b6cf4fc3732089fe6b1676d6708ae91952c8b2ee64e2452428fef",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "374c94fcb0d695c3e8a451dda042b016a453df149eb1753843a951c706d89e38",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "0d1d0460c5e24f79bf8d6aafdaea41b5"
+        },
+        {
+          "identity_hash": "3c5ce4b6116b6cf4fc3732089fe6b1676d6708ae91952c8b2ee64e2452428fef",
+          "pid": 5889,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "374c94fcb0d695c3e8a451dda042b016a453df149eb1753843a951c706d89e38",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "0d1d0460c5e24f79bf8d6aafdaea41b5"
+        }
+      ],
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "31681fc79c2f7e8ca93d5b57e65c3dee55e2705b33ddd745988ee7b8e51b92af",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "17278a29c6eb38bcf4e9f9f67073ff46b8a741c74546c0bef9949a561096603b",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "ba8fd5800bf44dea86bb642c909524a8"
+        },
+        {
+          "identity_hash": "31681fc79c2f7e8ca93d5b57e65c3dee55e2705b33ddd745988ee7b8e51b92af",
+          "pid": 5891,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "17278a29c6eb38bcf4e9f9f67073ff46b8a741c74546c0bef9949a561096603b",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "ba8fd5800bf44dea86bb642c909524a8"
+        }
+      ],
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "cb38630118fcee8f859fe5db4435111605718b9df676e9deda567a24f0bd890e",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "652118628fbc838403a606da296427c33c88bf8eb56426e59a06263ddb738f30",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "aeabf139986e4d36a79cb551c277a1c6"
+        },
+        {
+          "identity_hash": "cb38630118fcee8f859fe5db4435111605718b9df676e9deda567a24f0bd890e",
+          "pid": 5893,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "652118628fbc838403a606da296427c33c88bf8eb56426e59a06263ddb738f30",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "aeabf139986e4d36a79cb551c277a1c6"
+        }
+      ],
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "65f7452bc309f45d0174c3bf1347003035ead36fa9eaf4d78adbc372535515bf",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "b2bad82882c3861534efc668b026d9356461e32021143d14d4bfba14fac06fb9",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "f82f38bc5c244b49a66842ee7c422294"
+        },
+        {
+          "identity_hash": "65f7452bc309f45d0174c3bf1347003035ead36fa9eaf4d78adbc372535515bf",
+          "pid": 5896,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "b2bad82882c3861534efc668b026d9356461e32021143d14d4bfba14fac06fb9",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "f82f38bc5c244b49a66842ee7c422294"
+        }
+      ],
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "HANDOFF_VERIFIED"
+    },
+    {
+      "roles": [
+        {
+          "identity_hash": "b9f10a35e87edd08a8af50f33f9f67de72f203f6821a4376996c05c798d61045",
+          "pid": 5869,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "b5112d85ec98135e67cfde5a06c649e3f8eeab69bf9f467fb1b7ce4ff0476d99",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "fast",
+          "run_id": "321d209348ba4e36919e423205b0018e"
+        },
+        {
+          "identity_hash": "b9f10a35e87edd08a8af50f33f9f67de72f203f6821a4376996c05c798d61045",
+          "pid": 5898,
+          "policy": "8ae0c8e49d9a158ba3e82b0c297f9df8ab4743b7ff7f2cd717d5d958441acc6d",
+          "receipt": "b5112d85ec98135e67cfde5a06c649e3f8eeab69bf9f467fb1b7ce4ff0476d99",
+          "release": "2e953bf6df624aba5788b21c417b847e57778e9b107407b75a6b2134cf93489b",
+          "role": "slow",
+          "run_id": "321d209348ba4e36919e423205b0018e"
+        }
+      ],
+      "slot": "dev05-offline-20261206-02__full",
+      "status": "HANDOFF_VERIFIED"
+    }
+  ],
+  "scope": "ENGINEERING_HANDOFF_ONLY"
+}

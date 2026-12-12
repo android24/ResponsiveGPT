@@ -1,0 +1,46 @@
+{
+  "criterion_id": "DEV-05",
+  "result": "HOLD",
+  "assessed_at": "2026-12-05T23:40:09+08:00",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/SHA256SUMS",
+    "sha256": "43c98b4d337ab7f4de70d366141d7948e0c52460b73c1154927561cbb2bba687"
+  },
+  "review": {
+    "path": "docs/verification/20261205_g6_dev05_feasibility_v1/feasibility.json",
+    "sha256": "bc25719990b858204fe3d98196ad7c97f8b3b5873a4b1e515cbd67abcbc78a62"
+  },
+  "scope": "Offline R4 design feasibility; four distinct declared target IDs, 2 five-arm designs and 2 two-arm designs; no pooling across versions or inference.",
+  "qualified_pairs": {
+    "fixed_profile": 1,
+    "full_history_direct": 0,
+    "transparent_update": 0,
+    "respond_pattern_plus_transparent": 0
+  },
+  "pending": [
+    "Comparable independent five-arm variance and missingness evidence",
+    "Prospective sampling and precision rationale",
+    "Bounded formal N, budget and non-executable-to-formal handoff"
+  ],
+  "formal_N": null,
+  "formal_protocol_changed": false,
+  "scientific_inference": false,
+  "model_calls": 0,
+  "new_units": 0,
+  "pilot_design": {
+    "path": "docs/plans/20261205_g6_dev05_pilot_design_v1/design.json",
+    "sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e"
+  },
+  "pilot_review": {
+    "path": "docs/verification/20261205_g6_dev05_pilot_design_v1/SHA256SUMS",
+    "sha256": "2a6f72aee86bac5ef1ba094e59f72cdde2b8bf106a3402eb32b2833dbb659564"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261205_g6_dev05_pilot_design_v1/prior-assessment.json",
+    "sha256": "95ba7b96101bfda4e45a90fb4a54dd433689e6159afd26f2bb699b262da7cc32"
+  },
+  "pilot_status": "DESIGN_VERIFIED_NOT_DISPATCHABLE",
+  "next_decision": "Park, or separately authorize an offline-only refresh and two first-draw target packages. No implicit paid or formal authorization.",
+  "draws": 0,
+  "dispatchable": false
+}

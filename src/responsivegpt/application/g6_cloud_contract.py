@@ -6,6 +6,11 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from .call_identity import endpoint_identity
 from .execution_config import execution_config
+from . import g6_r4_second_unit as second
+from . import g6_r4_unstarted as supplement
+from . import g6_presend_plan as presend
+from . import g6_presend_pair as technical
+from . import g6_native_routing as routing
 from .g6_matched_controls_v2 import ARMS
 from .g6_host_runtime import verify_awake, wall_seconds
 from ..infrastructure.account_config import load_private_env,compatible_api_settings
@@ -269,7 +274,8 @@ def public_binding(env, settings):
         connect_timeout_s=G6_CONNECT_TIMEOUT_S,max_wall_time_s=1800,
         generation=dict(transport='openai_chat',temperature=None,seed=None,max_retries=0,fallback=None))
 
-def normalize_config(public,*,binding,plan_path,plan_sha256,authorization_path,authorization_sha256,slot_id):
+def normalize_config(public,*,binding,plan_path,plan_sha256,authorization_path,authorization_sha256,slot_id,
+                     scope=None,slot=None):
     # Reuse common W6 field validation, without passing a cloud binding to the
     # old 300-frame pilot. The actual stored/runtime config has its own mode.
     base=execution_config(**public)
@@ -277,15 +283,22 @@ def normalize_config(public,*,binding,plan_path,plan_sha256,authorization_path,a
     base.update(schema_version=VERSION,inference_mode=MODE,g6_binding=dict(binding=deepcopy(binding),
         plan_path=str(Path(plan_path).resolve()),plan_sha256=plan_sha256,
         authorization_path=str(Path(authorization_path).resolve()),authorization_sha256=authorization_sha256,slot_id=slot_id))
-    if slot_id.startswith('dev-cloud-r4-'):
-        from . import g6_window_candidate as candidate
-        base['g6_binding']['study_method']=candidate.method_contract()
+    if slot is not None and (slot['slot_id'] != slot_id or slot['public_execution'] != public):
+        raise PermissionError('Native routing slot/config mismatch')
+    route = routing.select(scope, slot if slot is not None else {'slot_id':slot_id})
+    base['g6_binding'].update(route.config_fields(ROOT, binding))
     return base
 
 def validate_plan(path,*,check_sources=True):
     path=Path(path).resolve();plan=json.loads(path.read_text())
     from . import g6_window_candidate as candidate
-    window_method = plan.get('scope') == candidate.SCOPE
+    supplemental = plan.get('scope') == supplement.SCOPE
+    second_unit = supplemental or plan.get('scope') == second.SCOPE
+    qualification = plan.get('scope') == presend.SCOPE
+    real_pair = plan.get('scope') == technical.SCOPE
+    if not real_pair and path in (ROOT/p for p in technical.RESERVED_PATHS):
+        raise PermissionError('Reserved real pre-send pair path')
+    window_method = second_unit or qualification or real_pair or plan.get('scope') == candidate.SCOPE
     continuing = plan.get('scope') == CONTINUATION_SCOPE
     calibrating = plan.get('scope') == CALIBRATION_SCOPE
     remaining = plan.get('scope') in (REMAINING_SCOPE, REMAINING_V9_SCOPE, REMAINING_V10_SCOPE, REMAINING_V11_SCOPE)
@@ -296,14 +309,21 @@ def validate_plan(path,*,check_sources=True):
         expected.add('candidate')
         if plan.get('candidate') != candidate.method_contract():
             raise PermissionError('R4 plan requires the sealed candidate method')
-    if continuing or remaining:
+    if second_unit or real_pair:
+        expected.add('admission')
+    if qualification or real_pair:
+        expected.add('presend')
+    if continuing or remaining or supplemental:
         expected.add('continuation')
     if set(plan)!=expected or plan['schema_version']!=VERSION or plan['status']!='PREPARED_NO_INFERENCE' or plan['real_model_calls_authorized'] is not False:
         raise PermissionError('A versioned development-only draft is required')
+    routing.reject_dispatch(plan['scope'], {})
+    for slot in plan['slots']:
+        routing.reject_dispatch(plan['scope'], slot)
     if plan['execution_path'] != str(path):
         raise PermissionError('Single-use draft is bound to its canonical execution path')
     expected_policy = CONTINUATION_STOP_POLICY if continuing or calibrating or remaining else STOP_POLICY
-    if plan['scope'] not in {'PUBLIC_SIMULATED_G6_DEVELOPMENT_NOT_G7', candidate.SCOPE, CONTINUATION_SCOPE, CALIBRATION_SCOPE, REMAINING_SCOPE, REMAINING_V9_SCOPE, REMAINING_V10_SCOPE, REMAINING_V11_SCOPE} or plan['stop_policy']!=expected_policy:raise PermissionError('Development scope or stopping rule drift')
+    if plan['scope'] not in {'PUBLIC_SIMULATED_G6_DEVELOPMENT_NOT_G7', candidate.SCOPE, second.SCOPE, supplement.SCOPE, presend.SCOPE, technical.SCOPE, CONTINUATION_SCOPE, CALIBRATION_SCOPE, REMAINING_SCOPE, REMAINING_V9_SCOPE, REMAINING_V10_SCOPE, REMAINING_V11_SCOPE} or plan['stop_policy']!=expected_policy:raise PermissionError('Development scope or stopping rule drift')
     if continuing or remaining:
         origin, source, paired_slots = (v10_unstarted_continuation() if plan['scope']==REMAINING_V11_SCOPE
                                        else v9_unstarted_continuation() if plan['scope']==REMAINING_V10_SCOPE
@@ -328,13 +348,32 @@ def validate_plan(path,*,check_sources=True):
         if sha(p)!=plan[key+'_sha256']:raise PermissionError('Development '+key+' changed')
         return json.loads(p.read_text())
     split=member('split');exposure=member('exposure_index');evaluation=member('targets')
-    pool_manifest=ROOT/plan['holdout_manifest']['path']
-    if sha(pool_manifest)!=plan['holdout_manifest']['sha256'] or exposure['holdout_manifest']!=plan['holdout_manifest']:raise PermissionError('Unused pool provenance drift')
-    pool_index=json.loads(pool_manifest.read_text())
-    if sha(pool_manifest.parent/'pool.json')!=pool_index['files']['pool.json']:raise PermissionError('Unused pool changed')
-    pool=json.loads((pool_manifest.parent/'pool.json').read_text())
-    hold_t={u['target_fingerprint'] for u in pool['ordered_units']};hold_c={g for u in pool['ordered_units'] for g in u['context_fingerprints']}
-    if set(exposure['holdout_target_fingerprints'])!=hold_t or set(exposure['holdout_context_fingerprints'])!=hold_c:raise PermissionError('Unused candidate inventory drift')
+    if not qualification and (split.get('role') == presend.ROLE or any(
+            s['slot_id'].startswith(presend.PREFIX) for s in plan['slots'])):
+        raise PermissionError('Disclosed offline fixture cannot enter a research scope')
+    if real_pair:
+        technical.validate(ROOT,path,plan,split,exposure,evaluation)
+    elif qualification:
+        presend.validate(ROOT,plan,split,exposure,evaluation)
+    elif supplemental:
+        supplement.validate(ROOT,path,plan)
+    elif second_unit:
+        second.validate(ROOT,path,plan,split,exposure,evaluation)
+    elif any(u['unit_id']==second.UNIT or u['target_fingerprint']==second.TARGET for u in split['units']):
+        raise PermissionError('Reserved second R4 unit requires its costed scope')
+    if not qualification:
+        pool_manifest=ROOT/plan['holdout_manifest']['path']
+        if sha(pool_manifest)!=plan['holdout_manifest']['sha256'] or exposure['holdout_manifest']!=plan['holdout_manifest']:raise PermissionError('Unused pool provenance drift')
+    if second_unit or qualification:
+        # presend.validate pins the disclosed zero-unit fixture and its exact
+        # exclusion projection. It certifies no new research sample as unseen.
+        hold_t=set(exposure['holdout_target_fingerprints']);hold_c=set(exposure['holdout_context_fingerprints'])
+    else:
+        pool_index=json.loads(pool_manifest.read_text())
+        if sha(pool_manifest.parent/'pool.json')!=pool_index['files']['pool.json']:raise PermissionError('Unused pool changed')
+        pool=json.loads((pool_manifest.parent/'pool.json').read_text())
+        hold_t={u['target_fingerprint'] for u in pool['ordered_units']};hold_c={g for u in pool['ordered_units'] for g in u['context_fingerprints']}
+        if set(exposure['holdout_target_fingerprints'])!=hold_t or set(exposure['holdout_context_fingerprints'])!=hold_c:raise PermissionError('Unused candidate inventory drift')
     from ..domain.preference_state import content_hash,PARAMETERS
     from .longitudinal_risk import context_group_id
     def target_fingerprint(values):return content_hash({k:float(values[k]) for k in PARAMETERS})
@@ -343,15 +382,17 @@ def validate_plan(path,*,check_sources=True):
     units=split['units'];slots=plan['slots'];n=len(units)
     if not window_method and any(s['slot_id'].startswith('dev-cloud-r4-') for s in slots):
         raise PermissionError('R4 slot requires its candidate plan')
-    if window_method and (n != 1 or split['seed'] != candidate.SEED or any(
+    if not real_pair and any(u['unit_id'] in technical.RESERVED_UNITS for u in units):
+        raise PermissionError('Real pre-send unit requires its own scope')
+    if window_method and not (second_unit or qualification or real_pair) and (n != 1 or split['seed'] != candidate.SEED or any(
             u['unit_id'] != 'dev-cloud-r4-0001' or u['user_id'] != 'controlled-dev-cloud-r4-0001' for u in units)
             or any(s['slot_id'] != 'dev-cloud-r4-0001__'+s['arm'] for s in slots)):
         raise PermissionError('R4 binds one development unit and its five candidate-scope slots')
     if not 1<=n<=bounds['max_units'] or len(slots)>bounds['max_slots']:raise PermissionError('Finite paired development slots required')
     if (calibrating or remaining) and (n != CALIBRATION_UNITS or split['seed'] != CALIBRATION_SEED):
         raise PermissionError('Calibration requires the declared seven-unit prefix')
-    if not (continuing or remaining) and len(slots)!=n*len(ARMS):raise PermissionError('Complete matched arms required for a new study')
-    if split['role']!='DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT' or split['formal_N'] is not None:raise PermissionError('Development cannot be relabeled formal')
+    if not (continuing or remaining or supplemental or real_pair) and len(slots)!=n*len(ARMS):raise PermissionError('Complete matched arms required for a new study')
+    if split['role']!=(presend.ROLE if qualification else 'DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT') or split['formal_N'] is not None:raise PermissionError('Development cannot be relabeled formal')
     if len({u['unit_id'] for u in units})!=n or len({u['user_id'] for u in units})!=n:raise PermissionError('Duplicate development subject')
     by_id={u['unit_id']:u for u in units}
     if set(evaluation)!={'targets_by_unit'} or set(evaluation['targets_by_unit'])!=set(by_id):raise PermissionError('Independent evaluation input units drift')
@@ -367,7 +408,7 @@ def validate_plan(path,*,check_sources=True):
         if fingerprint in hold_t|prior_t|seen_t or set(groups)&(hold_c|prior_c|seen_c) or len(set(groups))!=3:raise PermissionError('Development/unused pool exposure overlap')
         seen_t.add(fingerprint);seen_c.update(groups)
     if len({s['slot_id'] for s in slots})!=len(slots):raise PermissionError('Duplicate single-use slot')
-    if not (continuing or remaining):
+    if not (continuing or remaining or supplemental or real_pair):
         for unit in units:
             if [s['arm'] for s in slots if s['unit_id']==unit['unit_id']]!=list(ARMS):raise PermissionError('All five matched arms in fixed order required')
     attempts=tokens=wall=0
@@ -402,21 +443,30 @@ def validate_authorization(plan_path,authorization_path):
     auth_path = supplied.resolve()
     if supplied.is_symlink() or auth_path != plan_path.with_name('authorization.json'):
         raise PermissionError('Explicit approval must use the owned authorization.json')
-    plan=validate_plan(plan_path);auth=json.loads(auth_path.read_text())
+    plan=validate_plan(plan_path)
+    presend.no_paid_entry(plan)
+    auth=json.loads(auth_path.read_text())
     if (set(auth)!={'schema_version','status','plan_sha256','explicit_user_approval','approval_text','budgets'}
         or auth['schema_version']!=VERSION+':authorization' or auth['status']!='AUTHORIZED_SINGLE_USE_DEVELOPMENT'
         or auth['explicit_user_approval'] is not True or not isinstance(auth['approval_text'],str) or not auth['approval_text'].strip()
         or auth['plan_sha256']!=sha(plan_path) or auth['budgets']!=plan['budgets']):raise PermissionError('Explicit approval must bind the exact draft SHA and aggregate caps')
+    second.require_dispatch_clearance(plan)
     return plan,auth
 
 def validate_config(config,root=None):
     if config.get('schema_version')!=VERSION or config.get('inference_mode')!=MODE:raise PermissionError('Wrong G6 cloud mode')
-    g=config['g6_binding'];plan,auth=validate_authorization(g['plan_path'],g['authorization_path'])
+    g=config['g6_binding']
+    routing.reject_dispatch(None, g)
+    if 'native_route' in g:
+        raise PermissionError('Offline native routing metadata cannot enter a cloud config')
+    verify = presend.fixture_ticket if Path(g['authorization_path']).name=='offline-fixture.json' else validate_authorization
+    plan,auth=verify(g['plan_path'],g['authorization_path'])
     if sha(g['plan_path'])!=g['plan_sha256'] or sha(g['authorization_path'])!=g['authorization_sha256']:raise PermissionError('Plan/approval binding changed')
     slot=next((s for s in plan['slots'] if s['slot_id']==g['slot_id']),None)
     if slot is None:raise PermissionError('Unapproved study slot')
     expected=normalize_config(slot['public_execution'],binding=plan['binding'],plan_path=g['plan_path'],plan_sha256=g['plan_sha256'],
-        authorization_path=g['authorization_path'],authorization_sha256=g['authorization_sha256'],slot_id=g['slot_id'])
+        authorization_path=g['authorization_path'],authorization_sha256=g['authorization_sha256'],slot_id=g['slot_id'],
+        scope=plan['scope'],slot=slot)
     if config!=expected:raise PermissionError('Execution/model/budget drift')
     if root is not None and Path(root).resolve()!=Path(g['plan_path']).parent/'runs'/g['slot_id']:raise PermissionError('Single-use root drift')
     if root is not None and 'study_method' in g:
@@ -448,8 +498,19 @@ UNMETERED_LOCAL = "context='retrieval' AND state='parsed' AND response IS NOT NU
 
 class RequestGuard:
     """Runs at prepared and dispatch_started; preserves unknown/reservations."""
-    def __init__(self,root,config,*,role,fault=None):
-        validate_config(config,root);self.root=Path(root);self.config=config;self.fault=fault or (lambda _:None)
+    def __init__(self,root,config,*,role,fault=None,sdk_lease=None):
+        self.sdk_lease=sdk_lease
+        if sdk_lease is None:
+            plan,_=validate_config(config,root)
+        else:
+            from .g6_sdk_release import RoleLease
+            if type(sdk_lease) is not RoleLease or (sdk_lease.root,sdk_lease.role)!=(Path(root),role):
+                raise PermissionError('Foreign SDK request guard')
+            sdk_lease.check()
+            plan={'scope':routing.SCOPE}
+        self.root=Path(root);self.config=config;self.fault=fault or (lambda _:None)
+        self.r4_dispatch_budget = (plan['scope'] in (presend.SCOPE,technical.SCOPE) or
+            plan['scope'] in (second.SCOPE, supplement.SCOPE) and plan['admission']['dispatch_status'] == second.DISPATCH)
         self.marker=self.root/'g6-deadline.json'
         parent = Path(config['g6_binding']['plan_path']).parent
         marker = parent / 'batch-started.json'
@@ -478,12 +539,18 @@ class RequestGuard:
             except ProcessLookupError:
                 raise RequestUnresolved('G6 batch supervisor exited; preserve all reservations') from None
         # Hash/settings checks precede every external dispatch, not only startup.
-        settings_for(self.config)
+        if self.sdk_lease is None:
+            settings_for(self.config)
+        else:
+            self.sdk_lease.check()
+            bound_settings(self.config['g6_binding']['binding'])
         if self.power_guard:
             verify_awake(self.power_guard)
         if wall_seconds()>=self.deadline['deadline_wall_s']:raise LLMBudgetExceeded('g6','wall_time',self.deadline['max_wall_time_s'])
         uri = (self.root / 'requests.sqlite').resolve().as_uri() + '?mode=ro'
         with closing(sqlite3.connect(uri, uri=True)) as db:
+            if self.r4_dispatch_budget:
+                second.check_reserved_spend(db)
             invalid=db.execute("SELECT count(*) FROM attempts WHERE state='invalid_response'").fetchone()[0]
             unknown = db.execute(
                 "SELECT count(*) FROM attempts WHERE usage_status!='known' "

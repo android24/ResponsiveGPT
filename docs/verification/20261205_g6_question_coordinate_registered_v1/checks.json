@@ -1,0 +1,38 @@
+{
+  "scope": "G6 registered offline development only",
+  "approval": "批准按清单 1ae71ff1 和运行包 5b5aa9e0 顺序执行 4 个 G6 离线开发槽位",
+  "requests": {
+    "registered_batch_launches": 1,
+    "retries": 0,
+    "replacements": 0,
+    "cloud_calls": 0
+  },
+  "commands": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py check --release-sha256 5b5aa9e04a270391e7a4c4406193320c5054c6218778aaf2e6afc94569a060a2",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\nRelease verified; no dispatch\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py run --release-sha256 5b5aa9e04a270391e7a4c4406193320c5054c6218778aaf2e6afc94569a060a2 --user-statement '批准按清单 1ae71ff1 和运行包 5b5aa9e0 顺序执行 4 个 G6 离线开发槽位'",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\nCOMPLETED\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_question_coordinate_registered_v1/reconcile.py record",
+      "exit_code": 0,
+      "output": "COMPLETED PREDICTION_NOT_MET {'raw_files': 1120, 'local_attempts': 1852, 'synthetic_tokens': 11824, 'unresolved': 0, 'frozen_checks': 1200, 'adaptation_feedback': 32}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_question_coordinate_registered_v1/reconcile.py check",
+      "exit_code": 0,
+      "output": "COMPLETED PREDICTION_NOT_MET {'raw_files': 1120, 'local_attempts': 1852, 'synthetic_tokens': 11824, 'unresolved': 0, 'frozen_checks': 1200, 'adaptation_feedback': 32}\n"
+    }
+  ],
+  "review": "All four slots VERIFIED; two enrolled pairs observed. Both policies elicited and committed the same signed speed preferences within each target. No incremental information or paired frozen behavior advantage. PREDICTION_NOT_MET. No formal claim or stage promotion."
+}

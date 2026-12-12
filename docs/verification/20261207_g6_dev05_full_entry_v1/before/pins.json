@@ -1,0 +1,41 @@
+[
+  {
+    "criterion_id": "DEV-01",
+    "notes": "Prior 1438 members and five study definitions unchanged. Five native arms on one disclosed fixture matched target, context, windows, resources and feedback opportunities; engineering only.",
+    "assessed_at": "2026-12-06T22:52:35+08:00",
+    "result": "PASS",
+    "pins": {
+      "scripts/g6_dev05_sdk_supervisor.py": "f1ccbfc552ee6615e41f93f985bd44367773c53d4f815895acdc8449e7283bf3",
+      "src/responsivegpt/interface/g6_cloud_development.py": "2fa7aab35df749f03ba3b2b14cde479b64f2749455142a47cfc9b1a11c3c3dfc"
+    }
+  },
+  {
+    "criterion_id": "DEV-02",
+    "notes": "Seven disclosed plans and 114 inputs reconciled; first-draw exclusion counts remain 57/163 with zero overlap. No prospective targets or holdout accessed.",
+    "assessed_at": "2026-12-06T22:52:35+08:00",
+    "result": "PASS",
+    "pins": {
+      "src/responsivegpt/interface/g6_cloud_development.py": "2fa7aab35df749f03ba3b2b14cde479b64f2749455142a47cfc9b1a11c3c3dfc"
+    }
+  },
+  {
+    "criterion_id": "DEV-03",
+    "notes": "Current scorer rechecked 15 sealed slots, 30 windows and 1800 eligible frames. Zero historical score changes; eight-slot report unchanged. No new research score.",
+    "assessed_at": "2026-12-06T22:52:35+08:00",
+    "result": "PASS",
+    "pins": {
+      "src/responsivegpt/interface/g6_cloud_development.py": "2fa7aab35df749f03ba3b2b14cde479b64f2749455142a47cfc9b1a11c3c3dfc"
+    }
+  },
+  {
+    "criterion_id": "DEV-05",
+    "notes": "HOLD. First fixed-profile native slot qualified with an isolated disclosed substitute and metered local fast/slow roles. No production admission, live spend or scientific pairs.",
+    "assessed_at": "2026-12-06T22:52:35+08:00",
+    "result": "HOLD",
+    "pins": {
+      "scripts/g6_dev05_research_entry.py": "bbf3634222b496999d0b388e15e6bf6280f17ce13b77ad15fc54f0b6818fb3e2",
+      "scripts/g6_dev05_sdk_supervisor.py": "f1ccbfc552ee6615e41f93f985bd44367773c53d4f815895acdc8449e7283bf3",
+      "src/responsivegpt/interface/g6_cloud_development.py": "2fa7aab35df749f03ba3b2b14cde479b64f2749455142a47cfc9b1a11c3c3dfc"
+    }
+  }
+]

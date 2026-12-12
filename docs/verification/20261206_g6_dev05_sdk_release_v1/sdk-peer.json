@@ -1,0 +1,30 @@
+{
+  "roles": {
+    "fast": 7130,
+    "slow": 7133
+  },
+  "events": [
+    {
+      "event": "construct",
+      "pid": 7130
+    },
+    {
+      "event": "http",
+      "pid": 7130
+    },
+    {
+      "event": "construct",
+      "pid": 7133
+    },
+    {
+      "event": "http",
+      "pid": 7133
+    },
+    {
+      "event": "http",
+      "pid": 7133
+    }
+  ],
+  "fixture_charge_count": 3,
+  "fixture_nano_usd": 24
+}

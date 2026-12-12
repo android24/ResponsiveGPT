@@ -1,0 +1,16 @@
+{
+  "checked_on_shanghai_date": "2026-11-29",
+  "host": "api.highwayapi.ai",
+  "model": "gpt-5.2",
+  "unit": "USD per million tokens",
+  "sources": [
+    "https://jiekou.ai/models/model-detail/gpt-5.2",
+    "https://jiekou.ai/en/pricing"
+  ],
+  "rates": {
+    "displayed": ["1.6625", "0.1663", "13.3"],
+    "undiscounted": ["1.75", "0.175", "14"]
+  },
+  "order": ["uncached_input", "cached_input", "output"],
+  "review": "Public pages, not a signed quote. The model detail displayed 0.1662 for cache reads; the general pricing table displayed 0.1663. Use the higher displayed number. Both show the same undiscounted prices. No account, credits, taxes or currency conversion verified."
+}

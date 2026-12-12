@@ -1,0 +1,35 @@
+{
+  "schema": "responsivegpt_feasibility_report_v1",
+  "as_of": "2026-11-28 Asia/Shanghai",
+  "panels": 8,
+  "links": 61,
+  "missing_local_links": [],
+  "json_validation": "PASS",
+  "render": "PASS",
+  "business_changes": false,
+  "external_model_calls": 0,
+  "formal_protocol_changed": false,
+  "review_scope": "single-agent research review, not G-stage scientific acceptance",
+  "files": [
+    {
+      "path": "ResponsiveGPT-feasibility.html",
+      "bytes": 264462,
+      "sha256": "6ee6b86d65b68f78183c5c98ab12a2f48ec96668a587ffff2c1f0445b7120701"
+    },
+    {
+      "path": "commands-and-local-evidence.json",
+      "bytes": 8012,
+      "sha256": "85532a5fadce2d810674316fffe87585e90c34fb95526c166c7dd2eacb775438"
+    },
+    {
+      "path": "report-draft.txt",
+      "bytes": 43062,
+      "sha256": "aa476b0962e7a8852e2851dd60d0af2181d10fee5445e94ed20a5b876eff1eb6"
+    },
+    {
+      "path": "source-audit.json",
+      "bytes": 9498,
+      "sha256": "b16a071ba6cc05b4b072f8d486cc9aff8024e838c042678be81ca78d8f2dc4f1"
+    }
+  ]
+}

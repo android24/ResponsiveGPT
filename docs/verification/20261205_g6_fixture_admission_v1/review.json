@@ -1,0 +1,77 @@
+{
+  "engineering": "PASS_DISCLOSED_FIXTURE_ONLY",
+  "scientific_claims": "NOT_EVALUATED",
+  "independent_research_units": 0,
+  "external_model_requests": 0,
+  "plan_sha256": "16f990abbfb5917c49aff85ae7fc6ad097a629e245597d01fa6d3a2d492a6f68",
+  "raw_inventory": {
+    "members": 1438,
+    "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"
+  },
+  "contract_sha256": "75dad63edd1a15414a7810eb788cc04a807292ffe29e948ec0fd3dd4cb05f44c",
+  "arms": {
+    "fixed_profile": {
+      "frames": 900,
+      "frozen_checks": 300,
+      "adapt_opportunities": 8,
+      "adapt_status": "pending",
+      "frozen_withheld": 4,
+      "simulated_posts": {
+        "fast": 180,
+        "slow": 90
+      },
+      "observed_windows": 2
+    },
+    "full_history_direct": {
+      "frames": 900,
+      "frozen_checks": 300,
+      "adapt_opportunities": 8,
+      "adapt_status": "queued",
+      "frozen_withheld": 4,
+      "simulated_posts": {
+        "fast": 180,
+        "slow": 98
+      },
+      "observed_windows": 2
+    },
+    "transparent_update": {
+      "frames": 900,
+      "frozen_checks": 300,
+      "adapt_opportunities": 8,
+      "adapt_status": "queued",
+      "frozen_withheld": 4,
+      "simulated_posts": {
+        "fast": 180,
+        "slow": 90
+      },
+      "observed_windows": 2
+    },
+    "respond_pattern_plus_transparent": {
+      "frames": 900,
+      "frozen_checks": 300,
+      "adapt_opportunities": 8,
+      "adapt_status": "queued",
+      "frozen_withheld": 4,
+      "simulated_posts": {
+        "fast": 180,
+        "slow": 90
+      },
+      "observed_windows": 2
+    },
+    "full": {
+      "frames": 900,
+      "frozen_checks": 300,
+      "adapt_opportunities": 8,
+      "adapt_status": "queued",
+      "frozen_withheld": 4,
+      "simulated_posts": {
+        "fast": 180,
+        "slow": 98
+      },
+      "observed_windows": 2
+    }
+  },
+  "frames": 4500,
+  "frozen_checks": 1500,
+  "simulated_posts": 1366
+}

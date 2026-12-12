@@ -1,0 +1,119 @@
+{
+  "scope": "G6 DEV-05 engineering only. Worktree operator check, signed issue, signed start via run_with_owner. Only check executed outside synthetic tests.",
+  "release": {
+    "public_plan_sha256": "fb4efeb148ba7a6627463290f26a8dfbb060b233e4473b1cf3713fc127feaed7",
+    "manifest_code_sha256": "8f62cc24f16c3e177df7946a393048aeddacf383a3d6787e1030207f7e671dca",
+    "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+    "public_draw_receipt_sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e"
+  },
+  "commands": [
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check",
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --env-file '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env'",
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m responsivegpt.interface.g6_dev05_operator check --probe --env-file '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT/.env'",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_operator.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim --junitxml=docs/verification/20261210_g6_dev05_operator_v1/offline.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_operator.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim --junitxml=docs/verification/20261210_g6_dev05_operator_v1/offline-02.xml",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 'tests/test_g6_dev05_operator.py::test_refuse_before_issuing[cancel]'",
+    "env PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_operator.py tests/test_g6_dev05_batch_clock.py tests/test_g6_dev05_batch_stop.py::test_refusal_before_readiness_or_claim -k 'not operator_to_supervisor' --junitxml=docs/verification/20261210_g6_dev05_operator_v1/console-final.xml",
+    "python3 scripts/check_route_acceptance.py",
+    "python3 scripts/check_route_acceptance.py --before G6",
+    "git diff --check"
+  ],
+  "host": "Default worktree lacks .env (exit 2, INCOMPLETE_CONFIG). Explicit main checkout .env works. Restricted probe blocked; approved host probe passed. Ollama tags and credential-free HEAD only. Not evidence of account availability, live model behavior, funds, signer possession or available window.",
+  "live": {
+    "paid_requests": 0,
+    "model_inference": 0,
+    "real_slots": 0,
+    "new_pairs": 0,
+    "production_private_keys_opened": 0,
+    "production_release_issued": false,
+    "spent_usd": 0
+  },
+  "standing": "DEV-05 HOLD. No change to endpoints, policy, experimental thresholds or research claims. No reuse of the old book, grant, expired window or synthetic credentials. G7 not started.",
+  "result": "PASS_OFFLINE_CONSOLE_AND_HOST_PREFLIGHT_ONLY",
+  "test_history": "offline.xml: pytest replaced the captured stderr stream, causing four terminal-gate failures. offline-02.xml: refreshed terminal stub per invocation; both integration tests passed; one unrelated cancellation fixture failed to model a terminal newline. Only that test changed afterward, adding newline and explicit cancellation-reason assertion. console-final.xml: all 32 non-integration cases passed. 34 distinct passing cases across the last two reports; no claim of a single clean 34-case invocation. Production module unchanged across these tests.",
+  "operator_test_sha256_at_integration": "f3302fd581fe9a4ca6b2154ade259d41d1022ca1dc9651fa2c3cdcc1855a6b72",
+  "synthetic_only": {
+    "console-final.xml": {
+      "tests": "32",
+      "errors": "0",
+      "failed": [],
+      "skipped": "0"
+    },
+    "offline-02.xml": {
+      "tests": "34",
+      "errors": "0",
+      "failed": [
+        "test_refuse_before_issuing[cancel]"
+      ],
+      "skipped": "0"
+    },
+    "STOPPED": {
+      "elapsed_s": 29.366531417006627,
+      "rows": [
+        "COMPLETED",
+        "FAILED",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP",
+        "NOT_STARTED_BATCH_STOP"
+      ],
+      "frames": 900,
+      "frozen": 300,
+      "chat": 270,
+      "technical_passes": 1,
+      "unsettled": 1,
+      "reserved_tokens": 14745
+    },
+    "COMPLETED": {
+      "elapsed_s": 262.3179129170021,
+      "rows": [
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED",
+        "COMPLETED"
+      ],
+      "frames": 9000,
+      "frozen": 3000,
+      "chat": 2731,
+      "technical_passes": 10,
+      "unsettled": 0,
+      "reserved_tokens": 0
+    },
+    "offline.xml": {
+      "tests": "34",
+      "errors": "0",
+      "failed": [
+        "test_read_signed_and_forward",
+        "test_no_start_on_drift[wrong_signer]",
+        "test_operator_to_supervisor[True]",
+        "test_operator_to_supervisor[False]"
+      ],
+      "skipped": "0"
+    }
+  },
+  "review": "Ordered ten-slot success, plus separate lost-response stop at slot 2 with one unsettled reservation and no replay. Synthetic targets, keys and replies; no network in simulator workers. Failed-batch frame and chat totals reflect completed slots only. No research metrics inferred.",
+  "sha256": {
+    "src/responsivegpt/interface/g6_dev05_operator.py": "87c28e86eaa6c127cc4bfbac5787d2bc8e510a23be3d1b6feeb1558767f407a7",
+    "src/responsivegpt/interface/g6_dev05_batch.py": "b4a4281ee2662adb88f0d2f2cd9c5e1f5a535524f4777fb9d92c9b05ebe456f4",
+    "tests/test_g6_dev05_operator.py": "f740122b4a1a5496dd72413e19e8bc1096e71b8fe1864216070439c3c2e1f9af",
+    "tests/test_g6_dev05_batch.py": "e267d862ffa2a6d6a689767c90fb4f1694a0cb13d3e1c8b6131351b65c73463f",
+    "tests/test_g6_dev05_batch_clock.py": "209789726f421342680775b467b4e3fdd969fe8aaab3add0e9585de41b837ff6",
+    "tests/test_g6_dev05_batch_stop.py": "06bccc3f5bc95bd8bc69d92f05f12b20c1cdb2963902dc4ad1a465d86622c155",
+    "tests/test_g6_dev05_live.py": "6a147e38a5325ea5b93fa145700b57a1d59441cd207741da33cc7fc26ad48431",
+    "docs/verification/20261210_g6_dev05_operator_v1/README.md": "c268978520e7934eb9718bb732ea378a3510f69ae655ebf864148458922ebc7a",
+    "docs/verification/20261210_g6_dev05_operator_v1/console-final.xml": "986dca5b96ff1b504e9e1c461c4105527838448cf09077ba252fa6810d9b093d",
+    "docs/verification/20261210_g6_dev05_operator_v1/offline-02.xml": "9e965c0269beb729d8e5821c7d644a7255300f18e1c485a5b41ae69826c5a020",
+    "docs/verification/20261210_g6_dev05_operator_v1/offline.xml": "6fa23b44bfa0d2c4efb1336d2d8dbe69c714a454f0eee8c62222c49427d4c609",
+    "docs/verification/20261210_g6_dev05_operator_v1/preflight.json": "4edc1c924e9029e71dc9c9f85f88e3edd73c71d734b184be3c51374fafe313b1"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "formal_N": null,
+  "independent_units": 1,
+  "no_outcome_or_feasibility_filter": true,
+  "prior": {
+    "ego_speed_mps": [
+      12.3,
+      20.2
+    ],
+    "gap_m": [
+      33.4,
+      66.1
+    ],
+    "lead_speed_mps": [
+      15.1,
+      21.2
+    ],
+    "previous_accel_mps2": [
+      0.0,
+      0.0
+    ]
+  },
+  "role": "DEVELOPMENT_EXPOSED_NOT_FORMAL_HOLDOUT",
+  "schema_version": "g6_cloud_adapt_frozen_development_v7:split",
+  "seed": "ResponsiveGPT|G6|presend-technical-pair-0002|20261201|first-draw",
+  "target_prior": {
+    "comfort_jerk_mps3": [
+      0.5,
+      3.0
+    ],
+    "following_margin_s": [
+      1.0,
+      3.5
+    ],
+    "progress_speed_mps": [
+      10.0,
+      30.0
+    ]
+  },
+  "units": [
+    {
+      "adaptation_initial": {
+        "ego_speed_mps": 13.950894,
+        "gap_m": 33.642366,
+        "lead_speed_mps": 17.925388,
+        "previous_accel_mps2": 0.0
+      },
+      "context_fingerprints": [
+        "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+        "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea",
+        "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547"
+      ],
+      "evaluation_initial": {
+        "ego_speed_mps": 13.066107,
+        "gap_m": 57.131437,
+        "lead_speed_mps": 15.282598,
+        "previous_accel_mps2": 0.0
+      },
+      "target_fingerprint": "5dc3064b78b1f92ae01a455e678c3cded3bcb36715e67a7abf6cb7e24d1b5286",
+      "unit_id": "dev-cloud-r4-presend-pair-0002",
+      "user_id": "controlled-dev-cloud-r4-presend-pair-0002"
+    }
+  ]
+}

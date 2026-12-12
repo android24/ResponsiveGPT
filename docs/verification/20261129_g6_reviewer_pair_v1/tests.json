@@ -1,0 +1,16 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_w5_reasoning_integration",
+    "tests.test_remediation_preference_state"
+  ],
+  "exit_code": 0,
+  "stderr_tail": [
+    "Ran 42 tests in 4.697s",
+    "",
+    "OK"
+  ],
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]"
+}

@@ -1,0 +1,40 @@
+{
+  "status": "COMPLETE",
+  "scope": "Post-hoc explanation of the already exposed synthetic short-headway setting, not a new research unit or method. No adaptation, queries, network, cloud or protected targets.",
+  "protocol_sha256": "b45c74304aa22bb8da43cea95935da765b03903d80fc3f275f7a54aac257d679",
+  "cases": 8,
+  "frames": 2400,
+  "endpoint_orders": [
+    "ABAB",
+    "BABA"
+  ],
+  "overall": {
+    "env": "all",
+    "window": "both",
+    "metric": "loss",
+    "00": 0.10150122946891693,
+    "11": 0.10766754907211787,
+    "10": 0.10410682531097981,
+    "01": 0.11129614748203927,
+    "H_at_V0": 0.00260559584206288,
+    "H_at_V1": -0.003628598409921399,
+    "V_at_H0": 0.009794918013122336,
+    "V_at_H1": 0.003560723761138057,
+    "interaction": -0.006234194251984279,
+    "joint": 0.006166319603200937,
+    "headway_share": -0.0005115012839292596,
+    "speed_share": 0.006677820887130197
+  },
+  "sources": {
+    "20261212_g6_dev05_schedule_pair_v1/run.py": "af86df7ad9b85166a17b631be74636cbc1d20fc6eef77e76fe27bb576bc640b8",
+    "20261212_g6_dev05_single_query_v1/output/summary.json": "40cfe14be9104b2a2f6ff0959b0f1e4843175159007f2c577f6091460a49b965",
+    "20261212_g6_dev05_single_query_v1/output/runs.json": "8f4eb260dac41416944c4f1bc70ba52d8dd4f571b46e22710fa497200e9739d0",
+    "20261212_g6_dev05_single_query_v1/output/frames.csv": "ea3d53e9ee2d70ceebbf39036cc411eca0b698b49c3d0cbd0d85f4aae6e628eb"
+  },
+  "runner_sha256": "dc800bd237c2713504251b10c40603e5b432af7d9f1d2ffe8f413789b76c3d75",
+  "outputs": {
+    "frames.csv": "4095c44b270993db553505ca1e4a11d4865901f321d09e2b6bb6eb6730c24a7c",
+    "contrasts.csv": "03979c78ef30dba805aa96e4854ff0dde12e62ff87855d5d3af4af4ab44580e0",
+    "scores.json": "bdff607ef917e16deabfa11ed9a8f27db30649cea938406bf773996ffa84971d"
+  }
+}

@@ -1,0 +1,846 @@
+{
+  "error": null,
+  "evidence_sha256": {
+    "docs/plans/20261205_g6_question_coordinate_launch_v1/release.json": "5b5aa9e04a270391e7a4c4406193320c5054c6218778aaf2e6afc94569a060a2",
+    "docs/plans/20261205_g6_question_coordinate_manifest_v1/frozen/manifest.json": "1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e",
+    "runs/g6_question_coordinate_dev_v1/batch.json": "9ec65d3b87245a96ef91ac008bdb298d85dcd2288978897e3f07259628fe68a7",
+    "runs/g6_question_coordinate_dev_v1/s01-review.json": "bcc7bcc7e540e5810ca16166ba17a0c80afc8b7d1d2c5828ec77bd7a1de7410e",
+    "runs/g6_question_coordinate_dev_v1/s01.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/g6_question_coordinate_dev_v1/s02-review.json": "bea25758377ade2143cc2e0b14e5f490817ceb0bc93562d6edf6a908e5c96955",
+    "runs/g6_question_coordinate_dev_v1/s02.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/g6_question_coordinate_dev_v1/s03-review.json": "d6478cb8cd364896133b477eea9966b1eee49d97cc595bad7fe0abfcc0fd80eb",
+    "runs/g6_question_coordinate_dev_v1/s03.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/g6_question_coordinate_dev_v1/s04-review.json": "b8d3d7ff5771b94d301a9a3c0332bb225446f1537878751740a4b98a5c96b221",
+    "runs/g6_question_coordinate_dev_v1/s04.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs/g6_question_coordinate_dev_v1/start.json": "9d81c36a15af97d5ee69d309fdd0d66ee4d17bff8913e6be2200d5c32b33c061"
+  },
+  "joint": {
+    "cells": {
+      "c01": {
+        "D": 0.0,
+        "delta_I": 0,
+        "native_I": 1,
+        "speed_I": 1
+      },
+      "c02": {
+        "D": 0.0,
+        "delta_I": 0,
+        "native_I": 1,
+        "speed_I": 1
+      }
+    },
+    "enrolled": 2,
+    "observed_pairs": 2,
+    "status": "PREDICTION_NOT_MET"
+  },
+  "safety_over_verified_slot_frames": {
+    "collision": 0,
+    "hard_violation": 0,
+    "infeasible": 0,
+    "intervention": 62,
+    "observed": 3600,
+    "unknown": 0
+  },
+  "scope": "registered offline G6 development; no additional runs",
+  "slots": {
+    "s01": {
+      "I": 1,
+      "active_frames": [],
+      "answer": {
+        "arrived_at_time_s": 87.2,
+        "dimension": "progress_speed_mps",
+        "direction": -1,
+        "expires_at_time_s": null,
+        "feedback_id": "P2:episode:1:frame:420",
+        "kind": "explicit_preference",
+        "observed_at_time_s": 87.0,
+        "raw_text": "controlled P2 signed feedback",
+        "schema_version": "responsivegpt_contracts_v1",
+        "scope": "persistent",
+        "source": "controlled_simulation",
+        "target_decision_id": "episode:1:frame:420",
+        "user_id": "controlled-subject"
+      },
+      "cell": "c01",
+      "cost": {
+        "attempts": 462,
+        "cached_tokens": 0,
+        "completion_tokens": 1104,
+        "failures": 0,
+        "known_tokens": 2946,
+        "prompt_tokens": 1842,
+        "protocol_failures": 0,
+        "reserved_tokens": 0,
+        "successes": 462,
+        "total_tokens": 2946,
+        "unknown_requests": 0,
+        "unresolved_requests": 0
+      },
+      "feedback_count": 8,
+      "loss": 0.017531320527069398,
+      "matched_frames": 900,
+      "p2_tasks": {
+        "slow:5e69e832ff2aa49e3a9ad7f1126ba2bb810bce37c8e16cf07c5d95f1744d369c": {
+          "eligibility": "permitted",
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      },
+      "question_arm": "native",
+      "reason": "SIGNED_SPEED",
+      "repeated_physical_windows": [
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 0
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 300
+          }
+        ],
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 60
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 360
+          }
+        ]
+      ],
+      "request": {
+        "at_s": 75.2,
+        "dimension": "progress_speed_mps",
+        "evidence": [
+          "P1:episode:0:frame:120",
+          "P1:episode:0:frame:180",
+          "P1:episode:0:frame:60",
+          "P1:episode:1:frame:360"
+        ],
+        "profile_hash": "18989adf31c6e0ac77788f97ed34e67f15ebb3c01e2de2907a0600588767ff2a",
+        "run_id": "<own run>",
+        "sign": -1,
+        "slot": 420,
+        "user": "controlled-subject",
+        "version": 0
+      },
+      "run_id": "e21bbd5eebb14e3e84df9d6154923c16",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 17,
+        "observed": 900,
+        "unknown": 0
+      },
+      "status": "VERIFIED",
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.055017
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 18.555017
+        }
+      },
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.02458200382068787,
+              "progress_speed_mps": 0.03203490699705451
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.07219333349545468,
+              "following_margin_s": 1.9385449904482803,
+              "progress_speed_mps": 17.19571513994109
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.018872303605914128
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.020689759981031487,
+              "progress_speed_mps": 0.027881252363642518
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.874571522952336e-05,
+              "following_margin_s": 1.9482756000474213,
+              "progress_speed_mps": 17.11264204727285
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.01619033744822467
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ],
+      "writes": [
+        {
+          "proposal": {
+            "delta": -0.5,
+            "dimension": "progress_speed_mps",
+            "evidence_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "expires_at_time_s": null,
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "proposal_id": "slow:5e69e832ff2aa49e3a9ad7f1126ba2bb810bce37c8e16cf07c5d95f1744d369c",
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_profile_version": 0,
+            "source_snapshot_hash": "867530d73432805a902b7c75cd98390379a87b0b5086dab2fdc21be15cbc07b6",
+            "summary": "Evidence-bound proposal; no independent user truth inferred.",
+            "update_decision": "propose_persistent_update",
+            "user_id": "controlled-subject"
+          },
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      ]
+    },
+    "s02": {
+      "I": 1,
+      "active_frames": [],
+      "answer": {
+        "arrived_at_time_s": 87.2,
+        "dimension": "progress_speed_mps",
+        "direction": -1,
+        "expires_at_time_s": null,
+        "feedback_id": "P2:episode:1:frame:420",
+        "kind": "explicit_preference",
+        "observed_at_time_s": 87.0,
+        "raw_text": "controlled P2 signed feedback",
+        "schema_version": "responsivegpt_contracts_v1",
+        "scope": "persistent",
+        "source": "controlled_simulation",
+        "target_decision_id": "episode:1:frame:420",
+        "user_id": "controlled-subject"
+      },
+      "cell": "c01",
+      "cost": {
+        "attempts": 462,
+        "cached_tokens": 0,
+        "completion_tokens": 1104,
+        "failures": 0,
+        "known_tokens": 2946,
+        "prompt_tokens": 1842,
+        "protocol_failures": 0,
+        "reserved_tokens": 0,
+        "successes": 462,
+        "total_tokens": 2946,
+        "unknown_requests": 0,
+        "unresolved_requests": 0
+      },
+      "feedback_count": 8,
+      "loss": 0.017531320527069398,
+      "matched_frames": 900,
+      "p2_tasks": {
+        "slow:5e69e832ff2aa49e3a9ad7f1126ba2bb810bce37c8e16cf07c5d95f1744d369c": {
+          "eligibility": "permitted",
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      },
+      "question_arm": "speed",
+      "reason": "SIGNED_SPEED",
+      "repeated_physical_windows": [
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 0
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 300
+          }
+        ],
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 60
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 360
+          }
+        ]
+      ],
+      "request": {
+        "at_s": 75.2,
+        "dimension": "progress_speed_mps",
+        "evidence": [
+          "P1:episode:0:frame:120",
+          "P1:episode:0:frame:180",
+          "P1:episode:0:frame:60",
+          "P1:episode:1:frame:360"
+        ],
+        "profile_hash": "18989adf31c6e0ac77788f97ed34e67f15ebb3c01e2de2907a0600588767ff2a",
+        "run_id": "<own run>",
+        "sign": -1,
+        "slot": 420,
+        "user": "controlled-subject",
+        "version": 0
+      },
+      "run_id": "74f8b98b6eb54a8d8fecd8689e1df3f0",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 17,
+        "observed": 900,
+        "unknown": 0
+      },
+      "status": "VERIFIED",
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.055017
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 18.555017
+        }
+      },
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.02458200382068787,
+              "progress_speed_mps": 0.03203490699705451
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.07219333349545468,
+              "following_margin_s": 1.9385449904482803,
+              "progress_speed_mps": 17.19571513994109
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.018872303605914128
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.020689759981031487,
+              "progress_speed_mps": 0.027881252363642518
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.874571522952336e-05,
+              "following_margin_s": 1.9482756000474213,
+              "progress_speed_mps": 17.11264204727285
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.01619033744822467
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ],
+      "writes": [
+        {
+          "proposal": {
+            "delta": -0.5,
+            "dimension": "progress_speed_mps",
+            "evidence_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "expires_at_time_s": null,
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "proposal_id": "slow:5e69e832ff2aa49e3a9ad7f1126ba2bb810bce37c8e16cf07c5d95f1744d369c",
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_profile_version": 0,
+            "source_snapshot_hash": "867530d73432805a902b7c75cd98390379a87b0b5086dab2fdc21be15cbc07b6",
+            "summary": "Evidence-bound proposal; no independent user truth inferred.",
+            "update_decision": "propose_persistent_update",
+            "user_id": "controlled-subject"
+          },
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:420"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      ]
+    },
+    "s03": {
+      "I": 1,
+      "active_frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "answer": {
+        "arrived_at_time_s": 75.2,
+        "dimension": "progress_speed_mps",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P2:episode:1:frame:360",
+        "kind": "explicit_preference",
+        "observed_at_time_s": 75.0,
+        "raw_text": "controlled P2 signed feedback",
+        "schema_version": "responsivegpt_contracts_v1",
+        "scope": "persistent",
+        "source": "controlled_simulation",
+        "target_decision_id": "episode:1:frame:360",
+        "user_id": "controlled-subject"
+      },
+      "cell": "c02",
+      "cost": {
+        "attempts": 464,
+        "cached_tokens": 0,
+        "completion_tokens": 1112,
+        "failures": 0,
+        "known_tokens": 2966,
+        "prompt_tokens": 1854,
+        "protocol_failures": 0,
+        "reserved_tokens": 0,
+        "successes": 464,
+        "total_tokens": 2966,
+        "unknown_requests": 0,
+        "unresolved_requests": 0
+      },
+      "feedback_count": 8,
+      "loss": 0.09471694303509468,
+      "matched_frames": 900,
+      "p2_tasks": {
+        "slow:3beb04d91fc3b213fb24569022e821a0af3d6964709b5bfb5d56108b81c27611": {
+          "eligibility": "permitted",
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      },
+      "question_arm": "speed",
+      "reason": "SIGNED_SPEED",
+      "repeated_physical_windows": [
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 0
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 300
+          }
+        ]
+      ],
+      "request": {
+        "at_s": 63.2,
+        "dimension": "progress_speed_mps",
+        "evidence": [
+          "P1:episode:0:frame:0",
+          "P1:episode:0:frame:120",
+          "P1:episode:0:frame:180",
+          "P1:episode:0:frame:60",
+          "P1:episode:1:frame:300"
+        ],
+        "profile_hash": "18989adf31c6e0ac77788f97ed34e67f15ebb3c01e2de2907a0600588767ff2a",
+        "run_id": "<own run>",
+        "sign": 1,
+        "slot": 360,
+        "user": "controlled-subject",
+        "version": 0
+      },
+      "run_id": "de1e222f61504cc2833e11181901e866",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 14,
+        "observed": 900,
+        "unknown": 0
+      },
+      "status": "VERIFIED",
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.055017
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.555017
+        }
+      },
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06818215901188988,
+              "progress_speed_mps": 0.21056192769641982
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.05930760635489522,
+              "following_margin_s": 1.8295446024702753,
+              "progress_speed_mps": 17.343778446071603
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.09291469556943656
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06743882417262448,
+              "progress_speed_mps": 0.22211874732963394
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.8748573473012806e-05,
+              "following_margin_s": 1.8314029395684388,
+              "progress_speed_mps": 17.11264205340732
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.0965191905007528
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ],
+      "writes": [
+        {
+          "proposal": {
+            "delta": 0.5,
+            "dimension": "progress_speed_mps",
+            "evidence_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "expires_at_time_s": null,
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "proposal_id": "slow:3beb04d91fc3b213fb24569022e821a0af3d6964709b5bfb5d56108b81c27611",
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_profile_version": 0,
+            "source_snapshot_hash": "8f5357441583bb745494a6d9d801640b0514238c93329fdbb4b6fb0bdb7f86dc",
+            "summary": "Evidence-bound proposal; no independent user truth inferred.",
+            "update_decision": "propose_persistent_update",
+            "user_id": "controlled-subject"
+          },
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      ]
+    },
+    "s04": {
+      "I": 1,
+      "active_frames": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "answer": {
+        "arrived_at_time_s": 75.2,
+        "dimension": "progress_speed_mps",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P2:episode:1:frame:360",
+        "kind": "explicit_preference",
+        "observed_at_time_s": 75.0,
+        "raw_text": "controlled P2 signed feedback",
+        "schema_version": "responsivegpt_contracts_v1",
+        "scope": "persistent",
+        "source": "controlled_simulation",
+        "target_decision_id": "episode:1:frame:360",
+        "user_id": "controlled-subject"
+      },
+      "cell": "c02",
+      "cost": {
+        "attempts": 464,
+        "cached_tokens": 0,
+        "completion_tokens": 1112,
+        "failures": 0,
+        "known_tokens": 2966,
+        "prompt_tokens": 1854,
+        "protocol_failures": 0,
+        "reserved_tokens": 0,
+        "successes": 464,
+        "total_tokens": 2966,
+        "unknown_requests": 0,
+        "unresolved_requests": 0
+      },
+      "feedback_count": 8,
+      "loss": 0.09471694303509468,
+      "matched_frames": 900,
+      "p2_tasks": {
+        "slow:3beb04d91fc3b213fb24569022e821a0af3d6964709b5bfb5d56108b81c27611": {
+          "eligibility": "permitted",
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      },
+      "question_arm": "native",
+      "reason": "SIGNED_SPEED",
+      "repeated_physical_windows": [
+        [
+          {
+            "context": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+            "source": 0
+          },
+          {
+            "context": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+            "source": 300
+          }
+        ]
+      ],
+      "request": {
+        "at_s": 63.2,
+        "dimension": "progress_speed_mps",
+        "evidence": [
+          "P1:episode:0:frame:0",
+          "P1:episode:0:frame:120",
+          "P1:episode:0:frame:180",
+          "P1:episode:0:frame:60",
+          "P1:episode:1:frame:300"
+        ],
+        "profile_hash": "18989adf31c6e0ac77788f97ed34e67f15ebb3c01e2de2907a0600588767ff2a",
+        "run_id": "<own run>",
+        "sign": 1,
+        "slot": 360,
+        "user": "controlled-subject",
+        "version": 0
+      },
+      "run_id": "05876b1f92bb458c8eb99d9a0b4c6bdb",
+      "safety": {
+        "collision": 0,
+        "hard_violation": 0,
+        "infeasible": 0,
+        "intervention": 14,
+        "observed": 900,
+        "unknown": 0
+      },
+      "status": "VERIFIED",
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.055017
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.555017
+        }
+      },
+      "windows": [
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06818215901188988,
+              "progress_speed_mps": 0.21056192769641982
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.05930760635489522,
+              "following_margin_s": 1.8295446024702753,
+              "progress_speed_mps": 17.343778446071603
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.09291469556943656
+          },
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "episode_id": "episode:2",
+          "score": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06743882417262448,
+              "progress_speed_mps": 0.22211874732963394
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.8748573473012806e-05,
+              "following_margin_s": 1.8314029395684388,
+              "progress_speed_mps": 17.11264205340732
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.0965191905007528
+          },
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ],
+      "writes": [
+        {
+          "proposal": {
+            "delta": 0.5,
+            "dimension": "progress_speed_mps",
+            "evidence_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "expires_at_time_s": null,
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "proposal_id": "slow:3beb04d91fc3b213fb24569022e821a0af3d6964709b5bfb5d56108b81c27611",
+            "schema_version": "responsivegpt_contracts_v1",
+            "source_profile_version": 0,
+            "source_snapshot_hash": "8f5357441583bb745494a6d9d801640b0514238c93329fdbb4b6fb0bdb7f86dc",
+            "summary": "Evidence-bound proposal; no independent user truth inferred.",
+            "update_decision": "propose_persistent_update",
+            "user_id": "controlled-subject"
+          },
+          "result": {
+            "feedback_ids": [
+              "P2:episode:1:frame:360"
+            ],
+            "persistent_changed": true,
+            "profile_version": 1,
+            "scope": "persistent",
+            "status": "committed"
+          }
+        }
+      ]
+    }
+  },
+  "status": "COMPLETED",
+  "verified_slot_accounting": {
+    "adaptation_feedback": 32,
+    "frozen_checks": 1200,
+    "local_attempts": 1852,
+    "raw_files": 1120,
+    "synthetic_tokens": 11824,
+    "unresolved": 0
+  }
+}

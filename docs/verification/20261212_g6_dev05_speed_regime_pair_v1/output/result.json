@@ -1,0 +1,639 @@
+{
+  "status": "REPRODUCED",
+  "scope": "deterministic exposed development fixture, not a research subject, not a paid or formal slot",
+  "protocol_sha256": "beecf0e77ab3346e1426b00021a48180701dee365b252f68a8b90032efc1a3b4",
+  "source_sha256": {
+    "run.py": "32dc6706277fcb6e7f230e935755c060cfba462b7a25632cd34db00d4424978f",
+    "longitudinal_env.py": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+    "longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "preference_state.py": "346a76c7d2a9f55221f153906f5715ba97acf3ae77c6bc7395cff0c5b387f57f"
+  },
+  "python": "3.12.4",
+  "frames_sha256": "3956596af70e4e468713767d12253bf05ef804cbc409951429ed0f5e0882fc88",
+  "cases": [
+    {
+      "case": "v16_free_base",
+      "lead": 16,
+      "regime": "free",
+      "arm": "base",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 19.631421863916504,
+          "headway": 17.36880568302151,
+          "max_lead_error": 3.9653415272707235,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 19.999999980376163,
+          "headway": 8.679000007167796,
+          "max_lead_error": 3.99999999975336,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v16_free_speed_plus",
+      "lead": 16,
+      "regime": "free",
+      "arm": "speed_plus",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20.5,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 20.075805214226154,
+          "headway": 16.878255214199914,
+          "max_lead_error": 4.460111732153006,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 20.49999997741502,
+          "headway": 7.3419512261976125,
+          "max_lead_error": 4.499999999716138,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v16_free_headway_plus",
+      "lead": 16,
+      "regime": "free",
+      "arm": "headway_plus",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2.1,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 19.631421863916504,
+          "headway": 17.36880568302151,
+          "max_lead_error": 3.9653415272707235,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 19.999999980376163,
+          "headway": 8.679000007167796,
+          "max_lead_error": 3.99999999975336,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v16_following_base",
+      "lead": 16,
+      "regime": "following",
+      "arm": "base",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 17.326943883513366,
+          "headway": 1.7225690833283527,
+          "max_lead_error": 2.704415988356505,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 16.00000007070922,
+          "headway": 1.624999999428406,
+          "max_lead_error": 5.303336223505539e-07,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v16_following_speed_plus",
+      "lead": 16,
+      "regime": "following",
+      "arm": "speed_plus",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20.5,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 17.401467440929963,
+          "headway": 1.6665686710584122,
+          "max_lead_error": 2.9175652781024084,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 16.000000072355785,
+          "headway": 1.5624999995987603,
+          "max_lead_error": 5.474218092160754e-07,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v16_following_headway_plus",
+      "lead": 16,
+      "regime": "following",
+      "arm": "headway_plus",
+      "initial": {
+        "ego_speed_mps": 16,
+        "lead_speed_mps": 16,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2.1,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 17.149335511693117,
+          "headway": 1.8053021309524964,
+          "max_lead_error": 2.4680194403333466,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 16.00000003746354,
+          "headway": 1.7250000019636527,
+          "max_lead_error": 1.726901466270192e-07,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_free_base",
+      "lead": 18,
+      "regime": "free",
+      "arm": "base",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 19.83300721983131,
+          "headway": 17.647217412515747,
+          "max_lead_error": 1.984297183823859,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 19.999999991108968,
+          "headway": 13.316900005081054,
+          "max_lead_error": 1.999999999888253,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_free_speed_plus",
+      "lead": 18,
+      "regime": "free",
+      "arm": "speed_plus",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20.5,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 20.286571578140823,
+          "headway": 17.136141304048763,
+          "max_lead_error": 2.4799307055560575,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 20.49999998863664,
+          "headway": 11.856195127539523,
+          "max_lead_error": 2.499999999857181,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_free_headway_plus",
+      "lead": 18,
+      "regime": "free",
+      "arm": "headway_plus",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 360,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2.1,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 19.83300721983131,
+          "headway": 17.647217412515747,
+          "max_lead_error": 1.984297183823859,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 19.999999991108968,
+          "headway": 13.316900005081054,
+          "max_lead_error": 1.999999999888253,
+          "gap_penalty_active": 0,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_following_base",
+      "lead": 18,
+      "regime": "following",
+      "arm": "base",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 18.63322138471719,
+          "headway": 1.9216602785245431,
+          "max_lead_error": 1.3551455675506396,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 18.000000031366824,
+          "headway": 1.8888888881137311,
+          "max_lead_error": 2.401004941532392e-07,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_following_speed_plus",
+      "lead": 18,
+      "regime": "following",
+      "arm": "speed_plus",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20.5,
+        "following_margin_s": 2,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 18.696019353069705,
+          "headway": 1.8683995162919014,
+          "max_lead_error": 1.5651837672930995,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 18.000000032254313,
+          "headway": 1.8333333325452794,
+          "max_lead_error": 2.517691228831609e-07,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    },
+    {
+      "case": "v18_following_headway_plus",
+      "lead": 18,
+      "regime": "following",
+      "arm": "headway_plus",
+      "initial": {
+        "ego_speed_mps": 18,
+        "lead_speed_mps": 18,
+        "gap_m": 42,
+        "previous_accel_mps2": 0
+      },
+      "profile": {
+        "progress_speed_mps": 20,
+        "following_margin_s": 2.1,
+        "comfort_jerk_mps3": 1.5
+      },
+      "frames": 300,
+      "terminal": "time_limit_survival",
+      "error": null,
+      "issues": [],
+      "windows": {
+        "descriptive": {
+          "n": 45,
+          "speed": 18.449844703581977,
+          "headway": 2.008829318770538,
+          "max_lead_error": 1.0814212321279193,
+          "gap_penalty_active": 45,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        },
+        "primary": {
+          "n": 75,
+          "speed": 18.000000014044595,
+          "headway": 1.988888889262804,
+          "max_lead_error": 6.875022151575649e-08,
+          "gap_penalty_active": 75,
+          "projected": 0,
+          "clipped": 0,
+          "rate_limited": 0,
+          "speed_ceiling": 0
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "lead": 16,
+      "status": "REPRODUCED",
+      "primary": {
+        "free_speed": true,
+        "following_speed": true,
+        "lead_lock": true,
+        "following_headway": true,
+        "speed_interaction": true
+      },
+      "specificity": {
+        "free_speed": true,
+        "free_headway": true,
+        "following_headway": true,
+        "following_speed": true
+      },
+      "expected_following_delta_h": -0.0625,
+      "speed_interaction_mps": 0.49999999539229023,
+      "deltas": {
+        "free": {
+          "speed_plus": {
+            "speed": 0.4999999970388558,
+            "headway": -1.337048780970183
+          },
+          "headway_plus": {
+            "speed": 0.0,
+            "headway": 0.0
+          }
+        },
+        "following": {
+          "speed_plus": {
+            "speed": 1.6465655505726318e-09,
+            "headway": -0.0624999998296456
+          },
+          "headway_plus": {
+            "speed": -3.3245679986748655e-08,
+            "headway": 0.10000000253524677
+          }
+        }
+      }
+    },
+    {
+      "lead": 18,
+      "status": "REPRODUCED",
+      "primary": {
+        "free_speed": true,
+        "following_speed": true,
+        "lead_lock": true,
+        "following_headway": true,
+        "speed_interaction": true
+      },
+      "specificity": {
+        "free_speed": true,
+        "free_headway": true,
+        "following_headway": true,
+        "following_speed": true
+      },
+      "expected_following_delta_h": -0.05555555555555555,
+      "speed_interaction_mps": 0.49999999664018446,
+      "deltas": {
+        "free": {
+          "speed_plus": {
+            "speed": 0.49999999752767366,
+            "headway": -1.4607048775415308
+          },
+          "headway_plus": {
+            "speed": 0.0,
+            "headway": 0.0
+          }
+        },
+        "following": {
+          "speed_plus": {
+            "speed": 8.874891932464379e-10,
+            "headway": -0.05555555556845171
+          },
+          "headway_plus": {
+            "speed": -1.7322228984539834e-08,
+            "headway": 0.10000000114907293
+          }
+        }
+      }
+    }
+  ]
+}

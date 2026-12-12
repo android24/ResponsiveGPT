@@ -1,0 +1,280 @@
+{
+  "agent_sha256": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "cases": [
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0001:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "6908d043ec5046a312c1dd1cec32777aeddf827fd3000b3f33d0acb09419962a",
+      "on": "09dd4d480163de350e3099a09b525ff5103b93dc4baf8bde71482449c99dc7e6",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0001__full",
+      "snapshot": "e8162ec5b164862c019bcff254577cedf613af1021ae85c6f1761790b2a6f687",
+      "source_status": "COMPLETED",
+      "state_sha256": "215fc88c87c0587ea8ff6ebeb0deb11240f93206056dfa1cb854785d3e19189f",
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0001:frozen:605",
+      "model": "gpt-5.2",
+      "off": "330bc7dadbb4ebee62819b3dc16c8efe62434fddeada87981a0fa7b8e9643775",
+      "on": "5151d19756d74d174463d736d3dee79dafd99d3d4c16473ee1da6bf4e27ceca7",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0001__full",
+      "snapshot": "941452927e816c968d3110fc44166c67a73cfb867b36f1623d58d8e99c97d8e2",
+      "source_status": "COMPLETED",
+      "state_sha256": "efdcfbb3dab66916618b839e4e957c0790f20e66eb33ed6d70e907e80ec5b096",
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0002:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "66e52809bd1e81f3911494cf27a7085a0b5061d5d4c3a68dd648679c40a0d2c9",
+      "on": "5cb6629619deb30b699b8449f972a8f9e9b72685172d6e2e49cec2cb9532d46b",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0002__full__v10",
+      "snapshot": "fc7c9a5bf14bfb36487adae83a3c5ce2d8a10326deffbe2a2de053aae0b58b71",
+      "source_status": "COMPLETED",
+      "state_sha256": "c03cd3e03d2db00d84858fdf7dc51cd5db503044e15a5d1d08e7738f0da0b3c5",
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0002:frozen:605",
+      "model": "gpt-5.2",
+      "off": "c475969d4a5aca7a9a208cf21411c2cde5eb126a3b4a5363b7514ea19f120e23",
+      "on": "fdb11ee0e60920b5aa54701baf2afbb427d9fa6b231445ffd31389b983612cce",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0002__full__v10",
+      "snapshot": "cef264dd37c950950c04893b9cc17ded92a3d5a910321a6065ae770b58ad62ae",
+      "source_status": "COMPLETED",
+      "state_sha256": "004160224f7bdf2234ecf81734a455e478791a5b0084d5387223e1a9dbff60ce",
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0003:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "79cf011ed4dd91aa3c860d947730d3fe9d64141903fcb6a935120c2f6c9914d2",
+      "on": "d6b1e9610804217a1d1d8697e8393e0ec24a9c38f93347b37e7b3d456c581e14",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0003__full__v10",
+      "snapshot": "e2eb2e84a6e33e24cba44623fdfde79c7744b31c82b61ff260742f758f9bd31d",
+      "source_status": "COMPLETED",
+      "state_sha256": "8ef3d69570c6fe9efc53d3f5027bad6d740d5294c14e1328ad1958ce60cba815",
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0003:frozen:605",
+      "model": "gpt-5.2",
+      "off": "67d2d9f0aa249c7e9f5d09616b106a496386ac10913de4457f64c55b7378bce4",
+      "on": "b36c3b16a931965a732c2d66e09d827d6712566c244ace28854008a5f2bfe970",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0003__full__v10",
+      "snapshot": "270195da5ac5813139745d9316567cd24ee7adb9e6866bf538766fe7666cfd47",
+      "source_status": "COMPLETED",
+      "state_sha256": "512403d0d16f3938b03bb2247d4da97cfe2bc4dd0b9ae4bff9a644e28e38de34",
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0004:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "72f01df9e30f7b47d644e71243b84398345a2a5203fbb838a6bb7939ba6ccd33",
+      "on": "0a1909ae0042f95cb267fa0ecfa8e75906d5904abe5bc407bbac7f4c2f8d8e92",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0004__full__v10",
+      "snapshot": "8085e7bd58d6d62c2e358ce1699492932b4ab76387b83621d3d34642ae9ef325",
+      "source_status": "FAILED",
+      "state_sha256": "b859a4efe45b051fefbc8b1f54a302572aebd1a5b10dd3d55dbd6b3d6885a080",
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0005:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "5fdcaa97578ea7c6ffe5a3b908ef7a34c91d6ecd78bb581d31a2c36452e16eaf",
+      "on": "7edf0e94ff0da9da598f034ee52744fb793347df055ddbdde8a02616273627e9",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0005__full__v10",
+      "snapshot": "ca5775544123075ec70dff7370b71d2cd6db36f027c872a684e1b5b0eafee354",
+      "source_status": "COMPLETED",
+      "state_sha256": "31df2f2f69095e90824de158f469a1b288c5b723274447fee55a12522c055afe",
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0005:frozen:605",
+      "model": "gpt-5.2",
+      "off": "5a883ad666d4bd0e0cdb114b894793a9d6a2655b909211429b3e093ff2af4bda",
+      "on": "a9a03ccd334958a6d9b47a7cdb3257aab6074c5e2a4c65f261e52b880b66c73b",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0005__full__v10",
+      "snapshot": "25b8534507a201ce3673796e2a03a9d808d488fcc06fe30b5b23bc14f8a328a0",
+      "source_status": "COMPLETED",
+      "state_sha256": "13def92c4ed7ff9ca2d1d37d4d22e322734888010c77b7006637d9b494aa679b",
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0006:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "5ab7f1d88bd836a900128d096ea697249fba06d1e0e0c7abad4076c3b640c267",
+      "on": "d7df1494e870489d60dc90c0a8e8180a7670a58b85f40601ec784f626776f2ee",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0006__full__v11",
+      "snapshot": "697af77b4b58890615796ba82cce73e0b238ac787379be331d7be764cdddfb8d",
+      "source_status": "COMPLETED",
+      "state_sha256": "f5ff600c1ff484b6e5c314f1603128d872d2b1bc7433ff08661d8ac8673305a5",
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0006:frozen:605",
+      "model": "gpt-5.2",
+      "off": "18ada4456714d07214bdcb104684313f1d7f588b19d45e10b56798067018660e",
+      "on": "5e6ca0950e0838ae04a3afb006d34a33c24dcad81f2986c85e99564c3e124ce0",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0006__full__v11",
+      "snapshot": "418f22388bd78ab1f82d5a898002c14fcdb216fea3260c247bbc186fc06621ef",
+      "source_status": "COMPLETED",
+      "state_sha256": "52fc01afa40cb1c5c880baffaabea4173db1f140bbae8adc82d5aaca08039d16",
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "decision_id": "episode:0:frame:5",
+      "frame": 5,
+      "key": "dev-cloud-v7-0007:adaptation:5",
+      "model": "gpt-5.2",
+      "off": "06738e96d7b7bb12fae9f71f6d38b08022a7588d7fe6dbd090eefb0c9f6b86db",
+      "on": "8f2ee887b728faa1ed880bacbce58ed1df83fefae850577fa16050d8c8a68354",
+      "order": [
+        "on",
+        "off",
+        "repeat"
+      ],
+      "phase": "adaptation",
+      "repeat_of": "on",
+      "slot": "dev-cloud-v7-0007__full__v11",
+      "snapshot": "b8d1ff8eb4576d854d2ef513f84c2b902364caf7b3e38d4bbb662613f37fa877",
+      "source_status": "COMPLETED",
+      "state_sha256": "9b0de8d0655e117c892ae3df525e0d9eee6307f68b38140e6c53fa878cc32453",
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "decision_id": "episode:2:frame:605",
+      "frame": 605,
+      "key": "dev-cloud-v7-0007:frozen:605",
+      "model": "gpt-5.2",
+      "off": "26522156906b2f2e51d7059812967c6373b1082eb58bdf914918a56830b2aa83",
+      "on": "d792c9d7552334a56c5bfe7f9771c2148caa1435d82b7efb0b87049e9b9067a8",
+      "order": [
+        "off",
+        "on",
+        "repeat"
+      ],
+      "phase": "frozen",
+      "repeat_of": "off",
+      "slot": "dev-cloud-v7-0007__full__v11",
+      "snapshot": "d53d694394dabe415fdf8d0b30edffbea498c910a7c8a42ce805d6aecf3b8f3b",
+      "source_status": "COMPLETED",
+      "state_sha256": "4e33f14848fda4872bc5c44088c769ad27e7830e430f8576b09fbbe4ea5e7e9d",
+      "unit": "dev-cloud-v7-0007"
+    }
+  ],
+  "cohort_sha256": "948e47a244d2cf3b9ccd9aae74c6cdf235de1160e87e2ce8f1b9128cc3b41224",
+  "planned_draws": 39,
+  "runner_sha256": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d",
+  "scope": "development_single_tick_only",
+  "selection": "first_admitted_by_source_frame_per_unit_phase",
+  "unavailable": [
+    {
+      "phase": "frozen",
+      "reason": "no_observed_admitted_tick",
+      "slot": "dev-cloud-v7-0004__full__v10",
+      "source_status": "FAILED",
+      "unit": "dev-cloud-v7-0004"
+    }
+  ],
+  "version": "g6_planning_same_state_probe_v1"
+}

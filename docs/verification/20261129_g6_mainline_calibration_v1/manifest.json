@@ -1,0 +1,16 @@
+{
+  "scope": "G6 development-only prospective design sensitivity and evidence reconciliation; no execution or change to active freeze.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "eac9459ad0c165ee64a997b745185efb4cfd76b91c8237b1f31b07fb1790cf2a",
+    "calibration.json": "fd30598ae61acc63cebf830a07214a271e438ec1e652ff731aaeaa8d07b46c90",
+    "commands.md": "8a768b742c7b147d64f9891a03360e80d715cac9d1af49218412f8c795f27747",
+    "design-check.json": "343bdba1caea0ea171e33687c3b895dc628a7d90065b8d54eb98af869d86d4b5",
+    "results.html": "2eff1287028d24ce522ef097b6b7a9c29052d3e6078131e668a354cd531e1c65",
+    "verify.py": "c156c29adb2c9f7e2d85e40a16f7f7a84e9168b137d70a68a3ea5f5a647764f5"
+  },
+  "implementation": {
+    "scripts/audit_g6_mainline_calibration.py": "2b04605552756708c06d91a1ac254a0415e9319cfe595698b57b5c8ed20cbb76",
+    "tests/test_g6_mainline_calibration.py": "81f00c1d641b5e72a1c04299830564306f4e2e7a54a20bf6a7e0911948d4dc1e"
+  }
+}

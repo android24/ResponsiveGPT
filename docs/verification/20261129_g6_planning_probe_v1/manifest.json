@@ -1,0 +1,20 @@
+{
+  "scope": "G6 historical same-state planning probe implementation and synthetic controls only; no new model responses",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "d11884dabac4ffaa7308016fa90b4a1d4e1aa0a31ff9764c5117a9e67fd4ebe5",
+    "null/draws.jsonl": "5b14e28e3445bdce84c12b138f5eb5611aa01ba2e6fdeb7d1cab9f40554edcc7",
+    "null/summary.json": "b80c5d4073853dc78655c44a307f8d60c1554c086187d54a84ddbf0000befb25",
+    "panel.json": "1b71f2aaf8919f0488a57acc4952d5e07d2197439ad4ffd97cef6bc120180440",
+    "probe.html": "099271929d45f212eeab2a4bfcd06656c032c8b2b2cf7cdfead71f5133a70a40",
+    "reproduction.json": "bc77cb94f17d1e48a28427f788c3b5c681f0b8cfaeb225dbc72a7cf6c357dcec",
+    "signal/draws.jsonl": "af62053096a1d0c6eb25021b77081381d7645759e1783891309321cd5d132cd0",
+    "signal/summary.json": "758c191ce87328ed8a53cd751a7a977a5fc82efe5e55b7a1059fed9710018f81",
+    "tests.json": "50923b5fad75f9aba6d20acb56d277185f4e646c1fb5e2e16aaa31a946ebf2c4"
+  },
+  "implementation": {
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d",
+    "tests/test_g6_planning_probe.py": "08d7e3709750f62d18d1331b11b7ec59687e4de01ac6bf2f1efacacdf74e56bd"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

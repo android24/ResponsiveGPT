@@ -1,0 +1,732 @@
+{
+  "archive_root": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+  "batch_root": "runs/g6_sc1_direction_diagnostic_v2",
+  "caps": {
+    "adapt_feedback_slots": 8,
+    "adapt_frames_per_run": 600,
+    "frozen_frames_per_run": 300,
+    "frozen_score_only_slots": 4,
+    "offline_transport_attempts_per_run": 1200,
+    "p2_replaces_at_most": 1,
+    "repeat": 0,
+    "synthetic_token_cap_per_run": 3000000,
+    "workspaces": 12
+  },
+  "cw1_sha256": "375d58a29c21662d1ff8e6acfbf05cfc2d2a182c31bdc12c1ba2fad797dc0e18",
+  "environment": {
+    "machine": "x86_64",
+    "packages": {
+      "httpx": "0.27.0",
+      "numpy": "1.26.4",
+      "openai": "2.21.0",
+      "pydantic": "2.12.5",
+      "requests": "2.32.2"
+    },
+    "python": "/opt/anaconda3/bin/python",
+    "python_version": "3.12.4",
+    "sqlite": "3.45.3",
+    "system": "Darwin"
+  },
+  "exposure": {
+    "discovered": {
+      "archive:docs:config.json": 1164,
+      "archive:docs:development-plan.json": 115,
+      "archive:docs:targets.json": 1132,
+      "worktree:docs:config.json": 11,
+      "worktree:docs:development-plan.json": 6,
+      "worktree:docs:targets.json": 11,
+      "worktree:runs:config.json": 32,
+      "worktree:runs:targets.json": 20
+    },
+    "discovered_source_digest": "3273e055976bff1fd8138cf011e409fdb6d487fcbd6ded8a28e583a16e56a8b2",
+    "historical_source_locations": {
+      "archive": 1067
+    },
+    "historical_source_locations_digest": "848f6e8fade79530fbeb2570ed8c3424b6aa20f19eaba6778d1df847ff9ba665",
+    "history_reserved_contexts": 0,
+    "history_reserved_targets": 0,
+    "pinned": {
+      "docs/plans/20261108_g6_holdout_pool_v1/manifest.json": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+      "docs/plans/20261201_g6_presend_real_pair_0002/exposure-index.json": "627fcf6550ac25460e68b6ef93b8d6f5cc41362a1f6fe997c3f90058fb969ed8",
+      "docs/plans/20261203_g6_sc1_prereg_v1/SHA256SUMS": "573718426aef31fcab7f7d5f19acfc5449172f060585441ffc4b9097a05a77e1",
+      "docs/verification/20261108_g6_staged_v3/exposure-index-complete.json": "e24541f5c19c3043453773bdf4527576c9dc9f04a3a1052f15eaf92856602964",
+      "docs/verification/20261204_g6_sc1_runner_v1/SHA256SUMS": "8a81f710147033434eb8551e778d3ea13fb60e8af38f8f31db1d28f3835c954e"
+    },
+    "reserved_contexts": 768,
+    "reserved_targets": 256,
+    "reserved_units": 256,
+    "unique_history_contexts": 135,
+    "unique_history_targets": 45
+  },
+  "launch_argv": [
+    "env",
+    "PYTHONPATH=src:.",
+    "OPENBLAS_NUM_THREADS=1",
+    "/opt/anaconda3/bin/python",
+    "-B",
+    "scripts/run_g6_sc1_registered_v2.py",
+    "run",
+    "--sha256",
+    "<SHA256 of manifest.json>"
+  ],
+  "max_concurrent_slots": 1,
+  "r4": {
+    "arm": "full",
+    "evidence_manifest_sha256": "1c4e68bd7912f236ff4a42bca767178c014642adda694c768c54a4df09499bd7",
+    "method": "g6_source_time_window_writer_shadow_v1",
+    "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "schema": "g6_r4_cloud_method_v1"
+  },
+  "raw_review": "runs/g6_sc1_direction_diagnostic_v2/batch.json",
+  "release_file": "docs/plans/20261205_g6_sc1_dispatch_v2/authorization.json",
+  "release_required": true,
+  "retries": 0,
+  "review_argv": [
+    "env",
+    "PYTHONPATH=src:.",
+    "OPENBLAS_NUM_THREADS=1",
+    "/opt/anaconda3/bin/python",
+    "-B",
+    "scripts/review_g6_sc1_batch.py",
+    "--manifest",
+    "docs/plans/20261205_g6_sc1_dispatch_v2/manifest.json",
+    "--sha256",
+    "<SHA256 of manifest.json>",
+    "--new-report",
+    "docs/plans/20261205_g6_sc1_dispatch_v2/postrun-review"
+  ],
+  "route_gate": {
+    "criteria_count": 49,
+    "errors": [],
+    "formal_protocol_frozen": false,
+    "gate_errors": [],
+    "next_stage": "G6",
+    "registry_integrity": "PASS",
+    "scientific_claims": {
+      "C1": "NOT_EVALUATED",
+      "C2": "NOT_EVALUATED",
+      "C3": "NOT_EVALUATED",
+      "C4": "NOT_EVALUATED",
+      "C5": "NOT_EVALUATED"
+    },
+    "scope": "Dependency and evidence integrity only; content requires substantive review",
+    "stage_status": {
+      "G0": "PASS",
+      "G1": "PASS",
+      "G2": "PASS",
+      "G3": "PASS",
+      "G4": "PASS",
+      "G5": "PASS",
+      "G6": "IN_PROGRESS",
+      "G7": "NOT_STARTED",
+      "G8": "NOT_STARTED"
+    },
+    "validation_status": "PASS"
+  },
+  "schema": "sc1_ordered_offline_v2",
+  "scope": "12 registered finite G6 development slots, no cloud or formal holdout",
+  "scripts_and_contracts": {
+    "docs/plans/20261028_execution/acceptance-criteria.csv": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/plans/20261203_g6_sc1_prereg_v1/evaluator-cells.json": "ebb9ee7446ebd3233a47f145e983f8bde199b46a49032a4d66a1fea5878ae8b0",
+    "docs/plans/20261203_g6_sc1_prereg_v1/protocol.json": "b1f6d78ae160e28995adf45a7aafce3bb1ae87bfddf002783e1707a76726e64b",
+    "docs/verification/20261205_g6_sc1_dispatch_v2/probe-review.json": "f12e9339794feb548c71d798b528b9c988579dc11d5cc28d71d12b117a8ed36d",
+    "docs/verification/20261205_g6_sc1_dispatch_v2/probe.py": "a965643a9f436365b2b421046a1bfdb867ba6dd4c02eb12adafbfb7e493eaed9",
+    "docs/verification/20261205_g6_sc1_dispatch_v2/tests.txt": "3b063f4d5a4977c31d7537901d5bb35053c6f2a6b66883eaf23cf0f09e8b5a24",
+    "scripts/audit_g6_sc1_admission.py": "f984c4629a3ccd2e6b98f76f8b647e2a70a067d7651213359b2ecc2d06782e87",
+    "scripts/check_route_acceptance.py": "d574d9d9cd2ec97f14fbd138eb9217f7215db4119bf8a4f830ed68872153316b",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "scripts/run_g6_sc1_registered_v2.py": "24a4c6c00ca866b333b15d0940330d99d503e211814ac49163301205654c419d",
+    "tests/test_g6_sc1_dispatch_v2.py": "5324bd6e38de31ba00360063fd3a46acc763adc7c2600d02b3091dafd89d929c"
+  },
+  "slots": [
+    {
+      "arm": "A",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 1.55,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h1_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/6ead2a2e1b42cc58"
+    },
+    {
+      "arm": "B",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 1.55,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h1_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/8693763f05237c8e"
+    },
+    {
+      "arm": "C",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 1.55,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h1_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/80b03305bc05143f"
+    },
+    {
+      "arm": "A",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.45,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h2_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/f9f2883e95af0153"
+    },
+    {
+      "arm": "B",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.45,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h2_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/e6b1bb8c0fb31f82"
+    },
+    {
+      "arm": "C",
+      "coordinate": "following_margin_s",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.45,
+        "progress_speed_mps": 19.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 19.0,
+          "gap_m": 37.0,
+          "lead_speed_mps": 19.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.25
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_h2_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/baad77e5e3008b6d"
+    },
+    {
+      "arm": "A",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 20.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v1_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/03c7007d91d45e25"
+    },
+    {
+      "arm": "B",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 20.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v1_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/0fef73bf5d3347eb"
+    },
+    {
+      "arm": "C",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 20.0
+      },
+      "expected_sign": -1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v1_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/bdb8b50b2339647b"
+    },
+    {
+      "arm": "A",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 25.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v2_a",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/6a0934dcd7e26fb0"
+    },
+    {
+      "arm": "B",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 25.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v2_b",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/c2c1fbe00e2f6f86"
+    },
+    {
+      "arm": "C",
+      "coordinate": "progress_speed_mps",
+      "evaluator_target": {
+        "comfort_jerk_mps3": 2.0,
+        "following_margin_s": 2.4,
+        "progress_speed_mps": 25.0
+      },
+      "expected_sign": 1,
+      "public_config": {
+        "feedback_program": "P1",
+        "fixture_bias": 0.0,
+        "inference_mode": "offline_contract",
+        "initial": {
+          "ego_speed_mps": 22.0,
+          "gap_m": 54.0,
+          "lead_speed_mps": 22.0,
+          "previous_accel_mps2": 0.0
+        },
+        "initial_preferences": {
+          "controlled-subject": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.4,
+            "progress_speed_mps": 22.5
+          }
+        },
+        "max_frames": 900,
+        "programs": [
+          "constant",
+          "brake_recover",
+          "pulse"
+        ],
+        "protocol": "online_predict_then_feedback",
+        "reasoning_mode": "structured",
+        "run_limits": {
+          "max_attempts": 1200,
+          "max_tokens": 3000000,
+          "stop_on_unresolved": true
+        },
+        "schema_version": "responsivegpt_execution_w6_v1",
+        "update_rule": "risk_conditioned",
+        "users": [
+          "controlled-subject"
+        ]
+      },
+      "slot": "sc1_v2_c",
+      "workspace": "runs/g6_sc1_direction_diagnostic_v2/98208888cc9e7e70"
+    }
+  ],
+  "source_tree_sha256": "8225e488a4af3d8a5e3a18876b435c379610aeb656ee8eaf11046e935ab65755",
+  "stop_policy": "engineering failure or interruption: preserve evidence, no resume; scientific counterexample/unknown: retain and continue",
+  "total_caps": {
+    "cloud_tokens": 0,
+    "frames": 10800,
+    "offline_attempts": 14400,
+    "repeat": 0,
+    "synthetic_tokens": 36000000,
+    "workspaces": 12
+  },
+  "wiring_inventory_sha256": "5ce4be9b4746931fa47c016aa1fcb16b64f54c321c33377935eee9365cb500ad",
+  "workspace_root": "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT"
+}

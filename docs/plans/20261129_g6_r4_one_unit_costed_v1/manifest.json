@@ -1,0 +1,15 @@
+{
+  "scope": "Budget preference recorded, one prospective development unit without outcome observation or dispatch permission. No executable manifest.",
+  "files": {
+    "README.md": "d4eb70afdc8c61c58826f541b160989ad68c8879d1393a18720c8f1b1efbd926",
+    "draft.json": "fdc772e161430a863bfa8586358055ceb2041c9a827e08e972a5515f1299cc3f",
+    "prepare_draft.py": "fc2d43686dc61c545842db6ac1cf39f73a89e630a1a04dd432d14840e434f9ec"
+  },
+  "dependencies": {
+    "docs/verification/20261129_g6_r4_spend_decision_v1/manifest.json": "7ae3234faa0e5fedbe3d0ba2a60a734e8fbdd8f24ca43b3336251a8755e550f2",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "src/responsivegpt/application/g6_cloud_contract.py": "4da2cda3e4f4a67e6af480e3feafd501e4fc667539e0e7010bac13353b8a81ad",
+    "src/responsivegpt/application/g6_window_candidate.py": "e8b3547424bc8c1c5a977c881be25612cbae26420eaf6a430afd8104556585c1",
+    "docs/verification/20261129_g6_clarify_fresh_v1/development-exposure.json": "1023b9cc7af26224d2fa1dc56e947274aa1372b9c2448401602a2a755f3f1f57"
+  }
+}

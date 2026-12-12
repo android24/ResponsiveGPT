@@ -1,0 +1,73 @@
+{
+  "scope": "one exposed zero-cloud engineering fixture; not a live Full pair",
+  "tasks": [
+    {
+      "task_id": "4c34fc464792a66120f2f74f8e09b125269b151b9a1dd365a811ea0d3cce60a5",
+      "input_sha256": "3de0c3608f2da3bab38bdb20b03d598c8812903df95bbb20c00e3d466b1e95ea",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "a6cf236052e2cc328033c276919ecfd00de9b1e3a3e5d490f036430ef611dd89",
+      "input_sha256": "a1e54e0a3c1a816752094d5b89f75ce4e76fbdf9c6b1c6ba0fc23132be922b4b",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "59fcd122e890cee569f2ebfe04ec2c6cdb4b52f350c801f9e9c05e460f604b7f",
+      "input_sha256": "d7d9b358e404edb189c41ac9eac707bed18b48ddc93513f40a8f77016e73af6e",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "88173b64881e5b0d77c78f4f2ecda270fda72addbf179773e1f964ec96873b77",
+      "input_sha256": "b6bb3b9b3782f2d71c88e4059944e3b5a06b360088ca722d11f346e67bf5dea2",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "b1c6e4f3422148a389880ab949155032013810dd7ca7f6c27541d0d797f8baa7",
+      "input_sha256": "ff979d95d6fde524ff0875e58a0eb2a360d1af9917d8d091e84a140b1594740d",
+      "task_status": "collected",
+      "eligibility": "permitted",
+      "permitted": "propose_persistent_update"
+    },
+    {
+      "task_id": "5bf11d5f6d97fdd65217280a7ae69b9022d50ada6ed38138e45788b35e1b9b6b",
+      "input_sha256": "6c4fff4bef3ca9ce691be0d42cd5e0790569bd947e25b177772f051d268fd932",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "d0f44980f2fe436ff8c5f1c0c45448f7237263f2049223256343bb229264e234",
+      "input_sha256": "c39b284d644ca4ed861ae003b176e6fb9814882a8d2b1bbc079b5d2893fba893",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    },
+    {
+      "task_id": "ff65eca706a72b2344264da0e91bb172b729622ff44cb68d66dbab5654832aed",
+      "input_sha256": "43af89ca29c110af766a76e28b2a3c56a1eae38ea7644718e0b1bb93876e9c55",
+      "task_status": "collected",
+      "eligibility": "insufficient_independent_contexts",
+      "permitted": "hold"
+    }
+  ],
+  "eligible_categories": {
+    "hold": 7,
+    "propose_persistent_update": 1
+  },
+  "r4_live_full": "NOT_STARTED_BATCH_STOP",
+  "r4_observed_pairs": 0,
+  "inputs": {
+    "docs/verification/20261128_g6_r4_transport_v1/manifest.json": "71e778bb573a0b3d7e6c357a4a10d64907c7029283c08e4fda0c4e20f130bd99",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/manifest.json": "f81f32779ebf770b40e893c5593f3dae330d29622ba51cdb8ff91fe94c6fe410",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/candidate-review.json": "ceed453cc49a6b9576e4d513b1a7ad98877acecac5f32e4f56e8ae54aca8e17c",
+    "docs/verification/20261128_g6_r4_transport_v1/final-bridge/full/slow.sqlite.gz": "b6267a9497a775e9a06bfac376430559742859f7559e54876b4bd17cd7cbcf8a"
+  }
+}

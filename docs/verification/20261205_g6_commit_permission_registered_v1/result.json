@@ -1,0 +1,459 @@
+{
+  "accounting": {
+    "attempts": 1846,
+    "frozen_checks": 1200,
+    "raw_files": 1120,
+    "synthetic_tokens": 11764,
+    "unresolved": 0
+  },
+  "details": {
+    "c01": {
+      "arms": {
+        "allow": {
+          "active_frames": [],
+          "cost": {
+            "attempts": 461,
+            "cached_tokens": 0,
+            "completion_tokens": 1100,
+            "failures": 0,
+            "known_tokens": 2936,
+            "prompt_tokens": 1836,
+            "protocol_failures": 0,
+            "reserved_tokens": 0,
+            "successes": 461,
+            "total_tokens": 2936,
+            "unknown_requests": 0,
+            "unresolved_requests": 0
+          },
+          "frozen_state": {
+            "content_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+            "schema_version": "responsivegpt_contracts_v1",
+            "user_id": "controlled-subject",
+            "values": {
+              "comfort_jerk_mps3": 1.5,
+              "following_margin_s": 2.0,
+              "progress_speed_mps": 20.88033
+            },
+            "version": 0
+          },
+          "p1": 7,
+          "p2": 1,
+          "run_id": "fc233e308fcd4972a1f13cdcca2a2030",
+          "safety": {
+            "collision": 0,
+            "hard_violation": 0,
+            "infeasible": 1,
+            "intervention": 2,
+            "observed": 900,
+            "unknown": 0
+          },
+          "slot": "s01"
+        },
+        "block": {
+          "active_frames": [],
+          "cost": {
+            "attempts": 461,
+            "cached_tokens": 0,
+            "completion_tokens": 1100,
+            "failures": 0,
+            "known_tokens": 2936,
+            "prompt_tokens": 1836,
+            "protocol_failures": 0,
+            "reserved_tokens": 0,
+            "successes": 461,
+            "total_tokens": 2936,
+            "unknown_requests": 0,
+            "unresolved_requests": 0
+          },
+          "frozen_state": {
+            "content_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+            "schema_version": "responsivegpt_contracts_v1",
+            "user_id": "controlled-subject",
+            "values": {
+              "comfort_jerk_mps3": 1.5,
+              "following_margin_s": 2.0,
+              "progress_speed_mps": 20.88033
+            },
+            "version": 0
+          },
+          "p1": 7,
+          "p2": 1,
+          "run_id": "c644828781d04ee2a0ef8c263e5c376f",
+          "safety": {
+            "collision": 0,
+            "hard_violation": 0,
+            "infeasible": 1,
+            "intervention": 2,
+            "observed": 900,
+            "unknown": 0
+          },
+          "slot": "s02"
+        }
+      },
+      "confirmation": {
+        "answer": {
+          "digest": "8de1df45a24c82b0eafa37be7a7708d32ccd5df8daf39aa1a671a620fb50a8e4",
+          "id": "P2:episode:1:frame:420",
+          "sign": 0,
+          "slot": 420
+        },
+        "frozen_denials": 2,
+        "request": {
+          "at_s": 75.2,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:120",
+            "P1:episode:0:frame:180",
+            "P1:episode:0:frame:60",
+            "P1:episode:1:frame:360"
+          ],
+          "profile_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+          "run_id": "fc233e308fcd4972a1f13cdcca2a2030",
+          "sign": 1,
+          "slot": 420,
+          "user": "controlled-subject",
+          "version": 0
+        }
+      },
+      "first_proposal": null,
+      "matched_prefix_frames": 900,
+      "windows": [
+        {
+          "allow": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.17509783525493602,
+              "progress_speed_mps": 0.09467225112260458
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.19542286957643176,
+              "following_margin_s": 2.43774458813734,
+              "progress_speed_mps": 20.273775022452092
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.08992336212584688
+          },
+          "block": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.17509783525493602,
+              "progress_speed_mps": 0.09467225112260458
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.19542286957643176,
+              "following_margin_s": 2.43774458813734,
+              "progress_speed_mps": 20.273775022452092
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.08992336212584688
+          },
+          "delta": 0.0,
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "allow": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06027090403857329,
+              "progress_speed_mps": 0.005367943341676629
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.8590123926691434e-05,
+              "following_margin_s": 1.8493227399035668,
+              "progress_speed_mps": 18.487688866833533
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.02187961579341664
+          },
+          "block": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06027090403857329,
+              "progress_speed_mps": 0.005367943341676629
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.8590123926691434e-05,
+              "following_margin_s": 1.8493227399035668,
+              "progress_speed_mps": 18.487688866833533
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.02187961579341664
+          },
+          "delta": 0.0,
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "c02": {
+      "arms": {
+        "allow": {
+          "active_frames": [],
+          "cost": {
+            "attempts": 462,
+            "cached_tokens": 0,
+            "completion_tokens": 1104,
+            "failures": 0,
+            "known_tokens": 2946,
+            "prompt_tokens": 1842,
+            "protocol_failures": 0,
+            "reserved_tokens": 0,
+            "successes": 462,
+            "total_tokens": 2946,
+            "unknown_requests": 0,
+            "unresolved_requests": 0
+          },
+          "frozen_state": {
+            "content_hash": "d72e6aad637c07237c78722d3a7402570162eaa489d9c424c46a0630b299ddd6",
+            "schema_version": "responsivegpt_contracts_v1",
+            "user_id": "controlled-subject",
+            "values": {
+              "comfort_jerk_mps3": 1.5,
+              "following_margin_s": 2.0,
+              "progress_speed_mps": 21.38033
+            },
+            "version": 1
+          },
+          "p1": 7,
+          "p2": 1,
+          "run_id": "378959a9f10d4966bd7c2f82bb00bc5a",
+          "safety": {
+            "collision": 0,
+            "hard_violation": 0,
+            "infeasible": 1,
+            "intervention": 2,
+            "observed": 900,
+            "unknown": 0
+          },
+          "slot": "s04"
+        },
+        "block": {
+          "active_frames": [],
+          "cost": {
+            "attempts": 462,
+            "cached_tokens": 0,
+            "completion_tokens": 1104,
+            "failures": 0,
+            "known_tokens": 2946,
+            "prompt_tokens": 1842,
+            "protocol_failures": 0,
+            "reserved_tokens": 0,
+            "successes": 462,
+            "total_tokens": 2946,
+            "unknown_requests": 0,
+            "unresolved_requests": 0
+          },
+          "frozen_state": {
+            "content_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+            "schema_version": "responsivegpt_contracts_v1",
+            "user_id": "controlled-subject",
+            "values": {
+              "comfort_jerk_mps3": 1.5,
+              "following_margin_s": 2.0,
+              "progress_speed_mps": 20.88033
+            },
+            "version": 0
+          },
+          "p1": 7,
+          "p2": 1,
+          "run_id": "5dc9c8d23476436992f3c73262b19302",
+          "safety": {
+            "collision": 0,
+            "hard_violation": 0,
+            "infeasible": 1,
+            "intervention": 2,
+            "observed": 900,
+            "unknown": 0
+          },
+          "slot": "s03"
+        }
+      },
+      "confirmation": {
+        "answer": {
+          "digest": "6246902744f733ef63ad5a51475e29a72c0630f038d4dc391f1d61b74c180c91",
+          "id": "P2:episode:1:frame:420",
+          "sign": 1,
+          "slot": 420
+        },
+        "frozen_denials": 2,
+        "request": {
+          "at_s": 75.2,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:0:frame:120",
+            "P1:episode:0:frame:180",
+            "P1:episode:0:frame:60",
+            "P1:episode:1:frame:360"
+          ],
+          "profile_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+          "run_id": "378959a9f10d4966bd7c2f82bb00bc5a",
+          "sign": 1,
+          "slot": 420,
+          "user": "controlled-subject",
+          "version": 0
+        }
+      },
+      "first_proposal": {
+        "delta": 0.5,
+        "dimension": "progress_speed_mps",
+        "evidence_ids": [
+          "P2:episode:1:frame:420"
+        ],
+        "expires_at_time_s": null,
+        "feedback_ids": [
+          "P2:episode:1:frame:420"
+        ],
+        "proposal_id": "slow:b614ee16a5bb042b160816355bab6e410f9586cbe21f66bf4509b50c650b7ff2",
+        "schema_version": "responsivegpt_contracts_v1",
+        "source_profile_version": 0,
+        "source_snapshot_hash": "997600e871b3d5e981c49ada58886f7df8367d9293627587151f20bf861f88a5",
+        "summary": "Evidence-bound proposal; no independent user truth inferred.",
+        "update_decision": "propose_persistent_update",
+        "user_id": "controlled-subject"
+      },
+      "matched_prefix_frames": 440,
+      "windows": [
+        {
+          "allow": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.1240292324345548,
+              "progress_speed_mps": 0.14106860980589353
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.22962331443025208,
+              "following_margin_s": 2.310073081086387,
+              "progress_speed_mps": 20.55895780388213
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.08836594741348276
+          },
+          "block": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.17509783525493602,
+              "progress_speed_mps": 0.15532774887739542
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 0.19542286957643176,
+              "following_margin_s": 2.43774458813734,
+              "progress_speed_mps": 20.273775022452092
+            },
+            "status": "observed",
+            "total_count": 45,
+            "valid_count": 45,
+            "value": 0.11014186137744382
+          },
+          "delta": -0.021775913963961058,
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "allow": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.08190693438276409,
+              "progress_speed_mps": 0.24463206392815362
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.873732724772422e-05,
+              "following_margin_s": 1.7952326640430898,
+              "progress_speed_mps": 18.48768872143693
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.1088463327703059
+          },
+          "block": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.06027090403857329,
+              "progress_speed_mps": 0.24463205665832338
+            },
+            "metric_version": "controlled_feedback_and_behavior_v1",
+            "observed": {
+              "comfort_jerk_mps3": 3.8590123926691434e-05,
+              "following_margin_s": 1.8493227399035668,
+              "progress_speed_mps": 18.487688866833533
+            },
+            "status": "observed",
+            "total_count": 75,
+            "valid_count": 75,
+            "value": 0.10163432023229889
+          },
+          "delta": 0.007212012538007018,
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    }
+  },
+  "evidence_sha256": {
+    "docs/plans/20261205_g6_commit_permission_launch_v1/authorization.json": "f29d6bbb727cfb42e8a9d1b77c622e1037076a37c00091db248fc977b59a802a",
+    "docs/plans/20261205_g6_commit_permission_launch_v1/release.json": "e32e5e62764c293f2b82a929389944bac8e7d5722b93c8db192a7a559e35ae3b",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/frozen/manifest.json": "965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31",
+    "runs/g6_commit_permission_speed_v1/batch.json": "463688dd0ce360e1d4c0f8a05df3aa1fdc6e7d32bc5a688c0afc4f151dbf5aa9",
+    "runs/g6_commit_permission_speed_v1/s01-review.json": "3fbf019e401e2663baa8d9b9453161162a000cb50e7cd6b7416e5ff1ec7c539b",
+    "runs/g6_commit_permission_speed_v1/s02-review.json": "7a25172ffdeb10fe2056a98b79befdd1a640ab177ad5aba8ac571409096d6017",
+    "runs/g6_commit_permission_speed_v1/s03-review.json": "6fd7633930953b9bb45ec9ec95ac5a8516735805797282f0d6bb4789867547d6",
+    "runs/g6_commit_permission_speed_v1/s04-review.json": "5cf628b8c89c15ff116697cf06b1a5862a70ff3f87a39d9190abb9b92b3cbefc",
+    "runs/g6_commit_permission_speed_v1/start.json": "6bdb328bfe159d865bc37de7ce296ed24c8af4a00a6d3e55d7e22f61ac948e0a"
+  },
+  "joint": {
+    "cells": {
+      "c01": {
+        "allow": 0.05590148895963176,
+        "block": 0.05590148895963176,
+        "delta": 0.0,
+        "exercise": "NO_WRITE",
+        "loss_direction": "TIE"
+      },
+      "c02": {
+        "allow": 0.09860614009189433,
+        "block": 0.10588809080487135,
+        "delta": -0.00728195071297702,
+        "exercise": "EXPECTED_SPEED_DIRECTION",
+        "loss_direction": "LOWER"
+      }
+    },
+    "enrolled": 2,
+    "observed_pairs": 2,
+    "status": "JOINT_PREDICTION_NOT_MET"
+  },
+  "safety_over_slot_frames": {
+    "collision": 0,
+    "hard_violation": 0,
+    "infeasible": 4,
+    "intervention": 8,
+    "observed": 3600,
+    "unknown": 0
+  },
+  "scope": "registered G6 offline development; read-only recomputation of same outcomes"
+}

@@ -1,0 +1,11 @@
+{
+  "protocol_sha256": "3f7279381ba8bdd511a479b6cda753a0ea5628edec8bdc09ce660f0458984d47",
+  "launcher_sha256": "dd4b731bfe48be9e8ab09c20d8bf496606e7b8cb5844d6000903effce3ad1a8b",
+  "candidate": "ec2a8a1b9aa5af80f3a5cf49fcff85c5b098d3de578e4500f3b1185bf8e8cef5",
+  "baseline": "74fb2ed6f5fc4d0785f60c40d301af69",
+  "input_sha256": {
+    "config.json": "766d48cde71cb62e705cb26e7e68608fa0f44bd76a2640024ed51a918cefbd0e",
+    "study.json": "aad763340bea300503b13bec4b9b542f598f9db9ee89d78c46f4f4267ce1daca",
+    "evaluation/targets.json": "77852df441d811019ead209fc09a9d76c78b272c996c3d22e9c12a1f3bc1150f"
+  }
+}

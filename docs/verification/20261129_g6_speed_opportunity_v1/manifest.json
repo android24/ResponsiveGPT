@@ -1,0 +1,39 @@
+{
+  "scope": "Retrospective physical window opportunity in two adaptation contexts for each of three unchanged G6 users; no synthetic preference or formal gate promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "eb091907b8b5a96ca41664965ef6ab7751fd762b56525a32830ef2a80f021a79",
+    "design.md": "75f1e76f9654fd7d24a51d4696b03a36688bc51eea40cfa968649332a0f07ef5",
+    "results.html": "c6c8a17960ab413519e95040edecb7855a0a23e9b36c7e6001c96d70a15ef88d",
+    "tests.json": "235d1ba2a59a8ae26714d0a308b0c43931d85097b4c61b925a819565251422eb",
+    "verification.json": "007766db93a064b31a12219f0a6e8144a0321bcf6068ef15bb5eee3db5edf0d0",
+    "verify.py": "7f07554079255c0296937eff66afeeee974c649406e0b054b0ca0f5175a9ff74"
+  },
+  "raw": {
+    "runs/g6_speed_opportunity_v1/windows.json": "bc3a269f233eb4c0aa4e1f38fca2d955a181346f3c27552ca2f13febe30897e7"
+  },
+  "implementation": {
+    "scripts/audit_g6_speed_opportunities.py": "5dd28ca028276878bd1ba6dc86eea3f40fb456599e48cc10328e2d58adcab403",
+    "tests/test_g6_speed_opportunities.py": "4e7dd4931639c5e33c39a48b1880e8d5078c1e5d0d29f65d9229d7aa158ca14f",
+    "scripts/audit_g6_held_feedback.py": "b02aa71a3f35465e854d7ca5ea9b8c0e61b06f23c788339efedbe28ff4d7d541",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "local_inputs": {
+    "docs/verification/20261126_g6_feedback_window_r3_v1/replay.py": "37d3482f0b370009e5bfb5391b4b3d731bb34cabd09c07286010b19aa271f96a",
+    "docs/verification/20261129_g6_hold_evidence_v1/manifest.json": "fc76fd5986512eef3f980060a2f41d0865d09d39e4c4c9259b609109bd4b0a3c",
+    "runs/g6_hold_evidence_v1/as-of.json": "cf23f2ebb432d35ff1b6b1011f6d2a92835cf7f259359a3141691d4ea252b0f5"
+  },
+  "archive_inputs": {
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/config.json": "564f08ff3222882d9ed94b8528ef363853177adb50e501c4b3d945cabd02342a",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/trajectory.jsonl.gz": "a02fec086bb95bd2cb8328986813f73c149be5165531002d41cfc252b7d47b6c",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/config.json": "42cc21326c9eee3113ebf80dddd7640c8c9eb0e21fc1af68496eafad7960d4fa",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/trajectory.jsonl.gz": "7f14187917a72dc7a61ce98be12554292959dd0f358c257bf5d0eac59927c5ae",
+    "docs/verification/20261124_g6_cloud_live_v11/manifest.json": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/config.json": "90adac358c6e80b04cf7144b7563ba2789668e4145876f1bd4665d543dbab80b",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/trajectory.jsonl.gz": "dcc69d2bcc0ea915b4dbecfb1cd19b5f47a546387c8f67ca9a77c8eaaff30494"
+  }
+}

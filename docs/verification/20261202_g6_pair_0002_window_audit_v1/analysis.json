@@ -1,0 +1,185 @@
+{
+  "scope": "post hoc diagnostic of one G6 unit, no causal contrast or new calls",
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "parent_manifest_sha256": "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2",
+  "verified_files": 584,
+  "verified_execution_sources": 229,
+  "matched_frames": 300,
+  "control_sign": "native arm-specific means, units m/s^2 for acceleration terms",
+  "score_sign": "fixed minus full, each dimension divided by three; windows weighted equally",
+  "windows": [
+    {
+      "window_s": [
+        3.0,
+        12.0
+      ],
+      "arms": {
+        "full": {
+          "n": 45,
+          "span": [
+            614,
+            658
+          ],
+          "value": 0.03343895124485913,
+          "observed": {
+            "following_margin_s": 2.183608036884282,
+            "comfort_jerk_mps3": 0.5844797397578078,
+            "progress_speed_mps": 18.741299779617293
+          },
+          "losses": {
+            "following_margin_s": 0.08514521475371276,
+            "comfort_jerk_mps3": 0.0,
+            "progress_speed_mps": 0.015171638980864622
+          },
+          "means": {
+            "target_speed": 20.5,
+            "speed_term": 0.6974551834678298,
+            "gap_term": -0.5745429049004932,
+            "bias": -0.20777777777777778,
+            "clipping": 0.0,
+            "comfort": 0.009554190644778656,
+            "projection": 0.0,
+            "plant": 7.648203058528857e-16,
+            "actual": -0.07531130856566175,
+            "jerk": -0.2830002591184198,
+            "speed": 18.741299779617293,
+            "gap": 41.094464788984126,
+            "headway": 2.183608036884282
+          },
+          "gap_at_entry": 58.21662065600001,
+          "comfort_limited": 3,
+          "hard_projected": 0
+        },
+        "fixed_profile": {
+          "n": 45,
+          "span": [
+            614,
+            658
+          ],
+          "value": 0.04485406187452897,
+          "observed": {
+            "following_margin_s": 2.2921491929400784,
+            "comfort_jerk_mps3": 0.5292549250049314,
+            "progress_speed_mps": 18.557877168951112
+          },
+          "losses": {
+            "following_margin_s": 0.12856167717603134,
+            "comfort_jerk_mps3": 0.0,
+            "progress_speed_mps": 0.006000508447555575
+          },
+          "means": {
+            "target_speed": 20.0,
+            "speed_term": 0.5735187099920421,
+            "gap_term": -0.3950137173597127,
+            "bias": -0.23333333333333334,
+            "clipping": 0.0,
+            "comfort": 0.013198060357104345,
+            "projection": 0.0,
+            "plant": -1.0917193075480705e-16,
+            "actual": -0.04163028034389961,
+            "jerk": -0.2607912157768314,
+            "speed": 18.557877168951112,
+            "gap": 42.616992164626936,
+            "headway": 2.2921491929400784
+          },
+          "gap_at_entry": 58.2316367222784,
+          "comfort_limited": 2,
+          "hard_projected": 0
+        }
+      },
+      "fixed_minus_full": 0.011415110629669843,
+      "weighted_components": {
+        "following_margin_s": 0.014472154140772861,
+        "comfort_jerk_mps3": 0.0,
+        "progress_speed_mps": -0.003057043511103015
+      }
+    },
+    {
+      "window_s": [
+        42.0,
+        57.0
+      ],
+      "arms": {
+        "full": {
+          "n": 75,
+          "span": [
+            809,
+            883
+          ],
+          "value": 0.12310913363729152,
+          "observed": {
+            "following_margin_s": 1.4528428676866354,
+            "comfort_jerk_mps3": 0.6502911830323894,
+            "progress_speed_mps": 15.288793504528542
+          },
+          "losses": {
+            "following_margin_s": 0.20716085292534583,
+            "comfort_jerk_mps3": 0.0047128732129557704,
+            "progress_speed_mps": 0.15745367477357294
+          },
+          "means": {
+            "target_speed": 20.5,
+            "speed_term": 2.085175759013372,
+            "gap_term": -2.0723394664485366,
+            "bias": -0.001999999999999999,
+            "clipping": 0.0,
+            "comfort": -0.002171782254966298,
+            "projection": 0.0,
+            "plant": 6.47630097698008e-17,
+            "actual": 0.008664510309869063,
+            "jerk": 0.022530602051945313,
+            "speed": 15.288793504528542,
+            "gap": 22.211358061990946,
+            "headway": 1.4528428676866354
+          },
+          "gap_at_entry": 22.258762199226567,
+          "comfort_limited": 9,
+          "hard_projected": 0
+        },
+        "fixed_profile": {
+          "n": 75,
+          "span": [
+            809,
+            883
+          ],
+          "value": 0.11338322507407823,
+          "observed": {
+            "following_margin_s": 1.5147633420719409,
+            "comfort_jerk_mps3": 0.36524312752324806,
+            "progress_speed_mps": 15.282726758979779
+          },
+          "losses": {
+            "following_margin_s": 0.18239266317122366,
+            "comfort_jerk_mps3": 0.0,
+            "progress_speed_mps": 0.1577570120510111
+          },
+          "means": {
+            "target_speed": 20.0,
+            "speed_term": 1.8869585019118646,
+            "gap_term": -1.8831512288971264,
+            "bias": 0.0,
+            "clipping": 0.0,
+            "comfort": -0.003192204217532656,
+            "projection": 0.0,
+            "plant": 3.515706244646329e-16,
+            "actual": 0.0006150687972060827,
+            "jerk": -0.0005697899356362511,
+            "speed": 15.282726758979779,
+            "gap": 23.149437895535037,
+            "headway": 1.5147633420719409
+          },
+          "gap_at_entry": 23.111765872811475,
+          "comfort_limited": 2,
+          "hard_projected": 0
+        }
+      },
+      "fixed_minus_full": -0.009725908563213287,
+      "weighted_components": {
+        "following_margin_s": -0.00825606325137406,
+        "comfort_jerk_mps3": -0.0015709577376519235,
+        "progress_speed_mps": 0.00010111242581271422
+      }
+    }
+  ],
+  "fixed_minus_full": 0.0008446010332282781
+}

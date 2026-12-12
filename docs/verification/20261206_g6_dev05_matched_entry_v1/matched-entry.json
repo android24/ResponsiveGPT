@@ -1,0 +1,207 @@
+{
+  "decision": "HOLD_NO_RESEARCH_DISPATCH",
+  "declared_contrasts": 4,
+  "declared_units": 2,
+  "draw_sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+  "feedback": {
+    "frozen": "four opportunities scored then withheld, never ingested",
+    "program": "P1",
+    "queries_per_episode": [
+      0,
+      12,
+      24,
+      36
+    ],
+    "windows": [
+      [
+        3.0,
+        12.0
+      ],
+      [
+        42.0,
+        57.0
+      ]
+    ]
+  },
+  "hidden_targets_read": false,
+  "new_runs": 0,
+  "observed_research_pairs": 0,
+  "owner_package_commitment": "736b57301bfa10ded108dffb0c16c8c27f11446f389ec326fa72e0f51ac906eb",
+  "paid_calls": 0,
+  "prior_disclosed_goal_matches": [],
+  "research_target_runtime_binding": "NOT_VERIFIED",
+  "rows": [
+    {
+      "arm": "fixed_profile",
+      "context_fingerprints": [
+        "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+        "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+        "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6"
+      ],
+      "expected_target_fingerprint": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+      "matched_settings_sha256": "0979204d67bd9a206085ee8625825673e760241bfa29e34281a5c6aaffd5f19b",
+      "ordinary_entry": "REFUSED",
+      "policy": "record_p1_no_persistent_write",
+      "position": 1,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full_history_direct",
+      "context_fingerprints": [
+        "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+        "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+        "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6"
+      ],
+      "expected_target_fingerprint": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+      "matched_settings_sha256": "0979204d67bd9a206085ee8625825673e760241bfa29e34281a5c6aaffd5f19b",
+      "ordinary_entry": "REFUSED",
+      "policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "position": 2,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "transparent_update",
+      "context_fingerprints": [
+        "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+        "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+        "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6"
+      ],
+      "expected_target_fingerprint": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+      "matched_settings_sha256": "0979204d67bd9a206085ee8625825673e760241bfa29e34281a5c6aaffd5f19b",
+      "ordinary_entry": "REFUSED",
+      "policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "position": 3,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "context_fingerprints": [
+        "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+        "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+        "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6"
+      ],
+      "expected_target_fingerprint": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+      "matched_settings_sha256": "0979204d67bd9a206085ee8625825673e760241bfa29e34281a5c6aaffd5f19b",
+      "ordinary_entry": "REFUSED",
+      "policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "position": 4,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "full",
+      "context_fingerprints": [
+        "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+        "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+        "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6"
+      ],
+      "expected_target_fingerprint": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+      "matched_settings_sha256": "0979204d67bd9a206085ee8625825673e760241bfa29e34281a5c6aaffd5f19b",
+      "ordinary_entry": "REFUSED",
+      "policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "position": 5,
+      "prior_fixture": "disclosed_full_900",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-01__full",
+      "unit": "dev05-offline-20261206-01"
+    },
+    {
+      "arm": "fixed_profile",
+      "context_fingerprints": [
+        "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+        "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+        "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6"
+      ],
+      "expected_target_fingerprint": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+      "matched_settings_sha256": "36340546b4e4a4cff1d6316824c8b30c2825fc64a09607cd83f2e1ef9d61edb9",
+      "ordinary_entry": "REFUSED",
+      "policy": "record_p1_no_persistent_write",
+      "position": 6,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full_history_direct",
+      "context_fingerprints": [
+        "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+        "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+        "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6"
+      ],
+      "expected_target_fingerprint": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+      "matched_settings_sha256": "36340546b4e4a4cff1d6316824c8b30c2825fc64a09607cd83f2e1ef9d61edb9",
+      "ordinary_entry": "REFUSED",
+      "policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "position": 7,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "transparent_update",
+      "context_fingerprints": [
+        "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+        "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+        "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6"
+      ],
+      "expected_target_fingerprint": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+      "matched_settings_sha256": "36340546b4e4a4cff1d6316824c8b30c2825fc64a09607cd83f2e1ef9d61edb9",
+      "ordinary_entry": "REFUSED",
+      "policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "position": 8,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "context_fingerprints": [
+        "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+        "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+        "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6"
+      ],
+      "expected_target_fingerprint": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+      "matched_settings_sha256": "36340546b4e4a4cff1d6316824c8b30c2825fc64a09607cd83f2e1ef9d61edb9",
+      "ordinary_entry": "REFUSED",
+      "policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "position": 9,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "unit": "dev05-offline-20261206-02"
+    },
+    {
+      "arm": "full",
+      "context_fingerprints": [
+        "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+        "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+        "fc77daa31adf5eb99b2ad6a33915f23f968a5026c081f2f29c1550becbbcaad6"
+      ],
+      "expected_target_fingerprint": "c7ff2872d919d5ed7a24727d1c4bc05b5fd069bac1b1a73ed3114fdc86a7cd2b",
+      "matched_settings_sha256": "36340546b4e4a4cff1d6316824c8b30c2825fc64a09607cd83f2e1ef9d61edb9",
+      "ordinary_entry": "REFUSED",
+      "policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "position": 10,
+      "prior_fixture": "transport_only",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "slot_id": "dev05-offline-20261206-02__full",
+      "unit": "dev05-offline-20261206-02"
+    }
+  ],
+  "schema": "dev05_matched_entry_review_v1",
+  "scientific_support": "NOT_EVALUATED"
+}

@@ -1,0 +1,19 @@
+{
+  "cells": {
+    "c01": {
+      "controlled-subject": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 18.38033
+      }
+    },
+    "c02": {
+      "controlled-subject": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 23.38033
+      }
+    }
+  },
+  "scope": "evaluator only; never pass file or cell ID to policy"
+}

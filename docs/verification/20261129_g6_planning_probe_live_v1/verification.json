@@ -1,0 +1,55 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "scripts/run_g6_planning_probe_batch.py",
+    "inspect",
+    "--archive",
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT"
+  ],
+  "inspect": {
+    "scope": "live",
+    "plan_sha256": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2",
+    "status": "complete",
+    "ledger_attempts": 39,
+    "parsed": 39,
+    "known_tokens": 145723,
+    "reserved_tokens": 0,
+    "unresolved": 0,
+    "invalid_responses": 0,
+    "cached_input_tokens": 37376,
+    "not_started": 0,
+    "external_dispatches": 39
+  },
+  "verify_command": [
+    "/opt/anaconda3/bin/python",
+    "docs/verification/20261129_g6_planning_probe_live_v1/verify.py",
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+    "/var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/tmp9z1p7yz5/analysis.json"
+  ],
+  "repeat_byte_identical": true,
+  "authorized_plan_expected": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]",
+  "execution_command": [
+    "/opt/anaconda3/bin/python",
+    "scripts/run_g6_planning_probe_batch.py",
+    "execute",
+    "--archive",
+    "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT"
+  ],
+  "execution_account_source": "Main project configured account, matched fixed model and G6 endpoint, credentials in memory only.",
+  "execution_exit_code": 0,
+  "execution_stdout": {
+    "scope": "live",
+    "plan_sha256": "1b8125ab04eae4734c9cb36ffb84282bdbcc36646eb103aac8d41bb519cbe0c2",
+    "status": "complete",
+    "ledger_attempts": 39,
+    "parsed": 39,
+    "known_tokens": 145723,
+    "reserved_tokens": 0,
+    "unresolved": 0,
+    "invalid_responses": 0,
+    "cached_input_tokens": 37376,
+    "not_started": 0,
+    "external_dispatches": 39
+  }
+}

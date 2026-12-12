@@ -1,0 +1,620 @@
+{
+  "complete_feedback_history": {
+    "instruction": "Historical evidence is read only, never a new vote or a current temporary intent. Only the current evidence-bound proposal can be committed; safety limits remain fixed.",
+    "item_count": 7,
+    "items": [
+      {
+        "currently_pending": false,
+        "event_sha256": "b4c6e2f6630c3e6133c2f4b92d660496eb99fdd585486f276c59027cd23b712e",
+        "feedback": {
+          "arrived_at_time_s": 3.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:0:frame:0",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 3.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:0:frame:0",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 18.686147,
+          "gap_m": 42.383376,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": 0.0,
+          "source_frame": 0,
+          "source_time_s": 0.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.6,
+            1.6
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 0,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "effective_hash": "451c88f050e3e01742c82d447c12272ed40ceba7578f83f7039006470d0f85dd",
+          "intent_version": 0,
+          "profile_hash": "f934164424bd81b6ac02b032497e0600184d9fa0d15b36e8b387a08063644676",
+          "profile_version": 0,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "451c88f050e3e01742c82d447c12272ed40ceba7578f83f7039006470d0f85dd",
+          "source_time_s": 0.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "applied",
+        "status": "committed"
+      },
+      {
+        "currently_pending": false,
+        "event_sha256": "56a9142fc9a4fe65086880fa60a089eecb6f8e6ea5b32a6cf5421973fc5b768f",
+        "feedback": {
+          "arrived_at_time_s": 15.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:0:frame:60",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 15.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:0:frame:60",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 15.730392122308047,
+          "gap_m": 24.75102122801033,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": -0.037946406815,
+          "source_frame": 60,
+          "source_time_s": 12.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.637946406815,
+            1.5620535931850001
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 60,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "effective_hash": "72d31af62c7d8d076509a84fc9c7aa4524c0a400a8f22133a8f9c0bdb1996fc1",
+          "intent_version": 0,
+          "profile_hash": "f934164424bd81b6ac02b032497e0600184d9fa0d15b36e8b387a08063644676",
+          "profile_version": 0,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "72d31af62c7d8d076509a84fc9c7aa4524c0a400a8f22133a8f9c0bdb1996fc1",
+          "source_time_s": 12.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "applied",
+        "status": "committed"
+      },
+      {
+        "currently_pending": false,
+        "event_sha256": "e8d4c5d0c213108e54ae544984fe34ac31eba5c36fa2c2621a578873e954edd2",
+        "feedback": {
+          "arrived_at_time_s": 27.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:0:frame:120",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 27.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:0:frame:120",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 15.67778433679953,
+          "gap_m": 24.712310313652495,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": 0.000252330288,
+          "source_frame": 120,
+          "source_time_s": 24.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.599747669712,
+            1.600252330288
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 120,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "effective_hash": "665622476e7dd0d4c85145efc2b312dd1ff615adcaa7f199227a8a045d202407",
+          "intent_version": 0,
+          "profile_hash": "f934164424bd81b6ac02b032497e0600184d9fa0d15b36e8b387a08063644676",
+          "profile_version": 0,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "665622476e7dd0d4c85145efc2b312dd1ff615adcaa7f199227a8a045d202407",
+          "source_time_s": 24.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "applied",
+        "status": "committed"
+      },
+      {
+        "currently_pending": false,
+        "event_sha256": "904ba5ca334f0c36a3697e42e9433963ea219afe13b5ce5e94d2bd2c546c77e1",
+        "feedback": {
+          "arrived_at_time_s": 39.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:0:frame:180",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 39.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:0:frame:180",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 15.678327627420245,
+          "gap_m": 24.713307001692215,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": -7.06755e-07,
+          "source_frame": 180,
+          "source_time_s": 36.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.6000007067550002,
+            1.599999293245
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 180,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "effective_hash": "511712de26b010426775a624f275a3bc4ac65538cac2c31779efc5d105ec2956",
+          "intent_version": 0,
+          "profile_hash": "f934164424bd81b6ac02b032497e0600184d9fa0d15b36e8b387a08063644676",
+          "profile_version": 0,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "511712de26b010426775a624f275a3bc4ac65538cac2c31779efc5d105ec2956",
+          "source_time_s": 36.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "applied",
+        "status": "committed"
+      },
+      {
+        "currently_pending": false,
+        "event_sha256": "86f66c95e70b61e093e5b7365cfb23edb37aa4183eb63cc18ff0abbfa16962ad",
+        "feedback": {
+          "arrived_at_time_s": 63.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:1:frame:300",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 63.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:1:frame:300",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 18.686147,
+          "gap_m": 42.383376,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": 0.0,
+          "source_frame": 300,
+          "source_time_s": 60.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.6,
+            1.6
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 300,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "effective_hash": "3140251927c26b202eb7542516e874ae2b103cc4a43c0c32c9967b91a5977dfe",
+          "intent_version": 0,
+          "profile_hash": "f934164424bd81b6ac02b032497e0600184d9fa0d15b36e8b387a08063644676",
+          "profile_version": 0,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "3140251927c26b202eb7542516e874ae2b103cc4a43c0c32c9967b91a5977dfe",
+          "source_time_s": 60.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "applied",
+        "status": "committed"
+      },
+      {
+        "currently_pending": true,
+        "event_sha256": "350b9f42cd46d8a1f7ab8c6a8e302843f31968130d63b99f38d4451d61203805",
+        "feedback": {
+          "arrived_at_time_s": 75.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:1:frame:360",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 75.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:1:frame:360",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 15.680072382595545,
+          "gap_m": 26.232866018461237,
+          "lead_speed_mps": 15.678325,
+          "previous_accel_mps2": -0.013114588967,
+          "source_frame": 360,
+          "source_time_s": 72.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.613114588967,
+            1.5868854110330002
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 360,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "effective_hash": "b24630534aa59f982fa26070429a5189fac529766eec2f37341f1bc2db0d320c",
+          "intent_version": 0,
+          "profile_hash": "72c50eb87a05095336c40b00cd195427005d3c12f3ad1a18803e8d281f023061",
+          "profile_version": 1,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "b24630534aa59f982fa26070429a5189fac529766eec2f37341f1bc2db0d320c",
+          "source_time_s": 72.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.1,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "window_informative",
+        "status": "pending"
+      },
+      {
+        "currently_pending": true,
+        "event_sha256": "2b536d5fd1f6f68ef72f04e6f916c54f5938350b43c0bbac1cfec223a6f78913",
+        "feedback": {
+          "arrived_at_time_s": 99.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "expires_at_time_s": null,
+          "feedback_id": "P1:episode:1:frame:480",
+          "kind": "behavior_comparison",
+          "observed_at_time_s": 99.0,
+          "schema_version": "responsivegpt_contracts_v1",
+          "scope": "persistent",
+          "source": "controlled_simulation",
+          "target_decision_id": "episode:1:frame:480",
+          "user_id": "audit-placeholder"
+        },
+        "historical_only": true,
+        "original_observation": {
+          "ego_speed_mps": 15.37504630541568,
+          "gap_m": 25.69654717906701,
+          "lead_speed_mps": 15.678324999999981,
+          "previous_accel_mps2": 0.142428949511,
+          "source_frame": 480,
+          "source_time_s": 96.0,
+          "user_id": "audit-placeholder"
+        },
+        "original_risk": {
+          "feasibility": "known_feasible",
+          "feasible_accel_interval": [
+            -1.457571050489,
+            1.7424289495110001
+          ],
+          "model_version": "longitudinal_braking_constraint_v1",
+          "reasons": [
+            "monotone_interval_endpoints_verified"
+          ],
+          "risk_level": "low",
+          "schema_version": "responsivegpt_contracts_v1",
+          "shortfall": 0.0,
+          "source_frame": 480,
+          "user_id": "audit-placeholder",
+          "validity": "valid"
+        },
+        "original_snapshot": {
+          "composition_reasons": [
+            "persistent_preference"
+          ],
+          "context_group_id": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "effective_hash": "cfbf4d43fcc9df1b9a770b431436a6881f301a8b99f4a19660cdba7b5c055953",
+          "intent_version": 0,
+          "profile_hash": "72c50eb87a05095336c40b00cd195427005d3c12f3ad1a18803e8d281f023061",
+          "profile_version": 1,
+          "risk_version": "longitudinal_braking_constraint_v1",
+          "schema_version": "responsivegpt_contracts_v1",
+          "snapshot_id": "cfbf4d43fcc9df1b9a770b431436a6881f301a8b99f4a19660cdba7b5c055953",
+          "source_time_s": 96.0,
+          "user_id": "audit-placeholder",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.1,
+            "progress_speed_mps": 20.0
+          }
+        },
+        "reason": "window_informative",
+        "status": "pending"
+      }
+    ],
+    "schema_version": "g6_matched_controls_development_v1:complete_history",
+    "snapshot_hash": "a56a9692665f9dda671808292b2b13159ea120fc97654c56b7976eac08bdbb99",
+    "source_time_s": 120.0,
+    "truncated": false,
+    "user_id": "audit-placeholder"
+  },
+  "cost_before_frozen": {
+    "attempts": 313,
+    "cached_tokens": 0,
+    "completion_tokens": 748,
+    "failures": 0,
+    "known_tokens": 1996,
+    "prompt_tokens": 1248,
+    "protocol_failures": 0,
+    "reserved_tokens": 0,
+    "successes": 313,
+    "total_tokens": 1996,
+    "unknown_requests": 0,
+    "unresolved_requests": 0
+  },
+  "feedback_ids": [
+    "P1:episode:0:frame:0",
+    "P1:episode:0:frame:120",
+    "P1:episode:0:frame:180",
+    "P1:episode:0:frame:60",
+    "P1:episode:1:frame:300",
+    "P1:episode:1:frame:360",
+    "P1:episode:1:frame:420",
+    "P1:episode:1:frame:480"
+  ],
+  "known_pending_tasks_withheld": [],
+  "new_cache_context": {
+    "caller_protocol": "responsivegpt_execution_w6_v1",
+    "candidate_method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "effective_snapshot_hash": "a56a9692665f9dda671808292b2b13159ea120fc97654c56b7976eac08bdbb99",
+    "knowledge_hash": "e940f5e541d42615db835b7c7f0895649a525192dce8e2d542fede7923fe90e4",
+    "profile_version": 1,
+    "protocol": "frozen_evaluation:risk_conditioned:preference_session_w5_v1",
+    "user_id": "audit-placeholder"
+  },
+  "old_cache_context": {
+    "caller_protocol": "responsivegpt_execution_w6_v1",
+    "candidate_method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "effective_snapshot_hash": "a56a9692665f9dda671808292b2b13159ea120fc97654c56b7976eac08bdbb99",
+    "knowledge_hash": "e940f5e541d42615db835b7c7f0895649a525192dce8e2d542fede7923fe90e4",
+    "profile_version": 1,
+    "protocol": "online_predict_then_feedback:risk_conditioned:preference_session_w5_v1",
+    "user_id": "audit-placeholder"
+  },
+  "owned_identity_hash": "18986641f3ae7f2c34a1d4be2da57c211b76fa06d1ab8f04c483ed59d90deb3d",
+  "preference_store_sha256": "6bccbe08c5b689246bc6bbb9169fa2eeb1540114584b84a8d7bfd03634920520",
+  "production_private_memory": {
+    "items": [
+      {
+        "arrived_at_time_s": 99.2,
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P1:episode:1:frame:480",
+        "memory_id": "private:P1:episode:1:frame:480",
+        "scope": "persistent",
+        "source_event_hash": "2b536d5fd1f6f68ef72f04e6f916c54f5938350b43c0bbac1cfec223a6f78913",
+        "status": "pending",
+        "target_decision_id": "episode:1:frame:480",
+        "target_snapshot_hash": "cfbf4d43fcc9df1b9a770b431436a6881f301a8b99f4a19660cdba7b5c055953"
+      },
+      {
+        "arrived_at_time_s": 75.2,
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P1:episode:1:frame:360",
+        "memory_id": "private:P1:episode:1:frame:360",
+        "scope": "persistent",
+        "source_event_hash": "350b9f42cd46d8a1f7ab8c6a8e302843f31968130d63b99f38d4451d61203805",
+        "status": "pending",
+        "target_decision_id": "episode:1:frame:360",
+        "target_snapshot_hash": "b24630534aa59f982fa26070429a5189fac529766eec2f37341f1bc2db0d320c"
+      },
+      {
+        "arrived_at_time_s": 63.2,
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P1:episode:1:frame:300",
+        "memory_id": "private:P1:episode:1:frame:300",
+        "scope": "persistent",
+        "source_event_hash": "86f66c95e70b61e093e5b7365cfb23edb37aa4183eb63cc18ff0abbfa16962ad",
+        "status": "committed",
+        "target_decision_id": "episode:1:frame:300",
+        "target_snapshot_hash": "3140251927c26b202eb7542516e874ae2b103cc4a43c0c32c9967b91a5977dfe"
+      },
+      {
+        "arrived_at_time_s": 39.2,
+        "dimension": "following_margin_s",
+        "direction": 1,
+        "expires_at_time_s": null,
+        "feedback_id": "P1:episode:0:frame:180",
+        "memory_id": "private:P1:episode:0:frame:180",
+        "scope": "persistent",
+        "source_event_hash": "904ba5ca334f0c36a3697e42e9433963ea219afe13b5ce5e94d2bd2c546c77e1",
+        "status": "committed",
+        "target_decision_id": "episode:0:frame:180",
+        "target_snapshot_hash": "511712de26b010426775a624f275a3bc4ac65538cac2c31779efc5d105ec2956"
+      }
+    ],
+    "learnable": false,
+    "schema_version": "private_feedback_memory_v1",
+    "snapshot_hash": "a56a9692665f9dda671808292b2b13159ea120fc97654c56b7976eac08bdbb99",
+    "user_id": "audit-placeholder"
+  },
+  "request_ledger": "requests.sqlite",
+  "run_id": "0e7bec3c6d38488fbc7e0fcd893ffe96",
+  "run_limits": {
+    "max_attempts": 600,
+    "max_tokens": 2000000,
+    "stop_on_unresolved": true
+  },
+  "semantics": "Same owned DB/version/history; no extra learning, copied labels or reset source clock",
+  "source_frame": 600,
+  "source_time_s": 120.0,
+  "state": {
+    "content_hash": "72c50eb87a05095336c40b00cd195427005d3c12f3ad1a18803e8d281f023061",
+    "schema_version": "responsivegpt_contracts_v1",
+    "user_id": "audit-placeholder",
+    "values": {
+      "comfort_jerk_mps3": 1.5,
+      "following_margin_s": 2.1,
+      "progress_speed_mps": 20.0
+    },
+    "version": 1
+  },
+  "study_sha256": "080b4dbd0fc02449611e28d782ce4f0ddeee3a994d394be196cb541f86842487",
+  "table_counts": {
+    "audits": 252,
+    "decisions": 120,
+    "feedback": 8,
+    "intents": 0,
+    "profiles": 1,
+    "proposals": 7,
+    "versions": 2
+  },
+  "version": "g6_adapt_then_frozen_study_v3:freeze_capsule",
+  "writer_token_revoked": true
+}

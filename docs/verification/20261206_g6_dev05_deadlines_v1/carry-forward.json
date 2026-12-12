@@ -1,0 +1,16 @@
+{
+  "changed_supervisor_functions": [
+    "execute_batch",
+    "execute_ready_batch",
+    "record_wall_stop"
+  ],
+  "historical_fairness_raw": {
+    "members": 1438,
+    "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"
+  },
+  "new_method_qualification": false,
+  "new_research_slots": 0,
+  "old_fixture_admitted_on_new_source": false,
+  "scientific_support": "NOT_EVALUATED",
+  "unchanged_sealed_score_windows": 30
+}

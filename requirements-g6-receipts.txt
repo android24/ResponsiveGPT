@@ -1,0 +1,2 @@
+# Optional DEV-05 detached enrollment verification (Ed25519).
+cryptography>=42

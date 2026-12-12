@@ -1,0 +1,143 @@
+"""Implementation probes, not G6 slots: fake workers and clock, real supervisor and ledger reader."""
+import json
+import sqlite3
+import subprocess
+from types import SimpleNamespace
+
+import pytest
+
+from responsivegpt.interface import g6_cloud_development as supervisor
+from scripts import check_g6_dev05_ten_slot_readiness as review
+
+
+def test_public_bindings_and_seal():
+    result = review.audit()
+    rows = result["positions"]
+    assert [r["position"] for r in rows] == list(range(1, 11))
+    assert len({r["public_input_sha256"] for r in rows[:5]}) == 1
+    assert len({r["public_input_sha256"] for r in rows[5:]}) == 1
+    assert rows[0]["public_input_sha256"] != rows[5]["public_input_sha256"]
+    policies = [r["arm_policy_sha256"] for r in rows]
+    assert len(set(policies)) == 5 and policies[:5] == policies[5:]
+    assert not result["dispatchable"] and "slots" not in result
+
+
+@pytest.mark.parametrize("tamper", ["swap_owners", "swap_frozen", "public_target", "reverse_arms"])
+def test_reject_misbound_inputs(tamper):
+    receipt = review.load(review.BASE+"receipt.json", review.RECEIPT)
+    pub, owner, exp = [review.load(review.BASE+k, receipt["package_sha256"][k])
+                       for k in ("public-inputs.json","owner/hidden-targets.json","exposure-after.json")]
+    d, f = (review.load(*review.INPUTS[k]) for k in ("design","fairness"))
+    a, b = pub["units"]
+    if tamper == "swap_owners":
+        owner[a["unit"]], owner[b["unit"]] = owner[b["unit"]], owner[a["unit"]]
+    elif tamper == "swap_frozen":
+        a["evaluation_initial"], b["evaluation_initial"] = b["evaluation_initial"], a["evaluation_initial"]
+    elif tamper == "public_target":
+        a["target"] = "forbidden"
+    else:
+        f["arms"].reverse()
+    with pytest.raises(ValueError):
+        review.bindings(pub, owner, exp, d, f)
+
+
+@pytest.fixture
+def probe(tmp_path, monkeypatch):
+    # No plan, permission file, real worker, provider or research output is created.
+    ids = [f"probe-{i}" for i in range(1, 11)]
+    slot = review.audit()["design_caps_not_authorization"]["per_slot"]
+    plan = {"stop_policy":supervisor.contract.STOP_POLICY, "budgets":{"max_wall_time_s":18000},
+            "binding":{"max_wall_time_s":slot["wall_s"],"chat_model":"probe","embedding_model":"embed"},
+            "slots":[{"slot_id":sid, "unit_id":i//5, "public_execution":{"run_limits":{
+                "max_attempts":slot["attempts"], "max_tokens":slot["budget_tokens"]}}}
+                     for i, sid in enumerate(ids)]}
+    monkeypatch.setattr(supervisor.contract, "validate_authorization", lambda *_: None)
+    monkeypatch.setattr(supervisor.contract, "sha", lambda _: "synthetic")
+    monkeypatch.setattr(supervisor, "terminate_group", lambda _: None)
+    now, starts = [0], []
+    ledger_cost = supervisor.ledger_cost
+
+    def run(at=0, fault="", duration=1, overhead=lambda _: 0):
+        def awake(_):
+            if len(starts)+1 == at and fault == "power":
+                raise PermissionError("synthetic power loss")
+
+        def launch(cmd, **_):
+            sid = cmd[-1]
+            starts.append(now[0])
+            folder = tmp_path / "runs" / sid
+            folder.mkdir(parents=True)
+            if len(starts) != at or fault != "missing":
+                with sqlite3.connect(folder/"requests.sqlite") as db:
+                    db.execute("CREATE TABLE attempts(attempt_id,context,state,response,model,reservation,usage,usage_status)")
+                    db.execute("CREATE TABLE events(attempt_id,state,seq,detail)")
+                    if len(starts) == at and fault in ("unknown","over"):
+                        db.execute("INSERT INTO attempts VALUES(1,'chat','parsed','ok','probe',1,?, 'known')",
+                                   (json.dumps({"total_tokens":slot["budget_tokens"]}),))
+                        db.execute("INSERT INTO attempts VALUES(2,?,?,?,?,1,NULL,'unknown')",
+                                   ("chat","unknown",None,"probe") if fault == "unknown" else
+                                   ("retrieval","parsed","ok","embed"))
+                        if fault == "unknown":
+                            db.execute("DELETE FROM attempts WHERE attempt_id=1")
+            return SimpleNamespace(pid=123, returncode=0)
+
+        def wait(_, deadline, *_args):
+            if len(starts) == at and fault == "timeout":
+                now[0] = deadline
+                raise subprocess.TimeoutExpired("simulated", 0)
+            assert now[0] + duration < deadline
+            now[0] += duration
+            return 2 if len(starts) == at and fault == "failed" else 0
+
+        def cost(path, **kw):
+            now[0] += overhead(len(starts))
+            return ledger_cost(path, **kw)
+
+        monkeypatch.setattr(supervisor.subprocess, "Popen", launch)
+        monkeypatch.setattr(supervisor, "verify_awake", awake)
+        monkeypatch.setattr(supervisor, "wall_seconds", lambda: now[0])
+        monkeypatch.setattr(supervisor, "wait_for_slot", wait)
+        monkeypatch.setattr(supervisor, "ledger_cost", cost)
+        rc = supervisor.execute_ready_batch(tmp_path/"no-plan", tmp_path/"no-permission", plan, {}, {})
+        report = json.loads((tmp_path/"batch-status.json").read_text())
+        print(json.dumps(dict(injected=fault or "clock_only", at=at, launch_times_s=starts,
+                              terminal=[r["status"] for r in report["runs"]],
+                              elapsed_s=report["wall_elapsed_s"], rc=rc)))
+        return rc, starts, report
+    return run
+
+
+@pytest.mark.parametrize("at", range(1,11))
+def test_first_failed_slot_stops_every_remaining_slot(probe, at):
+    rc, starts, report = probe(at, "failed")
+    assert rc == 2 and len(starts) == at
+    assert [r["status"] for r in report["runs"]] == (
+        ["COMPLETED"]*(at-1) + ["FAILED"] + ["NOT_STARTED_BATCH_STOP"]*(10-at))
+
+
+@pytest.mark.parametrize(("fault","expected"), [
+    ("missing","ACCOUNTING_UNRESOLVED"), ("unknown","COMPLETED_WITH_UNRESOLVED_ACCOUNTING"),
+    ("over","ACCOUNTING_BUDGET_EXCEEDED")])
+def test_fifth_slot_accounting_stops_second_unit(probe, fault, expected):
+    rc, starts, report = probe(5, fault)
+    assert rc == 2 and len(starts) == 5 and report["runs"][4]["status"] == expected
+    assert all(r["status"] == "NOT_STARTED_BATCH_STOP" for r in report["runs"][5:])
+
+
+@pytest.mark.parametrize(("at","fault","launched","expected"), [
+    (5,"timeout",5,"INTERRUPTED_WALL_LIMIT"), (6,"power",5,"INTERRUPTED_OR_LAUNCH_FAILED")])
+def test_interruption_at_unit_boundary(probe, at, fault, launched, expected):
+    rc, starts, report = probe(at, fault)
+    assert rc == 2 and len(starts) == launched and report["runs"][at-1]["status"] == expected
+    assert all(r["status"] == "NOT_STARTED_BATCH_STOP" for r in report["runs"][at:])
+
+
+def test_characterize_missing_unit_deadline(probe):
+    # Five workers finish just inside their own caps; accounting adds nine seconds.
+    rc, starts, report = probe(duration=1799, overhead=lambda i: 2 if i < 5 else int(i == 5))
+    assert starts[5] == 9004 and rc == 0 and report["wall_elapsed_s"] == 17999
+
+
+def test_characterize_last_accounting_after_pilot_deadline(probe):
+    rc, starts, report = probe(duration=1799, overhead=lambda i: 12 if i == 10 else 0)
+    assert len(starts) == 10 and rc == 0 and report["wall_elapsed_s"] == 18002

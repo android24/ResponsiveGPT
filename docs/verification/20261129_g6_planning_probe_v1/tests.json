@@ -1,0 +1,24 @@
+{
+  "cmd": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_g6_planning_probe",
+    "tests.test_w5_reasoning_integration",
+    "tests.test_remediation_snapshot_integration",
+    "tests.test_planning_freshness",
+    "tests.test_planning_quality_audit"
+  ],
+  "env": {
+    "G6_PROBE_ARCHIVE": "original read-only archive",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "src:tests"
+  },
+  "result": [
+    "Ran 82 tests in 5.829s",
+    "",
+    "OK"
+  ],
+  "exit_code": 0,
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]"
+}

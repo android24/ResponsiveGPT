@@ -1,0 +1,58 @@
+{
+  "authorization_sha256": "5814fd1844353790eab73c04cbad5f12d409d2ea2ca2106d05fe3b4397a930c2",
+  "pending": 0,
+  "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+  "planned": 2,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261129_g6_presend_real_pair_v1/development-plan.json",
+        "--authorization",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261129_g6_presend_real_pair_v1/authorization.json",
+        "--slot",
+        "dev-cloud-r4-presend-pair-0001__full"
+      ],
+      "cost": {
+        "attempts": 459,
+        "known_tokens": 1013262,
+        "local_embedding_reserved_tokens": 227520,
+        "local_embedding_unmetered": 186,
+        "reserved_tokens": 227520,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 31084,
+      "process_pid": 31084,
+      "slot_id": "dev-cloud-r4-presend-pair-0001__full",
+      "status": "COMPLETED"
+    },
+    {
+      "cost": {
+        "attempts": 429,
+        "known_tokens": 1001514,
+        "local_embedding_reserved_tokens": 213781,
+        "local_embedding_unmetered": 175,
+        "reserved_tokens": 225656,
+        "unknown_usage_requests": 1,
+        "unresolved_requests": 1
+      },
+      "error_type": "RequestUnresolved",
+      "exit_code": null,
+      "failure_stage": "wait_slot",
+      "process_group_id": 36664,
+      "process_pid": 36664,
+      "reason": "G6 requires AC Power and battery reserve at least 20%",
+      "slot_id": "dev-cloud-r4-presend-pair-0001__fixed_profile",
+      "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 31052,
+  "wall_elapsed_s": 2372.7757217920152
+}

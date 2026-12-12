@@ -1,0 +1,3 @@
+order,slot_id,arm,adaptation_frames,frozen_frames,max_attempts,max_tokens,max_wall_s,dispatch_cap_usd,status,raw_result
+1,dev-cloud-r4-presend-pair-0002__full,full,600,300,600,2000000,1800,20,PENDING_NEW_APPROVAL,runs/dev-cloud-r4-presend-pair-0002__full
+2,dev-cloud-r4-presend-pair-0002__fixed_profile,fixed_profile,600,300,600,2000000,1800,20,PENDING_NEW_APPROVAL,runs/dev-cloud-r4-presend-pair-0002__fixed_profile

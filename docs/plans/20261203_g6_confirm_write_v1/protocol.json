@@ -1,0 +1,24 @@
+{
+  "scope": "G6 offline clarification mechanism, candidate CW1 versus original R4, not a production promotion, G7 trial or a closed-loop human claim.",
+  "parent": "3f698803f8a81056a3496113328affae2f05c2466e43f6f4be6c80e4234fd53a",
+  "method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "candidate": "Ambiguity is semantic: even a qualified P1 behavioral comparison does not state a long-term setting. First otherwise-permitted persistent P1 batch arms one question (run, owner, version, parameter, direction, evidence). All P1 persistent commits held. Replace the next scheduled adaptation P1 slot starting after request with one native controlled P2 signed setting comparison for that parameter. Only the bound, matching nonzero sign and still-current version may authorize one normal native step. Zero, mismatch, late, stale, unavailable or no slot: no persistent write. At most one question for entire run. Native short-term controls remain active, no new temporary intent or gain in this isolated comparison.",
+  "oracle_boundary": "Only the controlled responder sees hidden goals. The learner sees one ordinary explicit event (dimension and signed direction), not target values, behavior scores or a numeric gap. P2 truthfully compares the current public setting to the synthetic goal with existing deadzones; this is stronger information than P1 and not independent efficacy evidence. Comparison tests a feedback policy, not pure algorithm superiority.",
+  "common": {"user":"cw1-new-fixture","ego_speed_mps":21.0,"gap_m":44.0,"previous_accel_mps2":0.0,"following_margin_s":2.0,"comfort_jerk_mps3":1.5,"progress_speed_mps":21.0,"eval_lead_speed_mps":21.0},
+  "cases": [
+    {"name":"reference","lead":21.0,"target":21.0},
+    {"name":"slow_lead","lead":16.5,"target":21.0},
+    {"name":"low_goal","lead":21.0,"target":17.5},
+    {"name":"high_goal","lead":21.0,"target":24.5}
+  ],
+  "arms":["r4","cw1"],
+  "programs":["constant","brake_recover","pulse"],
+  "matching":"Each cell runs both arms serially, fresh store, same exposed config except declared writer/query policy, same physical initial conditions, cohort goals, deterministic zero-bias contract transports, 600 adaptation plus 300 frozen frames, common pulse evaluation. P2 replaces, never adds, an opportunity. No ex-post replacement of cases.",
+  "max_attempts":1200,
+  "max_tokens":3000000,
+  "engineering":"Verify eight unique run IDs, all 900 durable outcomes, eight learned adaptation events, four withheld frozen opportunities per run, model identities offline only, no unresolved calls, freeze state immutable and present in all 300 frames. Verify each signed event against the native evaluator and actual 15-frame source window. Bind each CW1 commit to native confirmation plus the earlier permitted P1 batch. Stop on first execution/integrity failure, keep all dispositions. Scientific failure is not a reason to stop or rerun.",
+  "primary_environment":"Tolerance 1e-9. R4 slow minus reference absolute frozen headway difference must exceed tolerance to exercise the failure. CW1 must eliminate it, with both final headways at 2.0 seconds; both CW1 env speeds must remain 21. If R4 does not exhibit drift, benefit not demonstrated, not pass by default.",
+  "primary_targets":"Each arm must show low frozen speed < 21 - tol and high frozen speed > 21 + tol. CW1 must preserve both directions; target ordering alone is not enough.",
+  "joint":"Both environment and target checks and engineering integrity required for mechanism pass in these fixtures only. Report all other dimensions, actual question and feedback counts, source windows, decisions, safety and frozen behavior loss descriptively. No significance, site-wide thresholds, population, safety noninferiority or benefits of a new temporary controller. Do not tune on these cases.",
+  "unseen_scope":"Fresh diagnostic grid relative to prior four cells and 0002; not a random or formally held-out sample. All experiment source files and protocol pinned before first cell. No API, training or production source edit."
+}

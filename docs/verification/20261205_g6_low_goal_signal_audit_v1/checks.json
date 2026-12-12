@@ -1,0 +1,17 @@
+[
+  {
+    "command": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_low_goal_signal_audit_v1/audit.py check",
+    "exit": 0,
+    "output": "Low goal: 7 P1; 6 at reservation; 0 speed messages then; physical duplicates: [[0, 300], [60, 360]]\n"
+  },
+  {
+    "command": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_low_goal_signal_audit_v1/visibility.py check",
+    "exit": 0,
+    "output": "{'compatible_faster_target_before_answer': {'following_margin_s': 2.5925298854060523, 'progress_speed_mps': 21.390330000000002, 'comfort_jerk_mps3': 1.5}, 'feasible_headway_interior': [2.5908014367731784, 2.5942583340389267], 'conditional_speed_target_upper_after_answer': 18.93632281613911, 'public_setting': 20.88033, 'assumptions': 'exact known P1/P2 encoder, reconstructed mean observations, stable targets; other latent coordinates not disclosed to the learner'}\n"
+  },
+  {
+    "command": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_low_goal_signal_audit_v1/test_audit.py -v",
+    "exit": 0,
+    "output": "test_jerk_penalty_one_sided_speed_error_two_sided (__main__.TraceTests.test_jerk_penalty_one_sided_speed_error_two_sided) ... ok\ntest_visibility_ignores_late_messages_and_hidden_goal (__main__.TraceTests.test_visibility_ignores_late_messages_and_hidden_goal) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.001s\n\nOK\n"
+  }
+]

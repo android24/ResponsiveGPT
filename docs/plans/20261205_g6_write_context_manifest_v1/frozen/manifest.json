@@ -1,0 +1,298 @@
+{
+  "adapter": "scripts.g6_write_context_evidence.VisibleWriteStudy",
+  "admission": "Serial fresh exclusive paths. Bind native run IDs and hashes on first open. No resume, substitution, retry, or historical authorization. Supervisor and direction-neutral verification require a separate release.",
+  "budget": {
+    "batch": {
+      "frames": 7200,
+      "local_attempts": 9600,
+      "slots": 8,
+      "synthetic_tokens": 24000000,
+      "wall_seconds": 7200
+    },
+    "cloud_calls": 0,
+    "paid_tokens": 0,
+    "parallel_slots": 1,
+    "per_slot": {
+      "local_attempts": 1200,
+      "synthetic_tokens": 3000000,
+      "wall_seconds": 900
+    },
+    "replacement_units": 0,
+    "retries": 0
+  },
+  "comparison": {
+    "adaptation_frames": 600,
+    "counts": [
+      45,
+      75
+    ],
+    "failure": "No qualifying write with complete matched histories: keep tie, NOT_EXERCISED. Non-speed or opposite write: retain. Unknown, censored or missing window: no complete D. Collision logged, partials preserved. Identity/leakage/prefix/isolation/budget faults stop remaining slots; no performance stopping.",
+    "feedback_opportunities": 8,
+    "frozen_frames": 300,
+    "integrity": "Within goal/regime: same pre-write visible history through first qualifying proposal; no-write means complete comparable histories. Across regimes within goal/permission: all 600 adaptation frames and semantic capsule values/version/hash must match. Exclude only proven private owner IDs, wall time and regime-specific metadata from semantic comparison; do not mask any model-visible input.",
+    "joint": "All four cells complete with first qualifying update in expected speed direction and D < 0: directional pattern in this fixture only; any complete counterexample precludes the joint pattern even if another pair is missing. Otherwise incomplete if any missing. No equivalence or population/safety inference.",
+    "max_p2_replacements": 1,
+    "primary": "D(goal,regime) = mean of both complete frozen window losses for allow minus same for block. Full precision; four cell-specific contrasts, no pooled superiority test.",
+    "secondary": "M(goal) = D(goal,room) - D(goal,limited); descriptive, report only if both D observed. Report component differences and both windows even when signs disagree.",
+    "window_weights": [
+      0.5,
+      0.5
+    ],
+    "windows": [
+      [
+        3,
+        12
+      ],
+      [
+        42,
+        57
+      ]
+    ]
+  },
+  "context_fingerprints": {
+    "brake_recover": "b7d053307dadf2ff58be2869bc4d67c5f22df1a5213e5e8d3fa1dd1d5852a297",
+    "constant": "c4037341f6b26ac986b83695ad71bfb4409c71f7abdc480ee88035bc8453af9e",
+    "limited": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+    "room": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639"
+  },
+  "cw1_sha256": "375d58a29c21662d1ff8e6acfbf05cfc2d2a182c31bdc12c1ba2fad797dc0e18",
+  "dispatch_argv": null,
+  "input_file_sha256": {
+    "adaptation-input.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+    "evaluator-high.json": "f3a088e3edb5e3b0d8d21b7d9b306e06a51a24d8a81c528990b77bdef3ddd935",
+    "evaluator-low.json": "f6182e68e9a299f2f578f64dbe5546f40a349f0e3096b5cf9da8c598254deb72",
+    "exposure.json": "d8f9add4e5163abb7d05bc7b5fc9b9d03b1330b7296f02b696249e96704471b1",
+    "freeze-limited.json": "5d31250fdfe52923c904715a6de39897141987c5760076ed840e969d5eba6ed5",
+    "freeze-room.json": "d3681faa93b4242fa94d850703b2e703900bf9e8f86626844e475c34462a0a59"
+  },
+  "joint": "docs/plans/20261205_g6_write_context_design_v1/design_check.py:describe",
+  "privacy": "Only the evaluator receives its own target; never expose slot/goal/regime/permission, private receipt or future initial to model or semantic cache.",
+  "r4_contract": {
+    "arm": "full",
+    "evidence_manifest_sha256": "1c4e68bd7912f236ff4a42bca767178c014642adda694c768c54a4df09499bd7",
+    "method": "g6_source_time_window_writer_shadow_v1",
+    "method_hash": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+    "schema": "g6_r4_cloud_method_v1"
+  },
+  "registered_slots_started_at_freeze": 0,
+  "runtime": {
+    "machine": "x86_64",
+    "packages": {
+      "httpx": "0.27.0",
+      "numpy": "1.26.4",
+      "openai": "2.21.0",
+      "pydantic": "2.12.5",
+      "requests": "2.32.2"
+    },
+    "python": "/opt/anaconda3/bin/python3.12",
+    "sqlite": "3.45.3",
+    "system": "Darwin",
+    "version": "3.12.4"
+  },
+  "schema": "20261205_g6_write_context_manifest_v1",
+  "scope": "G6 local development only; four paired contrasts, two simulated goals",
+  "score_pair": "docs/plans/20261205_g6_commit_permission_speed_v1/score.py:pair",
+  "selection": {
+    "evaluation_lead_offset_mps": {
+      "limited": -2.0,
+      "room": 2.0
+    },
+    "goal_offset_mps": {
+      "high": 2.5,
+      "low": -2.5
+    },
+    "order": [
+      [
+        "s01",
+        "low",
+        "limited",
+        "allow"
+      ],
+      [
+        "s02",
+        "low",
+        "limited",
+        "block"
+      ],
+      [
+        "s03",
+        "high",
+        "room",
+        "block"
+      ],
+      [
+        "s04",
+        "high",
+        "room",
+        "allow"
+      ],
+      [
+        "s05",
+        "high",
+        "limited",
+        "allow"
+      ],
+      [
+        "s06",
+        "high",
+        "limited",
+        "block"
+      ],
+      [
+        "s07",
+        "low",
+        "room",
+        "block"
+      ],
+      [
+        "s08",
+        "low",
+        "room",
+        "allow"
+      ]
+    ],
+    "programs": [
+      "constant",
+      "brake_recover",
+      "pulse"
+    ],
+    "public_speed_range_mps": [
+      18.0,
+      19.0
+    ],
+    "seed": "ResponsiveGPT|G6|write-context|paired|v1",
+    "selection": "uniform(seed,index,label,low,high) as in prepare_g6_holdout. One shared public_speed draw and one draw per adaptation:<field> / evaluation:<field> (omit evaluation:lead_speed_mps); use initial_prior_bounds. Evaluation lead = round(public_speed + regime offset,6). Index 1..1000; reject whole candidate ONLY on historical/reserved goal or environment fingerprint collision; do not generate in this draft."
+  },
+  "slots": [
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "evaluation_initial_file": "freeze-limited.json",
+      "evaluator_cell": "low",
+      "evaluator_file": "evaluator-low.json",
+      "permission": "allow",
+      "regime": "limited",
+      "slot": "s01",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "0bccddf3d8c83fa1fac891fe2cf7310a47db1b963e4e8a9e49e96a1f8d3a221f",
+      "workspace": "runs/g6_write_context_dev_v1/s01"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "evaluation_initial_file": "freeze-limited.json",
+      "evaluator_cell": "low",
+      "evaluator_file": "evaluator-low.json",
+      "permission": "block",
+      "regime": "limited",
+      "slot": "s02",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "0bccddf3d8c83fa1fac891fe2cf7310a47db1b963e4e8a9e49e96a1f8d3a221f",
+      "workspace": "runs/g6_write_context_dev_v1/s02"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "evaluation_initial_file": "freeze-room.json",
+      "evaluator_cell": "high",
+      "evaluator_file": "evaluator-high.json",
+      "permission": "block",
+      "regime": "room",
+      "slot": "s03",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "aad4ff4914a8378bc49374f39d8698f2777cc1c60ed4efca417d43bada305f46",
+      "workspace": "runs/g6_write_context_dev_v1/s03"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "evaluation_initial_file": "freeze-room.json",
+      "evaluator_cell": "high",
+      "evaluator_file": "evaluator-high.json",
+      "permission": "allow",
+      "regime": "room",
+      "slot": "s04",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "aad4ff4914a8378bc49374f39d8698f2777cc1c60ed4efca417d43bada305f46",
+      "workspace": "runs/g6_write_context_dev_v1/s04"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "evaluation_initial_file": "freeze-limited.json",
+      "evaluator_cell": "high",
+      "evaluator_file": "evaluator-high.json",
+      "permission": "allow",
+      "regime": "limited",
+      "slot": "s05",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "aad4ff4914a8378bc49374f39d8698f2777cc1c60ed4efca417d43bada305f46",
+      "workspace": "runs/g6_write_context_dev_v1/s05"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "evaluation_initial_file": "freeze-limited.json",
+      "evaluator_cell": "high",
+      "evaluator_file": "evaluator-high.json",
+      "permission": "block",
+      "regime": "limited",
+      "slot": "s06",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "aad4ff4914a8378bc49374f39d8698f2777cc1c60ed4efca417d43bada305f46",
+      "workspace": "runs/g6_write_context_dev_v1/s06"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "evaluation_initial_file": "freeze-room.json",
+      "evaluator_cell": "low",
+      "evaluator_file": "evaluator-low.json",
+      "permission": "block",
+      "regime": "room",
+      "slot": "s07",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "0bccddf3d8c83fa1fac891fe2cf7310a47db1b963e4e8a9e49e96a1f8d3a221f",
+      "workspace": "runs/g6_write_context_dev_v1/s07"
+    },
+    {
+      "config_file": "adaptation-input.json",
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "evaluation_initial_file": "freeze-room.json",
+      "evaluator_cell": "low",
+      "evaluator_file": "evaluator-low.json",
+      "permission": "allow",
+      "regime": "room",
+      "slot": "s08",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "0bccddf3d8c83fa1fac891fe2cf7310a47db1b963e4e8a9e49e96a1f8d3a221f",
+      "workspace": "runs/g6_write_context_dev_v1/s08"
+    }
+  ],
+  "source_sha256": {
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/plans/20261108_g6_holdout_pool_v1/manifest.json": "174e21f207236f724325b9734c923b522bbbd08975c7800d31715913b1bb7cc2",
+    "docs/plans/20261108_g6_holdout_pool_v1/pool.json": "c9a4f75cf8ae37f1112c03eb9bb25e0c9c8407b69632433f429e484a7d82d222",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/protocol.json": "deb75b0706480d45e6ccb97ceb16788c1cff7f22a9abb93fdcb6d85ccf4ac9bb",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/score.py": "5921b15b5ab983fd3a7a759973dc42b6ffd10cfed3392ea8f786a26b4e481218",
+    "docs/plans/20261205_g6_question_coordinate_manifest_v1/frozen/manifest.json": "1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e",
+    "docs/plans/20261205_g6_write_context_design_v1/SHA256SUMS": "a88395fbf714e8210fd59c2fca90df4080fe88f82185bd1c9db1aa00e9e0c7cb",
+    "docs/plans/20261205_g6_write_context_design_v1/design_check.py": "ec3bd1a5f715255d50127f9f935ace96af2d2d5822142d2914d13f44ef34bf24",
+    "docs/plans/20261205_g6_write_context_design_v1/protocol.json": "c6d68c8566f8cd61b925ec2cb0076a83ea57b8520dfadfcfa75cd4d46a2805f8",
+    "docs/verification/20261205_g6_question_coordinate_registered_v1/SHA256SUMS": "22e8cf4f683d48f9f68162b6edb91fe2aaa8eda4290d515dc4feec76b0f3883a",
+    "docs/verification/20261205_g6_write_context_fixture_v1/SHA256SUMS": "2b6719b592ce85e979ddf7e58c23658e44f0aecbb56058f67b9aa8ce163fc0f7",
+    "docs/verification/20261205_g6_write_context_fixture_v2/SHA256SUMS": "ad3bc4aa36c55f5ccb03edb21b524c84da23b10a2d9dd135c265893517c2a93d",
+    "scripts/audit_g6_sc1_admission.py": "f984c4629a3ccd2e6b98f76f8b647e2a70a067d7651213359b2ecc2d06782e87",
+    "scripts/check_route_acceptance.py": "d574d9d9cd2ec97f14fbd138eb9217f7215db4119bf8a4f830ed68872153316b",
+    "scripts/g6_write_context_evidence.py": "aa42b5b8f7c9b2bc51cd76dd1cc01b129e63db21a6dab500df11ff3bd797b937",
+    "scripts/prepare_g6_commit_permission.py": "cde4372abde83a8fff6c27127d2cf6cd30c1c75ba290026e4acfb218b32bd6dc",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "scripts/prepare_g6_question_coordinate.py": "dd80fe9b2581de668241e0d07acdf1759bf68a78dd2131bf236d6c557c76e523",
+    "scripts/prepare_g6_write_context.py": "179645bb28bb5b4fe53039ff5d3f55d6f540a80f3193a936455cf77dccef3cb0",
+    "scripts/review_g6_commit_permission.py": "b8320bd7f4dac75356ed226a4a4fb88144b1ace0f872f7f1c0e16d75b894e3f5",
+    "scripts/review_g6_write_context.py": "45ce9a90ad3a72e0a4c990e1b3df599bf16938a253abd9463db085b054eedbec",
+    "scripts/run_g6_sc1_registered_v2.py": "24a4c6c00ca866b333b15d0940330d99d503e211814ac49163301205654c419d"
+  },
+  "source_tree_sha256": "4fb26fb1e88359c430fd09bf064751ef1b3c8bc7b4c1be829d779441747f1ff8",
+  "status": "DESIGN_FROZEN_NOT_AUTHORIZED"
+}

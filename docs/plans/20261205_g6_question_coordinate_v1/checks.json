@@ -1,0 +1,8 @@
+{
+  "scope": "Synthetic design fixtures, no runner; zero registered slots or inference calls",
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. /opt/anaconda3/bin/python3.12 -B docs/plans/20261205_g6_question_coordinate_v1/test_contrast.py -v",
+  "exit_code": 0,
+  "output": "test_off_coordinate_receipt_still_requires_binding (__main__.ContractTests.test_off_coordinate_receipt_still_requires_binding) ... ok\ntest_opportunity_is_not_created (__main__.ContractTests.test_opportunity_is_not_created) ... ok\ntest_same_coordinate_preserves_native_gate_for_both_arms (__main__.ContractTests.test_same_coordinate_preserves_native_gate_for_both_arms) ... ok\ntest_same_slot_different_question_not_a_new_candidate (__main__.ContractTests.test_same_slot_different_question_not_a_new_candidate) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n",
+  "environment_note": "Initial system python3 invocation stopped at import (str | None unsupported). No fixture ran. Used the project Python 3.12 interpreter for verification.",
+  "review": "Design contract PASS. End-to-end receipt delivery, prefix equality, real writer enforcement and frozen behavior not yet verified. No scientific result."
+}

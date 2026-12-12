@@ -1,0 +1,19 @@
+{
+  "id": "dev05_short_headway_frozen_factorial_v1",
+  "scope": "Post-hoc explanation of the already exposed synthetic short-headway setting, not a new research unit or method. No adaptation, queries, network, cloud or protected targets.",
+  "target": {"following_margin_s":1.6,"progress_speed_mps":20.0,"comfort_jerk_mps3":1.5},
+  "cells": {"00":[2.0,21.5],"10":[1.9,21.5],"01":[2.0,21.0],"11":[1.9,21.0]},
+  "coordinates": ["following_margin_s","progress_speed_mps"],
+  "fixed": {"comfort_jerk_mps3":1.5,"profile_version":3,"user":"public-schedule-fixture","bias":0},
+  "environments": {"free":[20,80],"following":[17,30]},
+  "scoring": "Original native G6 qualified windows [3,12), [42,57) in executed local seconds (45/75 frames). 300 frames per constant-lead environment, source frames 600..899 inclusive, episode:2. Equal windows and equal environments, not frame-weighted. Keep all three original loss components and physical observables. Lower loss is better.",
+  "contrasts": "00 is the pure-P1 endpoint; 11 the single-P2 endpoint. Report both simple headway effects (10-00,11-01), both speed effects (01-00,11-10), interaction I=11-10-01+00, joint=11-00. Exact decomposition joint=(10-00)+(01-00)+I. Also report order-averaged headway and speed contributions, half the sum of each pair of simple effects; they sum to joint (do not add I again). Repeat for each environment, each environment/window, and three weighted component losses. Opposing effects or near-zero/mixed effects are valid.",
+  "interpretation": "Report signed values, including any sign changes by window. 1e-9 is numerical tolerance, not a scientific effect threshold. Do not infer feedback learning efficacy, independent significance, formal safety, real driver intentions, or that a profile setting equals achieved behavior.",
+  "validity": "Replay 00 and 11 first. Require exact original physical rows and native score records from BOTH prior orders, not only matching means. They are duplicate references, not independent trajectories. Only on match proceed to 10 and 01. Require every cell and environment, full ordered frame grids, unchanged profile, complete qualified two-window score, feasible and valid risk, no collision/hard violation. Failure or missing data => inconclusive; never change target, windows, weights or condition membership. Verify separately from saved speed/gap/jerk and repeat in a fresh directory. Network disabled.",
+  "source_sha256": {
+    "20261212_g6_dev05_schedule_pair_v1/run.py": "af86df7ad9b85166a17b631be74636cbc1d20fc6eef77e76fe27bb576bc640b8",
+    "20261212_g6_dev05_single_query_v1/output/summary.json": "40cfe14be9104b2a2f6ff0959b0f1e4843175159007f2c577f6091460a49b965",
+    "20261212_g6_dev05_single_query_v1/output/runs.json": "8f4eb260dac41416944c4f1bc70ba52d8dd4f571b46e22710fa497200e9739d0",
+    "20261212_g6_dev05_single_query_v1/output/frames.csv": "ea3d53e9ee2d70ceebbf39036cc411eca0b698b49c3d0cbd0d85f4aae6e628eb"
+  }
+}

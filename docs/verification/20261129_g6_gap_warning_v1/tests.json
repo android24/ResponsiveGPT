@@ -1,0 +1,6 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests G6_PROBE_ARCHIVE='/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' /opt/anaconda3/bin/python -m unittest -v test_g6_gap_warning test_g6_dimension_query test_g6_speed_opportunities test_remediation_feedback_lifecycle",
+  "exit_code": 0,
+  "summary": "Ran 25 tests in 2.392s\n\nOK",
+  "checks": "Future/held/receipt mutation; post-hoc label modification; persistence before failed join; factual drift, abstention, bounds and context weights."
+}

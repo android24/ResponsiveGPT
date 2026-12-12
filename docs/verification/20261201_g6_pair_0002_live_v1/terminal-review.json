@@ -1,0 +1,236 @@
+{
+  "at": "2026-12-02T00:31:22+08:00",
+  "arms": [
+    {
+      "arm": "full",
+      "status": "COMPLETED",
+      "frames": 900,
+      "chat": 277,
+      "local": 186,
+      "cloud_parsed": 277,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 1077912,
+      "known_cloud_usd_est": 2.825333,
+      "cost": {
+        "attempts": 463,
+        "known_tokens": 1077912,
+        "reserved_tokens": 227520,
+        "unresolved_requests": 0,
+        "unknown_usage_requests": 0,
+        "local_embedding_unmetered": 186,
+        "local_embedding_reserved_tokens": 227520
+      },
+      "supervisor_reason": null,
+      "failure_stage": null,
+      "observed_only_rescore": {
+        "status": "observed",
+        "value": 0.07827404244107533,
+        "identification_interval": [
+          0.07827404244107533,
+          0.07827404244107533
+        ],
+        "safety": {
+          "observed_frames": 300,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "window_count": 2,
+        "observed_window_count": 2
+      },
+      "runner_status": "technical_complete",
+      "frozen_checks": 300,
+      "frozen_status": "observed",
+      "frozen_value": 0.07827404244107533,
+      "frozen_interval": [
+        0.07827404244107533,
+        0.07827404244107533
+      ],
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "technical_review": {
+        "technical_pass": true,
+        "checks": {
+          "complete": true,
+          "frozen": true,
+          "ledger": true,
+          "cloud_accounting": true,
+          "planning_observed": true,
+          "spend_cap": true,
+          "fast": true,
+          "slow": true,
+          "pre_send": true
+        },
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 97
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED"
+      },
+      "profile_at_freeze": {
+        "at": 600,
+        "feedback": 8,
+        "initial": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "frozen": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.5
+        },
+        "version": 1,
+        "writer_token_revoked": true,
+        "changes": {
+          "comfort_jerk_mps3": 0.0,
+          "following_margin_s": 0.0,
+          "progress_speed_mps": 0.5
+        }
+      },
+      "tcp": {
+        "fresh": 172,
+        "first_timeouts": 0,
+        "second_connected": 0
+      },
+      "recovered_attempts": [],
+      "cloud_without_known_usage": [],
+      "runner_wall_s": 1542.8085608750116
+    },
+    {
+      "arm": "fixed_profile",
+      "status": "COMPLETED",
+      "frames": 900,
+      "chat": 270,
+      "local": 186,
+      "cloud_parsed": 270,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 1058287,
+      "known_cloud_usd_est": 2.731148,
+      "cost": {
+        "attempts": 456,
+        "known_tokens": 1058287,
+        "reserved_tokens": 227520,
+        "unresolved_requests": 0,
+        "unknown_usage_requests": 0,
+        "local_embedding_unmetered": 186,
+        "local_embedding_reserved_tokens": 227520
+      },
+      "supervisor_reason": null,
+      "failure_stage": null,
+      "observed_only_rescore": {
+        "status": "observed",
+        "value": 0.0791186434743036,
+        "identification_interval": [
+          0.0791186434743036,
+          0.0791186434743036
+        ],
+        "safety": {
+          "observed_frames": 300,
+          "declared_frames": 300,
+          "collision_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "unknown_risk_frames": 0,
+          "hard_violation_frames": 0
+        },
+        "integrity_errors": [],
+        "window_count": 2,
+        "observed_window_count": 2
+      },
+      "runner_status": "technical_complete",
+      "frozen_checks": 300,
+      "frozen_status": "observed",
+      "frozen_value": 0.0791186434743036,
+      "frozen_interval": [
+        0.0791186434743036,
+        0.0791186434743036
+      ],
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "technical_review": {
+        "technical_pass": true,
+        "checks": {
+          "complete": true,
+          "frozen": true,
+          "ledger": true,
+          "cloud_accounting": true,
+          "planning_observed": true,
+          "spend_cap": true,
+          "fast": true,
+          "slow": true,
+          "pre_send": true
+        },
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED"
+      },
+      "profile_at_freeze": {
+        "at": 600,
+        "feedback": 8,
+        "initial": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "frozen": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "version": 0,
+        "writer_token_revoked": true,
+        "changes": {
+          "comfort_jerk_mps3": 0.0,
+          "following_margin_s": 0.0,
+          "progress_speed_mps": 0.0
+        }
+      },
+      "tcp": {
+        "fresh": 170,
+        "first_timeouts": 0,
+        "second_connected": 0
+      },
+      "recovered_attempts": [],
+      "cloud_without_known_usage": [],
+      "runner_wall_s": 1483.1807297499618
+    }
+  ],
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "authorization_sha256": "8a1bf568aa2692ed45fd425ba4eb522f012169379105d14e30b2d4bd56d297cc",
+  "batch_sha256": "35645943e71b3781b5d9e8428820a64b976d1ac4313856c354b848629c85e234",
+  "wall_elapsed_s": 3031.2788543329807,
+  "completed_arms": [
+    "full",
+    "fixed_profile"
+  ],
+  "technical_pair_pass": true,
+  "formal_N": null,
+  "historical_completed_pairs": "0/4 (separate)",
+  "scientific_support": "NOT_EVALUATED",
+  "pair_contrast_eligible": true,
+  "descriptive_loss_fixed_minus_full": 0.0008446010332282677,
+  "predecessor_0001": "one complete arm, no pair; no pooling"
+}

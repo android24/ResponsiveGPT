@@ -1,0 +1,18 @@
+{
+  "dispatchable": false,
+  "error": "MoneyHold",
+  "failed_at": "permissions",
+  "identity_hash": "8272ca385a338ccf7590a82a37b74f6b18a413ef2efcc07321ab5c7416295d82",
+  "identity_receipt": {
+    "dispatchable": false,
+    "run_id": "ab4ceaae45b84616b1cff407e7d4860f",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "statement_sha256": "20cce34d0b7af67dfbbee6c76c31dc7cef3eb6df61f6b8f68708f2b0fbdb6145",
+    "status": "IDENTITY_MATCHED_NO_DISPATCH"
+  },
+  "ports": {},
+  "run_id": "ab4ceaae45b84616b1cff407e7d4860f",
+  "scope": "DISCLOSED_PORT_CHECK_ONLY",
+  "status": "STOP_NO_DISPATCH",
+  "supervisor_pid": 26679
+}

@@ -1,0 +1,14 @@
+{
+  "review":"STATIC_BRANCH_OBSTRUCTION_NOT_SCIENTIFIC_RESULT",
+  "commands":[
+    ["python3 scripts/check_route_acceptance.py","exit 0: G6 IN_PROGRESS, G7 NOT_STARTED"],
+    ["python3 scripts/check_route_acceptance.py --before G6","exit 0: dependencies and registry PASS"],
+    ["shasum -a 256 -c docs/plans/20261205_g6_conflict_menu_feasibility_v1/SHA256SUMS","exit 0: seven parent files unchanged"],
+    ["python3 -B docs/plans/20261205_g6_conflict_menu_feasibility_v1/design_check.py","exit 0: parent one-step speed upper bound 6/25"],
+    ["python3 -B docs/plans/20261205_g6_active_headway_review_v1/proof_check.py","exit 0: prefix span 6/5, lambda lower bound 31/250, prefix speed coefficient 1/25, rounding-only speed bound 4651/387500000000000"],
+    ["python3 -B -m unittest discover -s docs/plans/20261205_g6_active_headway_review_v1 -p test_proof.py -v","exit 0: 6 static tests"]
+  ],
+  "limits":"Rational identities on coefficients, no physical state or trajectory sampled. The per-step interval is an outer path family, not a tight reachable set for a fixed observed leader velocity. The obstruction excludes one uniform affine regime, not all native piecewise behavior. The explicit rounding bound is not an IEEE implementation certificate.",
+  "dispatch":null,
+  "scientific_results":null
+}

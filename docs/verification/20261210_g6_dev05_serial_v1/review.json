@@ -1,0 +1,64 @@
+{
+  "scope": "G6 DEV-05 v2 supervisor engineering only. Two synthetic units, ephemeral signing keys, synthetic HTTP and local embedding peers. Host power and readiness substituted, no live credentials or prospective target files used.",
+  "result": "PASS_OFFLINE_SERIAL_AND_FIRST_STOP_ONLY",
+  "entry": "responsivegpt.interface.g6_dev05_batch.run_with_owner",
+  "release": {
+    "manifest_code_sha256": "2e162b1767baf5bef04c56868652c330b7011d24d7f7aa01569abaa2b4c8e3cd",
+    "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+    "public_draw_receipt_sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e"
+  },
+  "commands": [
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_batch.py tests/test_g6_dev05_batch_stop.py tests/test_g6_dev05_live.py --junitxml=docs/verification/20261210_g6_dev05_serial_v1/serial-final.xml",
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 /opt/anaconda3/bin/python -B -m pytest -q -p no:cacheprovider --tb=short -o junit_family=xunit1 tests/test_g6_dev05_batch_clock.py --junitxml=docs/verification/20261210_g6_dev05_serial_v1/clock.xml",
+    "python3 scripts/check_route_acceptance.py",
+    "python3 scripts/check_route_acceptance.py --before G6",
+    "git diff --check"
+  ],
+  "final_tests": {
+    "integration_stops_and_admission": 19,
+    "scheduling_only": 6,
+    "failed": 0
+  },
+  "fixture": {
+    "status": "COMPLETED",
+    "elapsed_s": 333.03988608397776,
+    "slots": 10,
+    "ordered_roster": [
+      "dev05-offline-20261206-01__fixed_profile",
+      "dev05-offline-20261206-01__full_history_direct",
+      "dev05-offline-20261206-01__transparent_update",
+      "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "dev05-offline-20261206-01__full",
+      "dev05-offline-20261206-02__fixed_profile",
+      "dev05-offline-20261206-02__full_history_direct",
+      "dev05-offline-20261206-02__transparent_update",
+      "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "dev05-offline-20261206-02__full"
+    ],
+    "frames": 9000,
+    "frozen": 3000,
+    "technical_checks_per_slot": 9,
+    "technical_pass_count": 10,
+    "chat_requests": 2731,
+    "all_attempts": 4591,
+    "simulated_chat_tokens": 27310,
+    "local_tokens": 1860,
+    "unsettled": 0,
+    "simulated_fast": 1800,
+    "simulated_slow": 931
+  },
+  "failures": "Separate injected runs: deadline, evaluator process death and one-unit accounting tamper stopped slot 1, preserving 9 unstarted. Lost response stopped slot 2 with 1 unresolved, 14745 synthetic cloud tokens reserved, 8 unstarted, replay refused. Wrong key, authority scope, roster, prior hold, expiry and altered release refused before readiness. Timing checks use simulated clocks only.",
+  "review": "Intermediate serial-1.xml and stops-1.xml preceded token breakdown. Per-slot mock chat counts and overall token counts matched on replay. No repeated run counted as independent evidence. 0 live slots, 0 external model calls, 0 actual spend, 0 new research pairs. DEV-05 HOLD. No scientific result or authorization.",
+  "sha256": {
+    "src/responsivegpt/interface/g6_dev05_batch.py": "b4a4281ee2662adb88f0d2f2cd9c5e1f5a535524f4777fb9d92c9b05ebe456f4",
+    "tests/test_g6_dev05_batch.py": "e267d862ffa2a6d6a689767c90fb4f1694a0cb13d3e1c8b6131351b65c73463f",
+    "tests/test_g6_dev05_batch_clock.py": "209789726f421342680775b467b4e3fdd969fe8aaab3add0e9585de41b837ff6",
+    "tests/test_g6_dev05_batch_stop.py": "06bccc3f5bc95bd8bc69d92f05f12b20c1cdb2963902dc4ad1a465d86622c155",
+    "tests/test_g6_dev05_live.py": "6a147e38a5325ea5b93fa145700b57a1d59441cd207741da33cc7fc26ad48431",
+    "docs/verification/20261210_g6_dev05_serial_v1/fixture-status.json": "aa5c9beb16a672e4505d01fc027d32315d433087c7169778846710772b1dc5f4",
+    "docs/verification/20261210_g6_dev05_serial_v1/serial-final.xml": "8e2f764093fcd7d94b5542dcd4751b18ed48e3984c113d43574f01013b05aa77",
+    "docs/verification/20261210_g6_dev05_serial_v1/clock.xml": "e633ff624fb3c4ee542a31bceee75c6b531df9cafeb1ff79e4d4a5f7eb5247e2",
+    "docs/verification/20261210_g6_dev05_serial_v1/serial-1.xml": "10533bc53726e08b2174142844baf09fd4e9c0d2157b70337669a93aeac90de4",
+    "docs/verification/20261210_g6_dev05_serial_v1/stops-1.xml": "c939a31072610fb55e688df82ce3791999ffc02efef593b13a0daa920a78692a"
+  }
+}

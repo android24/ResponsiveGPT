@@ -1,0 +1,15 @@
+{
+  "scope": "offline G6 diagnostic only; no stage promotion",
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "parent_manifest_sha256": "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2",
+  "files": {
+    "audit.py": "4508ee61c6be24d3cfadf686331fc754213507a3991b2ce6056586268d53b704",
+    "test_audit.py": "89bdb45d8ffb32afb09441e178582ffb65a3fa2ccc82114e90c6939e14cd4461",
+    "seal.py": "2a765028fde9573586fba57dd7b6000128a53877ff6b4490a7369ef2e39682b1",
+    "analysis.json": "b7a0683fe8bea526aeb34976576d75bcdc391112b20a1ff66ae87e605153ed88",
+    "controls.csv": "0d70f9c04f83e864941045806b01362de46c253c1ad9bae6e3798eec71d4683b",
+    "README.md": "3f639ccab874ca33b7c80e253098eda38286ce9b62560cd16479a17de0a7191b",
+    "results.html": "256b7f41bc0c7a2dc233e37037c760fd8abdcb2300eb8066a148b6cb7b5dabbd"
+  },
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e"
+}

@@ -1,0 +1,148 @@
+{
+  "budget": {
+    "adaptation_frames_per_slot": 600,
+    "cloud_calls": 0,
+    "feedback_opportunities_per_slot": 8,
+    "frozen_frames_per_slot": 300,
+    "frozen_score_only_slots": 4,
+    "local_attempts_per_slot": 1200,
+    "p2_replaces_at_most": 1,
+    "paid_tokens": 0,
+    "parallel_slots": 1,
+    "replacement_units": 0,
+    "retries": 0,
+    "supervisor_wall_seconds_batch": 3600,
+    "supervisor_wall_seconds_per_slot": 900,
+    "synthetic_tokens_per_slot": 3000000
+  },
+  "code_entry": "scripts.g6_question_coordinate_fixture.QuestionStudy",
+  "condition": "at most one P2 replaces P1; never add a question",
+  "dispatch_argv": null,
+  "identity": "stable slot and exclusive workspace; bind native run UUID at first open, no resume",
+  "input_file_sha256": {
+    "evaluator-inputs.json": "1b41c9613b8d03469bd45bb2a1727bebc856a129b4cac62d1b425b890c5641aa",
+    "exposure.json": "d339e6f1d4ed4362e4d1629918e45b7a46495a6ddd4f07d96fdb386a8dde8cfb",
+    "public-input.json": "664f02eb81697559c2f1b417c91996cd8a6702f7a0238c6ad1a42dc2e8294169"
+  },
+  "phase_contexts": {
+    "brake_recover": "35582b11c11a3822ece348e41e92ec60faedfb5c38abdc7980288119138876bd",
+    "constant": "21990d835b0f1a809179d74842b6343ae5ce06dadc13fa6811f85363b5299151",
+    "pulse": "ee658a077067b71c85d432328d8847a5dab96b777c7c4470007c132245e96ba9"
+  },
+  "question_slots": [
+    0,
+    60,
+    120,
+    180,
+    300,
+    360,
+    420,
+    480
+  ],
+  "registered_slots_started_at_freeze": 0,
+  "results": {
+    "integrity": "Match pre-question histories; verify the full comparable trace if questions coincide or are absent. Preserve nonactivation, nulls, adverse effects and missingness; no performance-based stop or replacement. No formal inference.",
+    "joint": "Both complete, speed I >= native I for both goals and strictly greater for at least one; otherwise not met. Missing pair: incomplete.",
+    "primary": "Valid, delivered and independently verified nonzero speed P2 before freeze: I=1. Complete nonactivation, other coordinate, neutral or no eligible opportunity: I=0 with reason. Missing is not zero; invalid binding is failure.",
+    "secondary": "Report permission, actual writes, versions and safety separately. Frozen loss D=speed-native, two original equal-weight windows (45,75 frames); missing is not zero."
+  },
+  "runtime": {
+    "machine": "x86_64",
+    "packages": {
+      "httpx": "0.27.0",
+      "numpy": "1.26.4",
+      "openai": "2.21.0",
+      "pydantic": "2.12.5",
+      "requests": "2.32.2"
+    },
+    "python": "/opt/anaconda3/bin/python3.12",
+    "sqlite": "3.45.3",
+    "system": "Darwin",
+    "version": "3.12.4"
+  },
+  "schema": "g6_question_coordinate_manifest_v1",
+  "scope": "offline G6 development; two simulated goals sharing public inputs, not four independent users",
+  "selection": {
+    "algorithm": "SHA256 uniform from prepare_g6_holdout.uniform; first pair with no goal or program/initial fingerprint collision. Reject the entire pair on any collision. No simulation, feasibility test, sign test, or outcome filtering.",
+    "first_index": 1,
+    "initial_bounds": "sealed prior coordinate envelope; independently generate adaptation and evaluation initial values by labeled draws",
+    "max_index": 1000,
+    "public_and_evaluator_headway_s": 2.0,
+    "public_and_evaluator_jerk_mps3": 1.5,
+    "public_speed_range_mps": [
+      17.5,
+      22.5
+    ],
+    "seed": "ResponsiveGPT|G6|question-coordinate|v1",
+    "speed_offset_basis": "same half separation as the earlier SC1 speed contrast; not an efficacy threshold",
+    "speed_offset_mps": 2.5
+  },
+  "slots": [
+    {
+      "evaluator_cell": "c01",
+      "public_input_hash": "d50ec297361e25323c388d01948194305ca875f48d6bcbf90ca4156d69414613",
+      "question_arm": "native",
+      "slot": "s01",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "041ea85884c3537c90059e6113926d628162c0825634adaece61711fb580a4e1",
+      "workspace": "runs/g6_question_coordinate_dev_v1/s01"
+    },
+    {
+      "evaluator_cell": "c01",
+      "public_input_hash": "d50ec297361e25323c388d01948194305ca875f48d6bcbf90ca4156d69414613",
+      "question_arm": "speed",
+      "slot": "s02",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "041ea85884c3537c90059e6113926d628162c0825634adaece61711fb580a4e1",
+      "workspace": "runs/g6_question_coordinate_dev_v1/s02"
+    },
+    {
+      "evaluator_cell": "c02",
+      "public_input_hash": "d50ec297361e25323c388d01948194305ca875f48d6bcbf90ca4156d69414613",
+      "question_arm": "speed",
+      "slot": "s03",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "322c62b0bd498b6f049fd7c3b0690ad512bfbf1cba06d628ee7109e923e0fcc4",
+      "workspace": "runs/g6_question_coordinate_dev_v1/s03"
+    },
+    {
+      "evaluator_cell": "c02",
+      "public_input_hash": "d50ec297361e25323c388d01948194305ca875f48d6bcbf90ca4156d69414613",
+      "question_arm": "native",
+      "slot": "s04",
+      "status_at_freeze": "NOT_STARTED",
+      "target_fingerprint": "322c62b0bd498b6f049fd7c3b0690ad512bfbf1cba06d628ee7109e923e0fcc4",
+      "workspace": "runs/g6_question_coordinate_dev_v1/s04"
+    }
+  ],
+  "source_sha256": {
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/frozen/manifest.json": "965711ed83796be998c2891a8b14faa72a6fcacd821a3b988167f5e1569f6b31",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/protocol.json": "deb75b0706480d45e6ccb97ceb16788c1cff7f22a9abb93fdcb6d85ccf4ac9bb",
+    "docs/plans/20261205_g6_question_coordinate_v1/README.md": "b00b208e2b7837c1591d0587db851eae308b083dbc5b47613a81d87e2bfb968b",
+    "docs/plans/20261205_g6_question_coordinate_v1/SHA256SUMS": "5c81745b7f13056ed42658c8e60a3a3344cc9410dedc4dd173c2da86a7fdfafa",
+    "docs/plans/20261205_g6_question_coordinate_v1/contrast.py": "564c56c6b98b6759cdcffdb7eb6d44dcd2742e74280b9b56cca38e8f958ae2bd",
+    "docs/verification/20261205_g6_commit_permission_registered_v1/result.json": "4192eb48a6da38f4c1b874b120cfb01c928294f2c696fed5043105a33b4adfa2",
+    "docs/verification/20261205_g6_question_coordinate_fixture_v1/SHA256SUMS": "aeb395b17a67fe595633719564b2256c3921bdb54c11415189f06b9db05d04f9",
+    "scripts/audit_g6_sc1_admission.py": "f984c4629a3ccd2e6b98f76f8b647e2a70a067d7651213359b2ecc2d06782e87",
+    "scripts/check_route_acceptance.py": "d574d9d9cd2ec97f14fbd138eb9217f7215db4119bf8a4f830ed68872153316b",
+    "scripts/g6_question_coordinate_fixture.py": "29f3f449f90085a5964444dfbe0882ab1703744b1d0035803fc9a837e7f19527",
+    "scripts/prepare_g6_commit_permission.py": "cde4372abde83a8fff6c27127d2cf6cd30c1c75ba290026e4acfb218b32bd6dc",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "scripts/prepare_g6_question_coordinate.py": "dd80fe9b2581de668241e0d07acdf1759bf68a78dd2131bf236d6c557c76e523"
+  },
+  "source_tree_sha256": "4fb26fb1e88359c430fd09bf064751ef1b3c8bc7b4c1be829d779441747f1ff8",
+  "status": "DESIGN_FROZEN_NOT_AUTHORIZED",
+  "total_caps": {
+    "cloud_calls": 0,
+    "frames": 3600,
+    "local_attempts": 4800,
+    "paid_tokens": 0,
+    "replacements": 0,
+    "retries": 0,
+    "slots": 4,
+    "synthetic_tokens": 12000000,
+    "wall_seconds": 3600
+  },
+  "write_permission": "allow in both arms; native CW1 only"
+}

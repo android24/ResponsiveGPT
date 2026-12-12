@@ -1,0 +1,28 @@
+{
+  "command": [
+    "/opt/anaconda3/bin/python",
+    "-m",
+    "unittest",
+    "tests.test_g6_planning_rollout",
+    "tests.test_g6_planning_probe",
+    "tests.test_g6_staged.PhaseMetricTests",
+    "tests.test_g6_development_v2.FixedWindowTests"
+  ],
+  "exit_code": 0,
+  "test_output": [
+    "Ran 22 tests in 8.146s",
+    "",
+    "OK"
+  ],
+  "stdout": [
+    "13 states; 3 branches each; 0 model calls",
+    "13 states; 3 branches each; 0 model calls",
+    "prepare: 13 states, 39 planned draws, 0 model calls",
+    "fixture: 13 states, 39 planned draws, 0 model calls",
+    "fixture: 13 states, 39 planned draws, 0 model calls"
+  ],
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:14:12) [Clang 14.0.6 ]",
+  "archive": "/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT",
+  "PYTHONPATH": "src:tests",
+  "PYTHONDONTWRITEBYTECODE": "1"
+}

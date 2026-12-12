@@ -1,0 +1,63 @@
+{
+  "at": "2026-11-29T08:34:49+00:00",
+  "plan_sha256": "9019bac317ab566abb7c5f84cd7ad4e534a18a24eec9315e6168d0db4bd8b79d",
+  "pending": 4,
+  "last_supervisor_elapsed_s": 0.046466583968140185,
+  "rows": [
+    {
+      "slot": "dev-cloud-r4-0002__fixed_profile",
+      "status": "STARTED_WITHOUT_FINAL_STATUS",
+      "frames": 135,
+      "chat": 42,
+      "local": 34,
+      "cloud_parsed": 41,
+      "unknown_usage_cloud_reservation": 18552,
+      "known_cloud_tokens": 143919,
+      "known_cloud_usd_est": 0.386817
+    },
+    {
+      "slot": "dev-cloud-r4-0002__full_history_direct",
+      "status": "NOT_STARTED",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    },
+    {
+      "slot": "dev-cloud-r4-0002__transparent_update",
+      "status": "NOT_STARTED",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    },
+    {
+      "slot": "dev-cloud-r4-0002__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    },
+    {
+      "slot": "dev-cloud-r4-0002__full",
+      "status": "NOT_STARTED",
+      "frames": 0,
+      "chat": 0,
+      "local": 0,
+      "cloud_parsed": 0,
+      "unknown_usage_cloud_reservation": 0,
+      "known_cloud_tokens": 0,
+      "known_cloud_usd_est": 0.0
+    }
+  ]
+}

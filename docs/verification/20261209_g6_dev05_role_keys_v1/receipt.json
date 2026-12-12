@@ -1,0 +1,34 @@
+{
+  "observed_at": "2026-12-09T00:19:51+08:00",
+  "criterion": "DEV-05",
+  "engineering": "PUBLIC_KEYS_MATCH_DISTINCT_ONLY",
+  "command": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -c 'import hashlib,json,os;from pathlib import Path;from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey;from scripts.g6_dev05_production_handoff import deployment_key;from scripts.g6_dev05_issuer_setup import public_bytes\npins={\"authority\":\"0b306b3346778a97d5a9b6b119b715a63766dcc05a4b7e9202d3cccc2c6693e8\",\"enrollment\":\"c03539e51dba7f1583e2cd832599f569fc3c284d7c5d1d08a01baf98d9079896\",\"evaluator\":\"268bfe46bef2ae7d617cb8f883814f7682d8dfd4099a498e0c9f2ea16de4d664\"}\npaths={\"enrollment\":Path(\"/Users/gongfujun/.responsivegpt-dev05-enrollment/enrollment.pub\"),\"evaluator\":Path(\"/Users/gongfujun/.responsivegpt-dev05-evaluator/evaluator.pub\")}\nraw={\"authority\":deployment_key()}\nfor role,p in paths.items():\n if p!=p.resolve(): raise SystemExit(\"redirected input: \"+role)\n raw[role]=public_bytes(p,os.getuid())\nrows={}\nfor role,key in raw.items():\n actual=hashlib.sha256(key).hexdigest()\n if len(key)!=32 or actual!=pins[role] or Ed25519PublicKey.from_public_bytes(key).public_bytes_raw()!=key: raise SystemExit(\"public input mismatch: \"+role)\n rows[role]={\"bytes\":len(key),\"sha256\":actual,\"matches\":True}\nif len(set(raw.values()))!=3: raise SystemExit(\"duplicate role key\")\nprint(json.dumps({\"roles\":rows,\"pairwise_distinct\":True,\"private_keys_accessed\":False,\"signature_proof_checked\":False},indent=2))'",
+  "exit_code": 0,
+  "stdout": {
+    "roles": {
+      "authority": {
+        "bytes": 32,
+        "sha256": "0b306b3346778a97d5a9b6b119b715a63766dcc05a4b7e9202d3cccc2c6693e8",
+        "matches": true
+      },
+      "enrollment": {
+        "bytes": 32,
+        "sha256": "c03539e51dba7f1583e2cd832599f569fc3c284d7c5d1d08a01baf98d9079896",
+        "matches": true
+      },
+      "evaluator": {
+        "bytes": 32,
+        "sha256": "268bfe46bef2ae7d617cb8f883814f7682d8dfd4099a498e0c9f2ea16de4d664",
+        "matches": true
+      }
+    },
+    "pairwise_distinct": true,
+    "private_keys_accessed": false,
+    "signature_proof_checked": false
+  },
+  "result": "HOLD",
+  "scope": "Public bytes and supplied fingerprints only; no proof of private-key possession or OS/process isolation. Not a grant, fee verification, window, or release.",
+  "external_requests": 0,
+  "research_slots_started": 0,
+  "dispatchable": false
+}

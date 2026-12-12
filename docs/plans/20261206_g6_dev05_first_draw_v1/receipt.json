@@ -1,0 +1,30 @@
+{
+  "commitment_sha256": "f1dd073389519407eb2e60c3fc41e00c10c3d92063822f1b637960a27c70f6a8",
+  "complete_new_pairs": 0,
+  "cumulative_contexts": 163,
+  "cumulative_targets": 57,
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "dispatchable": false,
+  "formal_N": null,
+  "indices": [
+    1,
+    2
+  ],
+  "model_calls": 0,
+  "overlap_counts": {
+    "between_contexts": 0,
+    "between_targets": 0,
+    "prior_contexts": 0,
+    "prior_targets": 0,
+    "reserved_contexts": 0,
+    "reserved_targets": 0
+  },
+  "package_sha256": {
+    "exposure-after.json": "d4b5835a48742fa39e8cec7c39f0ef5b791a5deeaa3f568080631c09fbe08dcd",
+    "owner/hidden-targets.json": "736b57301bfa10ded108dffb0c16c8c27f11446f389ec326fa72e0f51ac906eb",
+    "public-inputs.json": "4d0b5d4f7d52d696976e699c3073fe57c8633e0b358d17a221147150475e476b"
+  },
+  "redraws": 0,
+  "slots_executed": 0,
+  "status": "PREPARED_OFFLINE_ONLY"
+}

@@ -1,0 +1,391 @@
+{
+  "answer": {
+    "digest": "8de1df45a24c82b0eafa37be7a7708d32ccd5df8daf39aa1a671a620fb50a8e4",
+    "id": "P2:episode:1:frame:420",
+    "sign": 0,
+    "slot": 420
+  },
+  "p1_at_reservation": 6,
+  "p1_windows": 7,
+  "p1_windows_above_speed_target": 0,
+  "parent_manifest_sha256": "5536c55f03f6e4ca4295a4f2dad1cae0cecc6b1c94a61b75f98640a821647d6c",
+  "profile": {
+    "comfort_jerk_mps3": 1.5,
+    "following_margin_s": 2.0,
+    "progress_speed_mps": 20.88033
+  },
+  "repeated_physical_windows": [
+    [
+      0,
+      300
+    ],
+    [
+      60,
+      360
+    ]
+  ],
+  "request": {
+    "at_s": 75.2,
+    "dimension": "following_margin_s",
+    "evidence": [
+      "P1:episode:0:frame:120",
+      "P1:episode:0:frame:180",
+      "P1:episode:0:frame:60",
+      "P1:episode:1:frame:360"
+    ],
+    "profile_hash": "13f6846a95596044b420a85b72ead581b986a2e484c0c34081fb037aa49a3382",
+    "sign": 1,
+    "slot": 420,
+    "user": "controlled-subject",
+    "version": 0
+  },
+  "scope": "post-hoc read-only low-goal source audit",
+  "slow_tasks": [
+    {
+      "at_s": 15.2,
+      "collected": "held",
+      "contexts": [
+        "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604"
+      ],
+      "eligibility": "insufficient_independent_contexts",
+      "ids": [
+        "P1:episode:0:frame:60"
+      ],
+      "permitted": "hold"
+    },
+    {
+      "at_s": 27.2,
+      "collected": "held",
+      "contexts": [
+        "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604"
+      ],
+      "eligibility": "insufficient_independent_contexts",
+      "ids": [
+        "P1:episode:0:frame:60",
+        "P1:episode:0:frame:120"
+      ],
+      "permitted": "hold"
+    },
+    {
+      "at_s": 39.2,
+      "collected": "held",
+      "contexts": [
+        "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604"
+      ],
+      "eligibility": "insufficient_independent_contexts",
+      "ids": [
+        "P1:episode:0:frame:60",
+        "P1:episode:0:frame:120",
+        "P1:episode:0:frame:180"
+      ],
+      "permitted": "hold"
+    },
+    {
+      "at_s": 75.2,
+      "collected": "held",
+      "contexts": [
+        "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604",
+        "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736"
+      ],
+      "eligibility": "long_term_setting_not_confirmed",
+      "ids": [
+        "P1:episode:0:frame:60",
+        "P1:episode:0:frame:120",
+        "P1:episode:0:frame:180",
+        "P1:episode:1:frame:360"
+      ],
+      "permitted": "hold"
+    },
+    {
+      "at_s": 99.2,
+      "collected": "held",
+      "contexts": [
+        "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736"
+      ],
+      "eligibility": "insufficient_independent_contexts",
+      "ids": [
+        "P1:episode:1:frame:480"
+      ],
+      "permitted": "hold"
+    }
+  ],
+  "speed_feedback_at_reservation": 0,
+  "target_evaluator_only": {
+    "comfort_jerk_mps3": 1.5,
+    "following_margin_s": 2.0,
+    "progress_speed_mps": 18.38033
+  },
+  "verified_slots": [
+    "s01",
+    "s02"
+  ],
+  "windows": [
+    {
+      "arrival_s": 3.2,
+      "available_at_reservation": true,
+      "context": "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": -1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 16.352951128193393,
+        "progress_speed_mps": 4.390367787804124
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -0.4278046198730463,
+        "following_margin_s": 1.6352951128193394,
+        "progress_speed_mps": -2.195183893902062
+      },
+      "feedback_id": "P1:episode:0:frame:0",
+      "frame": 0,
+      "in_request": false,
+      "ledger_reason": "window_hold",
+      "ledger_status": "held",
+      "observed": {
+        "comfort_jerk_mps3": 1.0721953801269537,
+        "following_margin_s": 3.6352951128193394,
+        "progress_speed_mps": 16.18514610609794
+      },
+      "physical_signature": "62c24a83c3677c345a442fe9af05b6e66e715d0b65f39de9035d296003ce987a",
+      "qualification": "hold",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 11.96258334038927
+    },
+    {
+      "arrival_s": 15.2,
+      "available_at_reservation": true,
+      "context": "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": 1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 4.572353055740638,
+        "progress_speed_mps": 3.084996386646523
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.3809666689010447,
+        "following_margin_s": -0.4572353055740639,
+        "progress_speed_mps": -1.5424981933232615
+      },
+      "feedback_id": "P1:episode:0:frame:60",
+      "frame": 60,
+      "in_request": true,
+      "ledger_reason": "window_informative",
+      "ledger_status": "pending",
+      "observed": {
+        "comfort_jerk_mps3": 0.11903333109895524,
+        "following_margin_s": 1.5427646944259361,
+        "progress_speed_mps": 16.83783180667674
+      },
+      "physical_signature": "b4a787a2151254e05da27568fc4606cccab4f6f0a2b8b496e5ebf7ac11d5b409",
+      "qualification": "informative",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 1.4873566690941153
+    },
+    {
+      "arrival_s": 27.2,
+      "available_at_reservation": true,
+      "context": "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": 1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 4.7636305431735115,
+        "progress_speed_mps": 4.65164491090529
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.4997274206097386,
+        "following_margin_s": -0.47636305431735115,
+        "progress_speed_mps": -2.325822455452645
+      },
+      "feedback_id": "P1:episode:0:frame:120",
+      "frame": 120,
+      "in_request": true,
+      "ledger_reason": "window_informative",
+      "ledger_status": "pending",
+      "observed": {
+        "comfort_jerk_mps3": 0.00027257939026142675,
+        "following_margin_s": 1.5236369456826488,
+        "progress_speed_mps": 16.054507544547356
+      },
+      "physical_signature": "32f01881f93d58659ca2e1581f1af6bf8a70b3807e060493c1b92b0dd4d6b373",
+      "qualification": "informative",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 0.11198563226822156
+    },
+    {
+      "arrival_s": 39.2,
+      "available_at_reservation": true,
+      "context": "9998fcac7601c8897414fa2c1cdcf005420dbfa9b3ee9a5b0b4b4612d5e3a604",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": 1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 4.760811549156343,
+        "progress_speed_mps": 4.644885739507046
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.4999937328129167,
+        "following_margin_s": -0.4760811549156343,
+        "progress_speed_mps": -2.322442869753523
+      },
+      "feedback_id": "P1:episode:0:frame:180",
+      "frame": 180,
+      "in_request": true,
+      "ledger_reason": "window_informative",
+      "ledger_status": "pending",
+      "observed": {
+        "comfort_jerk_mps3": 6.267187083401189e-06,
+        "following_margin_s": 1.5239188450843657,
+        "progress_speed_mps": 16.057887130246478
+      },
+      "physical_signature": "e888028d4571361d162385db5585ace560b21a1297597bb35acd6f52a9d9dcd6",
+      "qualification": "informative",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 0.11592580964929677
+    },
+    {
+      "arrival_s": 63.2,
+      "available_at_reservation": true,
+      "context": "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": -1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 16.352951128193393,
+        "progress_speed_mps": 4.390367787804124
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -0.4278046198730463,
+        "following_margin_s": 1.6352951128193394,
+        "progress_speed_mps": -2.195183893902062
+      },
+      "feedback_id": "P1:episode:1:frame:300",
+      "frame": 300,
+      "in_request": false,
+      "ledger_reason": "window_hold",
+      "ledger_status": "held",
+      "observed": {
+        "comfort_jerk_mps3": 1.0721953801269537,
+        "following_margin_s": 3.6352951128193394,
+        "progress_speed_mps": 16.18514610609794
+      },
+      "physical_signature": "62c24a83c3677c345a442fe9af05b6e66e715d0b65f39de9035d296003ce987a",
+      "qualification": "hold",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 11.96258334038927
+    },
+    {
+      "arrival_s": 75.2,
+      "available_at_reservation": true,
+      "context": "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": 1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 4.572353055740638,
+        "progress_speed_mps": 3.084996386646523
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.3809666689010447,
+        "following_margin_s": -0.4572353055740639,
+        "progress_speed_mps": -1.5424981933232615
+      },
+      "feedback_id": "P1:episode:1:frame:360",
+      "frame": 360,
+      "in_request": true,
+      "ledger_reason": "window_informative",
+      "ledger_status": "pending",
+      "observed": {
+        "comfort_jerk_mps3": 0.11903333109895524,
+        "following_margin_s": 1.5427646944259361,
+        "progress_speed_mps": 16.83783180667674
+      },
+      "physical_signature": "b4a787a2151254e05da27568fc4606cccab4f6f0a2b8b496e5ebf7ac11d5b409",
+      "qualification": "informative",
+      "ranking": [
+        "following_margin_s",
+        "progress_speed_mps",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 1.4873566690941153
+    },
+    {
+      "arrival_s": 87.2,
+      "available_at_reservation": false,
+      "context": "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736",
+      "delivered_dimension": "following_margin_s",
+      "delivered_direction": 0,
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.4999999999999911,
+        "following_margin_s": 0.544160781474921,
+        "progress_speed_mps": -6.698299997040936
+      },
+      "feedback_id": "P2:episode:1:frame:420",
+      "frame": 420,
+      "ledger_reason": "zero_direction",
+      "ledger_status": "no_change",
+      "observed": {
+        "comfort_jerk_mps3": 8.881784197001252e-15,
+        "following_margin_s": 2.544160781474921,
+        "progress_speed_mps": 11.682030002959065
+      },
+      "physical_signature": "4e33d7abd9c84289e88a408f1881d5ddbf4efba35fffb96bf80aadb55fdbcdac"
+    },
+    {
+      "arrival_s": 99.2,
+      "available_at_reservation": false,
+      "context": "db367b2e92aae41856b089f81586a7371a2f7cd8b5e93d1cdf6b9f77be377736",
+      "delivered_dimension": "progress_speed_mps",
+      "delivered_direction": 1,
+      "evaluator_only_normalized": {
+        "comfort_jerk_mps3": 0.0,
+        "following_margin_s": 4.796625344823672,
+        "progress_speed_mps": 4.91524147873513
+      },
+      "evaluator_only_observed_minus_target": {
+        "comfort_jerk_mps3": -1.4796372301420389,
+        "following_margin_s": -0.4796625344823673,
+        "progress_speed_mps": -2.457620739367565
+      },
+      "feedback_id": "P1:episode:1:frame:480",
+      "frame": 480,
+      "in_request": false,
+      "ledger_reason": "window_informative",
+      "ledger_status": "pending",
+      "observed": {
+        "comfort_jerk_mps3": 0.020362769857961257,
+        "following_margin_s": 1.5203374655176327,
+        "progress_speed_mps": 15.922709260632436
+      },
+      "physical_signature": "9a102d5c59b17de27700c39ec6f5a9433a501bf37b44ce6f5bcbb863d7d3993c",
+      "qualification": "informative",
+      "ranking": [
+        "progress_speed_mps",
+        "following_margin_s",
+        "comfort_jerk_mps3"
+      ],
+      "winner_gap": 0.11861613391145731
+    }
+  ]
+}

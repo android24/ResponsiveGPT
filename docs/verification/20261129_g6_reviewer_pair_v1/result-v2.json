@@ -1,0 +1,2468 @@
+{
+  "formal": false,
+  "fresh_model_calls": 0,
+  "scope": "G6 v1 historical reviewer substitution, conditioned on recorded tasks, clocks and fast biases",
+  "source_sha256": {
+    "docs/verification/20261122_g6_cloud_live_v7/manifest.json": "d8c8e1eacfaf86a0b7bfe75abfa21b057af24620fe7c66ca3866b810170e4698",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/config.json": "0627929f60ce226f8b8fe98d8a46381a37e84f77cbba3c7324ed0844b8f936d6",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/evaluation/targets.json": "03ec41c6b47dd56be297345b805336e5678b6f3fd125c62d646180c7a8bf11ca",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/execution.sqlite": "2c2ae08a04c3ef8111c06f9fb3f2b68398a213d3332202c33299cd3af9f7db1a",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/freeze-capsule.json": "b3ef62155bebd8207ec97118619f38eea127df3c1f9088d7b06e0d47e794e7d8",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/g6-development-result.json": "6751718bfe3fa554b7c1c8893b5559067b11582b97d548de85353f84edfb1bfe",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/preferences.sqlite": "ef3923bf5ccd9cfeecd7d636f6c2ace5fe948cf523ccc4490d7c875baacbaf98",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/requests.sqlite": "ff423a900cf602ff70c73e4f11ac05c05c38fc1964ffec1c736e76282eef5554",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/slow.sqlite": "4a219d99b8692565595b73c67de097e1bc8b29423a5dca325e5cadb74678b253",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/study.json": "9cb9ea2eb57b8b9ff5c2eb24aa616ac5a0efb239df8a487c8148cd438b2de47d",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/trajectory.jsonl.gz": "6d93c6973f68223b3baa054d17bf9c6ee1b03ffc08de7458ea0457c46e72cafa",
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/config.json": "564f08ff3222882d9ed94b8528ef363853177adb50e501c4b3d945cabd02342a",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/evaluation/targets.json": "a27eb6fd2fbc8a151ec24d8e8476ea788d214eba1d7fea197fb64fb0d9e72811",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/execution.sqlite": "a45206b868be790cc1dbf7ea399568287adc45fc44756c6fbf50c87dd4fd4dfc",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/freeze-capsule.json": "c1a86103ad43d6dbe1d6d3aca03be9f26b492f5f6fbcb3185457974fe4731452",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/g6-development-result.json": "7006dcb936b38cf0f1485fffd606682b67193ed12487f2a751facdc9836b306a",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/preferences.sqlite": "e7ae3c6090aaf8f1ee74856e51913de4c13a7be1c3ae66b3ea0b67733307ba9d",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/requests.sqlite": "9faf0ea0f53398419fd4c9adf0560cd7bd952d8d2e34d9733e60d482f7e6baa9",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/slow.sqlite": "2b3f7dcfcb631a1857a9752b2f983b175cf49432a3e03db15a5198d09e112b68",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/study.json": "32b006973c2d2c4729b834d13daf3525ca9831f00450e19ec812b1949f54971b",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/trajectory.jsonl.gz": "a02fec086bb95bd2cb8328986813f73c149be5165531002d41cfc252b7d47b6c",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/config.json": "42cc21326c9eee3113ebf80dddd7640c8c9eb0e21fc1af68496eafad7960d4fa",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/evaluation/targets.json": "c01431fd787c7c04c080f32457a011c3e59a663e4933f50d36c3ef9ddca78fdb",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/execution.sqlite": "27690120827b2a79ca8f706ce4b12283378380dbf67941d09279fec30e6cad26",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/freeze-capsule.json": "82d2eccb85f52ed8c767db5f6cab8595f4f2f5a2abde574eab6b35c1290f9200",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/g6-development-result.json": "809a39e27b81844d63bcd4b8032e46472aaf4edff8b2b720e440eec9f60712ce",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/preferences.sqlite": "6bf473587ca869264b350bed49e5634310a5034d608555cc7795f7de8ed65813",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/requests.sqlite": "510518625a7342e07163b2233fddbaeb2bcee0f8aae7fde9bf6e8dd2d8fb6349",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/slow.sqlite": "c67a26d37eddb5038628524d206ee1ec68657545ef6a3aa63ae184ea3c50f894",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/study.json": "307c1c9243ebf6d90f1c114af27138886f3b275c87e579ebb38ff7a73fdb8e78",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/trajectory.jsonl.gz": "7f14187917a72dc7a61ce98be12554292959dd0f358c257bf5d0eac59927c5ae",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/config.json": "96d2e0133835e8fcbda9a10f2717ae683ee6adb69ddce90e4a23ff0dd59e2dc2",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/execution.sqlite": "dae6d7db019a04c96a3de7c9e4286f0ed6fa56c9b1f3745d7f1f8bc17f3e57f4",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/preferences.sqlite": "21483dd2a78b9f7c5ac35f575bf1790f6ab56a0346a41d7528349684efeedc51",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/requests.sqlite": "fddf754d009c71aa63849302a7dd6053be6957e328cd183397170634b2336f13",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full__v10/slow.sqlite": "898a98190b0403827c860edd7518ac47d66dced3e2ca0412884f48214e01dd4f",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/config.json": "1bf06d6c6645d4ac8b2ad068f3f523120a203afdabccedab188f704e58f88de1",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/evaluation/targets.json": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/execution.sqlite": "73a3c66dda4c9659bf694057b7763eb993f684ed27c592864df573c63bfe26ab",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/freeze-capsule.json": "aa95ac9986997124eb45e9e64790c5e1b949767cdc3f8fdd3cce0cdd6cc9b37a",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/g6-development-result.json": "75be6af4c61e1d947ea88864867eef9273740818f5754a1d3c8f177f4b74fa6b",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/preferences.sqlite": "046f82ce717667186fe5a80ee6b05a9b02dea1c19a5a2e928ae73fbdfbf8042c",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/requests.sqlite": "6a0efb52da237be8c690c7071c749cbfeedd2bd4c09724b26dcc898f07e03aea",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/slow.sqlite": "4823536cb55d0a66a6d3e4994e73e6a0ae1d5e7bfb517cf758fa885ae90eecf9",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/study.json": "9cb8ee0164dd289ef1572699880a616578ab1c1dd19b807d6b36dc0d1268d0a6",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/trajectory.jsonl.gz": "f5ca4730a775c39980d0735661cdd1400075fad7df1f9bca764ecd28d5d9e33c",
+    "docs/verification/20261123_g6_cloud_live_v8/manifest.json": "2d8bb90ae9c1f5e879803d5c1e98e19145ec27d7e1fad2d7c077f6db263baa3a",
+    "docs/verification/20261123_g6_cloud_live_v9/manifest.json": "94f01b2ed35b7e14c4c995c24ee7c84b01a95a3361b097e37a7b279a10d177cb",
+    "docs/verification/20261124_g6_cloud_live_v11/manifest.json": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/config.json": "7943bf69c2dafd805a209b4a8b3b5e62131e8a384482b42356e50fc8d9c15787",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/evaluation/targets.json": "0b2f3ccf89fcdac5ad25c9fc49fb64ef519615742a0730c08247f8c5c380d35f",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/execution.sqlite": "00fc5166a6b9b9f4b07d92fc2d7cb651b60f072975df9c09dde0dfe4ea1925d3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/freeze-capsule.json": "09bec9ec5c970d376f5ca39b3ec4a1cce5f77417f9338078ab62c6037b9f2d61",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/g6-development-result.json": "5a6e73027a908d1335f647463757ffdf8e917639ccfe2a56f9814f003f3765b5",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/preferences.sqlite": "7a3b9cd107b2a3e086760d653e751979f45e05410e00e65625d49ade3c95a38c",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/requests.sqlite": "ab366b72c5faeb9eec2744cffabc0b817ae796fdb4f99af35a0d70709e394c18",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/slow.sqlite": "23c05a2896025c75aaf5e71fe3f163ae94ce9a6c39d0ce71d5a1b2d8b7a3078c",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/study.json": "81ea4f4c268f1441f9d8404242e073ad69a9c87022975d5825a5c5fd0ba7d0a7",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/trajectory.jsonl.gz": "c44d9027e9a0054e765dab69268a9175a2208685ca8b47f6a0b9e0fb59cffeb5",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/config.json": "90adac358c6e80b04cf7144b7563ba2789668e4145876f1bd4665d543dbab80b",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/evaluation/targets.json": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/execution.sqlite": "be845a4d2cc334bb3f2625e51fbafd5b02b5a23ac34c093560adc7e615a8a854",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/freeze-capsule.json": "6dfde3dc2d1769c84c6bed96e955edee36bf0b9e64a7210f81e569ec2d71c5c4",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/g6-development-result.json": "d8c87b369d0f1ab04929e98a575a4025c1fc1307f998eec63c6ee429d64fd263",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/preferences.sqlite": "cad3f93741a089d17ff2eef5a1e0560cbc9e081e978937008a3daeb71f731cbb",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/requests.sqlite": "c564ca16cb55acb6e2dd3c40cf48ce5abd0e993f69c0822e9aad488efe391aa3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/requests.sqlite-wal": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/slow.sqlite": "fce3f178ca6ea181466e4251f09b7e773e8d8daa5393450a4cf30bcc0ee294b5",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/study.json": "aad9c0f1c872a1ef497805620f16539fbc7a644812e470e14200f7af4ff1a1de",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/trajectory.jsonl.gz": "dcc69d2bcc0ea915b4dbecfb1cd19b5f47a546387c8f67ca9a77c8eaaff30494",
+    "docs/verification/20261125_g6_decision_v1/analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf"
+  },
+  "units": [
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.06052154659544212,
+        "frames_per_branch": 300,
+        "model": 0.06052154659544212,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "2511e14493481a86fc5117a2a0e7624870b7cf672ac12c022337716bd1645d60",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "fc68accf272033a0ab12dd46e32913aea537e2799305852e37e93cac8ca00cf3",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "4ac08fcda92b9a5b71bfcb9620ca0fdc04046822b87c198c3f0f2e92b80d22fc",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "29f5d04824237bf04c89dd8d69aafe9186de67cbf9db791c060a5541a2af8f5c",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "90656c7c09954a459986bcd5f9205ee1",
+              "input_hash": "fc68accf272033a0ab12dd46e32913aea537e2799305852e37e93cac8ca00cf3",
+              "observed_ms": 3913.287625000521,
+              "output_hash": "e5d0e7d9e594b6ace3dedb941629fa4fb8113f913617356cf7976899b2789b8e",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 523,
+                "prompt_tokens": 1663,
+                "total_tokens": 2186
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "2511e14493481a86fc5117a2a0e7624870b7cf672ac12c022337716bd1645d60",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "fc68accf272033a0ab12dd46e32913aea537e2799305852e37e93cac8ca00cf3",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "e5d0e7d9e594b6ace3dedb941629fa4fb8113f913617356cf7976899b2789b8e",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "29f5d04824237bf04c89dd8d69aafe9186de67cbf9db791c060a5541a2af8f5c",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "8153bdb9add2211f7a35a352dfc58ca649be00688a3429c41f48850d25242e33",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "ab6e85d03c81156392e4b4d3cf4cef53c16e7b6a59adbe40352b9b6ea58aac29",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "2515a4275cf8188587afb8f6ee24356e18f85f478b971b83e3df5029aff65155",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "51ef4dc44db7d9cdb48730120c5fb414575014a9f1bfe30201acec12e3f4892a",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "8894d6ce86ca4bf0beba39a288f15e85",
+              "input_hash": "ab6e85d03c81156392e4b4d3cf4cef53c16e7b6a59adbe40352b9b6ea58aac29",
+              "observed_ms": 4865.497624996351,
+              "output_hash": "deede7c3589f387df3770d311574e191a7ffc295d68b6a2c7253ec61231f29d8",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 645,
+                "prompt_tokens": 2393,
+                "total_tokens": 3038
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "8153bdb9add2211f7a35a352dfc58ca649be00688a3429c41f48850d25242e33",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "ab6e85d03c81156392e4b4d3cf4cef53c16e7b6a59adbe40352b9b6ea58aac29",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "deede7c3589f387df3770d311574e191a7ffc295d68b6a2c7253ec61231f29d8",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "51ef4dc44db7d9cdb48730120c5fb414575014a9f1bfe30201acec12e3f4892a",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "7d0bc45c4c3427b0b8b9885848bf4c8e6455f8728f997ee144a71e2c37215f30",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "3142880c878f0ae52b1eb181e452d0195f5c4325f44eac48b57d8f98b0faa28e",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "44549998c224528ba932014cef90a52de8f5f41af033e82afa6bea27b6e958d5",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "8a4ea8a55a5c34b15f2e797183b62014088fbdb97e57e7a36fdb5a9340ef4cae",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "13d29249b6e74cd2b3a8e46793094c19",
+              "input_hash": "3142880c878f0ae52b1eb181e452d0195f5c4325f44eac48b57d8f98b0faa28e",
+              "observed_ms": 5628.166000002238,
+              "output_hash": "c10f2d4a745aa92bf2e2b5afa4754650c8934534c3a8b728a4d433565d2b0662",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 776,
+                "prompt_tokens": 3132,
+                "total_tokens": 3908
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "7d0bc45c4c3427b0b8b9885848bf4c8e6455f8728f997ee144a71e2c37215f30",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "3142880c878f0ae52b1eb181e452d0195f5c4325f44eac48b57d8f98b0faa28e",
+            "profile": {
+              "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "c10f2d4a745aa92bf2e2b5afa4754650c8934534c3a8b728a4d433565d2b0662",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "8a4ea8a55a5c34b15f2e797183b62014088fbdb97e57e7a36fdb5a9340ef4cae",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "propose_persistent_update",
+            "decision_hash": "64a714d966885861978582c69e067a00aec3a79834c03a6cb4f71e41d87bf4ef",
+            "eligible": "permitted",
+            "input_hash": "f7a4bc80c2cdbc09f3607aae75e4c573ae7e19a7a506509684f98040874794ad",
+            "profile": {
+              "content_hash": "145e19aa4b702bb588136e9fed49f9c756445785307bb47f842abf9452cbaccb",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "8c2b26f6026e599e43e8976342adfa66fc0a872b049ebf51a5e6068adb1575d8",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:480"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 100.0,
+            "task_id": "47bac31e2ffc5820c8da7fb9641845454fcae6ae4035ef546510e596e23aaebf",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "committed",
+                1
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "e3a0b43914c6454c91618866d975fceb",
+              "input_hash": "f7a4bc80c2cdbc09f3607aae75e4c573ae7e19a7a506509684f98040874794ad",
+              "observed_ms": 6198.096749998513,
+              "output_hash": "251913dc4ae226eddad88594d1745c447897a2515c46266608e42ee6fba56eab",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 883,
+                "prompt_tokens": 3852,
+                "total_tokens": 4735
+              }
+            },
+            "decision": "propose_persistent_update",
+            "decision_hash": "64a714d966885861978582c69e067a00aec3a79834c03a6cb4f71e41d87bf4ef",
+            "eligible": "permitted",
+            "input_hash": "f7a4bc80c2cdbc09f3607aae75e4c573ae7e19a7a506509684f98040874794ad",
+            "profile": {
+              "content_hash": "145e19aa4b702bb588136e9fed49f9c756445785307bb47f842abf9452cbaccb",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0001",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "251913dc4ae226eddad88594d1745c447897a2515c46266608e42ee6fba56eab",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:480"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 100.0,
+            "task_id": "47bac31e2ffc5820c8da7fb9641845454fcae6ae4035ef546510e596e23aaebf",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "committed",
+                1
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0001__full",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0001",
+      "veto_control": {
+        "attempt": null,
+        "decision": "hold",
+        "decision_hash": "e49d79cf61f949176a0bf2b97221a9544736518afefbcdac068b5b3f9ea5376b",
+        "eligible": "permitted",
+        "input_hash": "f7a4bc80c2cdbc09f3607aae75e4c573ae7e19a7a506509684f98040874794ad",
+        "invalid_input_rejected_without_update": true,
+        "profile": {
+          "content_hash": "7e9aef7c2044db71719ce502ace73cee396f4ca26d65e5fe7100e18c919fe43c",
+          "schema_version": "responsivegpt_contracts_v1",
+          "user_id": "controlled-dev-cloud-v7-0001",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          },
+          "version": 0
+        },
+        "raw_hash": "26d64e2eece2d851406a0e32b8b59ca02a7063f62d7d51d737ee157a63e73c48",
+        "receipt": {
+          "persistent_changed": false,
+          "reason": "hold",
+          "status": "held"
+        },
+        "source_time_s": 100.0,
+        "task_id": "47bac31e2ffc5820c8da7fb9641845454fcae6ae4035ef546510e596e23aaebf",
+        "votes": [
+          [
+            "P1:episode:0:frame:60",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:120",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:180",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:1:frame:480",
+            "pending",
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.16380895849380236,
+        "frames_per_branch": 300,
+        "model": 0.16380895849380236,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "f86365c8b9e04a0146df548f584fec017a29b475ce8008657dabdec3e3918b60",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "8c3a353078e387a314ed512c9e3b68dbe5bcd1713b9ff69bcdd0236a12493b6f",
+            "profile": {
+              "content_hash": "5c27dc0c653b21242bc04bf0c631435522da966df1be182d86b028dea92a9e79",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0002",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "7d20b89ac84651f36db7973296825fcc5e025664b37342426adfe302bca9ed37",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "c62524a87c159a09cd12aae1fe4ce58e866e3ce3712431a0c68dadd15e5ce778",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "5b418262ff044874a70b1f5ccb467a9b",
+              "input_hash": "8c3a353078e387a314ed512c9e3b68dbe5bcd1713b9ff69bcdd0236a12493b6f",
+              "observed_ms": 3886.4444580103736,
+              "output_hash": "3d89b9861d3924c110f6a9e0b182e1a7eea864194ae9cb4ab1fb2025bfadb9ba",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 518,
+                "prompt_tokens": 1663,
+                "total_tokens": 2181
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "f86365c8b9e04a0146df548f584fec017a29b475ce8008657dabdec3e3918b60",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "8c3a353078e387a314ed512c9e3b68dbe5bcd1713b9ff69bcdd0236a12493b6f",
+            "profile": {
+              "content_hash": "5c27dc0c653b21242bc04bf0c631435522da966df1be182d86b028dea92a9e79",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0002",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "3d89b9861d3924c110f6a9e0b182e1a7eea864194ae9cb4ab1fb2025bfadb9ba",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "c62524a87c159a09cd12aae1fe4ce58e866e3ce3712431a0c68dadd15e5ce778",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "b2260a387da7e3d95dc463a07598aa3fbfa8dce491496d2955e91ea4cbbff5b2",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "ff7bebe0f6de44cdefc93ef5bd9d3b750743e3ca0afdce6a42d0524eac838463",
+            "profile": {
+              "content_hash": "5c27dc0c653b21242bc04bf0c631435522da966df1be182d86b028dea92a9e79",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0002",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "b4c0da115c8e3cbd85c118042f395a3c6bdcb4a08e9a5cb30dfb4d04f3bd347b",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "ad78665c1179b9ec1b3cc65dfba3f29d32b436be9bda1b67f0abc308e7af3858",
+            "votes": [
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "8025f02e5162424795dbccf848c1aba8",
+              "input_hash": "ff7bebe0f6de44cdefc93ef5bd9d3b750743e3ca0afdce6a42d0524eac838463",
+              "observed_ms": 5358.282749992213,
+              "output_hash": "ae75365740f2e2a41e6788e05e9668fafb7831affba67bc03648eca9e31c6fb6",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 520,
+                "prompt_tokens": 1661,
+                "total_tokens": 2181
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "b2260a387da7e3d95dc463a07598aa3fbfa8dce491496d2955e91ea4cbbff5b2",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "ff7bebe0f6de44cdefc93ef5bd9d3b750743e3ca0afdce6a42d0524eac838463",
+            "profile": {
+              "content_hash": "5c27dc0c653b21242bc04bf0c631435522da966df1be182d86b028dea92a9e79",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0002",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "ae75365740f2e2a41e6788e05e9668fafb7831affba67bc03648eca9e31c6fb6",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "ad78665c1179b9ec1b3cc65dfba3f29d32b436be9bda1b67f0abc308e7af3858",
+            "votes": [
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0002__full__v10",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0002",
+      "veto_control": null
+    },
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.12065205525494319,
+        "frames_per_branch": 300,
+        "model": 0.12065205525494319,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "944e7c038d13d0f873cd95aa15a7d45d05ff6136907e28bbd436a32e4e3eb91a",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "c782cf7bee8c4140729cdac194ae2230dc3b51ddadbfea27e0af1c22515df872",
+            "profile": {
+              "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0003",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "ad0306a8b7aeb6ff20fd9bef2d3cbbd077dcbad1c1e765d7571917ba40573935",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "f31763074610d97a656bc88ea6eff40b018f901751ffc71cf2e331b4bd24b20d",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "1cd12cbbfcfa405f881820ef2e61922a",
+              "input_hash": "c782cf7bee8c4140729cdac194ae2230dc3b51ddadbfea27e0af1c22515df872",
+              "observed_ms": 5056.770291994326,
+              "output_hash": "3bd156356822e88118ebbd9a47d43b361244664ef610e7bfde2cc43bd2c2bb5f",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 509,
+                "prompt_tokens": 1656,
+                "total_tokens": 2165
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "944e7c038d13d0f873cd95aa15a7d45d05ff6136907e28bbd436a32e4e3eb91a",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "c782cf7bee8c4140729cdac194ae2230dc3b51ddadbfea27e0af1c22515df872",
+            "profile": {
+              "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0003",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "3bd156356822e88118ebbd9a47d43b361244664ef610e7bfde2cc43bd2c2bb5f",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "f31763074610d97a656bc88ea6eff40b018f901751ffc71cf2e331b4bd24b20d",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "3c633ee99ffcd68c94d7b78afbb05730cf519bf262253040175a58050ff3996a",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "6dea44a11790d1c56ce3bd14ad6951e7a7e71aa1b0a7d8e0b782cd0a012c1314",
+            "profile": {
+              "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0003",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "326345038c9e14da8d2130bdec44fe4b527736443e5ba8dbcfebd691ca785d92",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "c62fa46a597839593ff1b61e6cda899fec2a9ba67579f51e3ee4142324fe94ca",
+            "votes": [
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "2d2dbbd3e9c8464587230534defd0823",
+              "input_hash": "6dea44a11790d1c56ce3bd14ad6951e7a7e71aa1b0a7d8e0b782cd0a012c1314",
+              "observed_ms": 4152.897709005629,
+              "output_hash": "0f52f05559025685e0b2f88f38b11b21750c18b27de8df8d44eeb65b8c7954c0",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 517,
+                "prompt_tokens": 1669,
+                "total_tokens": 2186
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "3c633ee99ffcd68c94d7b78afbb05730cf519bf262253040175a58050ff3996a",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "6dea44a11790d1c56ce3bd14ad6951e7a7e71aa1b0a7d8e0b782cd0a012c1314",
+            "profile": {
+              "content_hash": "943258f6a18bc5b5bff5a89cc4cffd778ca28597eff7960a1181093a71fc767f",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0003",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "0f52f05559025685e0b2f88f38b11b21750c18b27de8df8d44eeb65b8c7954c0",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "c62fa46a597839593ff1b61e6cda899fec2a9ba67579f51e3ee4142324fe94ca",
+            "votes": [
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0003__full__v10",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0003",
+      "veto_control": null
+    },
+    {
+      "feedback": 1,
+      "frozen": null,
+      "observed_frames": 61,
+      "paired": [],
+      "slot": "dev-cloud-v7-0004__full__v10",
+      "status": "FAILED",
+      "unit": "dev-cloud-v7-0004",
+      "veto_control": null
+    },
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.20533712619578864,
+        "frames_per_branch": 300,
+        "model": 0.20533712619578864,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "f1abaa1b6ba02f8fc27c4000a492fc1a5583b8a81624a568d251d5a35c34b3ba",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "5412d3272a673b2c4c34bb160847bd594cbc846409989e6c530e0ceeb83e29be",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "9dcf6684e9261f94c4371d72cdb24dd6b4d70ffc4f95c73e289f1db7ec8cb1fb",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "9ae39fd8135596527c1d1ab4efbf7b60f4be89bac96ea868478dee645c4520f7",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "e42730ef55224439b3c620060245c496",
+              "input_hash": "5412d3272a673b2c4c34bb160847bd594cbc846409989e6c530e0ceeb83e29be",
+              "observed_ms": 4341.847707997658,
+              "output_hash": "6960a44b63aad9f8d8228d6d3507bbe92b51995c6da4ee521d96e75d94864113",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 515,
+                "prompt_tokens": 1646,
+                "total_tokens": 2161
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "f1abaa1b6ba02f8fc27c4000a492fc1a5583b8a81624a568d251d5a35c34b3ba",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "5412d3272a673b2c4c34bb160847bd594cbc846409989e6c530e0ceeb83e29be",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "6960a44b63aad9f8d8228d6d3507bbe92b51995c6da4ee521d96e75d94864113",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "9ae39fd8135596527c1d1ab4efbf7b60f4be89bac96ea868478dee645c4520f7",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "feede7b2a69043f770bb234885f86e012f58e97e1f7904ae8b577a143fad2de7",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "f3ed5c7458ab9c1b7b694c75e170af8427daa6a5a0fae687d7a0f414d1ae9004",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "ae8982ad1a03f1c97ffbdc2ba398cb3e42f2abd10526be121d12ebf27a14a4ba",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "d015af296ef2df47847a3cfc46a1aebdd126aaf789104b3285caba824546cad0",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "a7700f14043e42f585ae28a3f0050c30",
+              "input_hash": "f3ed5c7458ab9c1b7b694c75e170af8427daa6a5a0fae687d7a0f414d1ae9004",
+              "observed_ms": 4493.410458002472,
+              "output_hash": "f4545d543173d8fee2af64033621b24e115c4fb9948e863f3435490fd479bdae",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 646,
+                "prompt_tokens": 2392,
+                "total_tokens": 3038
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "feede7b2a69043f770bb234885f86e012f58e97e1f7904ae8b577a143fad2de7",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "f3ed5c7458ab9c1b7b694c75e170af8427daa6a5a0fae687d7a0f414d1ae9004",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "f4545d543173d8fee2af64033621b24e115c4fb9948e863f3435490fd479bdae",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "d015af296ef2df47847a3cfc46a1aebdd126aaf789104b3285caba824546cad0",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "fd833e630eb1a4ae98572e3ab91f69a8e8ee08ea31519768eed8209ed59352dd",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "c1b6af005d7fe0b20196b409683dc98e4c2acc9f562cf3d617120c2aa81edf5e",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "1cd4df31e094fe78796d3514814dcf296f8122719c4f2999d4f3dc0c2eb9e705",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "aa9d06f868377647fe9fcff3f6541ef8f8e757d87d8aa473d85e83af826a033f",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "ac85427222c948799e06b8edeb4abc6b",
+              "input_hash": "c1b6af005d7fe0b20196b409683dc98e4c2acc9f562cf3d617120c2aa81edf5e",
+              "observed_ms": 4638.797500010696,
+              "output_hash": "a8e306e01973edda643e15bbb0a53416182489d867ebbeb53ea3df0267f8aa13",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 776,
+                "prompt_tokens": 3093,
+                "total_tokens": 3869
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "fd833e630eb1a4ae98572e3ab91f69a8e8ee08ea31519768eed8209ed59352dd",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "c1b6af005d7fe0b20196b409683dc98e4c2acc9f562cf3d617120c2aa81edf5e",
+            "profile": {
+              "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "a8e306e01973edda643e15bbb0a53416182489d867ebbeb53ea3df0267f8aa13",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "aa9d06f868377647fe9fcff3f6541ef8f8e757d87d8aa473d85e83af826a033f",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "propose_persistent_update",
+            "decision_hash": "e047bd5bd2bc5518c96ee41da65a41d0eadbe73131b53f9910eef90c5c94efe2",
+            "eligible": "permitted",
+            "input_hash": "40a497c11869f5fd5eb3f6f985d02fd5c5f820d1148a78a0f4467b0cc0539201",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "d53a9056dbca8d6d131cde825fd7208489e81ebb743c598929a3f59887692c57",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:360"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 76.0,
+            "task_id": "c3ae3f03a20d0c419277f170ab33e2b688ea8ee5431e56572601fde308e91996",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:360",
+                "committed",
+                1
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "f9a9cefe40bc48a1b4dd8fe6f4a17aec",
+              "input_hash": "40a497c11869f5fd5eb3f6f985d02fd5c5f820d1148a78a0f4467b0cc0539201",
+              "observed_ms": 6064.112042004126,
+              "output_hash": "fa625443f74e63a225764a3f82263bfc1fe1d913c680b06ce56f83f89ce3d3a3",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 887,
+                "prompt_tokens": 3794,
+                "total_tokens": 4681
+              }
+            },
+            "decision": "propose_persistent_update",
+            "decision_hash": "e047bd5bd2bc5518c96ee41da65a41d0eadbe73131b53f9910eef90c5c94efe2",
+            "eligible": "permitted",
+            "input_hash": "40a497c11869f5fd5eb3f6f985d02fd5c5f820d1148a78a0f4467b0cc0539201",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "fa625443f74e63a225764a3f82263bfc1fe1d913c680b06ce56f83f89ce3d3a3",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:360"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 76.0,
+            "task_id": "c3ae3f03a20d0c419277f170ab33e2b688ea8ee5431e56572601fde308e91996",
+            "votes": [
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:360",
+                "committed",
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "219c457c78a5013479a5306de0cf7d55b164eb1ed717987d560af0227a620112",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "b41e591a005548c9c5e67dbd964c4d6bad0f13405c54ba0eeea211a186203ed9",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "d53ce8f8481ff538f1c7a0191d1aa3c6515ece6fd4274251c5e6615d44154194",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "2a75ba2f0aa9022fbe864c68bf34e95b073450956c1319cfb1f016dceade0515",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "837192708d9d4027a07f63a41465aad8",
+              "input_hash": "b41e591a005548c9c5e67dbd964c4d6bad0f13405c54ba0eeea211a186203ed9",
+              "observed_ms": 4484.690792000038,
+              "output_hash": "3fef32adb7e17da14ef12f03fb9ffb6112572f325939d9837c849e3608002945",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 522,
+                "prompt_tokens": 1678,
+                "total_tokens": 2200
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "219c457c78a5013479a5306de0cf7d55b164eb1ed717987d560af0227a620112",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "b41e591a005548c9c5e67dbd964c4d6bad0f13405c54ba0eeea211a186203ed9",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "3fef32adb7e17da14ef12f03fb9ffb6112572f325939d9837c849e3608002945",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "2a75ba2f0aa9022fbe864c68bf34e95b073450956c1319cfb1f016dceade0515",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "5e4f58f69de9217ccf6505b57060b517e660d87c5a12b15e9a9255b501237b58",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "70d6399458ffd17d1381f7f8c43711d5a1fc9ac84135aca9f5ecaefa508cac7b",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "18601498445e4cb91242059e74896515e8c8fc112dbc1cec4aa4817ce521794e",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "8fab85ee40f9480a085cffe43dbc12b1937180e3175573993cb82567a2555383",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "58e58fd6527b48ffb4b2ac10535370e1",
+              "input_hash": "70d6399458ffd17d1381f7f8c43711d5a1fc9ac84135aca9f5ecaefa508cac7b",
+              "observed_ms": 8553.520083005424,
+              "output_hash": "a4ba4025b544da5c4418acc7ef549d4699ae14e25127779a14972a8313451873",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 631,
+                "prompt_tokens": 2391,
+                "total_tokens": 3022
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "5e4f58f69de9217ccf6505b57060b517e660d87c5a12b15e9a9255b501237b58",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "70d6399458ffd17d1381f7f8c43711d5a1fc9ac84135aca9f5ecaefa508cac7b",
+            "profile": {
+              "content_hash": "7b84044a2332a73d9a4d9aa33ae31c40eb662fc72f2de2f0d96aa16e9d257a28",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0005",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "a4ba4025b544da5c4418acc7ef549d4699ae14e25127779a14972a8313451873",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "8fab85ee40f9480a085cffe43dbc12b1937180e3175573993cb82567a2555383",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0005__full__v10",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0005",
+      "veto_control": {
+        "attempt": null,
+        "decision": "hold",
+        "decision_hash": "1884dfcd24c3e0ef69d678d2fceb0b431f664a4d5510c41a1da8cb84c058c1b7",
+        "eligible": "permitted",
+        "input_hash": "40a497c11869f5fd5eb3f6f985d02fd5c5f820d1148a78a0f4467b0cc0539201",
+        "invalid_input_rejected_without_update": true,
+        "profile": {
+          "content_hash": "3ee173515433cfa13effc7f44c964423e7ead7ac4e90a4d6f7a23bac11407a78",
+          "schema_version": "responsivegpt_contracts_v1",
+          "user_id": "controlled-dev-cloud-v7-0005",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          },
+          "version": 0
+        },
+        "raw_hash": "3f95c72047f158e20de97524e8b2787d53c31a6251c679f043b30e0537156b9c",
+        "receipt": {
+          "persistent_changed": false,
+          "reason": "hold",
+          "status": "held"
+        },
+        "source_time_s": 76.0,
+        "task_id": "c3ae3f03a20d0c419277f170ab33e2b688ea8ee5431e56572601fde308e91996",
+        "votes": [
+          [
+            "P1:episode:0:frame:60",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:120",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:180",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:1:frame:360",
+            "pending",
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.13124776516289519,
+        "frames_per_branch": 300,
+        "model": 0.13124776516289519,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "8ebcfd077950e653a366ba93c6fbea8d63668116c9c17cb1235ba50379d95776",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "e307c28a8d803cf6787a0596f52e2e3a09b4e3de0c67230d619f0b7f3dc30e06",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "92eabc514860b973359d264bb15167c2a7133650da53184ff1aca8848eee5fe6",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 4.0,
+            "task_id": "d42738b67f3afa49fe3075081ecb9e7d9ab53c40f7df708b9e7646e505db717c",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "fbbd67ea599448bc920961e13ec11820",
+              "input_hash": "e307c28a8d803cf6787a0596f52e2e3a09b4e3de0c67230d619f0b7f3dc30e06",
+              "observed_ms": 4630.805333988974,
+              "output_hash": "8952cfa52a6600bf877ecf988c73b4884aa873ae28d49aa9918a9c049fd84369",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 528,
+                "prompt_tokens": 1675,
+                "total_tokens": 2203
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "8ebcfd077950e653a366ba93c6fbea8d63668116c9c17cb1235ba50379d95776",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "e307c28a8d803cf6787a0596f52e2e3a09b4e3de0c67230d619f0b7f3dc30e06",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "8952cfa52a6600bf877ecf988c73b4884aa873ae28d49aa9918a9c049fd84369",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 4.0,
+            "task_id": "d42738b67f3afa49fe3075081ecb9e7d9ab53c40f7df708b9e7646e505db717c",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "9acb0b1f054ac4e0277eca3b8c094a39e4645eff8a1a559c6440beda9aebbda9",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "5946c4f3e681d42be9248e770c048f85023ec34a0b65e43620a6c8fe47c1b5f3",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "75b9b648702e89b3d5a520ae666f7f0a8e7d106828097854b6a2c7a2f5fa1107",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "bc671c966e9c7a29f99ea865099cee5eae988a9de5979024f72f698fa20619af",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "6e57fa0a96cc4dd78c33ad6eae6d6583",
+              "input_hash": "5946c4f3e681d42be9248e770c048f85023ec34a0b65e43620a6c8fe47c1b5f3",
+              "observed_ms": 6226.805666985456,
+              "output_hash": "e48100c5d46947f5304fee02259dd2093af62b3e4d4e5868c5584081955a5711",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 641,
+                "prompt_tokens": 2390,
+                "total_tokens": 3031
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "9acb0b1f054ac4e0277eca3b8c094a39e4645eff8a1a559c6440beda9aebbda9",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "5946c4f3e681d42be9248e770c048f85023ec34a0b65e43620a6c8fe47c1b5f3",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "e48100c5d46947f5304fee02259dd2093af62b3e4d4e5868c5584081955a5711",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 16.0,
+            "task_id": "bc671c966e9c7a29f99ea865099cee5eae988a9de5979024f72f698fa20619af",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "d148d7bb4bb141346c1528aba69c8fbc2254cbef44d0930fab5dc64268188caa",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "caa4daaf1865cbb17951e6983bfa3bf68689de0b3c23c76fee53571ed954533a",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "0890a6a7daa34ad29e9ac5b2c943c9b3ad67d6d6deeca6a6fc7eae0e62927df7",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "f9db58d77960277a03082a98650c232f7480886bc8184ca1ffccc856e3706836",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "2a541ddea2454fe2b792664d8b54f8d8",
+              "input_hash": "caa4daaf1865cbb17951e6983bfa3bf68689de0b3c23c76fee53571ed954533a",
+              "observed_ms": 5779.945832997328,
+              "output_hash": "d49168b9d62f44d3cc2f019ddad556c4a012af2b27a6cd0a35793fdab0f0d507",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 751,
+                "prompt_tokens": 3113,
+                "total_tokens": 3864
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "d148d7bb4bb141346c1528aba69c8fbc2254cbef44d0930fab5dc64268188caa",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "caa4daaf1865cbb17951e6983bfa3bf68689de0b3c23c76fee53571ed954533a",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "d49168b9d62f44d3cc2f019ddad556c4a012af2b27a6cd0a35793fdab0f0d507",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 28.0,
+            "task_id": "f9db58d77960277a03082a98650c232f7480886bc8184ca1ffccc856e3706836",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "fe745dc6eeda904d06c888e836fadf07d2045a13a6b80f2e862b1fcd7698435d",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "08415e59559fb22456127d127a28d10aad155eb366d8a86f0070a2d860d096de",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "c9869158962b66ad668dd62df4c8faed1a4db5c7c16265d1912eee58cd9f963a",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "84951459801e2357dbcca7360c0fb7da417b7a609f5fac5bb5c733b93d1a6e50",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "fa16eb4528fb4e61a29646bd4f8ab4c8",
+              "input_hash": "08415e59559fb22456127d127a28d10aad155eb366d8a86f0070a2d860d096de",
+              "observed_ms": 6943.701292009791,
+              "output_hash": "79ba2f4c1f1bd45da90cb1367480cccaed601b2917803b58d03cbece391a1929",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 881,
+                "prompt_tokens": 3845,
+                "total_tokens": 4726
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "fe745dc6eeda904d06c888e836fadf07d2045a13a6b80f2e862b1fcd7698435d",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "08415e59559fb22456127d127a28d10aad155eb366d8a86f0070a2d860d096de",
+            "profile": {
+              "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "79ba2f4c1f1bd45da90cb1367480cccaed601b2917803b58d03cbece391a1929",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 40.0,
+            "task_id": "84951459801e2357dbcca7360c0fb7da417b7a609f5fac5bb5c733b93d1a6e50",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "propose_persistent_update",
+            "decision_hash": "89b318046fc3dd9f62bc137d99a5ee29315d86f431529b4f49038ae3d4ecc4a6",
+            "eligible": "permitted",
+            "input_hash": "67e99d60dc33ed5e92a7d2356dcc174eab0597a5c7d1796817e8b30b7ee2bd2a",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "42fda60cac272915ebb7753e16ad471bd562aa702ac72f50ede8003d88ca1373",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:0",
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:300"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 64.0,
+            "task_id": "e76249f6caa474cdbcc16c3ef1ef16338678e801a8f2328534ec9b86e3d1f822",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:300",
+                "committed",
+                1
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "08bd906a1cf847778cef803b9b108016",
+              "input_hash": "67e99d60dc33ed5e92a7d2356dcc174eab0597a5c7d1796817e8b30b7ee2bd2a",
+              "observed_ms": 5905.61549999984,
+              "output_hash": "737c34edf6efa939fb3d211d6045e4e7fef94aa569e7a993553d27f781f495d0",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 1009,
+                "prompt_tokens": 4562,
+                "total_tokens": 5571
+              }
+            },
+            "decision": "propose_persistent_update",
+            "decision_hash": "89b318046fc3dd9f62bc137d99a5ee29315d86f431529b4f49038ae3d4ecc4a6",
+            "eligible": "permitted",
+            "input_hash": "67e99d60dc33ed5e92a7d2356dcc174eab0597a5c7d1796817e8b30b7ee2bd2a",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "737c34edf6efa939fb3d211d6045e4e7fef94aa569e7a993553d27f781f495d0",
+            "receipt": {
+              "feedback_ids": [
+                "P1:episode:0:frame:0",
+                "P1:episode:0:frame:60",
+                "P1:episode:0:frame:120",
+                "P1:episode:0:frame:180",
+                "P1:episode:1:frame:300"
+              ],
+              "persistent_changed": true,
+              "profile_version": 1,
+              "scope": "persistent",
+              "status": "committed"
+            },
+            "source_time_s": 64.0,
+            "task_id": "e76249f6caa474cdbcc16c3ef1ef16338678e801a8f2328534ec9b86e3d1f822",
+            "votes": [
+              [
+                "P1:episode:0:frame:0",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:60",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:120",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:0:frame:180",
+                "committed",
+                1
+              ],
+              [
+                "P1:episode:1:frame:300",
+                "committed",
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "51aca5c459fea27f723bd78dc5672cce50b9a22074ebf46e761300878e1f1459",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "6d7534d19e82fad2938dcb444de04bd3928de1461ef3469de7800987d111d96f",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "fae80a4c7188586487d84fdce3ba92bb791a159f11aed2630294000b7afe9f6a",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 76.0,
+            "task_id": "cb1ddbc7e4b52c925fc4999f93982ec1b380e9a142158de7b334c62a927e8aec",
+            "votes": [
+              [
+                "P1:episode:1:frame:360",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "4ce5a79e6bee42de8392487ee0ca7862",
+              "input_hash": "6d7534d19e82fad2938dcb444de04bd3928de1461ef3469de7800987d111d96f",
+              "observed_ms": 4452.17508400674,
+              "output_hash": "b82da44c1fab632e31db6c2772d46d2fe533a91c4ce55cbd9c784bc33c18c705",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 523,
+                "prompt_tokens": 1674,
+                "total_tokens": 2197
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "51aca5c459fea27f723bd78dc5672cce50b9a22074ebf46e761300878e1f1459",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "6d7534d19e82fad2938dcb444de04bd3928de1461ef3469de7800987d111d96f",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "b82da44c1fab632e31db6c2772d46d2fe533a91c4ce55cbd9c784bc33c18c705",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 76.0,
+            "task_id": "cb1ddbc7e4b52c925fc4999f93982ec1b380e9a142158de7b334c62a927e8aec",
+            "votes": [
+              [
+                "P1:episode:1:frame:360",
+                "pending",
+                null
+              ]
+            ]
+          }
+        },
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "0c8d2d69044e1b76ebff779d2afd57921543bbc4e7f465c36d49904282b0fc04",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "3e69db0a277da1fae04e552adc6da6d50f03fcd539f364c84960aa5d8fd3d1c9",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "b32f8d43ffb97751644192cbab7eb9071d0735360e8da60abc383cb207110a01",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "46ec6dd218b5b85ad9e28225b6bf103ea7a3d044b97604e74ac519ac0e525568",
+            "votes": [
+              [
+                "P1:episode:1:frame:360",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "3f64c7b1627f402a9c4944a9dcec3abd",
+              "input_hash": "3e69db0a277da1fae04e552adc6da6d50f03fcd539f364c84960aa5d8fd3d1c9",
+              "observed_ms": 4963.162750005722,
+              "output_hash": "1a6d6c26ad991316cf04998aa7380eb8d83b754232ed08ca5f8efbd5a9d79850",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 653,
+                "prompt_tokens": 2396,
+                "total_tokens": 3049
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "0c8d2d69044e1b76ebff779d2afd57921543bbc4e7f465c36d49904282b0fc04",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "3e69db0a277da1fae04e552adc6da6d50f03fcd539f364c84960aa5d8fd3d1c9",
+            "profile": {
+              "content_hash": "057077bc46d06f3bc5cb334401cb731871f5a4668ae7bbea08fc2c4fd5e270c4",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0006",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.5
+              },
+              "version": 1
+            },
+            "raw_hash": "1a6d6c26ad991316cf04998aa7380eb8d83b754232ed08ca5f8efbd5a9d79850",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 100.0,
+            "task_id": "46ec6dd218b5b85ad9e28225b6bf103ea7a3d044b97604e74ac519ac0e525568",
+            "votes": [
+              [
+                "P1:episode:1:frame:360",
+                "pending",
+                null
+              ],
+              [
+                "P1:episode:1:frame:480",
+                "pending",
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0006__full__v11",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0006",
+      "veto_control": {
+        "attempt": null,
+        "decision": "hold",
+        "decision_hash": "fe8d801457beaa70ca6c28292681fb64e00bd1d099a568bc19b3062754a887b4",
+        "eligible": "permitted",
+        "input_hash": "67e99d60dc33ed5e92a7d2356dcc174eab0597a5c7d1796817e8b30b7ee2bd2a",
+        "invalid_input_rejected_without_update": true,
+        "profile": {
+          "content_hash": "50dacf6b200820aaba6ab8c27a3085a156f1d868456b9b425f76d8c01335dfc9",
+          "schema_version": "responsivegpt_contracts_v1",
+          "user_id": "controlled-dev-cloud-v7-0006",
+          "values": {
+            "comfort_jerk_mps3": 1.5,
+            "following_margin_s": 2.0,
+            "progress_speed_mps": 20.0
+          },
+          "version": 0
+        },
+        "raw_hash": "6627922a60016e5ba8f6cc63c4122ad531c4e70b18ab6d4cb85b57e2871efe32",
+        "receipt": {
+          "persistent_changed": false,
+          "reason": "hold",
+          "status": "held"
+        },
+        "source_time_s": 64.0,
+        "task_id": "e76249f6caa474cdbcc16c3ef1ef16338678e801a8f2328534ec9b86e3d1f822",
+        "votes": [
+          [
+            "P1:episode:0:frame:0",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:60",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:120",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:0:frame:180",
+            "pending",
+            null
+          ],
+          [
+            "P1:episode:1:frame:300",
+            "pending",
+            null
+          ]
+        ]
+      }
+    },
+    {
+      "feedback": 8,
+      "frozen": {
+        "different_actions": 0,
+        "direct": 0.04637972218172641,
+        "frames_per_branch": 300,
+        "model": 0.04637972218172641,
+        "private_memory_equal": true,
+        "safety": {
+          "collision_frames": 0,
+          "declared_frames": 300,
+          "hard_violation_frames": 0,
+          "infeasible_frames": 0,
+          "intervention_frames": 0,
+          "observed_frames": 300,
+          "unknown_risk_frames": 0
+        }
+      },
+      "observed_frames": 900,
+      "paired": [
+        {
+          "canonical_reply_equal": false,
+          "decision_and_state_equal": true,
+          "direct": {
+            "attempt": null,
+            "decision": "hold",
+            "decision_hash": "e1299c13800521c206971cd47a5eef9743b4b763e30694f5935596c364851064",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "84039ff88971f8dc6bdecf11f3cab07ad3c772ea3988a54335cbddb3a3f620e6",
+            "profile": {
+              "content_hash": "06a04426a3deb0bd616986cc73dbac329725be72dc4e719d4089174930676d60",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0007",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "83a9200912f531609d639880f83fe000a2c2833e079cef907808677836dcde87",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "75c040058f8b51b3aeefdf1b90d985cc0f8b0a0d585cfc35f5463cbfe63b3b1a",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          },
+          "model": {
+            "attempt": {
+              "attempt_id": "711c5cf5f2974e07b205b4df785aa97f",
+              "input_hash": "84039ff88971f8dc6bdecf11f3cab07ad3c772ea3988a54335cbddb3a3f620e6",
+              "observed_ms": 3634.335209004348,
+              "output_hash": "af8e6573f1df7db846f2b10efb53ed039e87ee41d859b8f13d509d04cebfed78",
+              "usage": {
+                "cached_tokens": 0,
+                "completion_tokens": 530,
+                "prompt_tokens": 1703,
+                "total_tokens": 2233
+              }
+            },
+            "decision": "hold",
+            "decision_hash": "e1299c13800521c206971cd47a5eef9743b4b763e30694f5935596c364851064",
+            "eligible": "insufficient_independent_contexts",
+            "input_hash": "84039ff88971f8dc6bdecf11f3cab07ad3c772ea3988a54335cbddb3a3f620e6",
+            "profile": {
+              "content_hash": "06a04426a3deb0bd616986cc73dbac329725be72dc4e719d4089174930676d60",
+              "schema_version": "responsivegpt_contracts_v1",
+              "user_id": "controlled-dev-cloud-v7-0007",
+              "values": {
+                "comfort_jerk_mps3": 1.5,
+                "following_margin_s": 2.0,
+                "progress_speed_mps": 20.0
+              },
+              "version": 0
+            },
+            "raw_hash": "af8e6573f1df7db846f2b10efb53ed039e87ee41d859b8f13d509d04cebfed78",
+            "receipt": {
+              "persistent_changed": false,
+              "reason": "hold",
+              "status": "held"
+            },
+            "source_time_s": 88.0,
+            "task_id": "75c040058f8b51b3aeefdf1b90d985cc0f8b0a0d585cfc35f5463cbfe63b3b1a",
+            "votes": [
+              [
+                "P1:episode:1:frame:420",
+                "pending",
+                null
+              ]
+            ]
+          }
+        }
+      ],
+      "slot": "dev-cloud-v7-0007__full__v11",
+      "status": "COMPLETED",
+      "unit": "dev-cloud-v7-0007",
+      "veto_control": null
+    }
+  ]
+}

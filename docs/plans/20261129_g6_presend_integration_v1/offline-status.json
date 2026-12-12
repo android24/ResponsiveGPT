@@ -1,0 +1,69 @@
+{
+  "active": null,
+  "cloud_inference_calls": 0,
+  "plan_sha256": "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a",
+  "results": [
+    {
+      "arm": "fixed_profile",
+      "frozen_checks": 300,
+      "matched_cost": true,
+      "matched_frames": 900,
+      "matched_frozen_score": true,
+      "one_injected_recovery_per_role": true,
+      "synthetic_posts": {
+        "fast": 180,
+        "slow": 90
+      }
+    },
+    {
+      "arm": "full_history_direct",
+      "frozen_checks": 300,
+      "matched_cost": true,
+      "matched_frames": 900,
+      "matched_frozen_score": true,
+      "one_injected_recovery_per_role": true,
+      "synthetic_posts": {
+        "fast": 180,
+        "slow": 98
+      }
+    },
+    {
+      "arm": "transparent_update",
+      "frozen_checks": 300,
+      "matched_cost": true,
+      "matched_frames": 900,
+      "matched_frozen_score": true,
+      "one_injected_recovery_per_role": true,
+      "synthetic_posts": {
+        "fast": 180,
+        "slow": 90
+      }
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "frozen_checks": 300,
+      "matched_cost": true,
+      "matched_frames": 900,
+      "matched_frozen_score": true,
+      "one_injected_recovery_per_role": true,
+      "synthetic_posts": {
+        "fast": 180,
+        "slow": 90
+      }
+    },
+    {
+      "arm": "full",
+      "frozen_checks": 300,
+      "matched_cost": true,
+      "matched_frames": 900,
+      "matched_frozen_score": true,
+      "one_injected_recovery_per_role": true,
+      "synthetic_posts": {
+        "fast": 180,
+        "slow": 98
+      }
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "status": "OFFLINE_QUALIFIED"
+}

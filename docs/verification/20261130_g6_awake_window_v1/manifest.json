@@ -1,0 +1,29 @@
+{
+  "scope": "Single guarded hour on AC, local engineering observation only",
+  "files": {
+    "README.md": "6f39b4aaadfd7eeaa7ea9b064d59f368638814339f5b04f4e0acc4c94afe0e5d",
+    "procedure.md": "3e39b8b6fe4a4e4ffdddf8ea3ad8ca383a2e7ed856d920e2459eb9aacf3cc2ce",
+    "regression.log": "6fcf60409185f105a273890f2da1ac0433d456a425d5b2f73211dee56e1d662f",
+    "results.html": "84827a2976d3d6b31721331e90a19323108f2b69049c30dead2a4e7dcfa01400",
+    "review.json": "b2175667230586b60669ba6b4d9f1f275befb28f394963380208e9da0926ce81",
+    "review.py": "306ba825b705b58a3b6effde59effc0ced0a01198dc63ea09e5c6287ee88621a",
+    "run.py": "5e5fd31cbdc173ffb1e22b87cbd67f4a02ca6bd567c3eede843d1b49d1855c2e",
+    "seal.py": "7b1cccf5994c1e9af4e7a9724b4055b05f9c6a2076a1cfdaa0e58501a27f0434"
+  },
+  "raw": {
+    "docs/verification/20261130_g6_awake_window_v1/raw/guard-checkpoint.json": "d086394caa098b79bf9547dc457b7274b4a998417565ecd23619554bf2950873",
+    "docs/verification/20261130_g6_awake_window_v1/raw/samples.jsonl": "fa15fff4185e1e05ce9a85e58bcb5820cf39d95cf8fa2d1817219b6ab8710a6a",
+    "docs/verification/20261130_g6_awake_window_v1/raw/started.json": "0d0e0ab50ddc6aa28b835b1f0cf45917608b8ae36b69061822f3fe47f8ffa5b6",
+    "docs/verification/20261130_g6_awake_window_v1/raw/system-history.json": "9b57770e4e531a9db6e416763ccc7b9cf24d9e1cd54e662d2b989d45cd98c00c",
+    "docs/verification/20261130_g6_awake_window_v1/raw/terminal.json": "a97afb3a3e3adedb577483df695e43644b3c06fa358c86076247d1ed5fbab5a5"
+  },
+  "inputs": {
+    "scripts/g6_power_trace.py": "e8b6873fef8b1cde4ba49e42efe584b44808bd7933d5013e82e418f9adeecaa8",
+    "src/responsivegpt/application/g6_host_runtime.py": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0",
+    "docs/verification/20261130_g6_power_window_v1/manifest.json": "9088278232dbe829894c7cf295cfe06903a49969a977ba781daa3e3915ff1383"
+  },
+  "protected_window_pass": true,
+  "model_calls": 0,
+  "paid_execution_authorized": false,
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e"
+}

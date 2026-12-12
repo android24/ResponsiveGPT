@@ -1,0 +1,57 @@
+{
+  "actions": {
+    "decision_recorded": 120,
+    "feedback_held": 1,
+    "feedback_pending": 7,
+    "initialized": 1,
+    "proposal_committed": 1,
+    "proposal_held": 6,
+    "score_recorded": 116
+  },
+  "adaptation_frames": 600,
+  "delivered": 8,
+  "fixture_loss": 0.13605592882345546,
+  "frozen_frames": 300,
+  "input_sha256": {
+    "config.json": "51cc7651932c84f9189fe040e95b21734fe2dd29d145fdfb3e628937361b28ab",
+    "evaluation/scores.owner.json": "e49604687489d55886579ee53a9b27d31ef165849cf0a120a8b034f28d96deef",
+    "evaluation/targets.json": "0e5425045fa5344ec9dfc0227e57d6a139c4f90fb6ca66bc64ead2704e279a5d",
+    "run_identity.json": "eeb69216d1b8f93389aafab710a4e0ef6516e5f12a9ee6cdb657c079ffc69563",
+    "study.json": "1690289ea5a23d5591db06855852e88158fd85160092aab69b4c4a2bf7433ac6",
+    "trajectory.jsonl.gz": "890a3ae2b7b3638b0fffb5de8f4ade59b9f6b51b2b8baec0bc3c5a7ad8a8a4cc"
+  },
+  "local_attempts": {
+    "planning": 90,
+    "preference": 7,
+    "reactive": 180,
+    "retrieval": 186
+  },
+  "paid_calls": 0,
+  "research_units": 0,
+  "run_id": "2e644a89e2b84189858985307259cf8a",
+  "scope": "public fixture only",
+  "score_status": "observed",
+  "versions": [
+    {
+      "values": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 20.0
+      },
+      "version": 0
+    },
+    {
+      "values": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.1,
+        "progress_speed_mps": 20.0
+      },
+      "version": 1
+    }
+  ],
+  "window_status": [
+    "observed",
+    "observed"
+  ],
+  "withheld": 4
+}

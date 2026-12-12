@@ -1,0 +1,184 @@
+{
+  "01": {
+    "trajectory_sha256": {
+      "full": "04496bf964bf6f0bfd5dc414d296ded5bb7f4cf305678193beb9f7877f7452ef",
+      "fixed_profile": "e46e99cedb5b57fe6c6092dd0c1c4ab4a6130d47ad1bc22f42f4ec7da3aaea78",
+      "transparent_update": "6959acf1deb72486c953f72243fee70190bdb69dcffccd0aafe56212872c64b3"
+    },
+    "profiles": {
+      "full": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 19.5
+      },
+      "fixed_profile": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 20.0
+      },
+      "transparent_update": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.1,
+        "progress_speed_mps": 16.5
+      }
+    },
+    "full_bias_locked": {
+      "full": {
+        "early": {
+          "speed": 18.64899804708671,
+          "headway": 2.3115066722672486
+        },
+        "late": {
+          "speed": 15.971960123455498,
+          "headway": 1.683589381343571
+        }
+      },
+      "initial": {
+        "early": {
+          "speed": 18.827959792899467,
+          "headway": 2.194290601004329
+        },
+        "late": {
+          "speed": 15.971960016607067,
+          "headway": 1.6209796452785976
+        }
+      },
+      "transparent": {
+        "early": {
+          "speed": 16.17388331278405,
+          "headway": 3.52234616739583
+        },
+        "late": {
+          "speed": 15.972614546732068,
+          "headway": 2.159139373861496
+        }
+      },
+      "transparent_speed_only": {
+        "early": {
+          "speed": 16.17388331278405,
+          "headway": 3.52234616739583
+        },
+        "late": {
+          "speed": 15.975454139282105,
+          "headway": 2.0589472997324436
+        }
+      },
+      "transparent_headway_only": {
+        "early": {
+          "speed": 18.53869268481594,
+          "headway": 2.3334496328992804
+        },
+        "late": {
+          "speed": 15.971732623759712,
+          "headway": 1.783574153877987
+        }
+      }
+    },
+    "full_delta_command": {
+      "less": 294,
+      "greater": 0,
+      "unchanged": 6,
+      "mean_mps2": -0.19323322258980707
+    },
+    "projected": {
+      "full": 0,
+      "fixed_profile": 0,
+      "transparent_update": 0
+    },
+    "first_distinct_outcome_s": {
+      "fixed_profile": 1.0,
+      "transparent_update": 0.4
+    }
+  },
+  "02": {
+    "trajectory_sha256": {
+      "full": "988b3efb3833d425784bbcfe656f69dce700f0929b1e277bf25c85d47774cdbd",
+      "fixed_profile": "676c27596c7140a07019b7da73a169e04ba29bad83b98e14053f565019c26772",
+      "transparent_update": "6c2eaf4b0cb99427ad77c0015405f5b70ab420cea5b3cb211b40f234035aca49"
+    },
+    "profiles": {
+      "full": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.1,
+        "progress_speed_mps": 20.0
+      },
+      "fixed_profile": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 20.0
+      },
+      "transparent_update": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.3000000000000003,
+        "progress_speed_mps": 22.5
+      }
+    },
+    "full_bias_locked": {
+      "full": {
+        "early": {
+          "speed": 19.56578401614141,
+          "headway": 2.6092730411575538
+        },
+        "late": {
+          "speed": 19.966153574665658,
+          "headway": 2.1969134088335056
+        }
+      },
+      "initial": {
+        "early": {
+          "speed": 19.56578401614141,
+          "headway": 2.6092730411575538
+        },
+        "late": {
+          "speed": 19.966345587580285,
+          "headway": 2.096921951728772
+        }
+      },
+      "transparent": {
+        "early": {
+          "speed": 20.441189440869874,
+          "headway": 2.2218880590026555
+        },
+        "late": {
+          "speed": 19.9655837608982,
+          "headway": 2.1464622991481757
+        }
+      },
+      "transparent_speed_only": {
+        "early": {
+          "speed": 20.842400445146456,
+          "headway": 2.1044976909000837
+        },
+        "late": {
+          "speed": 19.96618679004582,
+          "headway": 1.9464901000136456
+        }
+      },
+      "transparent_headway_only": {
+        "early": {
+          "speed": 19.56578401614141,
+          "headway": 2.6092730411575538
+        },
+        "late": {
+          "speed": 19.96559097566992,
+          "headway": 2.3968929844496536
+        }
+      }
+    },
+    "full_delta_command": {
+      "less": 204,
+      "greater": 0,
+      "unchanged": 96,
+      "mean_mps2": -0.04438941642538847
+    },
+    "projected": {
+      "full": 0,
+      "fixed_profile": 0,
+      "transparent_update": 0
+    },
+    "first_distinct_outcome_s": {
+      "fixed_profile": 2.2,
+      "transparent_update": 1.6
+    }
+  }
+}

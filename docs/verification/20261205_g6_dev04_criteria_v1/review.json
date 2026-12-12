@@ -1,0 +1,417 @@
+{
+  "candidate_family": {
+    "contrast": "full_minus_control",
+    "family_alpha": 0.05,
+    "formal_adoption": false,
+    "main": [
+      "fixed_profile",
+      "full_history_direct",
+      "transparent_update",
+      "respond_pattern_plus_transparent"
+    ],
+    "one_sided_alpha": 0.00625,
+    "preference_and_safety_joint_upper_bounds": 8,
+    "preference_estimand": "mean paired frozen behavior loss difference over declared independent units",
+    "reference": "full",
+    "safety_bound": "U_CP(p10_possible; alpha_family/16) - L_CP(p01_certain; alpha_family/16)",
+    "safety_estimand": "Full minus control probability of any collision/hard violation over each complete 900-frame unit",
+    "safety_internal_one_sided_alpha": 0.003125,
+    "substantive_if": "Candidate only: preference_U < -0.035 AND paired_safety_U <= an independently justified frozen margin."
+  },
+  "formal_inference": false,
+  "formal_outcomes_read": false,
+  "formal_safety_margin": null,
+  "frame_totals_nonzero_counts": {
+    "public_five": {
+      "intervention": 28,
+      "observed": 4500
+    },
+    "real_pair_0002": {
+      "intervention": 14,
+      "observed": 1800
+    },
+    "write_eight": {
+      "infeasible": 2,
+      "intervention": 104,
+      "observed": 7200
+    }
+  },
+  "inputs_sha256": {
+    "docs/plans/20261125_g6_decision_v1/protocol-draft-v3.json": "bccf8d753bbecc060c5ae1416168ce9b41bc210847971c90de255490950eb81b",
+    "docs/verification/20261125_g6_decision_v1/analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf",
+    "docs/verification/20261125_g6_decision_v1/safety-frame-audit.json": "2d609be228a6dbc7702d5d8d4ac2cff2f39974ff1b7efbf7a8a1b7266d853b80",
+    "docs/verification/20261205_g6_dev03_qualified_report_v2/review.json": "d56c2b498f95a6b5c2f41e5c0180260401fbb88a9f0da6064984fb8e2ddb7259",
+    "docs/verification/20261205_g6_write_context_registered_v1/result.json": "2396b785b667fdd6002bea31a477c2ab02fbcec16a64fafc0970351503f40de8"
+  },
+  "model_calls": 0,
+  "new_units": 0,
+  "older_frame_counts": {
+    "observed_collision_frames": 0,
+    "observed_model_hard_violation_frames": 3,
+    "observed_physical_frames": 24510
+  },
+  "older_run_statuses": {
+    "COMPLETED": 22,
+    "FAILED": 10,
+    "INTERRUPTED_OR_LAUNCH_FAILED": 3
+  },
+  "older_seven_declared_units_separate": {
+    "fixed_profile": {
+      "all_declared_preference_interval": [
+        -38.67549365100068,
+        21.443778646618377
+      ],
+      "complete_pairs": 4,
+      "conditional_paired_safety_upper_not_inferential": 0.7100616783538569
+    },
+    "full_history_direct": {
+      "all_declared_preference_interval": [
+        -64.64946379083193,
+        21.44172775916807
+      ],
+      "complete_pairs": 3,
+      "conditional_paired_safety_upper_not_inferential": 0.6976065190812025
+    },
+    "respond_pattern_plus_transparent": {
+      "all_declared_preference_interval": [
+        -38.76862722931326,
+        21.442242287353405
+      ],
+      "complete_pairs": 5,
+      "conditional_paired_safety_upper_not_inferential": 0.7100616783538569
+    },
+    "transparent_update": {
+      "all_declared_preference_interval": [
+        -85.83312217462151,
+        21.488039070616583
+      ],
+      "complete_pairs": 2,
+      "conditional_paired_safety_upper_not_inferential": 0.7096146507277893
+    }
+  },
+  "operational_delta": 0.035,
+  "pair_0002_descriptive_full_minus_fixed": -0.0008446010332282677,
+  "slots": {
+    "public_five": {
+      "dev-cloud-r4-presend-fixture__fixed_profile": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 0,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "90c28df762a59bc9e28891ba76a3434a23604abb4a3a0359787da709d4d00936"
+      },
+      "dev-cloud-r4-presend-fixture__full": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 0,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "118eed8598f5d788f4056710780614e823fb38ab77cd164200c2d3432159cfe5"
+      },
+      "dev-cloud-r4-presend-fixture__full_history_direct": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 9,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "7743e6a1ccf7d452b4d14796fb56ed7924bbbe7a07eff56e70edfab140b9b40a"
+      },
+      "dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 10,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "0fd19ee69b71f574927411ebadff3e976e6f6d0aa05e473ed4f4b50af2acf47f"
+      },
+      "dev-cloud-r4-presend-fixture__transparent_update": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 9,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "0e700b6ffd0a311a3b69204f26e7d883f1d959f7fbec623a656cb468706a99b6"
+      }
+    },
+    "real_pair_0002": {
+      "dev-cloud-r4-presend-pair-0002__fixed_profile": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 2,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "58b29fe5a1968fc018a486d48b631694469c0b1c8f1ffafbdb0529f0c61c2a7e"
+      },
+      "dev-cloud-r4-presend-pair-0002__full": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 12,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "84d17090df0b55dbb42c310eabc6eb406bd3e1b5e6254d5f44a60fa25fb4c1d6"
+      }
+    },
+    "write_eight": {
+      "s01": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "8c59f9fed6da73c003bdca82221fe316f18266af0a74d00e19f1e20a7160cd5e"
+      },
+      "s02": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "95deb3f27e3a32618fd953472f3ce3f7b1b2d0154e8c798ab755f4b402076a5a"
+      },
+      "s03": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "c901ef9031cd3b25ecb4c252b5964ed06933fe67dc07b32a9975cbb0db727abf"
+      },
+      "s04": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 1,
+          "intervention": 4,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "003ed257782d3c139a4b189c4f00e8ddae2632bb392b4756d2d7efec4bf5a2dc"
+      },
+      "s05": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 1,
+          "intervention": 4,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "95c37c79bd747c3d97a39bd7072ca2dd7fb9a87666360a1d6d7e044a69d58e83"
+      },
+      "s06": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "e54c7fbdd3079ee844833457fcf74e69c5d85642a1f7f33dff3f0d433aabfadc"
+      },
+      "s07": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "031e680b5237613e9d10cddb401def384ef2ee2136d277f7c11d808984a1b675"
+      },
+      "s08": {
+        "event_interval": [
+          0,
+          0
+        ],
+        "frames": {
+          "collision": 0,
+          "hard_violation": 0,
+          "infeasible": 0,
+          "intervention": 16,
+          "observed": 900,
+          "unknown": 0
+        },
+        "positive_frames_by_episode": [
+          0,
+          0,
+          0
+        ],
+        "trajectory_sha256": "5279b193e58dcd3619b93b32d22cc49fd47416071deb034b575897e7747273f6"
+      }
+    }
+  },
+  "status": "REVIEW_COMPLETE_DEV04_HOLD",
+  "write_mechanism_allow_minus_block_not_baseline_pairs": {
+    "high:limited": -0.012371294889907125,
+    "high:room": -0.11647929849419991,
+    "low:limited": 0.005864281839665059,
+    "low:room": 0.10694330418807185
+  },
+  "zero_discordance_design_only": {
+    "first_control_only_count_to_reach_zero_at_n256_full_only_zero": 14,
+    "n256_upper": 0.02228054300865528,
+    "n_for_positive_margins_not_adopted": {
+      "0.01": 574,
+      "0.02": 286
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "as_of": "2026-12-08T07:46:12+08:00",
+  "canonical_public_anchor": "/private/etc/responsivegpt/dev05-authority.pub",
+  "installed_public_anchor_exists": false,
+  "local_runs_money_marker_names": [],
+  "registered_start": "2026-12-06T17:29:03+08:00",
+  "registered_end": "2026-12-06T22:29:03+08:00",
+  "expired": true,
+  "registered_active_authorization": null,
+  "budget_preference": "A",
+  "preferred_caps_usd": {
+    "per_slot": "18.56",
+    "per_unit": "92.77",
+    "entire_pilot": "185.53"
+  },
+  "live_caps_usd": null,
+  "account_contacted": false,
+  "plan": {
+    "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+    "contract_code": "6c762b0570e9bb62e9ec08911d47863bb5fbcf02c6a3a3c231ab68dbf830c680",
+    "model": "gpt-5.2",
+    "limits": {
+      "attempts": 6000,
+      "parallel_slots": 1,
+      "seconds": 18000,
+      "slots": 10,
+      "tokens": 20000000
+    },
+    "signed": false,
+    "dispatchable": false
+  },
+  "authority_or_funding_created": false,
+  "research_slots_started": 0,
+  "external_requests": 0,
+  "criterion_status": "HOLD",
+  "formal_inference": false
+}

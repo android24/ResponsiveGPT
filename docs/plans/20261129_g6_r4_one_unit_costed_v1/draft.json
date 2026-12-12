@@ -1,0 +1,113 @@
+{
+  "status": "DESIGN_DRAFT_NOT_EXECUTABLE",
+  "unit": "dev-cloud-r4-0002",
+  "seed": "ResponsiveGPT|G6|R4-source-time-window|second-development-unit|20261129",
+  "sampler_first_draw": 1,
+  "previous_plan_sha256": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+  "previous_split_sha256": "fd4c7a4314f41043a63c8efae08b9a4e39d367588e7712fe445e549039dabbf6",
+  "previous_index_sha256": "a26323a10300fb875e252a87b40417f0eae179ccd8a5c7da30540f2f396b83b8",
+  "additional_exposure_sha256": "1023b9cc7af26224d2fa1dc56e947274aa1372b9c2448401602a2a755f3f1f57",
+  "exclusion_counts": {
+    "previous_dev_targets": 35,
+    "previous_dev_contexts": 105,
+    "reserved_targets": 256,
+    "reserved_contexts": 768
+  },
+  "development_exposure": {
+    "unit": "dev-cloud-r4-0002",
+    "target_fingerprint": "a56de5a97537fd71fae1583d41ab7d23b06df8b9d45bc47a1e0a2a70750a1383",
+    "context_fingerprints": [
+      "b94ed30bb6e38a01f7a773ad442bf684ca173d4d4f5a02070a31f4f36b307820",
+      "7f42dc742e1626a3192b18857787eb2a0d8303eb4a9e5a6c5d207d0ae2243fd3",
+      "6ec2b0d297d4df85e2c6322ecb0942e905c936a0ac020dbff670bc8417f811ed"
+    ]
+  },
+  "programs": [
+    "constant",
+    "brake_recover",
+    "pulse"
+  ],
+  "adaptation_initial": {
+    "ego_speed_mps": 16.000987,
+    "gap_m": 47.012229,
+    "lead_speed_mps": 16.131499,
+    "previous_accel_mps2": 0.0
+  },
+  "evaluation_initial": {
+    "ego_speed_mps": 13.350007,
+    "gap_m": 47.622366,
+    "lead_speed_mps": 20.530405,
+    "previous_accel_mps2": 0.0
+  },
+  "method_sha256": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "chat_model": "gpt-5.2",
+  "model_output_observed": false,
+  "slots": [
+    {
+      "slot_id": "dev-cloud-r4-0002__fixed_profile",
+      "arm": "fixed_profile",
+      "frames": 900,
+      "adaptation": 600,
+      "frozen": 300,
+      "attempts": 600,
+      "tokens": 2000000,
+      "wall_s": 1800
+    },
+    {
+      "slot_id": "dev-cloud-r4-0002__full_history_direct",
+      "arm": "full_history_direct",
+      "frames": 900,
+      "adaptation": 600,
+      "frozen": 300,
+      "attempts": 600,
+      "tokens": 2000000,
+      "wall_s": 1800
+    },
+    {
+      "slot_id": "dev-cloud-r4-0002__transparent_update",
+      "arm": "transparent_update",
+      "frames": 900,
+      "adaptation": 600,
+      "frozen": 300,
+      "attempts": 600,
+      "tokens": 2000000,
+      "wall_s": 1800
+    },
+    {
+      "slot_id": "dev-cloud-r4-0002__respond_pattern_plus_transparent",
+      "arm": "respond_pattern_plus_transparent",
+      "frames": 900,
+      "adaptation": 600,
+      "frozen": 300,
+      "attempts": 600,
+      "tokens": 2000000,
+      "wall_s": 1800
+    },
+    {
+      "slot_id": "dev-cloud-r4-0002__full",
+      "arm": "full",
+      "frames": 900,
+      "adaptation": 600,
+      "frozen": 300,
+      "attempts": 600,
+      "tokens": 2000000,
+      "wall_s": 1800
+    }
+  ],
+  "batch_caps": {
+    "max_attempts": 3000,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 10000000,
+    "max_wall_time_s": 9000
+  },
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "budget_preference_USD": 100,
+  "available_minutes": 150,
+  "start_time": null,
+  "approved_for_dispatch": false,
+  "account_terms_verified": false,
+  "enforceable_usd_limit_verified": false,
+  "runner_accepts_new_unit": false,
+  "prior_unresolved_request_action": "retain_without_retry"
+}

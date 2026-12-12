@@ -1,0 +1,82 @@
+{
+  "authorization_sha256": "a03b414f1d76ac35c59b29b9037f946df52787444f8b3f5ef21b4925c899d0d4",
+  "dispatchable": false,
+  "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+  "purpose": "FIRST_SLOT_PRE_DISPATCH_ONLY_V1",
+  "runs": [
+    {
+      "receipt": {
+        "dispatchable": false,
+        "fast": {
+          "dispatchable": false,
+          "enrollment": "8448163baa1b989b41e3e6a7f2469257a6478943bd170dd6e4ec2e2d747f3bd2",
+          "evaluator_pid": 77791,
+          "identity": "fdb11bbd32813d8ac6c6a7f63c3244439bea9b421688edb22ae1087e90cbe2fd",
+          "owner_statement_sha256": "42b0e040e31ef811df0486b4c2295dda081c3099708523215d68d9e22203dd17",
+          "pid": 77792,
+          "policy": "de5bfa95e73204bf900b6c87bb16d290e345b6a0c7610fca69f51d793abff6bd",
+          "release": "a03b414f1d76ac35c59b29b9037f946df52787444f8b3f5ef21b4925c899d0d4",
+          "role": "fast",
+          "run_id": "bf746f40859646b3a3859d09a264cbd7",
+          "slot": "dev05-offline-20261206-01__fixed_profile"
+        },
+        "slow": {
+          "dispatchable": false,
+          "enrollment": "8448163baa1b989b41e3e6a7f2469257a6478943bd170dd6e4ec2e2d747f3bd2",
+          "evaluator_pid": 77791,
+          "identity": "fdb11bbd32813d8ac6c6a7f63c3244439bea9b421688edb22ae1087e90cbe2fd",
+          "owner_statement_sha256": "42b0e040e31ef811df0486b4c2295dda081c3099708523215d68d9e22203dd17",
+          "pid": 77796,
+          "policy": "de5bfa95e73204bf900b6c87bb16d290e345b6a0c7610fca69f51d793abff6bd",
+          "release": "a03b414f1d76ac35c59b29b9037f946df52787444f8b3f5ef21b4925c899d0d4",
+          "role": "slow",
+          "run_id": "bf746f40859646b3a3859d09a264cbd7",
+          "slot": "dev05-offline-20261206-01__fixed_profile"
+        },
+        "status": "VERIFIED_PRE_DISPATCH_ONLY"
+      },
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "status": "VERIFIED_PRE_DISPATCH_ONLY"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STARTED"
+    },
+    {
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "status": "FIRST_SLOT_CHECK_ONLY",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 77787
+}

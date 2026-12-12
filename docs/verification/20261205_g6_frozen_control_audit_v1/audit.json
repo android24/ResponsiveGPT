@@ -1,0 +1,65 @@
+{
+  "parent_sha256": "22e8cf4f683d48f9f68162b6edb91fe2aaa8eda4290d515dc4feec76b0f3883a",
+  "scope": "post-hoc descriptive replay; no rollout, inference or changes to registered outcomes",
+  "slots": {
+    "s01": {
+      "frames": 300,
+      "full_episode_flags": {
+        "clip_active": 0,
+        "comfort_active": 3,
+        "projection": 0,
+        "speed_bound": 0
+      },
+      "run_id": "e21bbd5eebb14e3e84df9d6154923c16",
+      "scored_frames": 120,
+      "source_sha256": "4c53c4710da95b7ae7fb62e34829fa4a98d59e2ebf6e869b300275295ac985cf"
+    },
+    "s02": {
+      "frames": 300,
+      "full_episode_flags": {
+        "clip_active": 0,
+        "comfort_active": 3,
+        "projection": 0,
+        "speed_bound": 0
+      },
+      "run_id": "74f8b98b6eb54a8d8fecd8689e1df3f0",
+      "scored_frames": 120,
+      "source_sha256": "29d9ae3383f5fe1b210d1855d4d8ffc46c21a9963591873fcb9f5252e4de321f"
+    },
+    "s03": {
+      "frames": 300,
+      "full_episode_flags": {
+        "clip_active": 0,
+        "comfort_active": 2,
+        "projection": 0,
+        "speed_bound": 0
+      },
+      "run_id": "de1e222f61504cc2833e11181901e866",
+      "scored_frames": 120,
+      "source_sha256": "f7f02b53dee14e102f7dad8a0e3c17a58cb66ba6e9c1fb77e806711895f66c42"
+    },
+    "s04": {
+      "frames": 300,
+      "full_episode_flags": {
+        "clip_active": 0,
+        "comfort_active": 2,
+        "projection": 0,
+        "speed_bound": 0
+      },
+      "run_id": "05876b1f92bb458c8eb99d9a0b4c6bdb",
+      "scored_frames": 120,
+      "source_sha256": "376e52b11ea9d0b6c123abe7c37fa4f01a5668e40ff56e98dde3e0aa19e6af9d"
+    }
+  },
+  "tolerance": 1e-09,
+  "windows": [
+    [
+      3.0,
+      12.0
+    ],
+    [
+      42.0,
+      57.0
+    ]
+  ]
+}

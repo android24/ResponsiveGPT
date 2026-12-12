@@ -1,0 +1,3 @@
+{"input": "historical-copy-with-windows-removed", "remaining_windows": 0, "sdk_sends": {"fast": 180, "slow": 97}, "technical_pass": true, "qualified_full_minus_fixed": null}
+.
+1 passed in 1.21s

@@ -52,6 +52,13 @@ venv/
 # Local evidence archives
 /.evidence-archives/
 
+# G6 launcher/probe working copies (SQLite, per-frame cache and locks).
+/artifacts/launcher-qa/
+/artifacts/g6_commit_permission_dispatch_probe_v1/
+/artifacts/g6_commit_permission_dispatch_probe_v1_qualified/
+/artifacts/g6_question_coordinate_launch_probe_v1/
+/artifacts/g6_question_coordinate_launch_probe_v1_qualified/
+
 # Archived paths catalogued in docs/archives/20261128-pre-refactor-v1/.
 # Tracked reports and scripts in these dated snapshots remain versioned.
 /WORKTREE_REVIEW_20261128.md

@@ -1,0 +1,51 @@
+{
+  "check": "OFFLINE_PASS_ONLY",
+  "extra_input_sha256": {
+    "docs/verification/20261127_g6_r4_cloud_entry_v1/draft-members.json": "02937bb6bbe818f6359a07c9c3a866c5fcc15b3253507db3ce0e3917cb2f8ffa",
+    "docs/plans/20261127_g6_r4_cloud_development_v2/run-manifest.csv": "711ab3d565321cefd033e0f02fb5893bea75327a676445a5a7a49373c443fb4c",
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/trajectory.jsonl.gz": "f5ca4730a775c39980d0735661cdd1400075fad7df1f9bca764ecd28d5d9e33c",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/live-content-review.json": "26d6ff270d3858cf55c04033d570c993f5cabc49fda3000c9140237676f016ad"
+  },
+  "clock_end_prefix_counts": [
+    659,
+    884
+  ],
+  "known_cloud_tokens_by_context": {
+    "retrieval": 0,
+    "reactive": 602604,
+    "planning": 255670
+  },
+  "sensitivity_old_complete_slots_only": {
+    "fixed_profile": {
+      "n": 5,
+      "min_terminal_extra_prompt_tokens_per_chat": 2602,
+      "token_limit_exceeded_if_prompt_plus_5_percent": 0,
+      "time_limit_exceeded_if_serial_wall_plus_one_second_per_chat": 3
+    },
+    "full_history_direct": {
+      "n": 4,
+      "min_terminal_extra_prompt_tokens_per_chat": 146,
+      "token_limit_exceeded_if_prompt_plus_5_percent": 4,
+      "time_limit_exceeded_if_serial_wall_plus_one_second_per_chat": 3
+    },
+    "transparent_update": {
+      "n": 2,
+      "min_terminal_extra_prompt_tokens_per_chat": 3076,
+      "token_limit_exceeded_if_prompt_plus_5_percent": 0,
+      "time_limit_exceeded_if_serial_wall_plus_one_second_per_chat": 0
+    },
+    "respond_pattern_plus_transparent": {
+      "n": 5,
+      "min_terminal_extra_prompt_tokens_per_chat": 3071,
+      "token_limit_exceeded_if_prompt_plus_5_percent": 0,
+      "time_limit_exceeded_if_serial_wall_plus_one_second_per_chat": 0
+    },
+    "full": {
+      "n": 6,
+      "min_terminal_extra_prompt_tokens_per_chat": 2453,
+      "token_limit_exceeded_if_prompt_plus_5_percent": 0,
+      "time_limit_exceeded_if_serial_wall_plus_one_second_per_chat": 3
+    }
+  }
+}

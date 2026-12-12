@@ -1,0 +1,42 @@
+{
+  "scope": "Pre-send TCP recovery candidate, no paid or formal run",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "d3c5fd97b8ef6574a52ce8572fb8bfc99dd1beeaf4b07d60baa4c6f21553daf6",
+    "regression.log": "477b2fb77b125ab8c37183750ae6ef4f26b2d532dfb8f24114e779f29df16c01",
+    "measure.py": "bae7c1f75f64c1e010e468babb4d6904dc9206865fb2a634ceb0a7bd4a08b069",
+    "head_probe.py": "693ea8f87d88d8362a0029357a19b9d383e64968c6dbafe636d50596096eab46",
+    "head.jsonl": "fdd41f7337b741b77fac5d34606e898302359bc5a51b6c53ea91ad6de7fdc49d",
+    "faults.jsonl": "5e5ca2757b7ba3ab87d6b222403abc37a6fd20fffb25a5ebe6716fecb97e3fdd",
+    "results.html": "ce8a6670d0e77d6851de2de6e6b54bc0c8876ab8e2650195040fe41300da0190"
+  },
+  "inputs": {
+    "scripts/g6_presend_transport.py": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+    "tests/test_g6_presend_transport.py": "dfba82bd0d4aa71d2a171cf45f1e4a103f8c07db0dfc589a8b004ab591894b50",
+    "docs/plans/20261129_g6_presend_v1/transport-policy.json": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "f8cbfe9f8ec8b7b39c364479e3a528a9e93fcb78814bacadfbffe8ec5f0a542d",
+    "src/responsivegpt/infrastructure/llm_jiekou.py": "3bf713aaa8e07f42ffeba6d7bea7c0852c9510a0ad8e537356c1bec2822046f4",
+    "src/responsivegpt/infrastructure/request_ledger.py": "3c4a5ea67d4601a44b4b772345091f6b68cd01671d3593b90b6ff33be8a28ab0",
+    "src/responsivegpt/application/g6_cloud_contract.py": "672d3d9a8af9e9f50cdda4e61fb0858a30a99ac5b3bc26c3640d4fa65eff9a97",
+    "src/responsivegpt/application/g6_host_runtime.py": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "docs/plans/20261129_g6_r4_unit2_unstarted_v1/development-plan.json": "3842bada10ff2a1ebc0ac2e935a6ac2c1c38708538290152629fe4df8c156f50",
+    "docs/verification/20261129_g6_r4_unit2_unstarted_v1/manifest.json": "fdadc24fb0203f5b6913f7d2ec2813491f471d7881f4f5e7328aa9eb013c6948",
+    "docs/verification/20261129_g6_r4_unit2_reconcile_v1/manifest.json": "64f47263d538682f24de1940a3bb153f2217888b9a764467795a573b49535917"
+  },
+  "counts": {
+    "regressions_passed": 65,
+    "exported_fault_cases": 9,
+    "real_heads": 12,
+    "injected_first_dial_timeouts": 2,
+    "cloud_inference": 0
+  },
+  "runtime": {
+    "python": "3.12.4",
+    "openai": "2.21.0",
+    "httpx": "0.27.0",
+    "httpcore": "1.0.2"
+  },
+  "decision": "QUALIFIED_FOR_NEW_PLAN_INTEGRATION_ONLY",
+  "formal_claims": "NOT_EVALUATED"
+}

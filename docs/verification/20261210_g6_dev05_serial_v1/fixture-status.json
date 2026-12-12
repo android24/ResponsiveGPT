@@ -1,0 +1,513 @@
+{
+  "authorization_sha256": "9a3dddfac4e4332cf88e3429c1157e74eec2fe61f3c6cbe4c16197d485e5724b",
+  "elapsed_s": 333.03988608397776,
+  "execution_kind": "dev05_committed_study_metered_v2",
+  "formal_result": false,
+  "plan_sha256": "1eca3f429511705f69ee8858489268e14546d416fbd98e2f660cea17921d9da5",
+  "runs": [
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 25.521301249973476,
+      "exit_code": 0,
+      "export_sha256": "241114bd036150dae9f4597c0c061b682d9f247d4ada02bf236cbcdc5b977ad6",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "67fb0cd113eb4682b0a3cc8263f21f7c",
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "source_frames": 900,
+      "started_wall_s": 286367.833612041,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 278,
+      "cost": {
+        "attempts": 464,
+        "cloud_known_tokens": 2780,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2966,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 26.97242666699458,
+      "exit_code": 0,
+      "export_sha256": "c83680bfe4956cdba9e2645a228d1b50fe4118d839ad76f365f599d4b8d022ba",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 18487000,
+      "reserved_nano_usd": 0,
+      "run_id": "3552f3aa22df4f8fa8d1143c495625e4",
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "source_frames": 900,
+      "started_wall_s": 286393.355344624,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 98
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 26.52053183398675,
+      "exit_code": 0,
+      "export_sha256": "e739932806264174acfd4db99b2105a0daeb10d7267ef1ec5e80b9132b46ee0f",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "dda9fee04c6643529404f7d5352bea39",
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "source_frames": 900,
+      "started_wall_s": 286420.328373582,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 27.448473957949318,
+      "exit_code": 0,
+      "export_sha256": "494fe592bf666bb1bfc57be5808494da9005b25e6fd82743c24a2f6c1a3f1636",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "892757eadb5540f380f0431b33f2639c",
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "source_frames": 900,
+      "started_wall_s": 286446.849385999,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 277,
+      "cost": {
+        "attempts": 463,
+        "cloud_known_tokens": 2770,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2956,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 26.828006082971115,
+      "exit_code": 0,
+      "export_sha256": "8a7800246fd64a4351c917fe536ef4bc63e66469c373da9260d09df841b520dd",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 18420500,
+      "reserved_nano_usd": 0,
+      "run_id": "93a8aadae4e446d189c771e65eb85ab0",
+      "slot": "dev05-offline-20261206-01__full",
+      "slot_id": "dev05-offline-20261206-01__full",
+      "source_frames": 900,
+      "started_wall_s": 286474.298620249,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 97
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 97.71726812503766,
+      "exit_code": 0,
+      "export_sha256": "971a6ab7890360951f24e48fefd46040f84f6baa2af8afe94763d31c9312847d",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "08360e15dd25465f85e6751f71d0703b",
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "source_frames": 900,
+      "started_wall_s": 286501.127292791,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 278,
+      "cost": {
+        "attempts": 464,
+        "cloud_known_tokens": 2780,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2966,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 26.619356916984543,
+      "exit_code": 0,
+      "export_sha256": "3c30c6f2497ccdcf46c8cb664312cd570c3acb27b99f0f705067ad09f73f1faf",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 18487000,
+      "reserved_nano_usd": 0,
+      "run_id": "b8e6477888804a15b5fdd8227d0c97c8",
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "source_frames": 900,
+      "started_wall_s": 286598.845445541,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 98
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 24.61041166697396,
+      "exit_code": 0,
+      "export_sha256": "b6f4567fe81a88374f02735afb0e494d3bd9d19fd48af3b45e21dc704f2dc476",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "db83f5f42fa84724ab13841f599f38d1",
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "source_frames": 900,
+      "started_wall_s": 286625.465380166,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 270,
+      "cost": {
+        "attempts": 456,
+        "cloud_known_tokens": 2700,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2886,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 25.277614249964245,
+      "exit_code": 0,
+      "export_sha256": "70e24f83b83d500586baa4f1dd1fac484144cd105b2f54b65c971e1059ac4b09",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 17955000,
+      "reserved_nano_usd": 0,
+      "run_id": "5ac3b0f7061b483fb704ed22effe6dd6",
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "source_frames": 900,
+      "started_wall_s": 286650.076384583,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 90
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    },
+    {
+      "chat_attempts": 278,
+      "cost": {
+        "attempts": 464,
+        "cloud_known_tokens": 2780,
+        "cloud_reserved_tokens": 0,
+        "known_tokens": 2966,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "local_known_tokens": 186,
+        "local_reserved_tokens": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "elapsed_s": 25.468941874976736,
+      "exit_code": 0,
+      "export_sha256": "387b6c11ff115bcf5151a3c9c3d3173656d8ef9fdfb2e2d2a8e906a33f0be871",
+      "formal_result": false,
+      "frozen_checks": 300,
+      "metered_nano_usd": 18487000,
+      "reserved_nano_usd": 0,
+      "run_id": "dc7ee58894134c5ca81ef165b84fe6b0",
+      "slot": "dev05-offline-20261206-02__full",
+      "slot_id": "dev05-offline-20261206-02__full",
+      "source_frames": 900,
+      "started_wall_s": 286675.354668333,
+      "status": "COMPLETED",
+      "technical_review": {
+        "checks": {
+          "cloud_accounting": true,
+          "complete": true,
+          "fast": true,
+          "frozen": true,
+          "ledger": true,
+          "planning_observed": true,
+          "pre_send": true,
+          "slow": true,
+          "spend_cap": true
+        },
+        "recovered_connections": 0,
+        "scientific_support": "NOT_EVALUATED",
+        "sdk_sends": {
+          "fast": 180,
+          "slow": 98
+        },
+        "technical_pass": true
+      },
+      "unsettled": 0
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "status": "COMPLETED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 49010
+}

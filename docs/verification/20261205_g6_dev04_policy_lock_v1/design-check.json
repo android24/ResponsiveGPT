@@ -1,0 +1,22 @@
+{
+  "complete_real_pair_0002_arms": [
+    "dev-cloud-r4-presend-pair-0002__fixed_profile",
+    "dev-cloud-r4-presend-pair-0002__full"
+  ],
+  "example_pass_probability_if_iid_p10_zero_p01_point02": 0.0007521168724388738,
+  "formal_N": null,
+  "formal_inference": false,
+  "holdout_access": false,
+  "illustration_n_not_formal_N": 256,
+  "model_calls": 0,
+  "new_units": 0,
+  "owner_safety_margin": 0,
+  "policy_sha256": "f3956768919ffab9740ab1f256d07294af57b3edb348e9f545a494f8b10b20e8",
+  "sampling_variance_from_one_real_pair": null,
+  "status": "CRITERIA_LOCK_VERIFIED",
+  "upper_at_0_13_14_control_only_full_only_zero": {
+    "0": 0.02228054300865528,
+    "13": 0.0014289093945126508,
+    "14": -0.001082451665007922
+  }
+}

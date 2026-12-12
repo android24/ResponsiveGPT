@@ -1,0 +1,820 @@
+{
+  "cells": {
+    "high:limited": {
+      "allow": 0.17069753528827403,
+      "allow_slot": "s05",
+      "block": 0.18306883017818115,
+      "block_slot": "s06",
+      "delta": -0.012371294889907125,
+      "identification_interval": [
+        -0.012371294889907125,
+        -0.012371294889907125
+      ]
+    },
+    "high:room": {
+      "allow": 0.6006177172323579,
+      "allow_slot": "s04",
+      "block": 0.7170970157265578,
+      "block_slot": "s03",
+      "delta": -0.11647929849419991,
+      "identification_interval": [
+        -0.11647929849419991,
+        -0.11647929849419991
+      ]
+    },
+    "low:limited": {
+      "allow": 0.14572710748043008,
+      "allow_slot": "s01",
+      "block": 0.13986282564076502,
+      "block_slot": "s02",
+      "delta": 0.005864281839665059,
+      "identification_interval": [
+        0.005864281839665059,
+        0.005864281839665059
+      ]
+    },
+    "low:room": {
+      "allow": 0.8141653990599885,
+      "allow_slot": "s08",
+      "block": 0.7072220948719167,
+      "block_slot": "s07",
+      "delta": 0.10694330418807185,
+      "identification_interval": [
+        0.10694330418807185,
+        0.10694330418807185
+      ]
+    }
+  },
+  "schema": "g6_qualified_frozen_development_report_v2",
+  "scope": "sealed_write_context_development_only",
+  "slots": {
+    "s01": {
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "identification_interval": [
+        0.14572710748043008,
+        0.14572710748043008
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "7bc0448a357a5c08906122828d6441dff58c258a3d12a75d295c39c1aa104f30",
+        "evaluation/targets.json": "06c4da0599c7a805798b2376ec15839d5ac2018ac97ce35828facb1da25fe6d9",
+        "run_identity.json": "d6a9b205a494c446b5fabc8834230132b8daa3e7f9b0281bfe0ddd728e06e537",
+        "study.json": "1948d794b6e58a3a888f43ae18bd78478cc88c7f47f557abdfc07b4d82dc07af",
+        "trajectory.jsonl.gz": "8c59f9fed6da73c003bdca82221fe316f18266af0a74d00e19f1e20a7160cd5e"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.14572710748043008,
+      "raw_behavior_loss": 0.14572710748043008,
+      "run_id": "7bceac4785e24d9da5c97135fc2163b7",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "bc2bccdb31a256b6c8f3252d783347750826708a2b3f2bf7b5dcf73df3df741f",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.27525289883357357,
+            0.27525289883357357
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.27525289883357357,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.7521886534138712,
+              "progress_speed_mps": 0.0735700430868496
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.14007632829070651,
+              "following_margin_s": 3.880471633534678,
+              "progress_speed_mps": 17.91832486173699
+            },
+            "status": "observed",
+            "value": 0.27525289883357357
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.01620131612728658,
+            0.01620131612728658
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.01620131612728658,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.0236020871505886,
+              "progress_speed_mps": 0.02500186123127115
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.3167651464369193e-05,
+              "following_margin_s": 1.9409947821235285,
+              "progress_speed_mps": 16.946961224625422
+            },
+            "status": "observed",
+            "value": 0.01620131612728658
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s02": {
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "identification_interval": [
+        0.13986282564076502,
+        0.13986282564076502
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "05a65c4d423e5f29f1c65dd84d97b897051d9208f09b376593eabc8900e5ef3c",
+        "evaluation/targets.json": "06c4da0599c7a805798b2376ec15839d5ac2018ac97ce35828facb1da25fe6d9",
+        "run_identity.json": "882ea6af39cca4a0c0b0576c44e279322bf99c1395d5cc864cf43cf9a27a5d0a",
+        "study.json": "1948d794b6e58a3a888f43ae18bd78478cc88c7f47f557abdfc07b4d82dc07af",
+        "trajectory.jsonl.gz": "95deb3f27e3a32618fd953472f3ce3f7b1b2d0154e8c798ab755f4b402076a5a"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.13986282564076502,
+      "raw_behavior_loss": 0.13986282564076502,
+      "run_id": "78708dcddd89438fa6753af355eda910",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "bc2bccdb31a256b6c8f3252d783347750826708a2b3f2bf7b5dcf73df3df741f",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.25565507841974094,
+            0.25565507841974094
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.25565507841974094,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.6715899962458648,
+              "progress_speed_mps": 0.09537523901335802
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.1570084945327639,
+              "following_margin_s": 3.678974990614662,
+              "progress_speed_mps": 18.35442878026716
+            },
+            "status": "observed",
+            "value": 0.25565507841974094
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.024070572861789125,
+            0.024070572861789125
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.024070572861789125,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.04720497121097376,
+              "progress_speed_mps": 0.025006747374393613
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.5872463217356623e-05,
+              "following_margin_s": 1.8819875719725656,
+              "progress_speed_mps": 16.94705894748787
+            },
+            "status": "observed",
+            "value": 0.024070572861789125
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s03": {
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "identification_interval": [
+        0.7170970157265578,
+        0.7170970157265578
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "abbda50878fe25ef91b8b083c6d4a00e7b9112297a68a5e9b66d2a9a9365880e",
+        "evaluation/targets.json": "e54a83e0fd02a30e210c66416dac7675939ce7f7f4b41d280a7534891484f5f4",
+        "run_identity.json": "1826816aeeb109f76da1fdc4b5fb04ab254b7d618b3bb6ad096053b258920314",
+        "study.json": "72245e6d698ff3be1db4e493162164188337443cf479fc23aaadd0745b26ae98",
+        "trajectory.jsonl.gz": "c901ef9031cd3b25ecb4c252b5964ed06933fe67dc07b32a9975cbb0db727abf"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.7170970157265578,
+      "raw_behavior_loss": 0.7170970157265578,
+      "run_id": "8e0399883510432bbb1c5516ec5ec636",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "d77c741f7685f92835e8a64c6655834e36055ea191454d19f5cbdf4f9b09ac18",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.4884202195920336,
+            0.4884202195920336
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.4884202195920336,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.3106358977894588,
+              "progress_speed_mps": 0.15462476098664196
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.1570084945327639,
+              "following_margin_s": 5.276589744473647,
+              "progress_speed_mps": 18.35442878026716
+            },
+            "status": "observed",
+            "value": 0.4884202195920336
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.945773811861082,
+            0.945773811861082
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.945773811861082,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.7123214340059647,
+              "progress_speed_mps": 0.12500000157728142
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.056187154994588e-08,
+              "following_margin_s": 8.780803585014912,
+              "progress_speed_mps": 18.94692396845437
+            },
+            "status": "observed",
+            "value": 0.945773811861082
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s04": {
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "identification_interval": [
+        0.6006177172323579,
+        0.6006177172323579
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "e54ca17504823a2c4771902961581f8bfea7d8abcea74abe03ad18db39f7507c",
+        "evaluation/targets.json": "e54a83e0fd02a30e210c66416dac7675939ce7f7f4b41d280a7534891484f5f4",
+        "run_identity.json": "5d66f6b6a1b5aad9620eea3d04aa99147b64323c018856a87e882d9a36242c6f",
+        "study.json": "72245e6d698ff3be1db4e493162164188337443cf479fc23aaadd0745b26ae98",
+        "trajectory.jsonl.gz": "003ed257782d3c139a4b189c4f00e8ddae2632bb392b4756d2d7efec4bf5a2dc"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.6006177172323579,
+      "raw_behavior_loss": 0.6006177172323579,
+      "run_id": "8f75403c4beb4b93b05d8b1f6401a619",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "d77c741f7685f92835e8a64c6655834e36055ea191454d19f5cbdf4f9b09ac18",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.45073243977895144,
+            0.45073243977895144
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.45073243977895144,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.219300415352454,
+              "progress_speed_mps": 0.13289690398440043
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.17435054992342044,
+              "following_margin_s": 5.048251038381135,
+              "progress_speed_mps": 18.78898592031199
+            },
+            "status": "observed",
+            "value": 0.45073243977895144
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.7505029946857644,
+            0.7505029946857644
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.7505029946857644,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.151508982305796,
+              "progress_speed_mps": 0.10000000175149708
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.1728791681933563e-08,
+              "following_margin_s": 7.37877245576449,
+              "progress_speed_mps": 19.446923964970058
+            },
+            "status": "observed",
+            "value": 0.7505029946857644
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s05": {
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "identification_interval": [
+        0.17069753528827403,
+        0.17069753528827403
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "43499838256f71d99623b9facc1a347a19ba2d68cb8c11608f32ff3b8c502cfc",
+        "evaluation/targets.json": "e54a83e0fd02a30e210c66416dac7675939ce7f7f4b41d280a7534891484f5f4",
+        "run_identity.json": "2c9c981eda754f9d11675928c25aa396f1684dbb5661909a14f7e3091e896065",
+        "study.json": "1948d794b6e58a3a888f43ae18bd78478cc88c7f47f557abdfc07b4d82dc07af",
+        "trajectory.jsonl.gz": "95c37c79bd747c3d97a39bd7072ca2dd7fb9a87666360a1d6d7e044a69d58e83"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.17069753528827403,
+      "raw_behavior_loss": 0.17069753528827403,
+      "run_id": "f6c324ab359443bbbcd971ecb57cb0a8",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "d77c741f7685f92835e8a64c6655834e36055ea191454d19f5cbdf4f9b09ac18",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.24279535202499658,
+            0.24279535202499658
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.24279535202499658,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.5954891520905893,
+              "progress_speed_mps": 0.13289690398440043
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.17435054992342044,
+              "following_margin_s": 3.488722880226473,
+              "progress_speed_mps": 18.78898592031199
+            },
+            "status": "observed",
+            "value": 0.24279535202499658
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.09859971855155146,
+            0.09859971855155146
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.09859971855155146,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.07080803654903142,
+              "progress_speed_mps": 0.22499111910562294
+            },
+            "observed": {
+              "comfort_jerk_mps3": 2.737390150839093e-05,
+              "following_margin_s": 1.8229799086274214,
+              "progress_speed_mps": 16.94710161788754
+            },
+            "status": "observed",
+            "value": 0.09859971855155146
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s06": {
+      "evaluation_context": "7e260323082d14b3a1d8efb8f1847125b2def07d79f9178c8724006836d690d8",
+      "identification_interval": [
+        0.18306883017818115,
+        0.18306883017818115
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "6bbdabc9ede7642e950cb0ccdfd67e7ced824261b37ee57e3f6923d27b94b548",
+        "evaluation/targets.json": "e54a83e0fd02a30e210c66416dac7675939ce7f7f4b41d280a7534891484f5f4",
+        "run_identity.json": "d94430ff85d69861c3ccdcc9ddf38d5693b41eb72a047e1f26d2b147262268a0",
+        "study.json": "1948d794b6e58a3a888f43ae18bd78478cc88c7f47f557abdfc07b4d82dc07af",
+        "trajectory.jsonl.gz": "e54c7fbdd3079ee844833457fcf74e69c5d85642a1f7f33dff3f0d433aabfadc"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.18306883017818115,
+      "raw_behavior_loss": 0.18306883017818115,
+      "run_id": "9b289617d18c4dd59e94627de715bb8b",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "d77c741f7685f92835e8a64c6655834e36055ea191454d19f5cbdf4f9b09ac18",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.27540491907750225,
+            0.27540491907750225
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.27540491907750225,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.6715899962458648,
+              "progress_speed_mps": 0.15462476098664196
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.1570084945327639,
+              "following_margin_s": 3.678974990614662,
+              "progress_speed_mps": 18.35442878026716
+            },
+            "status": "observed",
+            "value": 0.27540491907750225
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.09073274127886005,
+            0.09073274127886005
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.09073274127886005,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 0.04720497121097376,
+              "progress_speed_mps": 0.22499325262560638
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.5872463217356623e-05,
+              "following_margin_s": 1.8819875719725656,
+              "progress_speed_mps": 16.94705894748787
+            },
+            "status": "observed",
+            "value": 0.09073274127886005
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s07": {
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "identification_interval": [
+        0.7072220948719167,
+        0.7072220948719167
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "c6c5ff7de23c92c24151ecbb260b3acb4cb5bb2bfd76fd489b1e4a407d0158d8",
+        "evaluation/targets.json": "06c4da0599c7a805798b2376ec15839d5ac2018ac97ce35828facb1da25fe6d9",
+        "run_identity.json": "8548409c577fb701c4aa1c42852d38c1fbba602a1c3ea9bfab2da259a5a6ecf0",
+        "study.json": "72245e6d698ff3be1db4e493162164188337443cf479fc23aaadd0745b26ae98",
+        "trajectory.jsonl.gz": "031e680b5237613e9d10cddb401def384ef2ee2136d277f7c11d808984a1b675"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.7072220948719167,
+      "raw_behavior_loss": 0.7072220948719167,
+      "run_id": "733c1118834743589d8539592f29946b",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "bc2bccdb31a256b6c8f3252d783347750826708a2b3f2bf7b5dcf73df3df741f",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.46867037893427227,
+            0.46867037893427227
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.46867037893427227,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.3106358977894588,
+              "progress_speed_mps": 0.09537523901335802
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.1570084945327639,
+              "following_margin_s": 5.276589744473647,
+              "progress_speed_mps": 18.35442878026716
+            },
+            "status": "observed",
+            "value": 0.46867037893427227
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            0.9457738108095611,
+            0.9457738108095611
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.9457738108095611,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 2.7123214340059647,
+              "progress_speed_mps": 0.12499999842271858
+            },
+            "observed": {
+              "comfort_jerk_mps3": 1.056187154994588e-08,
+              "following_margin_s": 8.780803585014912,
+              "progress_speed_mps": 18.94692396845437
+            },
+            "status": "observed",
+            "value": 0.9457738108095611
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    },
+    "s08": {
+      "evaluation_context": "47c0a0a406e7d078279a1d063871855ce79ab07a4bae0933a7f46734bcf90639",
+      "identification_interval": [
+        0.8141653990599885,
+        0.8141653990599885
+      ],
+      "input_sha256": {
+        "config.json": "5d43725c98d40836bcfdbf340db27c9499ba04d820ef3ebc8e51eb3982938655",
+        "evaluation/scores.owner.json": "54284ac04b8cc5dcf8413ccb2e3f90f639e2f181eae57a3c2aee462861f5aba7",
+        "evaluation/targets.json": "06c4da0599c7a805798b2376ec15839d5ac2018ac97ce35828facb1da25fe6d9",
+        "run_identity.json": "a3e93b48ed771bc39b7d0671ab4c8244ebf49a046e9fbebe692472d6db12b311",
+        "study.json": "72245e6d698ff3be1db4e493162164188337443cf479fc23aaadd0745b26ae98",
+        "trajectory.jsonl.gz": "5279b193e58dcd3619b93b32d22cc49fd47416071deb034b575897e7747273f6"
+      },
+      "integrity_errors": [],
+      "metric_version": "g6_staged_fixed_behavior_v3",
+      "preference_loss": 0.8141653990599885,
+      "raw_behavior_loss": 0.8141653990599885,
+      "run_id": "b080b8790f36465289bd25493e94267e",
+      "safety": {
+        "collision_frames": 0,
+        "declared_frames": 300,
+        "hard_violation_frames": 0,
+        "infeasible_frames": 0,
+        "intervention_frames": 0,
+        "observed_frames": 300,
+        "unknown_risk_frames": 0
+      },
+      "schema": "g6_qualified_frozen_development_report_v2",
+      "status": "observed",
+      "target_identity": "bc2bccdb31a256b6c8f3252d783347750826708a2b3f2bf7b5dcf73df3df741f",
+      "windows": [
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 45,
+          "eligible_frames": 45,
+          "identification_interval": [
+            0.49361665183550874,
+            0.49361665183550874
+          ],
+          "integrity_errors": [],
+          "preference_loss": 0.49361665183550874,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 1.4072799124196766,
+              "progress_speed_mps": 0.0735700430868496
+            },
+            "observed": {
+              "comfort_jerk_mps3": 0.14007632829070651,
+              "following_margin_s": 5.518199781049192,
+              "progress_speed_mps": 17.91832486173699
+            },
+            "status": "observed",
+            "value": 0.49361665183550874
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            3.0,
+            12.0
+          ]
+        },
+        {
+          "constraint_limited_frames": 0,
+          "declared_frames": 75,
+          "eligible_frames": 75,
+          "identification_interval": [
+            1.1347141462844683,
+            1.1347141462844683
+          ],
+          "integrity_errors": [],
+          "preference_loss": 1.1347141462844683,
+          "raw_behavior": {
+            "losses": {
+              "comfort_jerk_mps3": 0.0,
+              "following_margin_s": 3.304142440260589,
+              "progress_speed_mps": 0.09999999859281612
+            },
+            "observed": {
+              "comfort_jerk_mps3": 9.422777516253758e-09,
+              "following_margin_s": 10.260356100651473,
+              "progress_speed_mps": 18.44692397185632
+            },
+            "status": "observed",
+            "value": 1.1347141462844683
+          },
+          "reasons": [],
+          "status": "observed",
+          "window_s": [
+            42.0,
+            57.0
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "source_manifest_sha256": "c438667bb0e4da7de7a889bd2e62933ca3674caa9353f8b7699f79f252fcf5d2",
+  "verified": {
+    "files": 10,
+    "raw": 240,
+    "implementation": 4
+  },
+  "unknown": {
+    "attempt_id": "500edeed550e46f8bdcb37d08d452964",
+    "context": "reactive",
+    "phase": "unclassified",
+    "model": "gpt-5.2",
+    "reservation": 19724,
+    "has_response": 0,
+    "has_usage": 0
+  },
+  "lifecycle": [
+    {
+      "state": "prepared",
+      "utc": "2026-11-29T08:40:04.295220+00:00",
+      "shanghai": "2026-11-29T16:40:04.295220+08:00"
+    },
+    {
+      "state": "dispatch_started",
+      "utc": "2026-11-29T08:40:04.342495+00:00",
+      "shanghai": "2026-11-29T16:40:04.342495+08:00"
+    },
+    {
+      "state": "unknown",
+      "utc": "2026-11-29T08:40:09.409587+00:00",
+      "shanghai": "2026-11-29T16:40:09.409587+08:00"
+    }
+  ],
+  "account_lookup_window_shanghai": [
+    "2026-11-29T16:39:34.295220+08:00",
+    "2026-11-29T16:40:39.409587+08:00"
+  ],
+  "nearby_preparations_same_model": [
+    {
+      "utc": "2026-11-29T08:39:39.288694+00:00",
+      "shanghai": "2026-11-29T16:39:39.288694+08:00",
+      "context": "reactive",
+      "state": "parsed",
+      "known_tokens": 4687,
+      "attempt_local": "e148c8bb41974637a42fa99e97b11472"
+    },
+    {
+      "utc": "2026-11-29T08:39:42.663663+00:00",
+      "shanghai": "2026-11-29T16:39:42.663663+08:00",
+      "context": "reactive",
+      "state": "parsed",
+      "known_tokens": 3849,
+      "attempt_local": "a0310c93885b47c7b17c6b34d3a4af8e"
+    },
+    {
+      "utc": "2026-11-29T08:39:44.910552+00:00",
+      "shanghai": "2026-11-29T16:39:44.910552+08:00",
+      "context": "planning",
+      "state": "parsed",
+      "known_tokens": 3556,
+      "attempt_local": "69082ecf26174785a8ff195866b045cf"
+    },
+    {
+      "utc": "2026-11-29T08:39:52.624135+00:00",
+      "shanghai": "2026-11-29T16:39:52.624135+08:00",
+      "context": "reactive",
+      "state": "parsed",
+      "known_tokens": 4615,
+      "attempt_local": "f61b4597897e4de881be19130ad4b549"
+    },
+    {
+      "utc": "2026-11-29T08:39:54.738353+00:00",
+      "shanghai": "2026-11-29T16:39:54.738353+08:00",
+      "context": "reactive",
+      "state": "parsed",
+      "known_tokens": 3836,
+      "attempt_local": "3a50b476ec794d4682be65b9e55072f4"
+    },
+    {
+      "utc": "2026-11-29T08:39:56.391886+00:00",
+      "shanghai": "2026-11-29T16:39:56.391886+08:00",
+      "context": "planning",
+      "state": "parsed",
+      "known_tokens": 3611,
+      "attempt_local": "d395811a308449848235896864a3c42b"
+    },
+    {
+      "utc": "2026-11-29T08:40:04.295220+00:00",
+      "shanghai": "2026-11-29T16:40:04.295220+08:00",
+      "context": "reactive",
+      "state": "unknown",
+      "known_tokens": null,
+      "attempt_local": "500edeed550e46f8bdcb37d08d452964"
+    }
+  ],
+  "same_model_ledger": [
+    {
+      "state": "parsed",
+      "requests": 116,
+      "known_tokens": 442084
+    },
+    {
+      "state": "unknown",
+      "requests": 1,
+      "known_tokens": null
+    }
+  ],
+  "traced_connections": {
+    "fast": {
+      "sdk_sends": 78,
+      "tcp_completed": 39,
+      "tcp_failed": 1,
+      "tcp_success_ms_min_median_max": [
+        57.582,
+        61.929,
+        1088.636
+      ]
+    },
+    "slow": {
+      "sdk_sends": 39,
+      "tcp_completed": 14,
+      "tcp_failed": 0,
+      "tcp_success_ms_min_median_max": [
+        56.965,
+        60.182,
+        1064.111
+      ]
+    }
+  },
+  "unknown_trace": [
+    {
+      "role": "fast",
+      "phase": "sdk_send",
+      "event": "started",
+      "ms": null
+    },
+    {
+      "role": "fast",
+      "phase": "dns",
+      "event": "started",
+      "ms": null
+    },
+    {
+      "role": "fast",
+      "phase": "dns",
+      "event": "completed",
+      "ms": 11.482292
+    },
+    {
+      "role": "fast",
+      "phase": "tcp",
+      "event": "started",
+      "ms": null
+    },
+    {
+      "role": "fast",
+      "phase": "tcp",
+      "event": "failed",
+      "ms": 5001.480875
+    }
+  ],
+  "billing_status": "UNRESOLVED_NO_PROVIDER_RECORD",
+  "retry_allowed": false
+}

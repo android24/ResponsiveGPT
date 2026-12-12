@@ -1,0 +1,829 @@
+{
+  "batch_sha256": "6f36c6720bf041e85dea1b67fe87ae542db2bea01b5bca687256e944e8311678",
+  "published_windows_sha256": "914cfb1eb0e62cbcbd21b07999e0942c19c555eb97ef19e40a63289563b7b232",
+  "prior_diagnostics_sha256": "7aa30127ce42c35bbd2ad74a35fb9dd5cb1f6951c236b65bab094c94d90b9b0c",
+  "script_sha256": "43667fdc3b63722c8626fb0a2de5de837d69f27bccfb9f92b9d9411a30888cd0",
+  "units": [
+    {
+      "unit": "01",
+      "slot": "dev05-offline-20261206-01__full",
+      "run": "91eaba4ac4484b94bed7c56d8d6b7a60",
+      "inputs": {
+        "preferences.sqlite": "990c0cbdd7344bce775511c49df30bd92acc8d38149a4b8b15ce1cb1fe0ded1c",
+        "requests.sqlite": "d58c990acbffd41bdec1608597e4a012863eec14388e6c64be70c4ee1621ac2b",
+        "slow.sqlite": "be4d2e4ccb77ec5240ec48f0a34318348b2a6c47fd7b1ee46b0ef7fcdc636e4d",
+        "trajectory.jsonl.gz": "04496bf964bf6f0bfd5dc414d296ded5bb7f4cf305678193beb9f7877f7452ef",
+        "study.json": "080b4dbd0fc02449611e28d782ce4f0ddeee3a994d394be196cb541f86842487",
+        "freeze-capsule.json": "5308373843d340d87baa1ab2d5d5e709ebd367b48ebe323a9eab9c1666216bfd"
+      },
+      "attempt_counts": {
+        "planning": 90,
+        "preference": 7,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 19.5
+        }
+      },
+      "first_executed_frame": {
+        "0": 0,
+        "1": 320
+      },
+      "feedback": [
+        {
+          "id": "P1:episode:0:frame:0",
+          "source_frame": 0,
+          "arrival_s": 3.2,
+          "dimension": "progress_speed_mps",
+          "direction": -1,
+          "context": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 7,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "8ee36c3e1420aeb83123e04354c16ac57075b0a25bc4846b0ec3ae9d47d8458c",
+          "tasks": [
+            "2425475cf68cf7ee289f00acdc3e5699bee80bf1af3178e2793479be4fc1d8c7",
+            "190657c0b2c81930788ae49164eb84506cdc2742a6d409f2fed8d60e32f2496d"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:60",
+          "source_frame": 60,
+          "arrival_s": 15.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 33,
+          "freeze_status": "held",
+          "freeze_reason": "held_stale_evidence",
+          "consumed_version": null,
+          "body_hash": "56a9142fc9a4fe65086880fa60a089eecb6f8e6ea5b32a6cf5421973fc5b768f",
+          "tasks": [
+            "ca1ce34236eb7f6cba77480b980eefdf245416741042a074ec4c8484aba7e530",
+            "d5a107cb5b177b59001c5616014be8ad0e0115e39fadce327af1d4700b15bb97",
+            "2e5e71250ebeac9e3f784160f352cf34164a5c94e6fa3ef0e00c25138dd1e3d2"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:120",
+          "source_frame": 120,
+          "arrival_s": 27.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 59,
+          "freeze_status": "held",
+          "freeze_reason": "held_stale_evidence",
+          "consumed_version": null,
+          "body_hash": "e8d4c5d0c213108e54ae544984fe34ac31eba5c36fa2c2621a578873e954edd2",
+          "tasks": [
+            "d5a107cb5b177b59001c5616014be8ad0e0115e39fadce327af1d4700b15bb97",
+            "2e5e71250ebeac9e3f784160f352cf34164a5c94e6fa3ef0e00c25138dd1e3d2"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:180",
+          "source_frame": 180,
+          "arrival_s": 39.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "3eceed46f4317e381df173917fe75df78eb246f3a87f480ae9a12307a34c97b9",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 85,
+          "freeze_status": "held",
+          "freeze_reason": "held_stale_evidence",
+          "consumed_version": null,
+          "body_hash": "904ba5ca334f0c36a3697e42e9433963ea219afe13b5ce5e94d2bd2c546c77e1",
+          "tasks": [
+            "2e5e71250ebeac9e3f784160f352cf34164a5c94e6fa3ef0e00c25138dd1e3d2"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:300",
+          "source_frame": 300,
+          "arrival_s": 63.2,
+          "dimension": "progress_speed_mps",
+          "direction": -1,
+          "context": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 133,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "c54c1a8468e02a623de0de5963e42edb943df8fef3d775a0dc58441b8ca7b1cf",
+          "tasks": [
+            "190657c0b2c81930788ae49164eb84506cdc2742a6d409f2fed8d60e32f2496d"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:360",
+          "source_frame": 360,
+          "arrival_s": 75.2,
+          "dimension": "progress_speed_mps",
+          "direction": -1,
+          "context": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "version": 1,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 159,
+          "freeze_status": "pending",
+          "freeze_reason": "window_informative",
+          "consumed_version": null,
+          "body_hash": "9096f9177ccc2828f0d29dd466b0c3410d01cc530ac220026a53ecb83e4f5fc3",
+          "tasks": [
+            "9dfb1016552bc1c44901283e440046add8f4415fada4f89be9b7e3e859f35517",
+            "14b16f47aeaabd2533fda3833693f1e63dc418d5f1bbe4b73650ed5cd89c50b3"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:420",
+          "source_frame": 420,
+          "arrival_s": 87.2,
+          "dimension": "comfort_jerk_mps3",
+          "direction": -1,
+          "context": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "version": 1,
+          "ingress": "held",
+          "ingress_reason": "window_hold_unobservable",
+          "ingress_seq": 185,
+          "freeze_status": "held",
+          "freeze_reason": "window_hold_unobservable",
+          "consumed_version": null,
+          "body_hash": "07e5c3b7cbab8ec29075168f43b12d7dd7ffcdf201a69a6302831eaac8f53235",
+          "tasks": []
+        },
+        {
+          "id": "P1:episode:1:frame:480",
+          "source_frame": 480,
+          "arrival_s": 99.2,
+          "dimension": "progress_speed_mps",
+          "direction": -1,
+          "context": "29d73df6e428442255d6ec130d33fc3b3310156f55acf695bef6d00b7ba6cfda",
+          "version": 1,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 210,
+          "freeze_status": "pending",
+          "freeze_reason": "window_informative",
+          "consumed_version": null,
+          "body_hash": "ab82f0e1bf8805fae43ed2d2d37a77f23813570bfd5268b892e525a959ca3079",
+          "tasks": [
+            "14b16f47aeaabd2533fda3833693f1e63dc418d5f1bbe4b73650ed5cd89c50b3"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "task": "2425475cf68cf7ee289f00acdc3e5699bee80bf1af3178e2793479be4fc1d8c7",
+          "attempt": "713aa814c063421a9541ff8ff837936c",
+          "model": "gpt-5.2",
+          "task_time_s": 3.2,
+          "version": 0,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:0:frame:0"
+          ],
+          "context_count": 1,
+          "direction_mean": -1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 9,
+          "input_hash": "dadf2a36830aca9d3efdc6994675feb9f80bffb6a231c3cd6641642b3538a03b",
+          "response_sha256": "56045d9f3b5c179b7b01a7abbe73e6253d45d6cc6d59b13fa2f50270c65291c1"
+        },
+        {
+          "task": "ca1ce34236eb7f6cba77480b980eefdf245416741042a074ec4c8484aba7e530",
+          "attempt": "80bad9772a1e4d78a72634a4d2d228de",
+          "model": "gpt-5.2",
+          "task_time_s": 15.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:60"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 35,
+          "input_hash": "f480d3ed0fc16b7cf352b3a1c6ae691de7668a98a9b9a6814dce96c435bfc5cf",
+          "response_sha256": "30ec517bc07dd7ea55a657f00709161f4e85041e9212b992fd3f97b6c9f14269"
+        },
+        {
+          "task": "d5a107cb5b177b59001c5616014be8ad0e0115e39fadce327af1d4700b15bb97",
+          "attempt": "8fb2355dbfb24c099f1d6b978e9a8569",
+          "model": "gpt-5.2",
+          "task_time_s": 27.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:60",
+            "P1:episode:0:frame:120"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 61,
+          "input_hash": "d7e07f051a52c3cb77f1a3016b3f90824ae16548871a54089a1de198bed54fc5",
+          "response_sha256": "7fb1a673d85e1fc817854947d7b8c45320930d51d6a023a63ec1bf0d3641a628"
+        },
+        {
+          "task": "2e5e71250ebeac9e3f784160f352cf34164a5c94e6fa3ef0e00c25138dd1e3d2",
+          "attempt": "38102fecf54844a59e9c091854c7da12",
+          "model": "gpt-5.2",
+          "task_time_s": 39.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:60",
+            "P1:episode:0:frame:120",
+            "P1:episode:0:frame:180"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 87,
+          "input_hash": "59c4c0c3b144d87351562fa5af4f0e501c1318ab89db987fcf78431598b8482d",
+          "response_sha256": "9a11cec40cd400a85b61e0df80efe34b22aa605662aba74f08424f4780e77580"
+        },
+        {
+          "task": "190657c0b2c81930788ae49164eb84506cdc2742a6d409f2fed8d60e32f2496d",
+          "attempt": "fc8dd3c0bf6547ba932ff2bf5f244e86",
+          "model": "gpt-5.2",
+          "task_time_s": 63.2,
+          "version": 0,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:1:frame:300"
+          ],
+          "context_count": 2,
+          "direction_mean": -1.0,
+          "rule": "permitted",
+          "permitted": "propose_persistent_update",
+          "reply": "propose_persistent_update",
+          "final": "committed",
+          "delta": -0.5,
+          "classification": "allowed_and_committed",
+          "audit_sequence": 135,
+          "input_hash": "94e3fecdd3fbc590ca604b4a066af25c1e5f30077d3791dbd607262a2acb4670",
+          "response_sha256": "89b29ab93fb2d5e6219ba16ff0da839385035d64848cf3016d9f28ff99bea89f"
+        },
+        {
+          "task": "9dfb1016552bc1c44901283e440046add8f4415fada4f89be9b7e3e859f35517",
+          "attempt": "496de0664d5a422ba16c4994946666de",
+          "model": "gpt-5.2",
+          "task_time_s": 75.2,
+          "version": 1,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:1:frame:360"
+          ],
+          "context_count": 1,
+          "direction_mean": -1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 161,
+          "input_hash": "9c6e2a6537da6d068c308f2a702e163eeee657b1f9f656b40cf14f2699c8ab72",
+          "response_sha256": "0c8c3ec9e85cf068a32ffda2049e08caa096187f168a3a0f6f1fcdd4f610c1f6"
+        },
+        {
+          "task": "14b16f47aeaabd2533fda3833693f1e63dc418d5f1bbe4b73650ed5cd89c50b3",
+          "attempt": "293afd542ec549828cb04495679a3511",
+          "model": "gpt-5.2",
+          "task_time_s": 99.2,
+          "version": 1,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:1:frame:360",
+            "P1:episode:1:frame:480"
+          ],
+          "context_count": 1,
+          "direction_mean": -1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 212,
+          "input_hash": "481449aaae1b9c36dabbb316fb4a3ac0a464f25c018eb25635c01a27bcc89f98",
+          "response_sha256": "e1c20dc4fe06831442bbeb5dc7623533f350eac38bdccd05590a3ee01165471b"
+        }
+      ],
+      "classified": {
+        "rule_no_permission": 6,
+        "allowed_and_committed": 1
+      },
+      "freeze_feedback": {
+        "applied": 2,
+        "held_stale_evidence": 3,
+        "window_informative": 2,
+        "window_hold_unobservable": 1
+      },
+      "published_windows": [
+        {
+          "unit": "01",
+          "arm": "full",
+          "window": "[3,12)",
+          "n": "45",
+          "following_margin_s": "2.3115066722672486",
+          "progress_speed_mps": "18.64899804708671",
+          "comfort_jerk_mps3": "0.37018244787142063",
+          "loss_headway": "0.03195293109310064",
+          "loss_speed": "0.33809780235433556",
+          "loss_comfort": "0.0",
+          "loss": "0.12335024448247874",
+          "mean_bias": "-0.18",
+          "projection_frames": "0"
+        },
+        {
+          "unit": "01",
+          "arm": "full",
+          "window": "[42,57)",
+          "n": "75",
+          "following_margin_s": "1.683589381343571",
+          "progress_speed_mps": "15.971960123455498",
+          "comfort_jerk_mps3": "0.0004070272016464459",
+          "loss_headway": "0.2831198474625717",
+          "loss_speed": "0.2042459061727749",
+          "loss_comfort": "0.0",
+          "loss": "0.1624552512117822",
+          "mean_bias": "0.0",
+          "projection_frames": "0"
+        }
+      ]
+    },
+    {
+      "unit": "02",
+      "slot": "dev05-offline-20261206-02__full",
+      "run": "86013a5c30424b72b6976cb20dccb5fd",
+      "inputs": {
+        "preferences.sqlite": "b93c473e9692047e762d1ec937ce8949fb313a5745d992e3c6ff3eb17dfd9700",
+        "requests.sqlite": "a169c1509101acf4547c198b24baddc9cf226b60cf1a25171771139aae25422f",
+        "slow.sqlite": "498cbde8c1f54eab3a729937b960c56f416e3bc11b51c5c1854b2c812b77e0df",
+        "trajectory.jsonl.gz": "988b3efb3833d425784bbcfe656f69dce700f0929b1e277bf25c85d47774cdbd",
+        "study.json": "0b9d79c4e868ff6bccd20d73ef2e2017f51e2447ba7a0202232cea9cebf8ebab",
+        "freeze-capsule.json": "78c9c1bf59e671c86633d0678d16024770ff81c9495d327ffd2b04417ddb355b"
+      },
+      "attempt_counts": {
+        "planning": 90,
+        "preference": 8,
+        "reactive": 180,
+        "retrieval": 186
+      },
+      "versions": {
+        "0": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.0,
+          "progress_speed_mps": 20.0
+        },
+        "1": {
+          "comfort_jerk_mps3": 1.5,
+          "following_margin_s": 2.1,
+          "progress_speed_mps": 20.0
+        }
+      },
+      "first_executed_frame": {
+        "0": 0,
+        "1": 320
+      },
+      "feedback": [
+        {
+          "id": "P1:episode:0:frame:0",
+          "source_frame": 0,
+          "arrival_s": 3.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 7,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "b4c6e2f6630c3e6133c2f4b92d660496eb99fdd585486f276c59027cd23b712e",
+          "tasks": [
+            "2425475cf68cf7ee289f00acdc3e5699bee80bf1af3178e2793479be4fc1d8c7",
+            "8aa38bcf5b1b5fdfd9623da5d5b8092a52cd8c7051e0606c6241828e565a2979",
+            "4d648e5e07adf231a7592c572bf455349ab8847257be10cbf553670019f07422",
+            "5143e9bb334f2b5905d9c9b2088d16b8bd6cb0687c48555a2ca5af9d735e27b6"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:60",
+          "source_frame": 60,
+          "arrival_s": 15.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 33,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "56a9142fc9a4fe65086880fa60a089eecb6f8e6ea5b32a6cf5421973fc5b768f",
+          "tasks": [
+            "8aa38bcf5b1b5fdfd9623da5d5b8092a52cd8c7051e0606c6241828e565a2979",
+            "4d648e5e07adf231a7592c572bf455349ab8847257be10cbf553670019f07422",
+            "5143e9bb334f2b5905d9c9b2088d16b8bd6cb0687c48555a2ca5af9d735e27b6"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:120",
+          "source_frame": 120,
+          "arrival_s": 27.2,
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "context": "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 59,
+          "freeze_status": "held",
+          "freeze_reason": "held_stale_evidence",
+          "consumed_version": null,
+          "body_hash": "516a33bf8518af86d530c4f8833a3c279430cfa84d515537f0ccaba973a4eaf1",
+          "tasks": [
+            "61cfb3dd0353feb45b8a15c82e8e1891c8e92140dc8a41134e4c139a1a675585"
+          ]
+        },
+        {
+          "id": "P1:episode:0:frame:180",
+          "source_frame": 180,
+          "arrival_s": 39.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "f32f58d9c2565d4c16b41ab3eebdff55b10baedd7402b38e090a57758cb31967",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 85,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "904ba5ca334f0c36a3697e42e9433963ea219afe13b5ce5e94d2bd2c546c77e1",
+          "tasks": [
+            "4d648e5e07adf231a7592c572bf455349ab8847257be10cbf553670019f07422",
+            "5143e9bb334f2b5905d9c9b2088d16b8bd6cb0687c48555a2ca5af9d735e27b6"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:300",
+          "source_frame": 300,
+          "arrival_s": 63.2,
+          "dimension": "following_margin_s",
+          "direction": 1,
+          "context": "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+          "version": 0,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 133,
+          "freeze_status": "committed",
+          "freeze_reason": "applied",
+          "consumed_version": 1,
+          "body_hash": "86f66c95e70b61e093e5b7365cfb23edb37aa4183eb63cc18ff0abbfa16962ad",
+          "tasks": [
+            "5143e9bb334f2b5905d9c9b2088d16b8bd6cb0687c48555a2ca5af9d735e27b6"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:360",
+          "source_frame": 360,
+          "arrival_s": 75.2,
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "context": "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+          "version": 1,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 159,
+          "freeze_status": "pending",
+          "freeze_reason": "window_informative",
+          "consumed_version": null,
+          "body_hash": "476fea7db1dd73270683ac0515b9258321157d68dfe8fe201468421c43e550ed",
+          "tasks": [
+            "6a07bc693c09271447b75cecac7b84ebbc0eaf987c778ea6ea789f4428e9c948",
+            "4dd8ec643668ca1d3f3ce11fd86b2d47ee47be4b35721e31c2a6fbf458b80a92",
+            "91854aa80197594f87d12524f5450185c768873d0c154615c12fb275847171ca"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:420",
+          "source_frame": 420,
+          "arrival_s": 87.2,
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "context": "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+          "version": 1,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 185,
+          "freeze_status": "pending",
+          "freeze_reason": "window_informative",
+          "consumed_version": null,
+          "body_hash": "c3f3eb9db9f7cc9f36c5f6bbea9135454a45c749e835ed1d0ad8c28dc37482d8",
+          "tasks": [
+            "4dd8ec643668ca1d3f3ce11fd86b2d47ee47be4b35721e31c2a6fbf458b80a92",
+            "91854aa80197594f87d12524f5450185c768873d0c154615c12fb275847171ca"
+          ]
+        },
+        {
+          "id": "P1:episode:1:frame:480",
+          "source_frame": 480,
+          "arrival_s": 99.2,
+          "dimension": "progress_speed_mps",
+          "direction": 1,
+          "context": "c42b89ff409c357e32f4524e99a4e647c9ea224f75a263521c6c89841af651d7",
+          "version": 1,
+          "ingress": "pending",
+          "ingress_reason": "window_informative",
+          "ingress_seq": 211,
+          "freeze_status": "pending",
+          "freeze_reason": "window_informative",
+          "consumed_version": null,
+          "body_hash": "19ec95411451ae80d32bebbf0134a92d16b057ea3b05bd68f9944b698e2bd1f5",
+          "tasks": [
+            "91854aa80197594f87d12524f5450185c768873d0c154615c12fb275847171ca"
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "task": "2425475cf68cf7ee289f00acdc3e5699bee80bf1af3178e2793479be4fc1d8c7",
+          "attempt": "e1237b20db574ea7b3394868ba248b4f",
+          "model": "gpt-5.2",
+          "task_time_s": 3.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:0"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 9,
+          "input_hash": "de06d6c094038998ec78b4d92aac028567bf82afbd8a32977575539d9335bf21",
+          "response_sha256": "1cb04b5cabbd550e3d4f3648d7cf95356eb32126ceecbc57e173ddd1a13681cc"
+        },
+        {
+          "task": "8aa38bcf5b1b5fdfd9623da5d5b8092a52cd8c7051e0606c6241828e565a2979",
+          "attempt": "01cda76eb6e046449dd96faf74305e1d",
+          "model": "gpt-5.2",
+          "task_time_s": 15.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:60"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 35,
+          "input_hash": "3785f7a78d4d27cc9eb6c9871035b8fb269cdee4cd17c2fe3c07d2ebfb68b69a",
+          "response_sha256": "610abc03e742b6879d32f4180ed8df1d36802a5c06a7fda218f83f2f26676f54"
+        },
+        {
+          "task": "61cfb3dd0353feb45b8a15c82e8e1891c8e92140dc8a41134e4c139a1a675585",
+          "attempt": "def7ce91a7ed4535ad4c1762ec12fdb8",
+          "model": "gpt-5.2",
+          "task_time_s": 27.2,
+          "version": 0,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:0:frame:120"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 61,
+          "input_hash": "3790f594df1044d4fcf02b4ce74b7ab9b8c750547e2a23d8345a1947665449a3",
+          "response_sha256": "1c84fe1f9728bc6d02b9523db706a6d803151522db0fc3f68cb4d403111d27a7"
+        },
+        {
+          "task": "4d648e5e07adf231a7592c572bf455349ab8847257be10cbf553670019f07422",
+          "attempt": "05b89cd89853425abefaa3f4edae9d23",
+          "model": "gpt-5.2",
+          "task_time_s": 39.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:60",
+            "P1:episode:0:frame:180"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 87,
+          "input_hash": "7ee37fddad6a7190a9b167116edd00b13ea512f03f77acf1eb7f5f146cd89b25",
+          "response_sha256": "b56222abe6fff044a7601533a257d1917966580d571af44e4f6d6a96620e458d"
+        },
+        {
+          "task": "5143e9bb334f2b5905d9c9b2088d16b8bd6cb0687c48555a2ca5af9d735e27b6",
+          "attempt": "7d3c2c8ea1514ca6afa624dbccbef75e",
+          "model": "gpt-5.2",
+          "task_time_s": 63.2,
+          "version": 0,
+          "dimension": "following_margin_s",
+          "evidence": [
+            "P1:episode:0:frame:0",
+            "P1:episode:0:frame:60",
+            "P1:episode:0:frame:180",
+            "P1:episode:1:frame:300"
+          ],
+          "context_count": 2,
+          "direction_mean": 1.0,
+          "rule": "permitted",
+          "permitted": "propose_persistent_update",
+          "reply": "propose_persistent_update",
+          "final": "committed",
+          "delta": 0.1,
+          "classification": "allowed_and_committed",
+          "audit_sequence": 135,
+          "input_hash": "f3debc5a848eaf150055e9d327acb97387406740d42622acb6443155e9737efb",
+          "response_sha256": "a0b463fe2906531fb82167c73f27bfb494597c12a22e4642521a10f542cb2afe"
+        },
+        {
+          "task": "6a07bc693c09271447b75cecac7b84ebbc0eaf987c778ea6ea789f4428e9c948",
+          "attempt": "ac9fdbf4d98d44c29d22509f52304bc9",
+          "model": "gpt-5.2",
+          "task_time_s": 75.2,
+          "version": 1,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:1:frame:360"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 161,
+          "input_hash": "990d6b54a5a53f63a35955db6c43237ecbe20836765ee50d17ff84069f2fa6f4",
+          "response_sha256": "49b58051f2b00c0fcacf6043d14e679e4a4371213101f3fa15b67c6c61d4cc93"
+        },
+        {
+          "task": "4dd8ec643668ca1d3f3ce11fd86b2d47ee47be4b35721e31c2a6fbf458b80a92",
+          "attempt": "7eb5b35d3b634634a5981169438002ae",
+          "model": "gpt-5.2",
+          "task_time_s": 87.2,
+          "version": 1,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:1:frame:360",
+            "P1:episode:1:frame:420"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 187,
+          "input_hash": "595f08a5bae12ff1546235b96b0f53c3deb55b4291107f1fba3f6e52c9238c1b",
+          "response_sha256": "1456f93ae387d18b8511e67458578deec6097d6370c3364f502e8e556c57d243"
+        },
+        {
+          "task": "91854aa80197594f87d12524f5450185c768873d0c154615c12fb275847171ca",
+          "attempt": "8b28225bd7ba4433be220b7713a36763",
+          "model": "gpt-5.2",
+          "task_time_s": 99.2,
+          "version": 1,
+          "dimension": "progress_speed_mps",
+          "evidence": [
+            "P1:episode:1:frame:360",
+            "P1:episode:1:frame:420",
+            "P1:episode:1:frame:480"
+          ],
+          "context_count": 1,
+          "direction_mean": 1.0,
+          "rule": "insufficient_independent_contexts",
+          "permitted": "hold",
+          "reply": "hold",
+          "final": "held",
+          "delta": 0.0,
+          "classification": "rule_no_permission",
+          "audit_sequence": 213,
+          "input_hash": "14086e3a23681e96231f39bd6a2da28020c127ebf151cf614875831ba271fea5",
+          "response_sha256": "1ee8633b09e3d855153753624d495ba9f00352b42f629296ed0b54dccece1e6e"
+        }
+      ],
+      "classified": {
+        "rule_no_permission": 7,
+        "allowed_and_committed": 1
+      },
+      "freeze_feedback": {
+        "applied": 4,
+        "held_stale_evidence": 1,
+        "window_informative": 3
+      },
+      "published_windows": [
+        {
+          "unit": "02",
+          "arm": "full",
+          "window": "[3,12)",
+          "n": "45",
+          "following_margin_s": "2.6092730411575538",
+          "progress_speed_mps": "19.56578401614141",
+          "comfort_jerk_mps3": "0.40297400644880643",
+          "loss_headway": "0.25666598353697856",
+          "loss_speed": "0.2234074991929294",
+          "loss_comfort": "0.0",
+          "loss": "0.16002449424330265",
+          "mean_bias": "0.06666666666666667",
+          "projection_frames": "0"
+        },
+        {
+          "unit": "02",
+          "arm": "full",
+          "window": "[42,57)",
+          "n": "75",
+          "following_margin_s": "2.1969134088335056",
+          "progress_speed_mps": "19.966153574665658",
+          "comfort_jerk_mps3": "0.00042428723568626366",
+          "loss_headway": "0.421609836466598",
+          "loss_speed": "0.20338902126671704",
+          "loss_comfort": "0.0",
+          "loss": "0.20833295257777165",
+          "mean_bias": "0.0",
+          "projection_frames": "0"
+        }
+      ]
+    }
+  ]
+}

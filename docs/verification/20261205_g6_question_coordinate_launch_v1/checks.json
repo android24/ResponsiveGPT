@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "scope": "Offline nonregistered qualification only; no registered starts, formal results or dispatch authorization.",
+  "fixture_runs": [
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py fixture",
+      "root": "artifacts/g6_question_coordinate_launch_probe_v1",
+      "status": "COMPLETED",
+      "note": "Initial prototype; retained. Reviewer needed stronger acknowledgement checks."
+    },
+    {
+      "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/run_g6_question_coordinate.py fixture",
+      "root": "artifacts/g6_question_coordinate_launch_probe_v1_qualified",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 1ae71ff11127a9a37332b36850e4ee394f823188bcdf549442e0ca6a5746a02e no dispatch\nCOMPLETED\n"
+    }
+  ],
+  "review": "Final reviewed package uses the second fresh probe only. Both historical goal pairs are engineering fixtures, not two new research units. A worse frozen loss and a no-reservation pair both progressed; neutral/same-coordinate, missing and fail-stop cases covered by tests.",
+  "checks": [
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest discover -s tests -p test_g6_question_coordinate_launch.py -v",
+      "exit_code": 0,
+      "output": "test_identical_speed_question_and_neutral_p2_use_real_evaluator (test_g6_question_coordinate_launch.AdjudicationTests.test_identical_speed_question_and_neutral_p2_use_real_evaluator) ... ok\ntest_neutral_other_missing_and_both_signs (test_g6_question_coordinate_launch.AdjudicationTests.test_neutral_other_missing_and_both_signs) ... ok\ntest_old_approval_is_rejected_before_opening_any_workspace (test_g6_question_coordinate_launch.AdjudicationTests.test_old_approval_is_rejected_before_opening_any_workspace) ... ok\ntest_same_question_must_match_full_trace_missing_loss_not_zero (test_g6_question_coordinate_launch.AdjudicationTests.test_same_question_must_match_full_trace_missing_loss_not_zero) ... ok\ntest_drift_is_not_a_scientific_zero (test_g6_question_coordinate_launch.RawEvidenceTests.test_drift_is_not_a_scientific_zero) ... ok\ntest_empty_slot_deadline_does_not_spawn (test_g6_question_coordinate_launch.StopTests.test_empty_slot_deadline_does_not_spawn) ... ok\ntest_no_next_worker_after_failure_and_no_rerun (test_g6_question_coordinate_launch.StopTests.test_no_next_worker_after_failure_and_no_rerun) ... ok\ntest_second_slot_pair_mismatch_stops_before_third (test_g6_question_coordinate_launch.StopTests.test_second_slot_pair_mismatch_stops_before_third) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 1.129s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest discover -s tests -p test_g6_commit_permission_launch.py -v",
+      "exit_code": 0,
+      "output": "test_batch_clock_includes_slot_review (test_g6_commit_permission_launch.SerialTests.test_batch_clock_includes_slot_review) ... ok\ntest_committed_review_before_handoff_null_and_negative_not_stop (test_g6_commit_permission_launch.SerialTests.test_committed_review_before_handoff_null_and_negative_not_stop) ... ok\ntest_cross_owner_or_changed_prefix_is_not_a_scientific_null (test_g6_commit_permission_launch.SerialTests.test_cross_owner_or_changed_prefix_is_not_a_scientific_null) ... ok\ntest_missing_pair_review_cannot_start_third_slot (test_g6_commit_permission_launch.SerialTests.test_missing_pair_review_cannot_start_third_slot) ... ok\ntest_no_authorization_from_old_or_fixture_text (test_g6_commit_permission_launch.SerialTests.test_no_authorization_from_old_or_fixture_text) ... ok\ntest_partial_collision_kept_unreadable_not_scored_zero (test_g6_commit_permission_launch.SerialTests.test_partial_collision_kept_unreadable_not_scored_zero) ... ok\ntest_real_review_timeout_kills_descendant_and_preserves_partial (test_g6_commit_permission_launch.SerialTests.test_real_review_timeout_kills_descendant_and_preserves_partial) ... ok\ntest_review_failure_stops_without_other_children (test_g6_commit_permission_launch.SerialTests.test_review_failure_stops_without_other_children) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 1.400s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest discover -s tests -p test_g6_question_coordinate_plan.py -v",
+      "exit_code": 0,
+      "output": "test_collision_on_either_target_or_context_rejects_whole_pair (test_g6_question_coordinate_plan.QuestionPlanTests.test_collision_on_either_target_or_context_rejects_whole_pair) ... ok\ntest_pairing_privacy_and_no_execution (test_g6_question_coordinate_plan.QuestionPlanTests.test_pairing_privacy_and_no_execution) ... ok\ntest_replay_and_tamper_refusal (test_g6_question_coordinate_plan.QuestionPlanTests.test_replay_and_tamper_refusal) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.195s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:. OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/plans/20261205_g6_question_coordinate_v1/test_contrast.py -v",
+      "exit_code": 0,
+      "output": "test_off_coordinate_receipt_still_requires_binding (__main__.ContractTests.test_off_coordinate_receipt_still_requires_binding) ... ok\ntest_opportunity_is_not_created (__main__.ContractTests.test_opportunity_is_not_created) ... ok\ntest_same_coordinate_preserves_native_gate_for_both_arms (__main__.ContractTests.test_same_coordinate_preserves_native_gate_for_both_arms) ... ok\ntest_same_slot_different_question_not_a_new_candidate (__main__.ContractTests.test_same_slot_different_question_not_a_new_candidate) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.002s\n\nOK\n"
+    },
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    }
+  ]
+}

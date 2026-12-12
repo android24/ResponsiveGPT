@@ -1,0 +1,22 @@
+{
+  "committed_at": "2026-12-06T09:56:29.132036+08:00",
+  "consent_sha256": "7fb8ab9243d2e47e661a35afd0771d81f3c9c222eccd2c6d164699c70549bf47",
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "emitted_before_candidates": true,
+  "entropy_commitment_sha256": "d7c5097f7404b1e17eb6cc1e4fcbfbd8ab2bee36ca17b2358c696ab20d7dc9f7",
+  "entropy_encoding": "32 bytes, lowercase hex sampler seed",
+  "exposure_before_sha256": "e3e5561ac28498aa4ddc3ed4d28f5bcffe54e2b0403a950d0be2dbb1afdb48c3",
+  "implementation_sha256": "46e8d2132407b8129ac534746f5bac5592f27f1aa5fc757631a9f332b0f12863",
+  "indices": [
+    1,
+    2
+  ],
+  "sampler_pins": {
+    "scripts/audit_g6_development_exposure.py": "895c499a22cce4f4778fada39419293912a4c7e8fa1f7ee2e3236bfbe219b34c",
+    "scripts/check_g6_dev05_pilot_design.py": "6fa0cf098099d6542ee844352fd03d45fa006dfa1567c53e982340250cdd1151",
+    "scripts/prepare_g6_holdout.py": "52e94cf59b6f0fb6f313ba1c2ba5d24460cc067bbb00600cb6ad7fcdfd13e586",
+    "src/responsivegpt/application/longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "src/responsivegpt/domain/preference_state.py": "346a76c7d2a9f55221f153906f5715ba97acf3ae77c6bc7395cff0c5b387f57f"
+  },
+  "schema": "g6_dev05_first_draw_v1"
+}

@@ -1,0 +1,165 @@
+{
+  "external_requests": 0,
+  "fixed": {
+    "examples": {},
+    "feedback": {
+      "P1:episode:0:frame:0": {
+        "arrival": 3.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:0:frame:120": {
+        "arrival": 27.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:0:frame:180": {
+        "arrival": 39.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:0:frame:60": {
+        "arrival": 15.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:1:frame:300": {
+        "arrival": 63.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:1:frame:360": {
+        "arrival": 75.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:1:frame:420": {
+        "arrival": 87.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:1:frame:480": {
+        "arrival": 99.2,
+        "reason": "validated",
+        "status": "pending",
+        "version": null
+      }
+    },
+    "frozen_feedback_withheld": 4,
+    "phase_counts": {
+      "adaptation": {},
+      "frozen": {}
+    },
+    "run_id": "258234b0b45348dc8b51f21ce92e2c13",
+    "source_frames": 900,
+    "updates": []
+  },
+  "full": {
+    "examples": {
+      "adaptation": {
+        "executed": -0.920601618543,
+        "frame": 320,
+        "observed_accel": -0.9206016185430066,
+        "previous_version_same_state": -0.6096766336813857
+      },
+      "frozen": {
+        "executed": 0.006604647793770374,
+        "frame": 634,
+        "observed_accel": 0.006604647793775342,
+        "previous_version_same_state": 0.12101982093379747
+      }
+    },
+    "feedback": {
+      "P1:episode:0:frame:0": {
+        "arrival": 3.2,
+        "reason": "applied",
+        "status": "committed",
+        "version": 1
+      },
+      "P1:episode:0:frame:120": {
+        "arrival": 27.2,
+        "reason": "applied",
+        "status": "committed",
+        "version": 1
+      },
+      "P1:episode:0:frame:180": {
+        "arrival": 39.2,
+        "reason": "applied",
+        "status": "committed",
+        "version": 1
+      },
+      "P1:episode:0:frame:60": {
+        "arrival": 15.2,
+        "reason": "applied",
+        "status": "committed",
+        "version": 1
+      },
+      "P1:episode:1:frame:300": {
+        "arrival": 63.2,
+        "reason": "applied",
+        "status": "committed",
+        "version": 1
+      },
+      "P1:episode:1:frame:360": {
+        "arrival": 75.2,
+        "reason": "window_informative",
+        "status": "pending",
+        "version": null
+      },
+      "P1:episode:1:frame:420": {
+        "arrival": 87.2,
+        "reason": "window_hold_unobservable",
+        "status": "held",
+        "version": null
+      },
+      "P1:episode:1:frame:480": {
+        "arrival": 99.2,
+        "reason": "window_informative",
+        "status": "pending",
+        "version": null
+      }
+    },
+    "frozen_feedback_withheld": 4,
+    "phase_counts": {
+      "adaptation": {
+        "changed_executed_command": 238,
+        "comparable": 280,
+        "uses_updated_version": 280
+      },
+      "frozen": {
+        "changed_executed_command": 266,
+        "comparable": 300,
+        "uses_updated_version": 300
+      }
+    },
+    "run_id": "9b602680fad94991b885ba4f10e28793",
+    "source_frames": 900,
+    "updates": [
+      {
+        "after": 2.1,
+        "before": 2.0,
+        "dimension": "following_margin_s",
+        "feedback_ids": [
+          "P1:episode:0:frame:0",
+          "P1:episode:0:frame:60",
+          "P1:episode:0:frame:120",
+          "P1:episode:0:frame:180",
+          "P1:episode:1:frame:300"
+        ],
+        "first_used_frame": 320,
+        "version": 1
+      }
+    ]
+  },
+  "paired_actual_accel_different_frames": 545,
+  "paired_first_actual_difference": 320,
+  "research_slots": 0,
+  "scientific_support": "NOT_EVALUATED"
+}

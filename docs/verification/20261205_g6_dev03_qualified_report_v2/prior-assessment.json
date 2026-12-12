@@ -1,0 +1,63 @@
+{
+  "criterion_id": "DEV-03",
+  "result": "HOLD",
+  "assessed_at": "2026-12-05T22:11:06+08:00",
+  "scope": "Current native frozen score and the registered write-context development report. No claims about all historical runs.",
+  "issues": [
+    "RAW_REPORT_ACCEPTS_CONSTRAINT_LIMITED_PREFERENCE",
+    "MIXED_LOW_SPEED_COVERAGE_UNDERCOUNT"
+  ],
+  "verified": {
+    "slots": 15,
+    "windows": 30,
+    "window_frames": 1800,
+    "changed_historical_scores": 0,
+    "existing_regression_tests_passed": 13
+  },
+  "counterexamples": {
+    "signed_target_losses": {
+      "following_margin_s:-0.5": 0.06666666666666667,
+      "following_margin_s:+0.5": 0.06666666666666667,
+      "progress_speed_mps:-2": 0.03333333333333333,
+      "progress_speed_mps:+2": 0.03333333333333333
+    },
+    "mean_jerk_losses_at_caps_05_15_30": [
+      0.7533094998647702,
+      0.3533094998647702,
+      0
+    ],
+    "profile_invariant": true,
+    "missing_risk": {
+      "status": "unknown",
+      "valid": 44,
+      "expected": 45
+    },
+    "tail": "censored",
+    "duplicate": "invalid",
+    "forced": {
+      "projected_window_frames": 18,
+      "qualified_value": null,
+      "qualified_interval": [
+        0,
+        152.26666666666665
+      ],
+      "raw_development_reducer_value": 0.23662273789026933
+    },
+    "mixed_speed": {
+      "physically_valid": 37,
+      "reported_valid": 0,
+      "expected_frames": 45,
+      "raw_status": "unknown"
+    }
+  },
+  "independent_research_units_added": 0,
+  "scientific_claims": "NOT_EVALUATED",
+  "evidence": {
+    "path": "docs/verification/20261205_g6_dev03_calibration_v1/SHA256SUMS",
+    "sha256": "04d6d7916a88ff5f724a0b362f2e815b92e0aec7859d6e6d9ebf92bbc6a9b1a8"
+  },
+  "prior_assessment": {
+    "path": "docs/verification/20261205_g6_dev03_calibration_v1/prior-dev03-hold.json",
+    "sha256": "015d177af053a5f93e6c3b1aefca9bd5a0396cbacd084daf126dd4f509782c6a"
+  }
+}

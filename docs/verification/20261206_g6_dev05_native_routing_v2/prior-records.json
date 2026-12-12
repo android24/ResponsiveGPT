@@ -1,0 +1,47 @@
+[
+  {
+    "criterion_id": "DEV-01",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T10:22:23+08:00",
+    "reviewed_by": "Codex offline deadline repair and scoped raw-evidence recheck",
+    "notes": "Reconfirmed the disclosed five-arm fairness evidence only: identical full raw fixture tree, with changes confined to batch supervision, not feedback, rights or policy. Historical plan rejects the new source by design; no claim of a new live qualification.",
+    "previous_code": {
+      "src/responsivegpt/application/g6_cloud_contract.py": "867bb75506c4b0db707a69010d284ddc3782e1cb8bfb4a46de374e469373c524",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "2660876827722025728c2d364f92cc0fcd0e31d6601072bd63c3d3d648a611a6",
+      "src/responsivegpt/interface/g6_cloud_development.py": "b5098c455cc41bc18707b5476d6aff6645b8c43769c8043c28b2e285b5476d29"
+    }
+  },
+  {
+    "criterion_id": "DEV-02",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T10:22:23+08:00",
+    "reviewed_by": "Codex offline deadline repair and scoped raw-evidence recheck",
+    "notes": "Rechecked the prior as-of inventory: 7 preparations, 114 inputs, no overlap. The later sealed draw still raises cumulative development exclusions to 57 targets / 163 contexts. No redraw or formal access.",
+    "previous_code": {
+      "src/responsivegpt/application/g6_cloud_contract.py": "867bb75506c4b0db707a69010d284ddc3782e1cb8bfb4a46de374e469373c524",
+      "src/responsivegpt/interface/g6_cloud_development.py": "b5098c455cc41bc18707b5476d6aff6645b8c43769c8043c28b2e285b5476d29"
+    }
+  },
+  {
+    "criterion_id": "DEV-03",
+    "result": "PASS",
+    "assessed_at": "2026-12-06T10:22:23+08:00",
+    "reviewed_by": "Codex offline deadline repair and scoped raw-evidence recheck",
+    "notes": "Current scorer reproduced all 30 sealed windows/15 slots and the eight-slot aggregate; targeted calibration regressions passed. Prior raw studies remain historical, not new method executions.",
+    "previous_code": {
+      "src/responsivegpt/interface/g6_cloud_development.py": "b5098c455cc41bc18707b5476d6aff6645b8c43769c8043c28b2e285b5476d29"
+    }
+  },
+  {
+    "criterion_id": "DEV-05",
+    "result": "HOLD",
+    "assessed_at": "2026-12-06T11:21:57+08:00",
+    "reviewed_by": "Codex read-only normalized configuration and native selector gap check",
+    "notes": "HOLD_NO_DISPATCH. Ten normalized arm modes, rules and per-slot limits match. Native scope, method/transport identities, conditional runner, both transport roles, evaluation and spend requirements do not. Full-only writer absent on both Full projections. No research evidence added.",
+    "previous_code": {
+      "src/responsivegpt/application/g6_cloud_contract.py": "2b550d594914f046be63ec582a91d4a58084f1f0187de23d8ad012a2ac161648",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "f8cbfe9f8ec8b7b39c364479e3a528a9e93fcb78814bacadfbffe8ec5f0a542d",
+      "src/responsivegpt/interface/g6_cloud_development.py": "b5098c455cc41bc18707b5476d6aff6645b8c43769c8043c28b2e285b5476d29"
+    }
+  }
+]

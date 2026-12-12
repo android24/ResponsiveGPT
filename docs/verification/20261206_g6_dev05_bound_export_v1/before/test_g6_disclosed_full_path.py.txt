@@ -1,0 +1,67 @@
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
+import json
+import time
+
+import pytest
+
+from scripts import g6_dev05_sdk_supervisor as supervisor
+from tests.test_g6_dev05_owner_setup import batch, template
+from tests.test_g6_sdk_supervisor import execute,probe
+
+
+def test_transport_endorsement_does_not_authorize_full(probe):
+    with pytest.raises(PermissionError):
+        execute(replace(probe[2],workload="disclosed_full"))
+    assert not (probe[0].batch/"runs").exists()
+
+
+def test_registered_runner_rejects_untrusted_staged_owner_before_writing(probe):
+    setup,_,access=probe
+    slot=next(s for s in setup.slots.values() if s["arm"]=="full")
+    cfg=supervisor.handoff.config_for(setup,slot,access.anchors)
+    root=setup.batch/"runs"/slot["slot_id"]
+    runner=supervisor.owner.routing.select(supervisor.owner.routing.SCOPE,slot).runner_type()
+    with pytest.raises(PermissionError,match="signed disconnected"):
+        runner(root,cfg,{},staged_probe=object())
+    assert not root.exists()
+
+
+def test_same_owner_full_runner_scores_frozen_frames(batch,monkeypatch):
+    from tests.test_g6_sdk_release import probe_inputs
+    from responsivegpt.interface import g6_cloud_development as native
+    path,grant,key,signer=batch
+    grant["expires_at"]=int(time.time())+900
+    setup,a=probe_inputs(batch)
+    access=supervisor.SDKProbe(a,key.sign(supervisor.message(a,"disclosed_full")),"disclosed_full")
+    def awake(p):
+        assert p=={"fixture_awake":True}
+    monkeypatch.setattr(native,"verify_awake",awake)
+    def issue():
+        for sid in setup.roster:
+            root=setup.batch/"runs"/sid
+            end=time.monotonic()+850
+            while not (root/"ready-to-enroll.json").exists():
+                path=setup.batch/"batch-status.json"
+                if path.exists() and any(r["status"] not in ("COMPLETED","STARTED_WITHOUT_FINAL_STATUS","NOT_STARTED")
+                                         for r in json.loads(path.read_bytes())["runs"]):
+                    return
+                if time.monotonic()>end: raise TimeoutError(sid)
+                time.sleep(.05)
+            kw=dict(authorization_sha256=a.release_sha256)
+            msg=setup.enrollment(sid,a.policy_sha256,**kw)
+            setup.enrollment(sid,a.policy_sha256,signature=signer.sign(msg),**kw)
+    with ThreadPoolExecutor(1) as pool:
+        issuing=pool.submit(issue)
+        rc=execute(access)
+        issuing.result()
+    assert rc==0
+    slots=list((setup.batch/"runs").glob("*/disclosed-score.json"))
+    assert len(slots)==1 and access.full_slot(slots[0].parent.name)
+    root=slots[0].parent
+    from tests.g6_disclosed_full_runner import verify_result
+    marker=json.loads((root/"run_identity.json").read_bytes())
+    score=verify_result(root,marker["run_id"],marker["identity_hash"])
+    assert len(score["windows"])==2 and not score["integrity_errors"]
+    with pytest.raises(PermissionError,match="mixed study identities"):
+        verify_result(root,"foreign-run",marker["identity_hash"])

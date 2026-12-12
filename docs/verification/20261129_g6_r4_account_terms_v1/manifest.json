@@ -1,0 +1,13 @@
+{
+  "scope": "Public personal-account billing review and local no-dispatch verification only; no personal spending cap established.",
+  "files": {
+    "README.md": "fb18d896a66726fb2d3b100076697715e14e3001efd2b88cc33b755cd39982b3",
+    "results.html": "7aa5699925459c2d7444bbf5a44ce546e86abaf183aa962a2b3c027ee6f80303",
+    "review.json": "099f14e119252d2137c281be7999144ae68c169931fd1cab68ba4d923472735e"
+  },
+  "dependencies": {
+    "docs/verification/20261129_g6_r4_unit2_admission_v1/manifest.json": "69ebb4220d6f64b94ecf0ce9e023856d69bbc843331379761fdddf74e788c18d",
+    "docs/plans/20261129_g6_r4_unit2_admission_v1/development-plan.json": "144554ca692194c149fb3f90f6a8562c5d2b542b7df00074537d64c3a72be0f2",
+    "src/responsivegpt/application/g6_r4_second_unit.py": "cbb04e4694b44cb3f6019dbb3c7530af83f02982eccdc9abb0c354619042a7eb"
+  }
+}

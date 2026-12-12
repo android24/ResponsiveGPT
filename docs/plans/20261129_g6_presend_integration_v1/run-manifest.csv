@@ -1,0 +1,6 @@
+slot_id,unit_id,arm,frames,adaptation_frames,frozen_frames,max_attempts,max_tokens,max_wall_time_s,status,raw_result
+dev-cloud-r4-presend-fixture__fixed_profile,dev-cloud-r4-0001,fixed_profile,900,600,300,600,2000000,1800,OFFLINE_FIXTURE_ONLY,runs/dev-cloud-r4-presend-fixture__fixed_profile
+dev-cloud-r4-presend-fixture__full_history_direct,dev-cloud-r4-0001,full_history_direct,900,600,300,600,2000000,1800,OFFLINE_FIXTURE_ONLY,runs/dev-cloud-r4-presend-fixture__full_history_direct
+dev-cloud-r4-presend-fixture__transparent_update,dev-cloud-r4-0001,transparent_update,900,600,300,600,2000000,1800,OFFLINE_FIXTURE_ONLY,runs/dev-cloud-r4-presend-fixture__transparent_update
+dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent,dev-cloud-r4-0001,respond_pattern_plus_transparent,900,600,300,600,2000000,1800,OFFLINE_FIXTURE_ONLY,runs/dev-cloud-r4-presend-fixture__respond_pattern_plus_transparent
+dev-cloud-r4-presend-fixture__full,dev-cloud-r4-0001,full,900,600,300,600,2000000,1800,OFFLINE_FIXTURE_ONLY,runs/dev-cloud-r4-presend-fixture__full

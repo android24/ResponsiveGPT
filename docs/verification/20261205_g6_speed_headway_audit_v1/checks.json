@@ -1,0 +1,13 @@
+{
+  "status":"READ_ONLY_G6_DIAGNOSTIC_VERIFIED",
+  "parent_sha256":"01370c474f19e31b7c5bd5dccdb4df0d29324a03847a7881a7dd433d6256e08f",
+  "result_sha256":"c73e01d9b8890ec3f85d0a606dc58ae7c5c3738aa198e34ce23addb26679f3ec",
+  "prechecks":["python3 scripts/check_route_acceptance.py","python3 scripts/check_route_acceptance.py --before G6","shasum -a 256 -c docs/verification/20261205_g6_write_context_registered_v1/SHA256SUMS"],
+  "runtime_prefix":"env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B",
+  "commands_after_prefix":[
+    ["docs/verification/20261205_g6_speed_headway_audit_v1/audit.py record","exit 0: 8 existing slots, 4 existing pairs"],
+    ["-m unittest discover -s docs/verification/20261205_g6_speed_headway_audit_v1 -p test_audit.py -v","exit 0: 3 targeted arithmetic/integrity tests"],
+    ["docs/verification/20261205_g6_speed_headway_audit_v1/audit.py check","exit 0: complete reconstruction equals recorded result"]
+  ],
+  "limits":"Post-hoc; 2 simulated speed targets share their headway target, no individual priority label or population inference. No controller/evaluator changes, new simulation, provider calls, holdout reads or stage promotion."
+}

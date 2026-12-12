@@ -1,0 +1,25 @@
+{
+  "body": {
+    "arm": "fixed_profile",
+    "commitment": "e7b2e4e1e059f415ba737ca0592ad62569072323eaf3507bdb1a47bcd6915711",
+    "context": "a1c286c2388c235ec17805da02c5cd0993ce7d5b870cbcc135e79e5a81c2f5b6",
+    "draw_sha256": "4cc61628cd5dc6062f9c705959137a903412b906d781ed2ff7dbdad5c1811c1e",
+    "enrollment_sha256": "2ada0da5c9ac8ff4eb927b6e6b5943ddb2f11a6c2e30ab4f72ddbf08333b0da6",
+    "evaluator_key": "3a710376cf0cbcb4d9825b77bf95f983df7a4e87ec4909baa36075c260cf9813",
+    "identity_hash": "554ba20c6609392da12a2cf8f0a5cb56db694c0416e0d8d9f735b8aef5e88b6c",
+    "marker_sha256": "d8595cf21d454f2f9d49db005582e12b73d4a40812b93e72e64ad24f9b7f71c9",
+    "plan_sha256": "aad1835ab5c1068ef9e69a2b05ee738dbfdd5a6db7c76dd982984be0b9476bc0",
+    "public_slot_sha256": "960a5618d775c0499f7dac37c7f58099b60607f090b110e2e320fd227983e153",
+    "purpose": "verify_identity_only_no_dispatch",
+    "run_id": "ffffffffffffffffffffffffffffffff",
+    "schema": "dev05_public_run_identity_v1",
+    "sdk_release_sha256": "9e5912884dfb37e557cef00d908162d4852bdf6b55a1f428eec693e01f881c39",
+    "slot": "dev05-offline-20261206-01__fixed_profile",
+    "unit": "dev05-offline-20261206-01",
+    "user": "audit-placeholder",
+    "verifier_sha256": "319ab85748f5564d57d745bc170c25768a834c9df9b711879d9ac43fd94eb677"
+  },
+  "evaluator_key": "3a710376cf0cbcb4d9825b77bf95f983df7a4e87ec4909baa36075c260cf9813",
+  "pid": 25555,
+  "signature": "1afc37e3c621cb6e63f1bb5f3976750be0eaa3c46f1fa6051a8a6d180f3bd37ecc239eedd47f719809b44521ae0eac0ad6d97634384258337bb6d465e23b980c"
+}

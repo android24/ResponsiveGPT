@@ -1,0 +1,11 @@
+{
+  "targets_by_unit": {
+    "dev-cloud-r4-presend-pair-0002": {
+      "controlled-dev-cloud-r4-presend-pair-0002": {
+        "comfort_jerk_mps3": 0.638509,
+        "following_margin_s": 1.970745,
+        "progress_speed_mps": 18.437867
+      }
+    }
+  }
+}

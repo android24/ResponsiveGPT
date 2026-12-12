@@ -1,0 +1,32 @@
+{
+  "scope": "G6 DEV-05 live-slot v2 engineering; no production batch or scientific results",
+  "tested": "fixed_profile, first development unit; fresh fixture project, generated test keys and substituted target package with checked full-file hash and unit fingerprint; no real owner target or credential",
+  "observed": {
+    "source_frames": 900,
+    "frozen_checks": 300,
+    "fixture_chat_attempts": 270,
+    "fixture_metered_nano_usd": 17955000,
+    "external_requests": 0,
+    "real_cost_usd": 0,
+    "research_slots": 0
+  },
+  "commands": [
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q tests/test_g6_dev05_live.py tests/test_g6_sdk_release.py tests/test_g6_dev05_production_handoff.py tests/test_g6_native_spend_path.py tests/test_g6_dev05_native_routing_v2.py -o junit_family=xunit1 --junitxml=docs/verification/20261209_g6_dev05_live_slot_v2/offline-tests.xml --tb=short",
+    "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B -m pytest -q docs/verification/20261209_g6_dev05_live_slot_v2/requalify.py --junitxml=docs/verification/20261209_g6_dev05_live_slot_v2/historical-final.xml --tb=short",
+    "python3 scripts/check_route_acceptance.py",
+    "python3 scripts/check_route_acceptance.py --before G6"
+  ],
+  "review": "97 targeted tests passed; 3 independent compatibility tests passed after fixing an incorrect import in the replay script (first failing XML retained). The existing supervisor PID probe needed normal host permissions. Five archived methods/4500 frames reproduced; public 57/163 target/context exclusions had no reserved overlap; 15 scored runs/30 windows/1800 eligible frames reproduced. DEV-01/02/03 PASS is only for the former disclosed scope. This does not qualify the five live arms or make DEV-05 PASS.",
+  "remaining": "Implement the parent-side batch launcher and owner-side enrollment/evaluation exchange without exposing signers. Enforce serial order, shared deadlines, reaping, reconciliation and first-stop; qualify multi-slot success and failure offline before a fresh live release. Old signed book/plan cannot be reused; the 00:29:38-05:29:38 Shanghai window did not roll.",
+  "files": {
+    "src/responsivegpt/application/g6_dev05_live.py": "2c47c329e9fa2dfc63784c070c86d83dfe138d071ef8197b39d075960cff5dcd",
+    "src/responsivegpt/application/g6_sdk_release.py": "b07b5c6241b21085bb458d1200d338f9416209e1e3ac741696d25fee38c3133d",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "6ff8c33c718ba3dea349e7278e44ad8fecb9bae6df8e9d1e2dea8e1c1c2e7735",
+    "src/responsivegpt/interface/g6_cloud_development.py": "0dd93409f403bc44a4aff74bd049bb909aa4556dc81619855650f52d76aa03e9",
+    "tests/test_g6_dev05_live.py": "6a147e38a5325ea5b93fa145700b57a1d59441cd207741da33cc7fc26ad48431",
+    "docs/verification/20261209_g6_dev05_live_slot_v2/offline-tests.xml": "0f09a2bbb44c89a75e2c1d8d101b12192c7408a3884fca1df1829f54476b633c",
+    "docs/verification/20261209_g6_dev05_live_slot_v2/historical-tests.xml": "eada08ee93b659f8667102efd1b1b004660fae249e9fc27a6345ca27e8f6218e",
+    "docs/verification/20261209_g6_dev05_live_slot_v2/historical-final.xml": "ef0e58383f39cbf62fad4fb825f5cd87fe02ff230cac0ff9ef3a3415f8388478",
+    "docs/verification/20261209_g6_dev05_live_slot_v2/requalify.py": "3df557b0887fa13a17837b9d8283811da9232283a55277a5b8b12615620a2e30"
+  }
+}

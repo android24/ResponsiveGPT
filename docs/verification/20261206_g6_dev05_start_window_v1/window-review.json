@@ -1,0 +1,36 @@
+{
+  "criterion": "DEV-05",
+  "decision": "HOLD_NO_DISPATCH",
+  "assessed_at": "2026-12-06T17:32:16+08:00",
+  "machine_window": {
+    "zone": "Asia/Shanghai",
+    "start": "2026-12-06T17:29:03+08:00",
+    "end": "2026-12-06T22:29:03+08:00",
+    "duration_minutes": 300,
+    "rolling": false
+  },
+  "start_intent": "Start now requested; window recorded. No timer, auto-resume, or signed release.",
+  "budget_option": "A",
+  "preferred_usd": {
+    "slot": "18.56",
+    "unit": "92.77",
+    "batch": "185.53"
+  },
+  "active_batch_authorization": null,
+  "account_tariff": {
+    "verified": false,
+    "local_rate_file": "not available per operator; file not required",
+    "public_model_reference": "https://jiekou.ai/models-console/model-detail/gpt-5.2",
+    "provider_billing": "https://jiekou.ai/billing",
+    "accepted_next_input": "Nonsecret account terms from billing or provider support: currency, input/output per million tokens, and any fees or pricing tiers; public prices alone are estimates."
+  },
+  "engineering_blocker": "Native routing denies this scope before clients. Production trust/provisioning and the exact release manifest are not installed for this batch; synthetic trust must not be used.",
+  "guard_probe": "probe.json",
+  "positions_checked": 10,
+  "research_slots_started": 0,
+  "external_model_calls": 0,
+  "paid_preflight": false,
+  "new_qualified_pairs": 0,
+  "private_targets_opened": false,
+  "scientific_conclusion": null
+}

@@ -1,0 +1,58 @@
+{
+  "dispatchable": false,
+  "plan_sha256": "aad1835ab5c1068ef9e69a2b05ee738dbfdd5a6db7c76dd982984be0b9476bc0",
+  "rows": [
+    {
+      "identity_hash": "d8e7beb3ecbb6be1345cf0942142c82a58f2d9df0a3390cec4c0a2de815bd109",
+      "receipt": {
+        "dispatchable": false,
+        "run_id": "426e7d0314bf4ec28bfc3c72312a5840",
+        "slot": "dev05-offline-20261206-01__fixed_profile",
+        "statement_sha256": "2a9a7c1e33d2c8723d923d672b3bda82585a1b4d6ff65d73a93355b6965c26cc",
+        "status": "IDENTITY_MATCHED_NO_DISPATCH"
+      },
+      "run_id": "426e7d0314bf4ec28bfc3c72312a5840",
+      "slot": "dev05-offline-20261206-01__fixed_profile",
+      "status": "IDENTITY_MATCHED_NO_DISPATCH"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__full_history_direct",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__transparent_update",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-01__full",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__fixed_profile",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full_history_direct",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__transparent_update",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "NOT_STAGED_SCOPE"
+    },
+    {
+      "slot": "dev05-offline-20261206-02__full",
+      "status": "NOT_STAGED_SCOPE"
+    }
+  ],
+  "schema": "VERIFY_FIRST_IDENTITY_ONLY",
+  "status": "PREPARATION_COMPLETE_NO_DISPATCH",
+  "supervisor_pid": 25552
+}

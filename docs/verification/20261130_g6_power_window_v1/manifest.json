@@ -1,0 +1,24 @@
+{
+  "scope": "Passive prospective host window, interrupted by an observation gap, not a study",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "exit_code": 2,
+  "model_calls": 0,
+  "authorizes_model_calls": false,
+  "files": {
+    "README.md": "291c421cd35bbe85ed41e931e070502a97d31167b08d6fdd3c44ba70f9e3045b",
+    "pmset.json": "e13f4d17427395b24f4038d535a1f701562f6a79611044e76b18627f1ab1cedc",
+    "procedure.md": "63eafcf8a7e6d3cd8709422b6e6d2b249964bab91d448cdd6f31c472c2de5033",
+    "regression.log": "a9dc716fc94b4b3da81df6dbe7d46bbbae8af25bb1f8c86e660fb8a3ea52529c",
+    "results.html": "d12656edeb72f1bdcd3299e101efcaa13686bab3397037877733541ff12d77f6",
+    "review.json": "a511c59c044d49aa1a16e3c28b220523f858629c986a6eba74f85440f1dc727d",
+    "review.py": "bc38fa34e256927377b7c4e7b317b5028a50750fe4256a287dd76166b60ebebd",
+    "samples.jsonl": "1580ae5c091412af12fcda6f4debaf7622eda3d0b057e32a50e742c3679577b9",
+    "seal.py": "38535568ee70489a36d8f776766ecc7ff3793f5baad36a1775a58c3f18c581eb",
+    "sleep-events.txt": "059f860ee9e68addf024dcac2cd8aee2bcda149f9100b2e1271fe22694c3969d"
+  },
+  "inputs": {
+    "scripts/g6_power_trace.py": "e8b6873fef8b1cde4ba49e42efe584b44808bd7933d5013e82e418f9adeecaa8",
+    "docs/verification/20261130_g6_power_stop_v1/manifest.json": "7d8c11fc747eb66fc974b94f157aa0ec97d89e32bdf03e273bd3933fd04dc866",
+    "docs/verification/20261129_g6_presend_real_pair_live_v1/manifest.json": "157158d01b9799d7f3a2c28ebec0e4e2a5a491ae38f9bc93bdb6c4a24b6c1102"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "criterion_id": "DEV-03",
+  "result": "HOLD",
+  "assessed_at": "2026-12-05T22:11:06+08:00",
+  "reviewed_by": "Codex frozen-outcome calibration and independent raw-kinematics review",
+  "notes": "15 sealed development slots / 30 windows reconcile; separate safety-braking and mixed-low-speed fixtures expose two blocking reporting defects. Preserve historical raw metrics; no new research units, paid calls or G7.",
+  "code_sha256": {
+    "src/responsivegpt/simulation/feedback_evaluator.py": "c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423",
+    "src/responsivegpt/simulation/longitudinal_env.py": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+    "src/responsivegpt/evaluation/staged_preference.py": "801b091060320fcde0844589dfdea3a271966890871c02cd71f551fa38c0faab",
+    "src/responsivegpt/evaluation/preference_fixed_windows.py": "2f7bcc453d4ee9ceff813ae79a3c6ea28d4b5d0ba78abd3b33ff47a478eb6b5b",
+    "src/responsivegpt/domain/preference_state.py": "346a76c7d2a9f55221f153906f5715ba97acf3ae77c6bc7395cff0c5b387f57f",
+    "src/responsivegpt/application/longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "src/responsivegpt/interface/g6_cloud_development.py": "2db4e4f6647e0aa0a77f696352bb5d15a9230a0795b0b4f0db09ec32ebc75479",
+    "scripts/review_g6_commit_permission.py": "b8320bd7f4dac75356ed226a4a4fb88144b1ace0f872f7f1c0e16d75b894e3f5",
+    "scripts/review_g6_write_context_launch.py": "92035335ea6d1d0e10582d0b037844f7070ce0308f8499894cc54359ef841c7e",
+    "scripts/run_g6_write_context.py": "b2f0f3cc7745e26e6792b92d987abbeaed38852bd3d65673c2eed8dccf397cb1",
+    "scripts/audit_g6_development_exposure.py": "895c499a22cce4f4778fada39419293912a4c7e8fa1f7ee2e3236bfbe219b34c",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/score.py": "5921b15b5ab983fd3a7a759973dc42b6ffd10cfed3392ea8f786a26b4e481218",
+    "docs/verification/20261205_g6_fixture_admission_v1/review.py": "4d469d1bfbdde7b972db13d9f717cf5b893a5958952c19cac59a0ff03e7c4cd9",
+    "tests/test_g6_development.py": "20209e723eab760b907105d18bd34e8b04a09d9c5d54d255c0add3f9259a0c93",
+    "tests/test_g6_development_v2.py": "da6b9683fc4e6a30682e124bbadd518b6641e83faa07ba40cbf9bcd0ec7ce536",
+    "tests/test_g6_staged.py": "8d62c6aa6416cda135d301a516bea0f8d5b36769eba29d759deb20d8bfab084f",
+    "tests/test_g6_commit_permission_plan.py": "7f85bd09e24130c2262912adb18750b65aff9185c3e89ac8afd909767c3dff2c",
+    "docs/verification/20261205_g6_dev03_calibration_v1/check.py": "0c46bbe9cc9c4e654ed51cd74a6b80d6bab9c296e1a2afebefa96fcc656d1c28"
+  },
+  "artifacts": [
+    {
+      "path": "docs/plans/20261028_execution/evidence/DEV-03.json",
+      "sha256": "f6514cc060778fa8510a793ab25f161e97e6ca343ad0b02f24783650b3ff0a3c"
+    },
+    {
+      "path": "docs/verification/20261205_g6_dev03_calibration_v1/SHA256SUMS",
+      "sha256": "04d6d7916a88ff5f724a0b362f2e815b92e0aec7859d6e6d9ebf92bbc6a9b1a8"
+    },
+    {
+      "path": "docs/verification/20261205_g6_dev03_calibration_v1/review.json",
+      "sha256": "b1cb2171440630da1b6d806ca78ca6ed97bfb7e9590d0bd09efee1aef8646d8f"
+    },
+    {
+      "path": "docs/verification/20261205_g6_dev03_calibration_v1/regression.log",
+      "sha256": "b936f02112f51e1030683c88f9239d82799bda9d0012be990caff35b1d2ff783"
+    },
+    {
+      "path": "docs/verification/20261205_g6_dev03_calibration_v1/prior-dev03-hold.json",
+      "sha256": "015d177af053a5f93e6c3b1aefca9bd5a0396cbacd084daf126dd4f509782c6a"
+    }
+  ]
+}

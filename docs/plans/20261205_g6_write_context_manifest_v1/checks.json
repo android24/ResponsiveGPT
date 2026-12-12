@@ -1,0 +1,42 @@
+{
+  "scope": "design freeze and read-only rechecks; no new simulation or dispatch",
+  "manifest_sha256": "8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+  "commands": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v2/verify.py check",
+      "exit_code": 0,
+      "output": "NONREGISTERED_ENGINEERING_PASS 8 engineering runs; 0 mismatched adaptation requests\n"
+    },
+    {
+      "cmd": "python3 -B docs/plans/20261205_g6_write_context_design_v1/test_design.py -q",
+      "exit_code": 0,
+      "output": "----------------------------------------------------------------------\nRan 7 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest tests.test_g6_write_context_manifest tests.test_g6_commit_permission_plan tests.test_g6_write_context_evidence -q",
+      "exit_code": 0,
+      "output": "----------------------------------------------------------------------\nRan 19 tests in 0.131s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_write_context.py prepare",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04 8 slots; no dispatch\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_write_context.py check --sha256 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04 8 slots; no dispatch\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B scripts/prepare_g6_write_context.py check-live --sha256 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04",
+      "exit_code": 0,
+      "output": "DESIGN_FROZEN_NOT_AUTHORIZED 8149f355d5b1b3c2e07c316d4f8e93e9696047b4813477f98fac6b4a31918f04 8 slots; no dispatch\n"
+    }
+  ],
+  "review": "DESIGN_FROZEN_NOT_AUTHORIZED; next qualify a direction-neutral serial launcher; do not use engineering-only exercise expectations for a registered pair."
+}

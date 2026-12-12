@@ -1,0 +1,18 @@
+{
+  "scope": "G6 offline diagnostic only; no change of acceptance or scientific status",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "91083f6565a791432e4eca09df2209af63a7e3008b3a5de422df64548555e77a",
+    "design.md": "a36c04e5cf425da81d3f2ec1b9904fd3357e43f8f87aafb440272cf1cd77fca5",
+    "restore-inputs.sha256": "c6d6eba58383b8bc6ca287f7b4708f4e68095a8cfe6ec6444eaf7e200d1a980d",
+    "restore.py": "6ab2633a3f7d32424c8d4524a8483e9c1e345e04dbfc44a45e9f3b9733a4ec86",
+    "result.json": "7968d9e8c093aa95437c8611037374f4413be6d1c833d68310b0abc47caca291",
+    "review.py": "018e4b3a7b4090302ffa94d11cff0d14449750d11b6c4eb14e44fdc91a45771c",
+    "tests.json": "75a04d4c9e445307a6e8deac1a5a3433527cf3cecd892d152b91b7b76d2524a0",
+    "trace.html": "ff7bcc94c8ce5b8199e5bee1014845bb7603ab029b906b9439e1f842babf7267",
+    "verification.json": "2783dd3ef10319f1ea56ff0f2df3783f3016bca6043146d1d2705f8b80d0e3c6",
+    "verify.py": "d181899b4e2047758f46ae1d37c4d00c1618bdd731486f4b8c8776bb0dae90cb"
+  },
+  "source_count": 223,
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c"
+}

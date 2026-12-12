@@ -1,0 +1,132 @@
+{
+  "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+  "scope": "G6_PRESEND_REAL_TECHNICAL_PAIR_V1_NOT_G7",
+  "status": "PREPARED_NOT_AUTHORIZED",
+  "prior_integration_files_verified": {
+    "files": 8,
+    "inputs": 12,
+    "raw": 1438
+  },
+  "pair_arms": [
+    "full",
+    "fixed_profile"
+  ],
+  "independent_units": 1,
+  "formal_N": null,
+  "exclusion_counts": {
+    "context_fingerprints": 108,
+    "holdout_context_fingerprints": 768,
+    "holdout_target_fingerprints": 256,
+    "target_fingerprints": 36
+  },
+  "target_fingerprint": "27a0ff7a030b24145151cd41a5015bb15a149a0adbd46920682a18d830ac8e8f",
+  "context_fingerprints": [
+    "85d0216fa7c54a09281e35550af2cbb1a8a749e37ca347a757018e6fa8821b25",
+    "57b7cbbe91306bdf6e03e979dc1005f201ae9c5e870629b07180fa70bf472213",
+    "1f9005f50cfa8ec6331ab714354e7a04866f71c8525fdebcfb1ea7028693d58a"
+  ],
+  "overlap": false,
+  "binding": {
+    "chat_endpoint": {
+      "host": "api.highwayapi.ai",
+      "path": "/openai",
+      "port": null,
+      "route_query": [],
+      "scheme": "https"
+    },
+    "chat_model": "gpt-5.2",
+    "connect_timeout_s": 5,
+    "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "embedding_endpoint": {
+      "host": "localhost",
+      "path": "/",
+      "port": 11434,
+      "route_query": [],
+      "scheme": "http"
+    },
+    "embedding_model": "nomic-embed-text",
+    "generation": {
+      "fallback": null,
+      "max_retries": 0,
+      "seed": null,
+      "temperature": null,
+      "transport": "openai_chat"
+    },
+    "max_completion_tokens": 2048,
+    "max_wall_time_s": 1800,
+    "timeout_s": 45
+  },
+  "caps": {
+    "max_attempts": 1200,
+    "max_execution_processes": 2,
+    "max_parallel_slots": 1,
+    "max_tokens": 4000000,
+    "max_wall_time_s": 3600
+  },
+  "cost": {
+    "conditional_upper_usd": "37.11",
+    "formal_N": null,
+    "max_dispatch_usd": "40.00",
+    "max_dispatch_usd_per_arm": "20.00",
+    "protocol_sha256": "00847e665f4800a81bd7d21efd64581c2cc4af2739cb6e4b77e9ba3b85a3a3a5",
+    "rate_card_sha256": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83",
+    "settlement_hard_limit": false
+  },
+  "launch_artifacts": {
+    "authorization.json": false,
+    "batch-started.json": false,
+    "batch-status.json": false,
+    "runs": false
+  },
+  "completed_new_real_slots": 0,
+  "completed_historical_comparisons": "0/4",
+  "historical_terminal": {
+    "docs/plans/20261129_g6_r4_unit2_dispatch_v1/batch-status.json": {
+      "sha256": "61374e3a5aa7aa515a55042cf89024743372617d1e1e12fe3239f09e163bb700",
+      "runs": [
+        [
+          "dev-cloud-r4-0002__fixed_profile",
+          "FAILED"
+        ],
+        [
+          "dev-cloud-r4-0002__full_history_direct",
+          "NOT_STARTED_BATCH_STOP"
+        ],
+        [
+          "dev-cloud-r4-0002__transparent_update",
+          "NOT_STARTED_BATCH_STOP"
+        ],
+        [
+          "dev-cloud-r4-0002__respond_pattern_plus_transparent",
+          "NOT_STARTED_BATCH_STOP"
+        ],
+        [
+          "dev-cloud-r4-0002__full",
+          "NOT_STARTED_BATCH_STOP"
+        ]
+      ]
+    },
+    "docs/plans/20261129_g6_r4_unit2_unstarted_v1/batch-status.json": {
+      "sha256": "705c625049ea52e2359688223abe017ef4832e6214a4bb0116c2ccc199ff080a",
+      "runs": [
+        [
+          "dev-cloud-r4-0002__full_history_direct__u1",
+          "FAILED"
+        ],
+        [
+          "dev-cloud-r4-0002__transparent_update__u1",
+          "NOT_STARTED_BATCH_STOP"
+        ],
+        [
+          "dev-cloud-r4-0002__respond_pattern_plus_transparent__u1",
+          "NOT_STARTED_BATCH_STOP"
+        ],
+        [
+          "dev-cloud-r4-0002__full__u1",
+          "NOT_STARTED_BATCH_STOP"
+        ]
+      ]
+    }
+  },
+  "scientific_support": "NOT_EVALUATED"
+}

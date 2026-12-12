@@ -1,0 +1,110 @@
+{
+  "status": "DO_NOT_ADOPT",
+  "criteria": {
+    "fewer_follow_errors": true,
+    "explicit_retention": true,
+    "free_no_added_errors": true,
+    "improves_loss": false,
+    "neither_context_worse": false
+  },
+  "groups": {
+    "following": {
+      "n": 8,
+      "counts": {
+        "current": {
+          "wrong_axis": 4,
+          "correct": 3,
+          "wrong_direction": 1
+        },
+        "candidate": {
+          "no_update": 8
+        }
+      },
+      "mean_delta": 0.061839729800778544,
+      "by_context": {
+        "free": 0.12230691057286579,
+        "following": 0.0013725490286912992
+      },
+      "added_withholds": 8,
+      "missed_correct": 3
+    },
+    "free": {
+      "n": 4,
+      "counts": {
+        "current": {
+          "no_update": 2,
+          "correct": 2
+        },
+        "candidate": {
+          "no_update": 2,
+          "correct": 2
+        }
+      },
+      "mean_delta": 0.0,
+      "by_context": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "added_withholds": 0,
+      "missed_correct": 0
+    },
+    "explicit": {
+      "n": 8,
+      "counts": {
+        "current": {
+          "correct": 4,
+          "no_update": 4
+        },
+        "candidate": {
+          "correct": 4,
+          "no_update": 4
+        }
+      },
+      "mean_delta": 0.0,
+      "by_context": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "added_withholds": 0,
+      "missed_correct": 0
+    }
+  },
+  "overall": {
+    "n": 20,
+    "counts": {
+      "current": {
+        "no_update": 6,
+        "wrong_axis": 4,
+        "correct": 9,
+        "wrong_direction": 1
+      },
+      "candidate": {
+        "no_update": 14,
+        "correct": 6
+      }
+    },
+    "mean_delta": 0.024735891920311417,
+    "by_context": {
+      "free": 0.048922764229146314,
+      "following": 0.0005490196114765197
+    },
+    "added_withholds": 8,
+    "missed_correct": 3
+  },
+  "inputs": {
+    "run.py": "44a153e9bf3c1a67ec9d4aa3f0de7d6be2c86be77644d77e0df8eac138b6e3be",
+    "protocol.json": "b6c1bf41baf962f49e5bd222d7cfc051a52a02d41b992041f9ff03bb6132e60f",
+    "longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "preference_committer.py": "9b618b9c622f9d7a12e10a2515a54efd66f7f2828692fcfedae5da645016103f",
+    "preference_reasoning.py": "10ae5775544db8d5b3be002ec879a5936e5962b3b88a3e64faaeec80431fbe0d",
+    "feedback.py": "5d506ffa6468804aa495f1e53112996f36b76be2911e69e860ca8ccb65787911",
+    "preference_state.py": "346a76c7d2a9f55221f153906f5715ba97acf3ae77c6bc7395cff0c5b387f57f",
+    "state_store.py": "8e01e760a770ce22bb92221f1e828b430509fd0e0b0b8d33096985b58ac2f94d",
+    "feedback_evaluator.py": "c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423",
+    "longitudinal_env.py": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7"
+  },
+  "artifacts": {
+    "pairs.json": "c3d097c5fc94e4bedd7219f21d56443429f1b0c381a8919f60c5622ee2889697",
+    "frozen-frames.csv": "667de447da9240801722cea7acf480bdacf75fe9d0885194db22736cf512af2d"
+  }
+}

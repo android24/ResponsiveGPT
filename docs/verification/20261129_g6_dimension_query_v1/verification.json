@@ -1,0 +1,16 @@
+{
+  "pilot_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_dimension_query.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output /private/tmp/g6-dq-20261129-pilot-a",
+  "run_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_dimension_query.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_dimension_query_v1",
+  "run_stdout": "0002 0.011039826052039459 versions [0, 1]\n0003 -0.015370151450028333 versions [0, 1]\n0007 0.0 versions [0, 0]",
+  "repro_check": "shasum -a 256 runs/g6_dimension_query_v1/results.json /private/tmp/g6-dq-20261129-pilot-a/results.json runs/g6_dimension_query_v1/frames.jsonl.gz /private/tmp/g6-dq-20261129-pilot-a/frames.jsonl.gz",
+  "digests": "cd365a08d5b3cb60ae9f9b509a8cc0c70c46dc1c389feb9c3a5db3136bf5878a  runs/g6_dimension_query_v1/results.json\ncd365a08d5b3cb60ae9f9b509a8cc0c70c46dc1c389feb9c3a5db3136bf5878a  /private/tmp/g6-dq-20261129-pilot-a/results.json\n9295b14aebab588d5d5a0f041ec62c9d4e4771f79641be51fbdfabbc7bfdc59e  runs/g6_dimension_query_v1/frames.jsonl.gz\n9295b14aebab588d5d5a0f041ec62c9d4e4771f79641be51fbdfabbc7bfdc59e  /private/tmp/g6-dq-20261129-pilot-a/frames.jsonl.gz",
+  "verify_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python docs/verification/20261129_g6_dimension_query_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_dimension_query_v1",
+  "independent_verification": {
+    "physics_frames": 5400,
+    "simulated_answers": 48,
+    "profile_updates": 2,
+    "frozen_scoring_windows": 12
+  },
+  "review": "P1 control matches archive. DQ1: two opposite signed persistent updates, one hold; one worse, one better, one tie on exposed freeze. No gate promotion or production replacement.",
+  "new_model_calls": 0
+}

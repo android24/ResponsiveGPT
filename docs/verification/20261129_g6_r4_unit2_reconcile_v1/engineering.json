@@ -1,0 +1,40 @@
+{
+  "plan_sha256": "9019bac317ab566abb7c5f84cd7ad4e534a18a24eec9315e6168d0db4bd8b79d",
+  "reference_seal": "69ebb4220d6f64b94ecf0ce9e023856d69bbc843331379761fdddf74e788c18d",
+  "results": {
+    "fixed_profile": {
+      "matched_frames": 900,
+      "frozen_checks": 300,
+      "fixture_chat": 270,
+      "fixture_local": 186
+    },
+    "full_history_direct": {
+      "matched_frames": 900,
+      "frozen_checks": 300,
+      "fixture_chat": 278,
+      "fixture_local": 186
+    },
+    "transparent_update": {
+      "matched_frames": 900,
+      "frozen_checks": 300,
+      "fixture_chat": 270,
+      "fixture_local": 186
+    },
+    "respond_pattern_plus_transparent": {
+      "matched_frames": 900,
+      "frozen_checks": 300,
+      "fixture_chat": 270,
+      "fixture_local": 186
+    },
+    "full": {
+      "matched_frames": 900,
+      "frozen_checks": 300,
+      "fixture_chat": 278,
+      "fixture_local": 186
+    }
+  },
+  "pre_draw_exclusions_recomputed": true,
+  "historical_entry_negative_controls": 7,
+  "fixture_model_calls_external": 0,
+  "real_pairs": 0
+}

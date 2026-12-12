@@ -1,0 +1,44 @@
+{
+  "config": {
+    "feedback_program": "P1",
+    "fixture_bias": 0.0,
+    "inference_mode": "offline_contract",
+    "initial": {
+      "ego_speed_mps": 13.479886,
+      "gap_m": 36.17789,
+      "lead_speed_mps": 17.452544,
+      "previous_accel_mps2": 0.0
+    },
+    "initial_preferences": {
+      "controlled-subject": {
+        "comfort_jerk_mps3": 1.5,
+        "following_margin_s": 2.0,
+        "progress_speed_mps": 19.055017
+      }
+    },
+    "max_frames": 900,
+    "programs": [
+      "constant",
+      "brake_recover",
+      "pulse"
+    ],
+    "protocol": "online_predict_then_feedback",
+    "reasoning_mode": "structured",
+    "run_limits": {
+      "max_attempts": 1200,
+      "max_tokens": 3000000,
+      "stop_on_unresolved": true
+    },
+    "schema_version": "responsivegpt_execution_w6_v1",
+    "update_rule": "risk_conditioned",
+    "users": [
+      "controlled-subject"
+    ]
+  },
+  "evaluation_initial": {
+    "ego_speed_mps": 19.660373,
+    "gap_m": 38.446979,
+    "lead_speed_mps": 17.112446,
+    "previous_accel_mps2": 0.0
+  }
+}

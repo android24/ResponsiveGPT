@@ -1,0 +1,36 @@
+{
+  "scope": "Independent two-arm technical draft only; no receipt, inference or G7.",
+  "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "1e0ba61d07c32c957fdfab7e7fcf538f602c51b73607d873192db7b89afeb6e0",
+    "commands.md": "3c3a4a58ceb508f73e084ed637f59467f1b6a6835a39ab4253a80f871b17eb53",
+    "audit.py": "7c4b1dcefe0b353eddf92d34cb8df13d3946a1d577d4e22798037e1f97ef1a71",
+    "seal.py": "94530bfbb8b8597dc763bc5127086d8cce6a5ff139d9f6fbef464d249ec5c134",
+    "admission-review.json": "f3e9257c3af29c8e553865e151b60cd2b62904c083e58a80b8d907e700223138",
+    "native-check.json": "2a3f0bf51ff6fa9ee2dd47269633c0a69b1abeed4248f7c8051741e8b2adced7",
+    "regression.log": "7d0f2837972dafa5e8f3be5c46d1813cd133513fb511f064d921d9e2bf0977c6",
+    "regression-final.log": "e86edb6412a803ca5a6ad1b69dbb1551c698375d6feaed632a112bba321555db",
+    "results.html": "4fa1a3c23081a91155a759e6853980a8eed6c6589224c55b3af89e0a330abf7a"
+  },
+  "inputs": {
+    "docs/plans/20261129_g6_presend_pair_design_v1/protocol.json": "00847e665f4800a81bd7d21efd64581c2cc4af2739cb6e4b77e9ba3b85a3a3a5",
+    "docs/verification/20261129_g6_presend_integration_v1/manifest.json": "6bf2cab6e33c0017e28f55eb19ad185ce2715e5aedea5f9b38874ba4c9d42571",
+    "docs/plans/20261129_g6_presend_integration_v1/development-plan.json": "aa481fb9603eab0b48ec98775514866d34425a03922cd60714a07bf0b03a543a",
+    "docs/plans/20261129_g6_r4_unit2_dispatch_v1/development-plan.json": "9019bac317ab566abb7c5f84cd7ad4e534a18a24eec9315e6168d0db4bd8b79d",
+    "docs/verification/20261129_g6_r4_spend_decision_v1/rates.json": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83",
+    "docs/plans/20261129_g6_presend_v1/transport-policy.json": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+    "scripts/g6_presend_transport.py": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+    "tests/test_g6_presend_pair.py": "139738078575da65a567f4e86075265a79b5c2c061968bb71f76a0bb24b1e0ec",
+    "docs/plans/20261129_g6_r4_unit2_dispatch_v1/batch-status.json": "61374e3a5aa7aa515a55042cf89024743372617d1e1e12fe3239f09e163bb700",
+    "docs/plans/20261129_g6_r4_unit2_unstarted_v1/batch-status.json": "705c625049ea52e2359688223abe017ef4832e6214a4bb0116c2ccc199ff080a"
+  },
+  "raw": {
+    "docs/plans/20261129_g6_presend_real_pair_v1/development-plan.json": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+    "docs/plans/20261129_g6_presend_real_pair_v1/development-split.json": "b735a1c62404e50c19804f4a567f995fe3a4b84079e20f6e66f08071dc344370",
+    "docs/plans/20261129_g6_presend_real_pair_v1/exposure-index.json": "087996e0940f390e5040eacab9723cc6196c4c9e1c39c116c8d4fd2010d98d32",
+    "docs/plans/20261129_g6_presend_real_pair_v1/evaluation-inputs.json": "f62190a73d30185294b03e03829d8261d404866ec60beff541aae12cb08f4d81",
+    "docs/plans/20261129_g6_presend_real_pair_v1/authorization-request.json": "68d0b6bdeed4cbf6f988c5581e617405a9d6d7bde6627fd96aa41f6248e8a0d9",
+    "docs/plans/20261129_g6_presend_real_pair_v1/run-manifest.csv": "35bbbe4b80643aa91b2c88662f7ab04ae9fcb8bcd3f84862ad551d92f591ed7f"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "connect_timeout_s": 5,
+  "direct": true,
+  "elapsed_ms": 430.5,
+  "http_status": 404,
+  "metadata_only": true,
+  "method": "HEAD",
+  "url": "https://api.highwayapi.ai/openai/chat/completions"
+}

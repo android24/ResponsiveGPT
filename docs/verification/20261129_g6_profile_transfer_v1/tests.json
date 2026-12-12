@@ -1,0 +1,5 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests G6_PROBE_ARCHIVE='/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' /opt/anaconda3/bin/python -m unittest tests.test_g6_profile_transfer tests.test_g6_development_v2.FixedWindowTests tests.test_g6_staged.PhaseMetricTests tests.test_g6_staged.FreezeBoundaryTests",
+  "exit_code": 0,
+  "summary": "Ran 16 tests in 3.133s\n\nOK"
+}

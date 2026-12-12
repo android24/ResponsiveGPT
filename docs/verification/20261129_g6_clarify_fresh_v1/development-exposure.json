@@ -1,0 +1,88 @@
+{
+  "scope": "G6_FRESH_CLARIFY_DEVELOPMENT_ONLY",
+  "seed": "ResponsiveGPT|G6|clarify-fresh-development|20261129|v1",
+  "source_tree": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "units": [
+    {
+      "unit": "dev-clarify-v1-0001",
+      "target_fingerprint": "a403539d3ce0fdc1c9b9ff21b615ba6b98935d5e3eed82fef073e283b7e7e8c4",
+      "context_fingerprints": [
+        "147cc0e3d16b4439d3fdb7cdddaf2d172558a6304538c23190fc96aa12c2d24f",
+        "fa8bcfc07f2f4da976e524798aadb42f8fbbe27b61c9198a44c19a26f890517b",
+        "97fbfb1cd91de093a9fc3c53a479930a68000a25cc29434d2d4e5eb1eaf0f69a"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0002",
+      "target_fingerprint": "10591feb1bd93d2ea0f6d77055a0f4a40e408e73a54ff5afa999f8b2f10d6a8f",
+      "context_fingerprints": [
+        "d4fb88567c9265951500b02c3e47d715574b354c4df5f29b35581d68610f7819",
+        "ed87c9c487b9c661441a2734d064d4458655c18d3b26ed8fb835da688ae752da",
+        "e548442aa34f48dbe6e75c13c83e98b2460b0a6a5c7788f6a504df85e79aecd9"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0003",
+      "target_fingerprint": "bd7980fe38d389f6a5504f0e908b4a0e57e24281879e53d375640b49ae4ebd80",
+      "context_fingerprints": [
+        "94e5f9415cc492f0256b5719501b5c5050a10fb237d271f8fad0f0367f45a1f2",
+        "dc498529fd8502ee51268134ead5c747041bc386422afe1d3b09d8922b4d025f",
+        "ef3027641e8aa0c08af296c2a749c29bbbf7990622634b9469d53ac99af472e9"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0004",
+      "target_fingerprint": "1193d8e2f66314595b27c2dc2ec3b1d39e6c77e5af3711eb39c420d598b5e9b4",
+      "context_fingerprints": [
+        "f2506923880bd0ce23eb6956e6669b89e2da02b464826e8dbbcf5d53fcdf87f7",
+        "e9630d184bb8731894929cf918d0499a32147fd42b7826c7ceae93b8294ba956",
+        "26399d3b203b157a18752aeae73ee736c5c6ffdc62f63d63bf9609c87b11f381"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0005",
+      "target_fingerprint": "45677943fd1c0cad60ce253e9e6ba945ee8e20b943327d1d680dae9c7aae8955",
+      "context_fingerprints": [
+        "62b6b470aa99094bc142561d7dcebebfc2698a29c5b8ddd308cb2568ebc4b76c",
+        "de02f14815ff962c0c103e5ffeae51cce5f0c08511e8a834703d43bf5d4a405a",
+        "a4512f1e7d3e28dccf7676d34aab56273cd46dcdb3b23f60c4e8856ea51bea0a"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0006",
+      "target_fingerprint": "d942723fef4edb0cd1960720dea403c160b5d1e6f569d43e36a0f0bc90b4df06",
+      "context_fingerprints": [
+        "6ad4faa6de9df6f1bd746c3f588107346e28adc722f7681823c19995273b1709",
+        "4eae352b4a4618151464c5ba38b0971f55827107418f3a0ba38a03402492de08",
+        "e8235277a22b92eeaea2854fcbc641b7c3d67f97d0082d7d945d5aba8a8d9fcd"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0007",
+      "target_fingerprint": "a699d659dc8490490a5e41f04f3795fbb56f584a258eff48524b695758ce93e7",
+      "context_fingerprints": [
+        "c737dea7c2a1fdb3a7c19af280e13033ee1039a5ae1b8734ee22fd4268a33121",
+        "e924cdb4384a3fbd7c7ee03ac3da55cfbcf9b32075e1111ff31bf38d83938b1b",
+        "be5c6207e3366bc10babf434e387a984e3a633149d922885c4d4cbee8fffd0cb"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0008",
+      "target_fingerprint": "99c186e1a589f53f4788048640b9fd4272e1c028f47e5d49d949ae390941887c",
+      "context_fingerprints": [
+        "d99880d727102216f14b95f0f345c819114a86db78f0e8025b11afc7d7f2cd8d",
+        "0c1513f819134b32ef22fcdc4321fdfdbdda2fd54c46183ea9683dad0d653610",
+        "317a9efd3ea6752637e46512969e43bebc450537ce58f06225fbbd48a5d4d30c"
+      ]
+    },
+    {
+      "unit": "dev-clarify-v1-0009",
+      "target_fingerprint": "1ca69dc564af3c5286f8a328367f859e87eeafa312db5941f34fb681b78458e5",
+      "context_fingerprints": [
+        "1437cc7dd9f129089c362d1ce12e3f7880df768d32fc02d3fb8ccb943e4d307d",
+        "ad6334e70b4f7d4836a432e47d80e3aa92c7c9312398aaa15153d36c683fda6a",
+        "00360ccfd6bfe99b16b0c1116fb4d83c9da6d0c2cc99865da23ea677efb19eff"
+      ]
+    }
+  ]
+}

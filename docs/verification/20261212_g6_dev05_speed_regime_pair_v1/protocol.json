@@ -1,0 +1,39 @@
+{
+  "version": "g6_controller_speed_regime_pair_v1",
+  "scope": "deterministic exposed development fixture, not a research subject, not a paid or formal slot",
+  "source": "20261212_g6_dev05_window_diagnostic_v1",
+  "blocks_lead_mps": [16, 18],
+  "ego_initial_speed": "equal to block lead speed",
+  "initial_gap_m": {"free": 360, "following": 42},
+  "initial_accel_mps2": 0,
+  "program": "constant",
+  "bias_mps2": 0,
+  "frames": 300,
+  "dt_s": 0.2,
+  "windows_after_s": {"descriptive": [3,12], "primary": [42,57]},
+  "window_selection": "half-open by executed outcome time; speed and gap measured after step, branch diagnosed on its pre-step observation",
+  "base_profile": {"progress_speed_mps":20, "following_margin_s":2, "comfort_jerk_mps3":1.5},
+  "interventions": {"base":{}, "speed_plus":{"progress_speed_mps":0.5}, "headway_plus":{"following_margin_s":0.1}},
+  "primary": "At fixed profile and bias, the same positive speed command changes free-flow speed but mostly changes following distance at matched lead speed. Do not compare the magnitudes of seconds and m/s or assume free headway is invariant.",
+  "rival": "Similar speed response in both regimes, or an apparent regime interaction due to clipping, safety projection or censoring.",
+  "all_arms_validity": "All 300 frames, time-limit survival, valid feasible risk throughout, no collisions. Require all 75 primary frames free of common projection, policy acceleration clipping, comfort-rate limiting and upper-speed saturation; the gap penalty must be inactive throughout free, active throughout following. Otherwise INCONCLUSIVE; do not drop runs.",
+  "thresholds": {
+    "free_speed_increment_tolerance_mps": 0.05,
+    "following_max_abs_speed_minus_lead_mps": 0.05,
+    "following_max_abs_speed_increment_mps": 0.05,
+    "following_headway_delta_tolerance_s": 0.01,
+    "min_difference_of_speed_increments_mps": 0.4,
+    "headway_control_free_max_abs_change_speed_mps": 0.01,
+    "headway_control_free_max_abs_change_headway_s": 0.01,
+    "headway_control_following_tolerance_s": 0.02
+  },
+  "predictions": [
+    "Both blocks: primary mean speed_plus-minus-base speed within 0.05 m/s of +0.5 in free, within 0.05 m/s of zero in following; each following arm's maximum per-frame ego/lead speed discrepancy <=0.05 m/s.",
+    "Following speed_plus-minus-base mean headway negative and within 0.01 s of -2*0.5/v_lead (from the unsaturated controller gain ratio 0.4/0.2). Report the actual free headway delta without imposing a zero test: the lead is present even in free flow.",
+    "Free minus following speed increment >=0.4 m/s in both blocks.",
+    "Secondary specificity control: headway_plus-minus-base has negligible mean speed and headway response in free; in following mean headway changes by +0.1 s within 0.02 s, and mean speed change is within 0.05 m/s of zero."
+  ],
+  "decision": "If valid, report primary and specificity separately per block and jointly. Only call the full mechanism pattern reproduced if all tests pass in both blocks. A valid miss contradicts the registered pattern in that fixture; a validity failure or missing outcome is inconclusive. No replacements, no retuning, no p-values.",
+  "threshold_basis": "One native profile step per coordinate. Tolerances are descriptive tracking checks for a deterministic controller, not a new preference effect threshold or safety margin.",
+  "budget": "2 fixed blocks x 2 initial gaps x 3 profiles = 12 serial cases, no random seeds or LLM/embedding/feedback calls. Do not open targets, holdout, existing run books or raw road data. Preserve every case, including early termination."
+}

@@ -1,0 +1,14 @@
+{
+  "limits": {
+    "cloud_tokens": 0,
+    "frames": 10800,
+    "offline_attempts": 14400,
+    "repeat": 0,
+    "synthetic_tokens": 36000000,
+    "workspaces": 12
+  },
+  "manifest_sha256": "e53318fee139760f0871c0eb8290fae8971448ba46ab700daf7c88e95ffc3604",
+  "scope": "12 registered finite G6 development slots, no cloud or formal holdout",
+  "statement": "批准按清单 `e53318fe` 顺序执行 12 个 G6 离线槽位",
+  "status": "AUTHORIZED_SINGLE_USE_OFFLINE"
+}

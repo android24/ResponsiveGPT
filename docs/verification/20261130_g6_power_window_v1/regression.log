@@ -1,0 +1,13 @@
+test_pmset_redaction_window_offset_and_empty (tests.test_g6_power_trace.HistoryTests.test_pmset_redaction_window_offset_and_empty) ... ok
+test_powerd_parse_direction_not_profile_dump (tests.test_g6_power_trace.HistoryTests.test_powerd_parse_direction_not_profile_dump) ... ok
+test_sampling_fails_closed_without_authorizing (tests.test_g6_power_trace.HistoryTests.test_sampling_fails_closed_without_authorizing) ... ok
+test_single_read_conditions (tests.test_g6_power_trace.HistoryTests.test_single_read_conditions) ... ok
+test_external_power_and_declared_reserve_are_both_required (tests.test_g6_power_continuation.PowerProtectionTests.test_external_power_and_declared_reserve_are_both_required) ... ok
+test_insufficient_reserve_precedes_guard_launch_and_network_preflight (tests.test_g6_power_continuation.PowerProtectionTests.test_insufficient_reserve_precedes_guard_launch_and_network_preflight) ... ok
+test_power_loss_is_detected_even_when_assertion_owner_remains_alive (tests.test_g6_power_continuation.PowerProtectionTests.test_power_loss_is_detected_even_when_assertion_owner_remains_alive) ... ok
+test_unknown_inventory_or_power_query_failure_stops_closed (tests.test_g6_power_continuation.PowerProtectionTests.test_unknown_inventory_or_power_query_failure_stops_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.006s
+
+OK

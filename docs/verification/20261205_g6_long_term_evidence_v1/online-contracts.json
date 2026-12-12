@@ -1,0 +1,4065 @@
+{
+  "comparisons": [
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": -0.006468804559875613,
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "transparent_update",
+      "delta": null,
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "full_history_direct",
+      "delta": -0.050771349482136796,
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "respond_pattern_plus_transparent",
+      "delta": -0.05118713970585048,
+      "unit": "dev-cloud-v7-0001"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "transparent_update",
+      "delta": null,
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "full_history_direct",
+      "delta": null,
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "respond_pattern_plus_transparent",
+      "delta": 0.021932973805751543,
+      "unit": "dev-cloud-v7-0002"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "transparent_update",
+      "delta": 0.0739618248044906,
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "full_history_direct",
+      "delta": null,
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "respond_pattern_plus_transparent",
+      "delta": 0.07737526684507495,
+      "unit": "dev-cloud-v7-0003"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "transparent_update",
+      "delta": null,
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "full_history_direct",
+      "delta": null,
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "respond_pattern_plus_transparent",
+      "delta": null,
+      "unit": "dev-cloud-v7-0004"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": -0.016260345268261867,
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "transparent_update",
+      "delta": 0.016462419968237663,
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": -0.03272276523649953,
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "full_history_direct",
+      "delta": 0.012698337761943707,
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "respond_pattern_plus_transparent",
+      "delta": 0.013158748986722424,
+      "unit": "dev-cloud-v7-0005"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": -0.009152322124736795,
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "transparent_update",
+      "delta": null,
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "full_history_direct",
+      "delta": null,
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "respond_pattern_plus_transparent",
+      "delta": null,
+      "unit": "dev-cloud-v7-0006"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": 0.0004969246214461681,
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": null,
+      "control": "transparent_update",
+      "delta": null,
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "candidate": "transparent_update",
+      "common_contract_mismatches": null,
+      "control": "fixed_profile",
+      "delta": null,
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "full_history_direct",
+      "delta": -0.03964406592670326,
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "respond_pattern_plus_transparent",
+      "delta": -0.04622985673676723,
+      "unit": "dev-cloud-v7-0007"
+    },
+    {
+      "candidate": "full",
+      "common_contract_mismatches": [],
+      "control": "fixed_profile",
+      "delta": -0.0008446010332282677,
+      "unit": "presend-0002"
+    }
+  ],
+  "input_evidence": {
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__fixed_profile/config.json": {
+      "location": "worktree",
+      "sha256": "4c702e650c5a0cbbd5cf52f3618265e126b39ff74fe69a222a115443a1e3b206"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__fixed_profile/evaluation/targets.json": {
+      "location": "worktree",
+      "sha256": "017f3c67f47d6577a00a2cbe69f298e6feeb3af8a202ee6b98d8c0caf7c79821"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__fixed_profile/run_identity.json": {
+      "location": "worktree",
+      "sha256": "a4feb9c7e743a00a514c9ad369198a8d4b344ecd437edd8a853333186c8d7304"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__fixed_profile/study.json": {
+      "location": "worktree",
+      "sha256": "97f5707b3306075b4b267bf6355fcb2eb020794790630d7c33e72fff94c7eb20"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__fixed_profile/summary.json": {
+      "location": "worktree",
+      "sha256": "ec8de21adac0d1ea6b454294cdc55d72c06baa8ba6c03db7a0ff42eca05cd86b"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__full/config.json": {
+      "location": "worktree",
+      "sha256": "dc25ec5bdb3402d5023529d9d0b8fbb06f45df2369655347bef2d51f5cca25c3"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__full/evaluation/targets.json": {
+      "location": "worktree",
+      "sha256": "017f3c67f47d6577a00a2cbe69f298e6feeb3af8a202ee6b98d8c0caf7c79821"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__full/run_identity.json": {
+      "location": "worktree",
+      "sha256": "6947096e668fc5ea31285c8bdf89ac506d850504b603fc1b1440578b66389f76"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__full/study.json": {
+      "location": "worktree",
+      "sha256": "f3bb8902804220af9f48382335f7dade550520c30af6c68911aa5752d8d31659"
+    },
+    "docs/plans/20261201_g6_presend_real_pair_0002/runs/dev-cloud-r4-presend-pair-0002__full/summary.json": {
+      "location": "worktree",
+      "sha256": "6c215086999cfc91e738c8b33a2794f5c4533f9eeb17df2508f97fb6ac7bc37a"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/manifest.json": {
+      "location": "worktree",
+      "sha256": "d8c8e1eacfaf86a0b7bfe75abfa21b057af24620fe7c66ca3866b810170e4698"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/config.json": {
+      "location": "archive",
+      "sha256": "63bd51a5dcc8fb606a64284458d184255fe543223d2f4bc778eee80794b39bc9"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "03ec41c6b47dd56be297345b805336e5678b6f3fd125c62d646180c7a8bf11ca"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/run_identity.json": {
+      "location": "archive",
+      "sha256": "fca8fc6a58b30907f61deb705942495e01a3aceee45450a4cc886e44df8ff9d3"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/study.json": {
+      "location": "archive",
+      "sha256": "1de4e4aaf91c629f013e7d7b8bf64fce0870044056be3022c55b7de5717ce0de"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/summary.json": {
+      "location": "archive",
+      "sha256": "cf98c9e7feff25da50e9112065f42639a3d5ab984c1b4716a02dde3936aec20d"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/config.json": {
+      "location": "archive",
+      "sha256": "0627929f60ce226f8b8fe98d8a46381a37e84f77cbba3c7324ed0844b8f936d6"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "03ec41c6b47dd56be297345b805336e5678b6f3fd125c62d646180c7a8bf11ca"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/run_identity.json": {
+      "location": "archive",
+      "sha256": "a6e1614964a447282e89a96ff0655d9c3d18f3495301458eec3ec35090447e7e"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/study.json": {
+      "location": "archive",
+      "sha256": "9cb9ea2eb57b8b9ff5c2eb24aa616ac5a0efb239df8a487c8148cd438b2de47d"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/summary.json": {
+      "location": "archive",
+      "sha256": "0ba90b9f8516c6142e0885baebb1cbcc381c3ae126eb4fff4ba3562c0c96d1c2"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/config.json": {
+      "location": "archive",
+      "sha256": "c63903c3f3f6220c456aeffd1ddc1afe16abdb96239fc8958c9d986b99346b6e"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "03ec41c6b47dd56be297345b805336e5678b6f3fd125c62d646180c7a8bf11ca"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/run_identity.json": {
+      "location": "archive",
+      "sha256": "d76477339b11ea964897fd84701717764680a7c1677a3a593a0e64b61de7694f"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/study.json": {
+      "location": "archive",
+      "sha256": "43fffb48ba59a39a05ec5be88394a4060ca7dbf969b2c39e979c76955c73c433"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/summary.json": {
+      "location": "archive",
+      "sha256": "26b01e8f6cfc5fd967b7d7673228771632ef8adbc2db17a3e5c71f4644867cee"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/config.json": {
+      "location": "archive",
+      "sha256": "4888a05beb57aa11540c92b089c73de2a28d21f99971981a8a9bdc3af39a5ce9"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "03ec41c6b47dd56be297345b805336e5678b6f3fd125c62d646180c7a8bf11ca"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/run_identity.json": {
+      "location": "archive",
+      "sha256": "d072ecf41e83d27495787e9ee133bdac5c0e1811803ab3a9af5bfc316fd72c0c"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/study.json": {
+      "location": "archive",
+      "sha256": "592661fafa33173c6f4639a019540ae4e967a3d3f4d906afe8305f57063bfc23"
+    },
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/summary.json": {
+      "location": "archive",
+      "sha256": "0595f706cf9adc920a52d9f13b1b5e6c47dac22df20aab8945bbc311d6eaf848"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": {
+      "location": "worktree",
+      "sha256": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/config.json": {
+      "location": "archive",
+      "sha256": "564f08ff3222882d9ed94b8528ef363853177adb50e501c4b3d945cabd02342a"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "a27eb6fd2fbc8a151ec24d8e8476ea788d214eba1d7fea197fb64fb0d9e72811"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "abf2a43713c8c6e3b50b9dbe3703c407c0010fd2d4467b3edd589f7129a84d94"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/study.json": {
+      "location": "archive",
+      "sha256": "32b006973c2d2c4729b834d13daf3525ca9831f00450e19ec812b1949f54971b"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/summary.json": {
+      "location": "archive",
+      "sha256": "afb86ddba822fce64e929eb185bb1c5e1f95d8c61003c3ac2813f7a01e9dbe0d"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/config.json": {
+      "location": "archive",
+      "sha256": "704b490ad73e4e70802e61ac36767d3f85f1ee72da29f93270cbdd4ae4b51a65"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "a27eb6fd2fbc8a151ec24d8e8476ea788d214eba1d7fea197fb64fb0d9e72811"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "e660f7a1f3738fe227e4172df10089b819987496e05461d3b283640fa6d237ad"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/study.json": {
+      "location": "archive",
+      "sha256": "101c6876142c8a546a7cf94e1e9738e2aeca20e635e94a631983566abde7d5c8"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/summary.json": {
+      "location": "archive",
+      "sha256": "d2e7288dbc54bb557ac94e7d5232701ca3ba0d81c159e9ba8992bb0c8ee97d03"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/config.json": {
+      "location": "archive",
+      "sha256": "42cc21326c9eee3113ebf80dddd7640c8c9eb0e21fc1af68496eafad7960d4fa"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "c01431fd787c7c04c080f32457a011c3e59a663e4933f50d36c3ef9ddca78fdb"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "e2bc5cbef5abb7e211048a429f73fade649e5ee7ce8df4c99d1024c8262b7a39"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/study.json": {
+      "location": "archive",
+      "sha256": "307c1c9243ebf6d90f1c114af27138886f3b275c87e579ebb38ff7a73fdb8e78"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/summary.json": {
+      "location": "archive",
+      "sha256": "76c802c632b4bc5d6aa8a1dc714337f4c7f9126ce80c3f3b421ad40875342565"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/config.json": {
+      "location": "archive",
+      "sha256": "cf7c28f1284ef8fd56002d9cc4279b77e00b6e26817d6476166d502cd43d780c"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "c01431fd787c7c04c080f32457a011c3e59a663e4933f50d36c3ef9ddca78fdb"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "6edbcee07c17ffe9bd9057d1e0925ad345ca11f4a893d6b3813f27120de04a68"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/study.json": {
+      "location": "archive",
+      "sha256": "71214c20c980929596ecb9eb53392c05bcb591aec3c40b0788fa6bb2c5c412e2"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/summary.json": {
+      "location": "archive",
+      "sha256": "e1125f312ee4ca1cd1d975a68ae7ce3e978772a7e8d337facb5f805cedab6565"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/config.json": {
+      "location": "archive",
+      "sha256": "67525e5a5d3b66fe9323912c5d74840c173fdefb7e7fabf881850fb3ead65211"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "c01431fd787c7c04c080f32457a011c3e59a663e4933f50d36c3ef9ddca78fdb"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "cd28ace07fb50c2ab18b71dd1ee4edd552d2c6a9cf313d02191dd2cc8c52e37c"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/study.json": {
+      "location": "archive",
+      "sha256": "57c7ecbb9a0c1dd632644473f3b92e56788d410efeb633a9ba98f3361d0c72e7"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/summary.json": {
+      "location": "archive",
+      "sha256": "e6cc59f0d1a7b518b4b4fe06cf59fdad94e4d7dc511b2c7c1451c9c2aa86783b"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/config.json": {
+      "location": "archive",
+      "sha256": "6ee6a0d987f509ac60aba63473b0cdfffd104a71fb47da03d795e28285fc9534"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "5e9c957f6a3a9a4f36aa0e60dbc76e66a6d770486b9251575c8ebebb4d0a6d83"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "729219e078c68c24d9946b2d96d617bbb261835f1bca9f0fcee02ff123b12f78"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/study.json": {
+      "location": "archive",
+      "sha256": "0b3fa9ea89c25ae26a6b6356d8b69c6a11d5a8e1126ce962acce3fa02ccb3354"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/summary.json": {
+      "location": "archive",
+      "sha256": "44e24bd79852a0f5a7ba47b317963b6ca19cc4ceb434a797abbe9191ccf9e356"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/config.json": {
+      "location": "archive",
+      "sha256": "88f25597eda7c7aa3a1c30870492dbc6c74a6cf78d70a12e79bbc62f9e8d6f1b"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "5e9c957f6a3a9a4f36aa0e60dbc76e66a6d770486b9251575c8ebebb4d0a6d83"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "b86988ee806a8888f1073231bdd7638a54badb07f170a24fbb66dac7f7c2152a"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/study.json": {
+      "location": "archive",
+      "sha256": "0e8c60b04116434316ece7d4fa7bf6c855022db0cddcc1bfbd5a27ec65a8f56d"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/summary.json": {
+      "location": "archive",
+      "sha256": "c10ae872a82b085ab686eda5075bd1aa777ee86409ddf3ae0d900f5ec853d647"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/config.json": {
+      "location": "archive",
+      "sha256": "16becdea2f26bc68d675de2ee900b68511f867291892c16c910a0798cbd24798"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "dafe03df87f7d4f6a253e2b1e9e1b3fd188e34afb378426361d9403bd9760c56"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/study.json": {
+      "location": "archive",
+      "sha256": "a0f71b03d662d245a7501de462be056b85a8054302b2822d52bbb5f606f02fa5"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/summary.json": {
+      "location": "archive",
+      "sha256": "37114c95f6cd16ae60faf4a1d92c1d3551a4c8a378859cf83141ef935f940f52"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/config.json": {
+      "location": "archive",
+      "sha256": "1bf06d6c6645d4ac8b2ad068f3f523120a203afdabccedab188f704e58f88de1"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "5fe66d93d85e432949aa8a95e694bf775bf84596dae69c2bb05cb205097bf278"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/study.json": {
+      "location": "archive",
+      "sha256": "9cb8ee0164dd289ef1572699880a616578ab1c1dd19b807d6b36dc0d1268d0a6"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/summary.json": {
+      "location": "archive",
+      "sha256": "87a552f112432e98cd059f8940746cf268a20a680df7b48cd14a9cdd2a0815ee"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/config.json": {
+      "location": "archive",
+      "sha256": "ce58d00b29c870f9ae5537e76c90f1c781324c553e28b1d18c99a0ee822beba2"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "0042ab96dc4d0c009c732fa19b32d1bce8d537d7c554eabf8c838c85fffda1b5"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/study.json": {
+      "location": "archive",
+      "sha256": "fb2baeeb81edc51446316e3ebb4e1d7b2b56f74a66563283be045d58ce9ded55"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/summary.json": {
+      "location": "archive",
+      "sha256": "f76c0e1268ec5dc6e52e72954a4a3cc54a924d2f394f5e75267e680e49c7271e"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/config.json": {
+      "location": "archive",
+      "sha256": "e73ea30afb120347529617c1147f48ea5078d29e88b8d5d94e7b8e83c6c119b9"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "995bca65c6f61bc269082cc94d29637c423ea70ef839cc3bb19e621af8975fab"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/study.json": {
+      "location": "archive",
+      "sha256": "394f5f587f7cfde23518c5053b265b1537196e17aa14c010b9e4ee9be7063b4f"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/summary.json": {
+      "location": "archive",
+      "sha256": "5fdd8b1f7114be46e34b5a552f80a600002da98bc371735b97704a6395d9d793"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/config.json": {
+      "location": "archive",
+      "sha256": "59cf46427f3486faef71e96daa64a9ce1bc9310f770ba285470bbdac339bc979"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b44a18b1185b811ddc1095d1a8e9a9bad9adfdc981fc31ef1f3d21af9e4e1c73"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "585751e39da640acdecb8d8ff0d32564278e38389e2ab701323f21c59af51706"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/study.json": {
+      "location": "archive",
+      "sha256": "f3708dbc64ea58704936d28dd8b59a0f4bf533e1cd261db2e331b9ce952a43e0"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/summary.json": {
+      "location": "archive",
+      "sha256": "881b17e530781d5cd959a4cb5086455c2ddd4668944a6c773195ed38040645a7"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/config.json": {
+      "location": "archive",
+      "sha256": "7c49eb791b127c4154152e16c948350b0cf5f2b9b543bcb51823eb0c2ddc4f3b"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "0b2f3ccf89fcdac5ad25c9fc49fb64ef519615742a0730c08247f8c5c380d35f"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/run_identity.json": {
+      "location": "archive",
+      "sha256": "a4125ad5d2a6f58a48a87a1411922d6384bbfce1e4c714195eb982a2caece361"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/study.json": {
+      "location": "archive",
+      "sha256": "ae90a7b68d93c8368ffae2f774e7bc5125b14d0e3900877cca83f512603dcc7b"
+    },
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/summary.json": {
+      "location": "archive",
+      "sha256": "534db8680732900def0b6279e265ddf928e7d8ad79767bb318196ff83c644fb4"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/manifest.json": {
+      "location": "worktree",
+      "sha256": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/config.json": {
+      "location": "archive",
+      "sha256": "7943bf69c2dafd805a209b4a8b3b5e62131e8a384482b42356e50fc8d9c15787"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "0b2f3ccf89fcdac5ad25c9fc49fb64ef519615742a0730c08247f8c5c380d35f"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/run_identity.json": {
+      "location": "archive",
+      "sha256": "ebf9493d9474d7743dc573f9a0687986fa1d2af818cd97e73ae6e1bace9cefa5"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/study.json": {
+      "location": "archive",
+      "sha256": "81ea4f4c268f1441f9d8404242e073ad69a9c87022975d5825a5c5fd0ba7d0a7"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/summary.json": {
+      "location": "archive",
+      "sha256": "ebaeaf6638d4231026623172ec2ebe0d33c0e262fd765546df62ce6489e6f63f"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/config.json": {
+      "location": "archive",
+      "sha256": "ad3195dc04853e2e2e1e4ed686a4f82a0244842f098135cbc26dc8f45c7b9970"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/run_identity.json": {
+      "location": "archive",
+      "sha256": "f01c315a134aa4d447be1bed2adb29d7a16f96ee213468e2bd01ab1671e271bf"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/study.json": {
+      "location": "archive",
+      "sha256": "98e83f391b8d41c69f11b91d5fac7d66a9a9f392c86feda2785719f2f89aaca7"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/summary.json": {
+      "location": "archive",
+      "sha256": "1453c8cbfd80f4229ff2aa3a65007c8bdde513c1dc7ed3ae9f9e5c6e43396632"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/config.json": {
+      "location": "archive",
+      "sha256": "90adac358c6e80b04cf7144b7563ba2789668e4145876f1bd4665d543dbab80b"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/run_identity.json": {
+      "location": "archive",
+      "sha256": "5e7e70b0a94803d9a4727b9d901808f9b1b77710dcddfa8f3cbb28c6fb66cc3d"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/study.json": {
+      "location": "archive",
+      "sha256": "aad9c0f1c872a1ef497805620f16539fbc7a644812e470e14200f7af4ff1a1de"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/summary.json": {
+      "location": "archive",
+      "sha256": "a1b1f48811836aefec5f68e73b23fc75e2b0815b0680565790231d315eda2ab1"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/config.json": {
+      "location": "archive",
+      "sha256": "71b1d2dbf7797e3e37c3a745345b09d3f70f4c13b0aab991b62c463684894fa9"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/run_identity.json": {
+      "location": "archive",
+      "sha256": "b19f8045c15978767b778cb84102ee44b421a3bf645581f3439aa86fe9dca061"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/study.json": {
+      "location": "archive",
+      "sha256": "8fc2612a375b269d09165f17a41d7e2fcd4e5415712ca4f8b885b3db1a6e00d2"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/summary.json": {
+      "location": "archive",
+      "sha256": "740ba109245ed40e20e9bc1a257eff62e9d74520ed4560389ed012bffa1767a3"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/config.json": {
+      "location": "archive",
+      "sha256": "3a22de5f1cc02efcc646d33d7c7493858dcd0ed31c0f867cffeac844c9b7b7a8"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/evaluation/targets.json": {
+      "location": "archive",
+      "sha256": "b01836c80784cbb31c17e62e5779a3772fdfcbd51f53ba88a0835369b96705ad"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/run_identity.json": {
+      "location": "archive",
+      "sha256": "cb44dd536cdb49ef603d19d8878cf3cd5e671fbf92393d7b604428746eb8738d"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/study.json": {
+      "location": "archive",
+      "sha256": "9a296cf75a342679f536fefd75d0f05cbb3487153d41a4571814899778016179"
+    },
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/summary.json": {
+      "location": "archive",
+      "sha256": "ab15d5aeeb24d16582be4e3c8aecc6f39b74b18d61fd26cccf656e3eed2ea5e5"
+    },
+    "docs/verification/20261125_g6_decision_v1/analysis.json": {
+      "location": "worktree",
+      "sha256": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf"
+    },
+    "docs/verification/20261125_g6_decision_v1/manifest.json": {
+      "location": "worktree",
+      "sha256": "9f1a59a48a46081218c088630c876a8b396cc72598d9291fbf106a1501d5c400"
+    },
+    "docs/verification/20261201_g6_pair_0002_live_v1/manifest.json": {
+      "location": "worktree",
+      "sha256": "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2"
+    },
+    "docs/verification/20261201_g6_pair_0002_live_v1/terminal-review.json": {
+      "location": "worktree",
+      "sha256": "10c1e0c3fd0e7cdc21693f231913d249f8591d79130603665d7f3e06ac5b9ec7"
+    }
+  },
+  "units": {
+    "dev-cloud-v7-0001": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 19.103029,
+            "gap_m": 45.47651,
+            "lead_speed_mps": 16.809339,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.96253,
+            "gap_m": 52.79836,
+            "lead_speed_mps": 15.297579,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2e4d57b9ed86ceb23ff69d3a7725a1db94907c74f3b5afeddadabe0f99b2f2eb",
+                "2d27a2b3edda3f1de510336e329a74a8453e3658a40921c1c1409037adb68372"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "3b42bf6d2152618cf304028186a5de48e3445340b25e408f94b890fc50f80df4"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.325497,
+            "following_margin_s": 1.694267,
+            "progress_speed_mps": 20.697731
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0001"
+          ]
+        },
+        "contract_sha256": "2291d5b9e837da56b51639670a3b956068db666df6b815544b4d6414dfb85208",
+        "loss": 0.06699035115531773,
+        "reasoning": "direct",
+        "run_id": "12244d8e40fb4f6fb817921b35badc1d",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5193377826654741,
+            "loss": 0.06365454843276991,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.17566781452369404,
+            "loss": 0.07032615387786557,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 19.103029,
+            "gap_m": 45.47651,
+            "lead_speed_mps": 16.809339,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.96253,
+            "gap_m": 52.79836,
+            "lead_speed_mps": 15.297579,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2e4d57b9ed86ceb23ff69d3a7725a1db94907c74f3b5afeddadabe0f99b2f2eb",
+                "2d27a2b3edda3f1de510336e329a74a8453e3658a40921c1c1409037adb68372"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "3b42bf6d2152618cf304028186a5de48e3445340b25e408f94b890fc50f80df4"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.325497,
+            "following_margin_s": 1.694267,
+            "progress_speed_mps": 20.697731
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0001"
+          ]
+        },
+        "contract_sha256": "2291d5b9e837da56b51639670a3b956068db666df6b815544b4d6414dfb85208",
+        "loss": 0.06052154659544212,
+        "reasoning": "structured",
+        "run_id": "f60c90c2092443cbbf6f588873074daa",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.6006138492676034,
+            "loss": 0.05398175631088647,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.17565984450192798,
+            "loss": 0.06706133687999778,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 19.103029,
+            "gap_m": 45.47651,
+            "lead_speed_mps": 16.809339,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.96253,
+            "gap_m": 52.79836,
+            "lead_speed_mps": 15.297579,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2e4d57b9ed86ceb23ff69d3a7725a1db94907c74f3b5afeddadabe0f99b2f2eb",
+                "2d27a2b3edda3f1de510336e329a74a8453e3658a40921c1c1409037adb68372"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "3b42bf6d2152618cf304028186a5de48e3445340b25e408f94b890fc50f80df4"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.325497,
+            "following_margin_s": 1.694267,
+            "progress_speed_mps": 20.697731
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0001"
+          ]
+        },
+        "contract_sha256": "2291d5b9e837da56b51639670a3b956068db666df6b815544b4d6414dfb85208",
+        "loss": 0.11129289607757892,
+        "reasoning": "direct",
+        "run_id": "4b190fa5bb3e48f484b150c32bf480f4",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.364520004727971,
+            "loss": 0.08391409741954318,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.5450889671973488,
+            "loss": 0.13867169473561466,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "respond_pattern_plus_transparent": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 19.103029,
+            "gap_m": 45.47651,
+            "lead_speed_mps": 16.809339,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.96253,
+            "gap_m": 52.79836,
+            "lead_speed_mps": 15.297579,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2e4d57b9ed86ceb23ff69d3a7725a1db94907c74f3b5afeddadabe0f99b2f2eb",
+                "2d27a2b3edda3f1de510336e329a74a8453e3658a40921c1c1409037adb68372"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "3b42bf6d2152618cf304028186a5de48e3445340b25e408f94b890fc50f80df4"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.325497,
+            "following_margin_s": 1.694267,
+            "progress_speed_mps": 20.697731
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0001"
+          ]
+        },
+        "contract_sha256": "2291d5b9e837da56b51639670a3b956068db666df6b815544b4d6414dfb85208",
+        "loss": 0.1117086863012926,
+        "reasoning": "direct",
+        "run_id": "63ac2ba3d81d4fc7943f8dfc033d8cc1",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.3697613362110182,
+            "loss": 0.09170155192456146,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.27577662126368857,
+            "loss": 0.13171582067802376,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "transparent_update": {
+        "frames": 435,
+        "loss": null,
+        "status": "FAILED"
+      }
+    },
+    "dev-cloud-v7-0002": {
+      "fixed_profile": {
+        "frames": 300,
+        "loss": null,
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 12.83356,
+            "gap_m": 44.58588,
+            "lead_speed_mps": 19.255686,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.106953,
+            "gap_m": 54.04946,
+            "lead_speed_mps": 19.809456,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "339027272f879e3fc6a221c89ebdf52eac50fd17f68335ab50d478d41bcc5d90",
+                "c51cfb9e9686e5afa70c9c649cc5e39781b36ebe4c60f0ec79dea86d614dd1ed"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "390b59c4e8824dc83f0bf46caad60697476983def34060aa76a78e109e539208"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.539994,
+            "following_margin_s": 1.477052,
+            "progress_speed_mps": 17.787054
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0002"
+          ]
+        },
+        "contract_sha256": "f916679812a038778cc36b2695f265718202b917f6d59912b0795dbc0acb4c6f",
+        "loss": 0.16380895849380236,
+        "reasoning": "structured",
+        "run_id": "7620bba43421412cac15791871663a6a",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.46868096725183944,
+            "loss": 0.22990425109468318,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.0005519576881259313,
+            "loss": 0.09771366589292156,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "frames": 5,
+        "loss": null,
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      },
+      "respond_pattern_plus_transparent": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 12.83356,
+            "gap_m": 44.58588,
+            "lead_speed_mps": 19.255686,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.106953,
+            "gap_m": 54.04946,
+            "lead_speed_mps": 19.809456,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "339027272f879e3fc6a221c89ebdf52eac50fd17f68335ab50d478d41bcc5d90",
+                "c51cfb9e9686e5afa70c9c649cc5e39781b36ebe4c60f0ec79dea86d614dd1ed"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "390b59c4e8824dc83f0bf46caad60697476983def34060aa76a78e109e539208"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.539994,
+            "following_margin_s": 1.477052,
+            "progress_speed_mps": 17.787054
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0002"
+          ]
+        },
+        "contract_sha256": "f916679812a038778cc36b2695f265718202b917f6d59912b0795dbc0acb4c6f",
+        "loss": 0.14187598468805082,
+        "reasoning": "direct",
+        "run_id": "316a1ac7a910450395ce8b3a05a0f644",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.3015815384504261,
+            "loss": 0.25217002950181044,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.2430585340573304,
+            "loss": 0.03158193987429122,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "transparent_update": {
+        "frames": 900,
+        "loss": null,
+        "status": "INTERRUPTED_OR_LAUNCH_FAILED"
+      }
+    },
+    "dev-cloud-v7-0003": {
+      "fixed_profile": {
+        "frames": 821,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 20.083408,
+            "gap_m": 47.353924,
+            "lead_speed_mps": 19.670526,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.989252,
+            "gap_m": 62.959909,
+            "lead_speed_mps": 19.853468,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "6ffcee215f60251a0e6021f901ba95d3140de020cd597ea4e9c198e658707f55",
+                "7ff1ddcb3353ec5e5ae76258e8953f4a19766c4b3ddc5db413856b7523107199"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "4550cf4f1daa027e880a3ebb09e1ae90ad052a23a52382765b826fceca65dc3c"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.441607,
+            "following_margin_s": 1.384893,
+            "progress_speed_mps": 20.801286
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0003"
+          ]
+        },
+        "contract_sha256": "631b7f77c7fd896cbd08281a6be054a3d257e6351502f97ec22a7759e81da40b",
+        "loss": 0.12065205525494319,
+        "reasoning": "structured",
+        "run_id": "381020d9afe7402a8d72572925d5e962",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.1858924722254365,
+            "loss": 0.13087199206829733,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.17566847072295833,
+            "loss": 0.11043211844158905,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "frames": 255,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "respond_pattern_plus_transparent": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 20.083408,
+            "gap_m": 47.353924,
+            "lead_speed_mps": 19.670526,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.989252,
+            "gap_m": 62.959909,
+            "lead_speed_mps": 19.853468,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "6ffcee215f60251a0e6021f901ba95d3140de020cd597ea4e9c198e658707f55",
+                "7ff1ddcb3353ec5e5ae76258e8953f4a19766c4b3ddc5db413856b7523107199"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "4550cf4f1daa027e880a3ebb09e1ae90ad052a23a52382765b826fceca65dc3c"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.441607,
+            "following_margin_s": 1.384893,
+            "progress_speed_mps": 20.801286
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0003"
+          ]
+        },
+        "contract_sha256": "631b7f77c7fd896cbd08281a6be054a3d257e6351502f97ec22a7759e81da40b",
+        "loss": 0.043276788409868226,
+        "reasoning": "direct",
+        "run_id": "e4ec9e6ecc4d41bd98fbfa98ce255459",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.09774265175231893,
+            "loss": 0.05846535272972749,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.00020184486292113324,
+            "loss": 0.028088224090008957,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "transparent_update": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 20.083408,
+            "gap_m": 47.353924,
+            "lead_speed_mps": 19.670526,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 12.989252,
+            "gap_m": 62.959909,
+            "lead_speed_mps": 19.853468,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "6ffcee215f60251a0e6021f901ba95d3140de020cd597ea4e9c198e658707f55",
+                "7ff1ddcb3353ec5e5ae76258e8953f4a19766c4b3ddc5db413856b7523107199"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "4550cf4f1daa027e880a3ebb09e1ae90ad052a23a52382765b826fceca65dc3c"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.441607,
+            "following_margin_s": 1.384893,
+            "progress_speed_mps": 20.801286
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0003"
+          ]
+        },
+        "contract_sha256": "631b7f77c7fd896cbd08281a6be054a3d257e6351502f97ec22a7759e81da40b",
+        "loss": 0.04669023045045259,
+        "reasoning": "direct",
+        "run_id": "ecdd87a3de574fd6bd8550eba2af9360",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.3373569454967656,
+            "loss": 0.07162362895586728,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.17454054515651468,
+            "loss": 0.021756831945037903,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      }
+    },
+    "dev-cloud-v7-0004": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.838675,
+            "gap_m": 42.995,
+            "lead_speed_mps": 18.719671,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 13.396381,
+            "gap_m": 62.620009,
+            "lead_speed_mps": 15.652311,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "7657ea498d3f3ef4bb2d2f82d37a0d4f8fe2a13d09dd5c06f7e90d861f66079b",
+                "545cd30a4c63dd2307592d82bc37ecb2a39d53d51d138463daf60721b0f98e94"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "b882bae521dee26ca4f49628553b85010ead41dbae748982147e55f31ccb4c9b"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.785556,
+            "following_margin_s": 2.098159,
+            "progress_speed_mps": 11.64398
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0004"
+          ]
+        },
+        "contract_sha256": "188288cbc166c6e9b3b19ce363586dbf171e0d20a50c64e1250773d51752d2ed",
+        "loss": 0.1354240405346473,
+        "reasoning": "direct",
+        "run_id": "41539ac82c8f45ffa0ceb5055a7f88b7",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.36978761191375836,
+            "loss": 0.136840026731543,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.24858516285975102,
+            "loss": 0.13400805433775156,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "frames": 61,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "full_history_direct": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.838675,
+            "gap_m": 42.995,
+            "lead_speed_mps": 18.719671,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 13.396381,
+            "gap_m": 62.620009,
+            "lead_speed_mps": 15.652311,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "7657ea498d3f3ef4bb2d2f82d37a0d4f8fe2a13d09dd5c06f7e90d861f66079b",
+                "545cd30a4c63dd2307592d82bc37ecb2a39d53d51d138463daf60721b0f98e94"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "b882bae521dee26ca4f49628553b85010ead41dbae748982147e55f31ccb4c9b"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.785556,
+            "following_margin_s": 2.098159,
+            "progress_speed_mps": 11.64398
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0004"
+          ]
+        },
+        "contract_sha256": "188288cbc166c6e9b3b19ce363586dbf171e0d20a50c64e1250773d51752d2ed",
+        "loss": 0.30000238708824173,
+        "reasoning": "direct",
+        "run_id": "51ce94684aca44278401f35402b705d7",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.3974847262251068,
+            "loss": 0.1877379995578389,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.3882223823382808,
+            "loss": 0.4122667746186446,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "respond_pattern_plus_transparent": {
+        "frames": 700,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "transparent_update": {
+        "frames": 111,
+        "loss": null,
+        "status": "FAILED"
+      }
+    },
+    "dev-cloud-v7-0005": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 17.983046,
+            "gap_m": 65.340566,
+            "lead_speed_mps": 17.123126,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.014541,
+            "gap_m": 37.444292,
+            "lead_speed_mps": 19.98781,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "9721d5902e0be5fa566fd3d31fdf6662a6447fd560070734a0b401b812faa597",
+                "c5d157d09dd190bc97b12d83473c0591a73b12d34c546ead1959dc69137a40fe"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "710ba5773290c371428cb972822341dec305b3b362cc93314c10026b919e6ba0"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.143914,
+            "following_margin_s": 1.749722,
+            "progress_speed_mps": 28.37078
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0005"
+          ]
+        },
+        "contract_sha256": "7839b32353bf5ed934844c9448e04bd5ba92b08e2416de560886bd5bdf72350b",
+        "loss": 0.2215974714640505,
+        "reasoning": "direct",
+        "run_id": "c60431b8f7004e4794bf4867c9c712af",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.6222837570391552,
+            "loss": 0.2522389506673779,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.17624204774490376,
+            "loss": 0.19095599226072313,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 17.983046,
+            "gap_m": 65.340566,
+            "lead_speed_mps": 17.123126,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.014541,
+            "gap_m": 37.444292,
+            "lead_speed_mps": 19.98781,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "9721d5902e0be5fa566fd3d31fdf6662a6447fd560070734a0b401b812faa597",
+                "c5d157d09dd190bc97b12d83473c0591a73b12d34c546ead1959dc69137a40fe"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "710ba5773290c371428cb972822341dec305b3b362cc93314c10026b919e6ba0"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.143914,
+            "following_margin_s": 1.749722,
+            "progress_speed_mps": 28.37078
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0005"
+          ]
+        },
+        "contract_sha256": "7839b32353bf5ed934844c9448e04bd5ba92b08e2416de560886bd5bdf72350b",
+        "loss": 0.20533712619578864,
+        "reasoning": "structured",
+        "run_id": "7881ebf4a0e14e76b10aa7eb813870f5",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.6607659434657829,
+            "loss": 0.21764857693226367,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.303860976758062,
+            "loss": 0.1930256754593136,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 17.983046,
+            "gap_m": 65.340566,
+            "lead_speed_mps": 17.123126,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.014541,
+            "gap_m": 37.444292,
+            "lead_speed_mps": 19.98781,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "9721d5902e0be5fa566fd3d31fdf6662a6447fd560070734a0b401b812faa597",
+                "c5d157d09dd190bc97b12d83473c0591a73b12d34c546ead1959dc69137a40fe"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "710ba5773290c371428cb972822341dec305b3b362cc93314c10026b919e6ba0"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.143914,
+            "following_margin_s": 1.749722,
+            "progress_speed_mps": 28.37078
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0005"
+          ]
+        },
+        "contract_sha256": "7839b32353bf5ed934844c9448e04bd5ba92b08e2416de560886bd5bdf72350b",
+        "loss": 0.19263878843384494,
+        "reasoning": "direct",
+        "run_id": "83a019d5d6f5406ea1d4bc8194a3819e",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5578677491229236,
+            "loss": 0.14556296186089943,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.45437514315756267,
+            "loss": 0.23971461500679045,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "respond_pattern_plus_transparent": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 17.983046,
+            "gap_m": 65.340566,
+            "lead_speed_mps": 17.123126,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.014541,
+            "gap_m": 37.444292,
+            "lead_speed_mps": 19.98781,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "9721d5902e0be5fa566fd3d31fdf6662a6447fd560070734a0b401b812faa597",
+                "c5d157d09dd190bc97b12d83473c0591a73b12d34c546ead1959dc69137a40fe"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "710ba5773290c371428cb972822341dec305b3b362cc93314c10026b919e6ba0"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.143914,
+            "following_margin_s": 1.749722,
+            "progress_speed_mps": 28.37078
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0005"
+          ]
+        },
+        "contract_sha256": "7839b32353bf5ed934844c9448e04bd5ba92b08e2416de560886bd5bdf72350b",
+        "loss": 0.19217837720906622,
+        "reasoning": "direct",
+        "run_id": "39c28313cc854a6f9e9a0df3f946ac74",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5192787002690221,
+            "loss": 0.1309300912258973,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.00043021150553149146,
+            "loss": 0.2534266631922351,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "transparent_update": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 17.983046,
+            "gap_m": 65.340566,
+            "lead_speed_mps": 17.123126,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.014541,
+            "gap_m": 37.444292,
+            "lead_speed_mps": 19.98781,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "9721d5902e0be5fa566fd3d31fdf6662a6447fd560070734a0b401b812faa597",
+                "c5d157d09dd190bc97b12d83473c0591a73b12d34c546ead1959dc69137a40fe"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "710ba5773290c371428cb972822341dec305b3b362cc93314c10026b919e6ba0"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.143914,
+            "following_margin_s": 1.749722,
+            "progress_speed_mps": 28.37078
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0005"
+          ]
+        },
+        "contract_sha256": "7839b32353bf5ed934844c9448e04bd5ba92b08e2416de560886bd5bdf72350b",
+        "loss": 0.18887470622755098,
+        "reasoning": "direct",
+        "run_id": "c15d403aa1c14683bb65c198f2523044",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.4882378392644726,
+            "loss": 0.13408762002348912,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.3321792903792333,
+            "loss": 0.24366179243161282,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      }
+    },
+    "dev-cloud-v7-0006": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 15.708186,
+            "gap_m": 51.522542,
+            "lead_speed_mps": 17.376946,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.953045,
+            "gap_m": 47.50458,
+            "lead_speed_mps": 15.154294,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2870b90c8c7e76866bfc289cda7a6ceab214ef248b9e1f916e6c5184e196dfc6",
+                "5856c452b4e9b85941783dccaf24813455df50e2213b1151bceee9f9cd129a50"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "b4d4a9ef1cfaaa0928b342d19f28e66b53e6689b9986c8a432d0c65510cdcdfe"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.400611,
+            "following_margin_s": 1.548739,
+            "progress_speed_mps": 23.110211
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0006"
+          ]
+        },
+        "contract_sha256": "712f39647aef35fe0dc329f5b26a2cc92d32d7b700587ff2a09e9a2dc1667808",
+        "loss": 0.14040008728763198,
+        "reasoning": "direct",
+        "run_id": "9e7a7d667ade4fb98206e2f52bb4ad01",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5892094091142761,
+            "loss": 0.1516931292802424,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.30519671274928306,
+            "loss": 0.12910704529502157,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 15.708186,
+            "gap_m": 51.522542,
+            "lead_speed_mps": 17.376946,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 18.953045,
+            "gap_m": 47.50458,
+            "lead_speed_mps": 15.154294,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "2870b90c8c7e76866bfc289cda7a6ceab214ef248b9e1f916e6c5184e196dfc6",
+                "5856c452b4e9b85941783dccaf24813455df50e2213b1151bceee9f9cd129a50"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "b4d4a9ef1cfaaa0928b342d19f28e66b53e6689b9986c8a432d0c65510cdcdfe"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 2.400611,
+            "following_margin_s": 1.548739,
+            "progress_speed_mps": 23.110211
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0006"
+          ]
+        },
+        "contract_sha256": "712f39647aef35fe0dc329f5b26a2cc92d32d7b700587ff2a09e9a2dc1667808",
+        "loss": 0.13124776516289519,
+        "reasoning": "structured",
+        "run_id": "fdf45ebf50904d4ea280ed4681e97864",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.6354749492860341,
+            "loss": 0.14007042496004055,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.2671886212562395,
+            "loss": 0.12242510536574984,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "frames": 471,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "respond_pattern_plus_transparent": {
+        "frames": 10,
+        "loss": null,
+        "status": "FAILED"
+      },
+      "transparent_update": {
+        "frames": 0,
+        "loss": null,
+        "status": "FAILED"
+      }
+    },
+    "dev-cloud-v7-0007": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.756083,
+            "gap_m": 33.603957,
+            "lead_speed_mps": 17.873509,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.14379,
+            "gap_m": 37.479366,
+            "lead_speed_mps": 20.91264,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "164dbb0ce9d67a5c3d8962aa512d734dd9368527531283c0eba569eba84a5f4e",
+                "f4101a1aabf3e236094dadab3beedb5dc1c0c3e9276aca35072ca38d93195fa4"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "7d943be6afed4e56f7d799a60248cfbf769f534d3fc8b0d517c7869a4471fc90"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.11295,
+            "following_margin_s": 1.947516,
+            "progress_speed_mps": 19.999749
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0007"
+          ]
+        },
+        "contract_sha256": "7da7dba2597902639b6b15291f884c2a9bdcad7f1026d98f83067e64c49caf53",
+        "loss": 0.04588279756028024,
+        "reasoning": "direct",
+        "run_id": "392358c2be63446c9f607abe1a7dc06c",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.2754398178032203,
+            "loss": 0.04646374172784291,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.0006752432143713956,
+            "loss": 0.045301853392717584,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.756083,
+            "gap_m": 33.603957,
+            "lead_speed_mps": 17.873509,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.14379,
+            "gap_m": 37.479366,
+            "lead_speed_mps": 20.91264,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "164dbb0ce9d67a5c3d8962aa512d734dd9368527531283c0eba569eba84a5f4e",
+                "f4101a1aabf3e236094dadab3beedb5dc1c0c3e9276aca35072ca38d93195fa4"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "7d943be6afed4e56f7d799a60248cfbf769f534d3fc8b0d517c7869a4471fc90"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.11295,
+            "following_margin_s": 1.947516,
+            "progress_speed_mps": 19.999749
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0007"
+          ]
+        },
+        "contract_sha256": "7da7dba2597902639b6b15291f884c2a9bdcad7f1026d98f83067e64c49caf53",
+        "loss": 0.04637972218172641,
+        "reasoning": "structured",
+        "run_id": "f7a5ca80188c4476aae6280d15127647",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.031733418753300865,
+            "loss": 0.04751406914563591,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.00034222151703088195,
+            "loss": 0.045245375217816915,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      },
+      "full_history_direct": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.756083,
+            "gap_m": 33.603957,
+            "lead_speed_mps": 17.873509,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.14379,
+            "gap_m": 37.479366,
+            "lead_speed_mps": 20.91264,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "164dbb0ce9d67a5c3d8962aa512d734dd9368527531283c0eba569eba84a5f4e",
+                "f4101a1aabf3e236094dadab3beedb5dc1c0c3e9276aca35072ca38d93195fa4"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "7d943be6afed4e56f7d799a60248cfbf769f534d3fc8b0d517c7869a4471fc90"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.11295,
+            "following_margin_s": 1.947516,
+            "progress_speed_mps": 19.999749
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0007"
+          ]
+        },
+        "contract_sha256": "7da7dba2597902639b6b15291f884c2a9bdcad7f1026d98f83067e64c49caf53",
+        "loss": 0.08602378810842967,
+        "reasoning": "direct",
+        "run_id": "2ca9d46d67674a288aa49116d28a14ce",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.476814811073577,
+            "loss": 0.08111720949463708,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.41004873182717616,
+            "loss": 0.09093036672222225,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "respond_pattern_plus_transparent": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 18.756083,
+            "gap_m": 33.603957,
+            "lead_speed_mps": 17.873509,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 20.14379,
+            "gap_m": 37.479366,
+            "lead_speed_mps": 20.91264,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "164dbb0ce9d67a5c3d8962aa512d734dd9368527531283c0eba569eba84a5f4e",
+                "f4101a1aabf3e236094dadab3beedb5dc1c0c3e9276aca35072ca38d93195fa4"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "7d943be6afed4e56f7d799a60248cfbf769f534d3fc8b0d517c7869a4471fc90"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 1.11295,
+            "following_margin_s": 1.947516,
+            "progress_speed_mps": 19.999749
+          },
+          "users": [
+            "controlled-dev-cloud-v7-0007"
+          ]
+        },
+        "contract_sha256": "7da7dba2597902639b6b15291f884c2a9bdcad7f1026d98f83067e64c49caf53",
+        "loss": 0.09260957891849364,
+        "reasoning": "direct",
+        "run_id": "fe6a301c7f3f4b658729744330b1e6b6",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.05371622397905266,
+            "loss": 0.09071303932896176,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.2622532598963957,
+            "loss": 0.09450611850802554,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "transparent_update": {
+        "frames": 641,
+        "loss": null,
+        "status": "FAILED"
+      }
+    },
+    "presend-0002": {
+      "fixed_profile": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 13.066107,
+            "gap_m": 57.131437,
+            "lead_speed_mps": 15.282598,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+                "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 0.638509,
+            "following_margin_s": 1.970745,
+            "progress_speed_mps": 18.437867
+          },
+          "users": [
+            "controlled-dev-cloud-r4-presend-pair-0002"
+          ]
+        },
+        "contract_sha256": "45135be32254310b61600955e5fc8249aac5caf979b94dd514bb79b98daf11b9",
+        "loss": 0.0791186434743036,
+        "reasoning": "direct",
+        "run_id": "d9601e3388094f7c8e5e070600759c47",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5292549250049314,
+            "loss": 0.04485406187452897,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.36524312752324806,
+            "loss": 0.11338322507407823,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "transparent"
+      },
+      "full": {
+        "contract": {
+          "adaptation_limit": 8,
+          "backend": {
+            "chat_endpoint": {
+              "host": "api.highwayapi.ai",
+              "path": "/openai",
+              "port": null,
+              "route_query": [],
+              "scheme": "https"
+            },
+            "chat_model": "gpt-5.2",
+            "connect_timeout_s": 5,
+            "embedding_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+            "embedding_endpoint": {
+              "host": "localhost",
+              "path": "/",
+              "port": 11434,
+              "route_query": [],
+              "scheme": "http"
+            },
+            "embedding_model": "nomic-embed-text",
+            "generation": {
+              "fallback": null,
+              "max_retries": 0,
+              "seed": null,
+              "temperature": null,
+              "transport": "openai_chat"
+            },
+            "max_completion_tokens": 2048,
+            "max_wall_time_s": 1800,
+            "timeout_s": 45
+          },
+          "controller": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+          "evaluation_initial": {
+            "ego_speed_mps": 13.066107,
+            "gap_m": 57.131437,
+            "lead_speed_mps": 15.282598,
+            "previous_accel_mps2": 0.0
+          },
+          "feedback_program": "P1",
+          "fixture_bias": 0.0,
+          "inference_mode": "g6_cloud_development",
+          "initial": {
+            "ego_speed_mps": 13.950894,
+            "gap_m": 33.642366,
+            "lead_speed_mps": 17.925388,
+            "previous_accel_mps2": 0.0
+          },
+          "initial_preferences": {},
+          "max_frames": 900,
+          "phases": [
+            {
+              "context_groups": [
+                "0b2f03da47901e41d61d32b36ed808fba8d5082a83f5fce0014ff17aaaeba002",
+                "41c5c95366e5f05109c60ec8b8f612e814c73183aeb7efa0427c97d10506bcea"
+              ],
+              "episode_ids": [
+                "episode:0",
+                "episode:1"
+              ],
+              "learning": true,
+              "name": "adaptation",
+              "source_frames": [
+                0,
+                600
+              ]
+            },
+            {
+              "context_groups": [
+                "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547"
+              ],
+              "episode_ids": [
+                "episode:2"
+              ],
+              "learning": false,
+              "name": "frozen_evaluation",
+              "source_frames": [
+                600,
+                900
+              ]
+            }
+          ],
+          "programs": [
+            "constant",
+            "brake_recover",
+            "pulse"
+          ],
+          "protocol": "online_predict_then_feedback",
+          "run_limits": {
+            "max_attempts": 600,
+            "max_tokens": 2000000,
+            "stop_on_unresolved": true
+          },
+          "simulator": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+          "slots": [
+            0,
+            12,
+            24,
+            36
+          ],
+          "target": {
+            "comfort_jerk_mps3": 0.638509,
+            "following_margin_s": 1.970745,
+            "progress_speed_mps": 18.437867
+          },
+          "users": [
+            "controlled-dev-cloud-r4-presend-pair-0002"
+          ]
+        },
+        "contract_sha256": "45135be32254310b61600955e5fc8249aac5caf979b94dd514bb79b98daf11b9",
+        "loss": 0.07827404244107533,
+        "reasoning": "structured",
+        "run_id": "fe9825dcba844fe5b123e5b0fbea65e6",
+        "windows": [
+          {
+            "jerk_rms_mps3": 0.5844797397578078,
+            "loss": 0.03343895124485913,
+            "window_s": [
+              3.0,
+              12.0
+            ]
+          },
+          {
+            "jerk_rms_mps3": 0.6502911830323894,
+            "loss": 0.12310913363729152,
+            "window_s": [
+              42.0,
+              57.0
+            ]
+          }
+        ],
+        "writer": "risk_conditioned"
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "as_of": "2026-11-28 Asia/Shanghai",
+  "review_type": "single-agent reviewer-perspective feasibility analysis",
+  "python": "3.9.6 (default, Aug  8 2025, 19:06:38) \n[Clang 17.0.0 (clang-1700.3.19.1)]",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "scripts/check_route_acceptance.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/check_route_acceptance.py",
+        "--before",
+        "G6"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/check_route_acceptance.py",
+        "--before",
+        "G7"
+      ],
+      "exit_code": 2,
+      "stdout": "{\n  \"validation_status\": \"FAIL\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [\n    \"Cannot enter G7: prerequisite not PASS: G6\"\n  ],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "local_evidence": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "a26f5539a2a9ec642cf010a9be496a875c9260d768282b6ef076154013941776"
+    },
+    {
+      "path": "docs/plans/20261028_execution/README.md",
+      "sha256": "526e9fe7a3528e5fdea590065b1cd698974000845edc2b89946a66fa224e33d0"
+    },
+    {
+      "path": "docs/plans/20261028_execution/acceptance-criteria.csv",
+      "sha256": "bcb5f9790a04e4714dc2f95b1b91bec9180c4819f4726b1ef3c691e152d72f5a"
+    },
+    {
+      "path": "docs/plans/20261028_execution/acceptance-registry.json",
+      "sha256": "176e42466b5ac66fc1c79f6aad9e76b885ea98dff6058ab631e12c84c3b8dec5"
+    },
+    {
+      "path": "docs/plans/20261028_execution/protocol-freeze.json",
+      "sha256": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211"
+    },
+    {
+      "path": "docs/plans/20261028_execution/current-status.json",
+      "sha256": "cc6b3e707b59b60a2e39f5294977d335dbe1ef4508b8b3b980bb4e68f6ebdb9c"
+    },
+    {
+      "path": "docs/plans/20261028_execution/scope-alignment-review.md",
+      "sha256": "42712d59a1c19058b17b51671bb5e36eb59fcb39f18f1b5a76035b7f221276f2"
+    },
+    {
+      "path": "docs/plans/20261026_personalized_agent/OVERALL_CLOSED_LOOP_20261028.md",
+      "sha256": "dd41928cd0714fbd790ee7dc16f412d538fd4fa099d9df73a5dc4643774ff9c5"
+    },
+    {
+      "path": "docs/verification/20261125_g6_decision_v1/analysis.json",
+      "sha256": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf"
+    },
+    {
+      "path": "docs/verification/20261125_g6_decision_v1/README.md",
+      "sha256": "bce4bf26ea97d5ce6902ca457fcda523d4739672ff298dcc9be46a024d7a6c56"
+    },
+    {
+      "path": "docs/verification/20261126_g6_feedback_window_r3_v1/README.md",
+      "sha256": "92e634ca67b1a9c0a9714ca4c854df70e953c0889506e45e64a3b1de4ddf5f5a"
+    },
+    {
+      "path": "docs/verification/20261126_g6_window_writer_shadow_v1/README.md",
+      "sha256": "43ab3b01edffa7d61981d284f1e7d46ec1b45175f532204ea83b53cc91b54c9e"
+    },
+    {
+      "path": "docs/verification/20261126_g6_window_writer_shadow_v1/verified-five-arms.json",
+      "sha256": "d4f3e7641f442e9b2e4721b6032289dd4d979eb15ce784c7d386e397337a414b"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_cloud_live_v2/README.md",
+      "sha256": "378096fff859649731260e25ba992129030a9941f1200d4b5a4d636a5ddfc0e4"
+    },
+    {
+      "path": "docs/verification/20261128_g6_r4_cloud_live_v2/candidate-review.json",
+      "sha256": "ceed453cc49a6b9576e4d513b1a7ad98877acecac5f32e4f56e8ae54aca8e17c"
+    },
+    {
+      "path": "src/responsivegpt/application/service.py",
+      "sha256": "bcbe46d96916e59ca44462c8a4511419f7f204669e52ebffff2eb3e041983fb7"
+    },
+    {
+      "path": "src/responsivegpt/application/preference_committer.py",
+      "sha256": "9b618b9c622f9d7a12e10a2515a54efd66f7f2828692fcfedae5da645016103f"
+    },
+    {
+      "path": "src/responsivegpt/application/preference_reasoning.py",
+      "sha256": "10ae5775544db8d5b3be002ec879a5936e5962b3b88a3e64faaeec80431fbe0d"
+    },
+    {
+      "path": "src/responsivegpt/application/longitudinal_risk.py",
+      "sha256": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d"
+    },
+    {
+      "path": "src/responsivegpt/application/g6_window_candidate.py",
+      "sha256": "e8b3547424bc8c1c5a977c881be25612cbae26420eaf6a430afd8104556585c1"
+    },
+    {
+      "path": "src/responsivegpt/application/pattern_preference_baseline.py",
+      "sha256": "fc8f380d9c58fcf12e7e83d662a3907b3590a84806c93bb1a2da253f439e5aaa"
+    },
+    {
+      "path": "src/responsivegpt/simulation/feedback_evaluator.py",
+      "sha256": "c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423"
+    },
+    {
+      "path": "src/responsivegpt/simulation/longitudinal_env.py",
+      "sha256": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7"
+    },
+    {
+      "path": "docs/verification/20261126_g6_intent_clock_v1/clock_replay.py",
+      "sha256": "f386327e7c6cea40450cbd0ff2dbd443f639965205dd52c9035332acebfbec46"
+    },
+    {
+      "path": "docs/verification/20261126_g6_window_writer_shadow_v1/window_writer.py",
+      "sha256": "d307ddbd9003bb43c8b66050e0b7796594ee2a90c943890914fed16ca50712b6"
+    }
+  ],
+  "main_source": [
+    {
+      "ref": "245c2c8174022ec93c3a68ff7285f10fdea37116",
+      "path": "src/responsivegpt/application/service.py",
+      "sha256": "5d1662de09659e54e085419fcbfbfc266d1f0fb3a9e94e6657284a3c00f61b48"
+    },
+    {
+      "ref": "245c2c8174022ec93c3a68ff7285f10fdea37116",
+      "path": "src/responsivegpt/application/layered_profile_learner.py",
+      "sha256": "a530a8ff2cb9a6fd1419d25269937bcb1ae5d2596a65812ef1bb772d99d0331b"
+    }
+  ],
+  "scope": "No external models, no experiments, no business code or acceptance changes; report-only output",
+  "claims": "C1-C5 NOT_EVALUATED",
+  "decision": "Conditional research GO; formal experiment NO_GO"
+}

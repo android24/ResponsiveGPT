@@ -1,0 +1,25 @@
+{
+  "scope": "As-of audit of three selected unchanged historical G6 development profiles; five original preference requests, no new calls, no formal gate promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "5e0f449c15e9b1fd6eb0ce5e398cb84b0f311bc2d13846e1814f7625eac62482",
+    "design.md": "dcbd1f8c629d6fbf7acfb27cca8f6630050ea48c092a2cba17311e3b1c993f9c",
+    "results.html": "deca0890d3e92615233ee7dba50c5c683134c054f06eeeb13376de780ed497c0",
+    "tests.json": "9625a57c38e43e103ea6d05a085093e9445926b3d907c550da1a8372b833db64",
+    "verification.json": "ed14bc9429e4c268bad03d4e3ec07aca07cc53bb288b8625fa2574d0d1bfd367",
+    "verify.py": "4179f15c44322dccc4103e24cfb78ba1ee82a8f82d5b437a9ef54afba0abd6b1"
+  },
+  "raw": {
+    "runs/g6_hold_evidence_v1/as-of.json": "cf23f2ebb432d35ff1b6b1011f6d2a92835cf7f259359a3141691d4ea252b0f5",
+    "runs/g6_hold_evidence_v1/retrospective.json": "00abb7b29ab8c54219f27044ee2a7556a56b2ea6e49e10c57f10faa72a2ae475"
+  },
+  "implementation": {
+    "scripts/audit_g6_held_feedback.py": "b02aa71a3f35465e854d7ca5ea9b8c0e61b06f23c788339efedbe28ff4d7d541",
+    "tests/test_g6_held_feedback_audit.py": "5474ff6f1c54123d04db427cfa1a6ad251d87ae121c93cdd9b86194cd67163a8",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "original_inputs": "Archive file digests are itemized in as-of.json (archive_inputs); separately joined sources are itemized in retrospective.json (sources)."
+}

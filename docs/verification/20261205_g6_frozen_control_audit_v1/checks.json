@@ -1,0 +1,42 @@
+{
+  "pre": {
+    "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+    "exit_code": 0,
+    "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+  },
+  "parentcheck": {
+    "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_question_coordinate_registered_v1/reconcile.py check",
+    "exit_code": 0,
+    "output": "COMPLETED PREDICTION_NOT_MET {'raw_files': 1120, 'local_attempts': 1852, 'synthetic_tokens': 11824, 'unresolved': 0, 'frozen_checks': 1200, 'adaptation_feedback': 32}\n"
+  },
+  "oldcheck": {
+    "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_commit_permission_registered_v1/reconcile.py check",
+    "exit_code": 0,
+    "output": "JOINT_PREDICTION_NOT_MET {'attempts': 1846, 'synthetic_tokens': 11764, 'unresolved': 0, 'raw_files': 1120, 'frozen_checks': 1200}\n"
+  },
+  "record": {
+    "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_frozen_control_audit_v1/audit.py record",
+    "exit_code": 0,
+    "output": "Verified 4 x 300 frozen frames, 4 x (45 + 75) scored frames, both A/B pairs and registered window observations.\n"
+  },
+  "recheck": {
+    "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_frozen_control_audit_v1/audit.py check",
+    "exit_code": 0,
+    "output": "Verified 4 x 300 frozen frames, 4 x (45 + 75) scored frames, both A/B pairs and registered window observations.\n"
+  },
+  "tests": {
+    "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_frozen_control_audit_v1/test_audit.py -v",
+    "exit_code": 0,
+    "output": "test_pre_post_window_edges (__main__.FrozenControlTests.test_pre_post_window_edges) ... ok\ntest_reject_logged_candidate_action_or_clock_drift (__main__.FrozenControlTests.test_reject_logged_candidate_action_or_clock_drift) ... ok\ntest_reject_wrong_profile_even_with_same_action (__main__.FrozenControlTests.test_reject_wrong_profile_even_with_same_action) ... ok\ntest_sensitivity_does_not_mutate_original_observation (__main__.FrozenControlTests.test_sensitivity_does_not_mutate_original_observation) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n"
+  },
+  "plot": {
+    "cmd": "env MPLCONFIGDIR=/private/tmp/g6_frozen_control_mpl env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_frozen_control_audit_v1/plot.py record",
+    "exit_code": 0,
+    "output": "Verified three measured signals across the full episode and both registered windows.\n"
+  },
+  "plotcheck": {
+    "cmd": "env MPLCONFIGDIR=/private/tmp/g6_frozen_control_mpl env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_frozen_control_audit_v1/plot.py check",
+    "exit_code": 0,
+    "output": "Verified three measured signals across the full episode and both registered windows.\n"
+  }
+}

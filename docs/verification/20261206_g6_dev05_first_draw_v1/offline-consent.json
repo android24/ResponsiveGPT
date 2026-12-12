@@ -1,0 +1,13 @@
+{
+  "scope": "DEV05_TWO_FIRST_DRAWS_OFFLINE_ONLY",
+  "source": "Project owner in this chat, 2026-12-06 Asia/Shanghai",
+  "owner_text": "批准仅离线准备两个开发目标",
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "indices": [1, 2],
+  "new_entropy_values": 1,
+  "replacement": false,
+  "model_calls_authorized": 0,
+  "spend_authorized": 0,
+  "formal_access": false,
+  "dispatchable": false
+}

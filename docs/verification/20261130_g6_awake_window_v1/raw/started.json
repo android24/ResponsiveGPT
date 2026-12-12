@@ -1,0 +1,24 @@
+{
+  "at": "2026-11-30T15:22:02.667527+00:00",
+  "protection": {
+    "caffeinate_pid": 43857,
+    "assertions": [
+      "PreventSystemSleep",
+      "PreventUserIdleSystemSleep"
+    ],
+    "initial_sleep_offset_s": 173977.39341491694,
+    "initial_power": {
+      "source": "AC Power",
+      "battery_percent": 100,
+      "minimum_battery_percent": 20
+    }
+  },
+  "duration_s": 3600,
+  "source_sha256": {
+    "scripts/g6_power_trace.py": "e8b6873fef8b1cde4ba49e42efe584b44808bd7933d5013e82e418f9adeecaa8",
+    "src/responsivegpt/application/g6_host_runtime.py": "82e5104ce338347138666e6bcb09579b703c06021daf2eacb244501b468038e0",
+    "docs/verification/20261130_g6_power_window_v1/manifest.json": "9088278232dbe829894c7cf295cfe06903a49969a977ba781daa3e3915ff1383"
+  },
+  "command": "caffeinate -i -s -w <observer-pid>",
+  "cloud_calls": 0
+}

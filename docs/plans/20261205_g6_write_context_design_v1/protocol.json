@@ -1,0 +1,39 @@
+{
+  "version": "g6_write_context_design_v1",
+  "status": "DRAFT_NOT_AUTHORIZED",
+  "dispatch_argv": null,
+  "basis": {
+    "docs/verification/20261205_g6_frozen_control_audit_v1/SHA256SUMS": "a0998bb32d4887ec3cae62c0c530a7ec244bbcc2696656c82d627aa7ccfcde3d",
+    "docs/verification/20261205_g6_commit_permission_registered_v1/SHA256SUMS": "5536c55f03f6e4ca4295a4f2dad1cae0cecc6b1c94a61b75f98640a821647d6c",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/protocol.json": "deb75b0706480d45e6ccb97ceb16788c1cff7f22a9abb93fdcb6d85ccf4ac9bb",
+    "docs/plans/20261205_g6_commit_permission_speed_v1/score.py": "5921b15b5ab983fd3a7a759973dc42b6ffd10cfed3392ea8f786a26b4e481218"
+  },
+  "design": {
+    "seed": "ResponsiveGPT|G6|write-context|paired|v1",
+    "public_speed_range_mps": [18.0, 19.0],
+    "goal_offset_mps": {"low": -2.5, "high": 2.5},
+    "evaluation_lead_offset_mps": {"limited": -2.0, "room": 2.0},
+    "programs": ["constant", "brake_recover", "pulse"],
+    "selection": "uniform(seed,index,label,low,high) as in prepare_g6_holdout. One shared public_speed draw and one draw per adaptation:<field> / evaluation:<field> (omit evaluation:lead_speed_mps); use initial_prior_bounds. Evaluation lead = round(public_speed + regime offset,6). Index 1..1000; reject whole candidate ONLY on historical/reserved goal or environment fingerprint collision; do not generate in this draft.",
+    "order": [
+      ["s01","low","limited","allow"], ["s02","low","limited","block"],
+      ["s03","high","room","block"], ["s04","high","room","allow"],
+      ["s05","high","limited","allow"], ["s06","high","limited","block"],
+      ["s07","low","room","block"], ["s08","low","room","allow"]
+    ]
+  },
+  "comparison": {
+    "adaptation_frames": 600, "frozen_frames": 300, "feedback_opportunities": 8, "max_p2_replacements": 1,
+    "windows": [[3,12],[42,57]], "counts": [45,75], "window_weights": [0.5,0.5],
+    "primary": "D(goal,regime) = mean of both complete frozen window losses for allow minus same for block. Full precision; four cell-specific contrasts, no pooled superiority test.",
+    "secondary": "M(goal) = D(goal,room) - D(goal,limited); descriptive, report only if both D observed. Report component differences and both windows even when signs disagree.",
+    "integrity": "Within goal/regime: same pre-write visible history through first qualifying proposal; no-write means complete comparable histories. Across regimes within goal/permission: all 600 adaptation frames and semantic capsule values/version/hash must match. Exclude only proven private owner IDs, wall time and regime-specific metadata from semantic comparison; do not mask any model-visible input.",
+    "failure": "No qualifying write with complete matched histories: keep tie, NOT_EXERCISED. Non-speed or opposite write: retain. Unknown, censored or missing window: no complete D. Collision logged, partials preserved. Identity/leakage/prefix/isolation/budget faults stop remaining slots; no performance stopping.",
+    "joint": "All four cells complete with first qualifying update in expected speed direction and D < 0: directional pattern in this fixture only; any complete counterexample precludes the joint pattern even if another pair is missing. Otherwise incomplete if any missing. No equivalence or population/safety inference."
+  },
+  "proposed_caps": {
+    "per_slot": {"local_attempts": 1200, "synthetic_tokens": 3000000, "wall_seconds": 900},
+    "batch": {"slots": 8, "frames": 7200, "local_attempts": 9600, "synthetic_tokens": 24000000, "wall_seconds": 7200},
+    "parallel_slots": 1, "cloud_calls": 0, "paid_tokens": 0, "retries": 0, "replacement_units": 0
+  }
+}

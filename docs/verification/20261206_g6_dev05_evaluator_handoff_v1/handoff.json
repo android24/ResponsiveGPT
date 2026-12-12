@@ -1,0 +1,553 @@
+{
+  "dispatchable": false,
+  "formal_N": null,
+  "historical": {
+    "0001": {
+      "comparison": {
+        "declared_pairs": 1,
+        "full_minus_fixed": null,
+        "physical_identification_interval": [
+          -121.54092217451006,
+          0.08519861715660856
+        ],
+        "qualified": false
+      },
+      "manifest_sha256": "157158d01b9799d7f3a2c28ebec0e4e2a5a491ae38f9bc93bdb6c4a24b6c1102",
+      "slots": {
+        "fixed_profile": {
+          "arm": "fixed_profile",
+          "evaluation_context": "1f9005f50cfa8ec6331ab714354e7a04866f71c8525fdebcfb1ea7028693d58a",
+          "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+          "run_id": "4464f36b23174dd48fa734341ab59ee6",
+          "score": {
+            "evaluation_context": "1f9005f50cfa8ec6331ab714354e7a04866f71c8525fdebcfb1ea7028693d58a",
+            "identification_interval": [
+              0.05493378346006509,
+              121.68105457512674
+            ],
+            "input_sha256": {
+              "config.json": "3db8b49e8aece2d23fc8fef63689d069e46c0fb76202d1ce4b4b4408c52259ae",
+              "evaluation/scores.owner.json": "0395a3b14d4f9332112ae28248061f92fa50d1222d22336c1ec4a695277d72a0",
+              "evaluation/targets.json": "fc46845afe329349aa379a723fbb1e99aaad742297806f3444216a5abd29628e",
+              "run_identity.json": "cf60c1b79e2c6a7e47fce60b532a48e29e7b71e8cd5e211123bf0a198326e002",
+              "study.json": "502c774bca51bacfdf9ed6ec5893d5a44f388626530774bb8a2fdf5279e72fcf",
+              "trajectory.jsonl.gz": "c8ef1bf260b8320ea2c34c4dad411e0e1fdabeeadcaf84dc1d927d0d0e0fb27e"
+            },
+            "integrity_errors": [],
+            "metric_version": "g6_staged_fixed_behavior_v3",
+            "preference_loss": null,
+            "raw_behavior_loss": null,
+            "run_id": "4464f36b23174dd48fa734341ab59ee6",
+            "safety": {
+              "collision_frames": 0,
+              "declared_frames": 300,
+              "hard_violation_frames": 0,
+              "infeasible_frames": 0,
+              "intervention_frames": 0,
+              "observed_frames": 241,
+              "unknown_risk_frames": 0
+            },
+            "schema": "g6_qualified_frozen_development_report_v2",
+            "status": "censored",
+            "target_identity": "65700e6a033dd117e7b0f878041ce78b2eca825d77d79a1e47e84697d3a641c5",
+            "windows": [
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 45,
+                "eligible_frames": 45,
+                "identification_interval": [
+                  0.10986756692013018,
+                  0.10986756692013018
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.10986756692013018,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.20894037820924644,
+                    "progress_speed_mps": 0.1206623225511441
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.39851338681088544,
+                    "following_margin_s": 3.5207669455231163,
+                    "progress_speed_mps": 19.60118145102288
+                  },
+                  "status": "observed",
+                  "value": 0.10986756692013018
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  3.0,
+                  12.0
+                ]
+              },
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 75,
+                "eligible_frames": 32,
+                "identification_interval": [
+                  0.0,
+                  243.25224158333333
+                ],
+                "integrity_errors": [],
+                "preference_loss": null,
+                "raw_behavior": {
+                  "status": "censored",
+                  "value": null
+                },
+                "reasons": [
+                  "missing_repeated_or_out_of_order_window_frame",
+                  "raw_behavior_censored"
+                ],
+                "status": "censored",
+                "window_s": [
+                  42.0,
+                  57.0
+                ]
+              }
+            ]
+          },
+          "slot_id": "dev-cloud-r4-presend-pair-0001__fixed_profile",
+          "target_identity": "65700e6a033dd117e7b0f878041ce78b2eca825d77d79a1e47e84697d3a641c5",
+          "technical": null,
+          "technical_sha256": null,
+          "terminal": "INTERRUPTED_OR_LAUNCH_FAILED",
+          "trajectory_source": "execution.sqlite",
+          "trajectory_source_sha256": "13001c21493d5f0a19fc503e60e1db397e9a801ad756682576550aefc64c89d1",
+          "unit": "dev-cloud-r4-presend-pair-0001"
+        },
+        "full": {
+          "arm": "full",
+          "evaluation_context": "1f9005f50cfa8ec6331ab714354e7a04866f71c8525fdebcfb1ea7028693d58a",
+          "plan_sha256": "5d44805637777cf61ca64cc7053fcb4e5df843e78fd296ac03442bf6038fef90",
+          "run_id": "087faee2ed02479bb6d9fa6e0d9582df",
+          "score": {
+            "evaluation_context": "1f9005f50cfa8ec6331ab714354e7a04866f71c8525fdebcfb1ea7028693d58a",
+            "identification_interval": [
+              0.14013240061667365,
+              0.14013240061667365
+            ],
+            "input_sha256": {
+              "config.json": "00e1f5ab4b0289c1dcaad2546ba245f91eb46709f2f9acc5a875f415b1f02c1c",
+              "evaluation/scores.owner.json": "af3272d43cde4e9a3bbdceb10b7fe9d9cb7c4ae6adf6f46b6a6cb1145e428d65",
+              "evaluation/targets.json": "fc46845afe329349aa379a723fbb1e99aaad742297806f3444216a5abd29628e",
+              "run_identity.json": "63276201d1f33a159567cbe704d82c2b8ca2c6575e901569f822da39b0370765",
+              "study.json": "fd0fca843ad19b195ab45beaafb700b86d2a4daafa98bf64214d375fd1ed30b2",
+              "trajectory.jsonl.gz": "ee418cc1c8de58f83fab53bcf7b6c6d15f8afe9fe00cc6dc863c4e510edcc86e"
+            },
+            "integrity_errors": [],
+            "metric_version": "g6_staged_fixed_behavior_v3",
+            "preference_loss": 0.14013240061667365,
+            "raw_behavior_loss": 0.14013240061667365,
+            "run_id": "087faee2ed02479bb6d9fa6e0d9582df",
+            "safety": {
+              "collision_frames": 0,
+              "declared_frames": 300,
+              "hard_violation_frames": 0,
+              "infeasible_frames": 0,
+              "intervention_frames": 0,
+              "observed_frames": 300,
+              "unknown_risk_frames": 0
+            },
+            "schema": "g6_qualified_frozen_development_report_v2",
+            "status": "observed",
+            "target_identity": "65700e6a033dd117e7b0f878041ce78b2eca825d77d79a1e47e84697d3a641c5",
+            "windows": [
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 45,
+                "eligible_frames": 45,
+                "identification_interval": [
+                  0.12459383265917867,
+                  0.12459383265917867
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.12459383265917867,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.272133889095487,
+                    "progress_speed_mps": 0.10164760888204896
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.20774589770967103,
+                    "following_margin_s": 3.6787507227387177,
+                    "progress_speed_mps": 19.22088717764098
+                  },
+                  "status": "observed",
+                  "value": 0.12459383265917867
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  3.0,
+                  12.0
+                ]
+              },
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 75,
+                "eligible_frames": 75,
+                "identification_interval": [
+                  0.1556709685741686,
+                  0.1556709685741686
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.1556709685741686,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.38706583873289946,
+                    "progress_speed_mps": 0.07994706698960634
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.1263600828080061,
+                    "following_margin_s": 2.0307514031677516,
+                    "progress_speed_mps": 18.786876339792126
+                  },
+                  "status": "observed",
+                  "value": 0.1556709685741686
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  42.0,
+                  57.0
+                ]
+              }
+            ]
+          },
+          "slot_id": "dev-cloud-r4-presend-pair-0001__full",
+          "target_identity": "65700e6a033dd117e7b0f878041ce78b2eca825d77d79a1e47e84697d3a641c5",
+          "technical": {
+            "checks": {
+              "cloud_accounting": true,
+              "complete": true,
+              "fast": true,
+              "frozen": true,
+              "ledger": true,
+              "planning_observed": true,
+              "pre_send": true,
+              "slow": true,
+              "spend_cap": true
+            },
+            "recovered_connections": 0,
+            "scientific_support": "NOT_EVALUATED",
+            "sdk_sends": {
+              "fast": 180,
+              "slow": 93
+            },
+            "technical_pass": true
+          },
+          "technical_sha256": "c6ebbc8620806472d0f94e3a37e0d5582de8cea6564171a23302c385bd6bc827",
+          "terminal": "COMPLETED",
+          "trajectory_source": "trajectory.jsonl.gz",
+          "trajectory_source_sha256": "ee418cc1c8de58f83fab53bcf7b6c6d15f8afe9fe00cc6dc863c4e510edcc86e",
+          "unit": "dev-cloud-r4-presend-pair-0001"
+        }
+      }
+    },
+    "0002": {
+      "comparison": {
+        "declared_pairs": 1,
+        "full_minus_fixed": -0.0008446010332282677,
+        "physical_identification_interval": [
+          -0.0008446010332282677,
+          -0.0008446010332282677
+        ],
+        "qualified": true
+      },
+      "manifest_sha256": "6f270a7da0c45f87d1768bb39c85aeea53bd6c40043f435eedd4fec49628a1f2",
+      "slots": {
+        "fixed_profile": {
+          "arm": "fixed_profile",
+          "evaluation_context": "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547",
+          "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+          "run_id": "d9601e3388094f7c8e5e070600759c47",
+          "score": {
+            "evaluation_context": "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547",
+            "identification_interval": [
+              0.0791186434743036,
+              0.0791186434743036
+            ],
+            "input_sha256": {
+              "config.json": "4c702e650c5a0cbbd5cf52f3618265e126b39ff74fe69a222a115443a1e3b206",
+              "evaluation/scores.owner.json": "891d9e91231fb90659365a26f341a5d8d04a3fa9cb93e82541b3cd35fee9cfee",
+              "evaluation/targets.json": "017f3c67f47d6577a00a2cbe69f298e6feeb3af8a202ee6b98d8c0caf7c79821",
+              "run_identity.json": "a4feb9c7e743a00a514c9ad369198a8d4b344ecd437edd8a853333186c8d7304",
+              "study.json": "97f5707b3306075b4b267bf6355fcb2eb020794790630d7c33e72fff94c7eb20",
+              "trajectory.jsonl.gz": "58b29fe5a1968fc018a486d48b631694469c0b1c8f1ffafbdb0529f0c61c2a7e"
+            },
+            "integrity_errors": [],
+            "metric_version": "g6_staged_fixed_behavior_v3",
+            "preference_loss": 0.0791186434743036,
+            "raw_behavior_loss": 0.0791186434743036,
+            "run_id": "d9601e3388094f7c8e5e070600759c47",
+            "safety": {
+              "collision_frames": 0,
+              "declared_frames": 300,
+              "hard_violation_frames": 0,
+              "infeasible_frames": 0,
+              "intervention_frames": 0,
+              "observed_frames": 300,
+              "unknown_risk_frames": 0
+            },
+            "schema": "g6_qualified_frozen_development_report_v2",
+            "status": "observed",
+            "target_identity": "9d15893035fb4c855dc7bcfffdb38fb4c656b005e949ef2c5db5c29998dd8c98",
+            "windows": [
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 45,
+                "eligible_frames": 45,
+                "identification_interval": [
+                  0.04485406187452897,
+                  0.04485406187452897
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.04485406187452897,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.12856167717603134,
+                    "progress_speed_mps": 0.006000508447555575
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.5292549250049314,
+                    "following_margin_s": 2.2921491929400784,
+                    "progress_speed_mps": 18.557877168951112
+                  },
+                  "status": "observed",
+                  "value": 0.04485406187452897
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  3.0,
+                  12.0
+                ]
+              },
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 75,
+                "eligible_frames": 75,
+                "identification_interval": [
+                  0.11338322507407823,
+                  0.11338322507407823
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.11338322507407823,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.18239266317122366,
+                    "progress_speed_mps": 0.1577570120510111
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.36524312752324806,
+                    "following_margin_s": 1.5147633420719409,
+                    "progress_speed_mps": 15.282726758979779
+                  },
+                  "status": "observed",
+                  "value": 0.11338322507407823
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  42.0,
+                  57.0
+                ]
+              }
+            ]
+          },
+          "slot_id": "dev-cloud-r4-presend-pair-0002__fixed_profile",
+          "target_identity": "9d15893035fb4c855dc7bcfffdb38fb4c656b005e949ef2c5db5c29998dd8c98",
+          "technical": {
+            "checks": {
+              "cloud_accounting": true,
+              "complete": true,
+              "fast": true,
+              "frozen": true,
+              "ledger": true,
+              "planning_observed": true,
+              "pre_send": true,
+              "slow": true,
+              "spend_cap": true
+            },
+            "recovered_connections": 0,
+            "scientific_support": "NOT_EVALUATED",
+            "sdk_sends": {
+              "fast": 180,
+              "slow": 90
+            },
+            "technical_pass": true
+          },
+          "technical_sha256": "e3a6ae8d3374f258a227d926153f75f91bf1a7c60bb2f13c5ed4c2dde090a72f",
+          "terminal": "COMPLETED",
+          "trajectory_source": "trajectory.jsonl.gz",
+          "trajectory_source_sha256": "58b29fe5a1968fc018a486d48b631694469c0b1c8f1ffafbdb0529f0c61c2a7e",
+          "unit": "dev-cloud-r4-presend-pair-0002"
+        },
+        "full": {
+          "arm": "full",
+          "evaluation_context": "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547",
+          "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+          "run_id": "fe9825dcba844fe5b123e5b0fbea65e6",
+          "score": {
+            "evaluation_context": "31919a27c4a76707cfa95ba4b49eecad9fc42d20f83d91190082f7d94a8bc547",
+            "identification_interval": [
+              0.07827404244107533,
+              0.07827404244107533
+            ],
+            "input_sha256": {
+              "config.json": "dc25ec5bdb3402d5023529d9d0b8fbb06f45df2369655347bef2d51f5cca25c3",
+              "evaluation/scores.owner.json": "45af195ea117f64b441ae131a60d30b046073bea91195d9febe09f0c228cd953",
+              "evaluation/targets.json": "017f3c67f47d6577a00a2cbe69f298e6feeb3af8a202ee6b98d8c0caf7c79821",
+              "run_identity.json": "6947096e668fc5ea31285c8bdf89ac506d850504b603fc1b1440578b66389f76",
+              "study.json": "f3bb8902804220af9f48382335f7dade550520c30af6c68911aa5752d8d31659",
+              "trajectory.jsonl.gz": "84d17090df0b55dbb42c310eabc6eb406bd3e1b5e6254d5f44a60fa25fb4c1d6"
+            },
+            "integrity_errors": [],
+            "metric_version": "g6_staged_fixed_behavior_v3",
+            "preference_loss": 0.07827404244107533,
+            "raw_behavior_loss": 0.07827404244107533,
+            "run_id": "fe9825dcba844fe5b123e5b0fbea65e6",
+            "safety": {
+              "collision_frames": 0,
+              "declared_frames": 300,
+              "hard_violation_frames": 0,
+              "infeasible_frames": 0,
+              "intervention_frames": 0,
+              "observed_frames": 300,
+              "unknown_risk_frames": 0
+            },
+            "schema": "g6_qualified_frozen_development_report_v2",
+            "status": "observed",
+            "target_identity": "9d15893035fb4c855dc7bcfffdb38fb4c656b005e949ef2c5db5c29998dd8c98",
+            "windows": [
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 45,
+                "eligible_frames": 45,
+                "identification_interval": [
+                  0.03343895124485913,
+                  0.03343895124485913
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.03343895124485913,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0,
+                    "following_margin_s": 0.08514521475371276,
+                    "progress_speed_mps": 0.015171638980864622
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.5844797397578078,
+                    "following_margin_s": 2.183608036884282,
+                    "progress_speed_mps": 18.741299779617293
+                  },
+                  "status": "observed",
+                  "value": 0.03343895124485913
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  3.0,
+                  12.0
+                ]
+              },
+              {
+                "constraint_limited_frames": 0,
+                "declared_frames": 75,
+                "eligible_frames": 75,
+                "identification_interval": [
+                  0.12310913363729152,
+                  0.12310913363729152
+                ],
+                "integrity_errors": [],
+                "preference_loss": 0.12310913363729152,
+                "raw_behavior": {
+                  "losses": {
+                    "comfort_jerk_mps3": 0.0047128732129557704,
+                    "following_margin_s": 0.20716085292534583,
+                    "progress_speed_mps": 0.15745367477357294
+                  },
+                  "observed": {
+                    "comfort_jerk_mps3": 0.6502911830323894,
+                    "following_margin_s": 1.4528428676866354,
+                    "progress_speed_mps": 15.288793504528542
+                  },
+                  "status": "observed",
+                  "value": 0.12310913363729152
+                },
+                "reasons": [],
+                "status": "observed",
+                "window_s": [
+                  42.0,
+                  57.0
+                ]
+              }
+            ]
+          },
+          "slot_id": "dev-cloud-r4-presend-pair-0002__full",
+          "target_identity": "9d15893035fb4c855dc7bcfffdb38fb4c656b005e949ef2c5db5c29998dd8c98",
+          "technical": {
+            "checks": {
+              "cloud_accounting": true,
+              "complete": true,
+              "fast": true,
+              "frozen": true,
+              "ledger": true,
+              "planning_observed": true,
+              "pre_send": true,
+              "slow": true,
+              "spend_cap": true
+            },
+            "recovered_connections": 0,
+            "scientific_support": "NOT_EVALUATED",
+            "sdk_sends": {
+              "fast": 180,
+              "slow": 97
+            },
+            "technical_pass": true
+          },
+          "technical_sha256": "422246bed4017116bbefdf6945c2e48be93c5312c47eadceb6c56e4534aa1e6f",
+          "terminal": "COMPLETED",
+          "trajectory_source": "trajectory.jsonl.gz",
+          "trajectory_source_sha256": "84d17090df0b55dbb42c310eabc6eb406bd3e1b5e6254d5f44a60fa25fb4c1d6",
+          "unit": "dev-cloud-r4-presend-pair-0002"
+        }
+      }
+    }
+  },
+  "historical_planned": 2,
+  "historical_qualified": 1,
+  "model_calls": 0,
+  "prospective": {
+    "fixed_profile": {
+      "planned": 2,
+      "qualified": 0
+    },
+    "full_history_direct": {
+      "planned": 2,
+      "qualified": 0
+    },
+    "respond_pattern_plus_transparent": {
+      "planned": 2,
+      "qualified": 0
+    },
+    "transparent_update": {
+      "planned": 2,
+      "qualified": 0
+    }
+  },
+  "research_slots_executed": 0,
+  "scientific_support": "NOT_EVALUATED",
+  "scope": "disclosed_historical_handoff_only",
+  "scorer_sha256": {
+    "scripts/report_g6_frozen_preference.py": "c66eb0fca124e537f582cf7362f4d3a7cb838d526a0ecfb8cc4b05597d66715c",
+    "src/responsivegpt/evaluation/preference_fixed_windows.py": "2f7bcc453d4ee9ceff813ae79a3c6ea28d4b5d0ba78abd3b33ff47a478eb6b5b",
+    "src/responsivegpt/evaluation/staged_preference.py": "801b091060320fcde0844589dfdea3a271966890871c02cd71f551fa38c0faab"
+  }
+}

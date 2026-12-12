@@ -1,0 +1,41 @@
+{
+  "scope": "NONREGISTERED_OFFLINE_ONLY",
+  "commands": [
+    {
+      "cmd": "python3 scripts/check_route_acceptance.py --before G6",
+      "exit_code": 0,
+      "output": "{\n  \"validation_status\": \"PASS\",\n  \"registry_integrity\": \"PASS\",\n  \"criteria_count\": 49,\n  \"stage_status\": {\n    \"G0\": \"PASS\",\n    \"G1\": \"PASS\",\n    \"G2\": \"PASS\",\n    \"G3\": \"PASS\",\n    \"G4\": \"PASS\",\n    \"G5\": \"PASS\",\n    \"G6\": \"IN_PROGRESS\",\n    \"G7\": \"NOT_STARTED\",\n    \"G8\": \"NOT_STARTED\"\n  },\n  \"next_stage\": \"G6\",\n  \"formal_protocol_frozen\": false,\n  \"scientific_claims\": {\n    \"C1\": \"NOT_EVALUATED\",\n    \"C2\": \"NOT_EVALUATED\",\n    \"C3\": \"NOT_EVALUATED\",\n    \"C4\": \"NOT_EVALUATED\",\n    \"C5\": \"NOT_EVALUATED\"\n  },\n  \"errors\": [],\n  \"gate_errors\": [],\n  \"scope\": \"Dependency and evidence integrity only; content requires substantive review\"\n}\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v2/fixture.py",
+      "exit_code": 0,
+      "output": "write-allow-limited verified\nwrite-allow-room verified\nwrite-block-limited verified\nwrite-block-room verified\nneutral-allow-limited verified\nneutral-allow-room verified\nneutral-block-limited verified\nneutral-block-room verified\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B -m unittest tests.test_g6_write_context_evidence tests.test_g6_write_context_review tests.test_g6_persistent_write_contrast tests.test_g6_commit_permission_plan -v",
+      "exit_code": 0,
+      "output": "test_echo_is_for_transmitted_task_not_private_task (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_echo_is_for_transmitted_task_not_private_task) ... ok\ntest_foreign_private_link_even_with_identical_public_input (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_foreign_private_link_even_with_identical_public_input) ... ok\ntest_genuinely_different_source_feedback_is_not_collapsed (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_genuinely_different_source_feedback_is_not_collapsed) ... ok\ntest_modified_native_receipt_cannot_enter_prompt (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_modified_native_receipt_cannot_enter_prompt) ... ok\ntest_modified_task_or_result_rejected (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_modified_task_or_result_rejected) ... ok\ntest_receipt_not_visible_until_feedback_arrives (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_receipt_not_visible_until_feedback_arrives) ... ok\ntest_same_model_task_but_distinct_audit_links (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_same_model_task_but_distinct_audit_links) ... ok\ntest_swapped_raw_source_and_receipt_rejected_together (tests.test_g6_write_context_evidence.SemanticEvidenceTests.test_swapped_raw_source_and_receipt_rejected_together) ... ok\ntest_changed_digest_is_visible_even_if_other_fields_match (tests.test_g6_write_context_review.InputIsolationTests.test_changed_digest_is_visible_even_if_other_fields_match) ... ok\ntest_identical_payloads (tests.test_g6_write_context_review.InputIsolationTests.test_identical_payloads) ... ok\ntest_same_set_but_reordered_is_not_the_same_history (tests.test_g6_write_context_review.InputIsolationTests.test_same_set_but_reordered_is_not_the_same_history) ... ok\ntest_trailing_request_cannot_disappear_in_zip (tests.test_g6_write_context_review.InputIsolationTests.test_trailing_request_cannot_disappear_in_zip) ... ok\ntest_at_parameter_limit_does_not_manufacture_would_write (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_at_parameter_limit_does_not_manufacture_would_write) ... ok\ntest_atomic_rollback_before_receipt (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_atomic_rollback_before_receipt) ... ok\ntest_block_only_validated_write_and_consume_once (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_block_only_validated_write_and_consume_once) ... ok\ntest_cloud_resume_and_bad_arm_refused_before_allocating_run (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_cloud_resume_and_bad_arm_refused_before_allocating_run) ... ok\ntest_temporary_intent_and_zero_feedback_unchanged (tests.test_g6_persistent_write_contrast.CommitPermissionTests.test_temporary_intent_and_zero_feedback_unchanged) ... ok\ntest_equal_window_weight_and_sign_not_gated_by_performance (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_equal_window_weight_and_sign_not_gated_by_performance) ... ok\ntest_exclusive_freeze_digest_drift_and_occupied_output (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_exclusive_freeze_digest_drift_and_occupied_output) ... ok\ntest_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_joint_keeps_two_pairs_and_refuses_credit_for_off_axis_gain) ... ok\ntest_missing_not_zero_wrong_owner_or_nonfinite_invalid (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_missing_not_zero_wrong_owner_or_nonfinite_invalid) ... ok\ntest_nonactivation_wrong_direction_and_off_axis_remain_observed (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_nonactivation_wrong_direction_and_off_axis_remain_observed) ... ok\ntest_read_only_known_fixture_not_used_for_selection (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_read_only_known_fixture_not_used_for_selection) ... ok\ntest_selection_only_rejects_collision_and_keeps_pair_symmetric (tests.test_g6_commit_permission_plan.FrozenPlanTests.test_selection_only_rejects_collision_and_keeps_pair_symmetric) ... ok\n\n----------------------------------------------------------------------\nRan 24 tests in 0.104s\n\nOK\n"
+    },
+    {
+      "cmd": "python3 -B docs/plans/20261205_g6_write_context_design_v1/test_design.py -v",
+      "exit_code": 0,
+      "output": "test_allocation_arms_and_context_cannot_be_duplicated (__main__.DesignTests) ... ok\ntest_complete_design (__main__.DesignTests) ... ok\ntest_counterexample_not_hidden_by_missing_or_average (__main__.DesignTests) ... ok\ntest_modulation_sign_and_fixture_only (__main__.DesignTests) ... ok\ntest_no_moving_condition_window_or_budget (__main__.DesignTests) ... ok\ntest_no_write_divergence_or_nonfinite_is_not_a_result (__main__.DesignTests) ... ok\ntest_unknown_context_never_fills_in_from_other_goal (__main__.DesignTests) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.004s\n\nOK\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v2/verify.py record",
+      "exit_code": 0,
+      "output": "NONREGISTERED_ENGINEERING_PASS 8 engineering runs; 0 mismatched adaptation requests\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v2/verify.py check",
+      "exit_code": 0,
+      "output": "NONREGISTERED_ENGINEERING_PASS 8 engineering runs; 0 mismatched adaptation requests\n"
+    },
+    {
+      "cmd": "env PYTHONPATH=src:. PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python3.12 -B docs/verification/20261205_g6_write_context_fixture_v1/verify.py gate",
+      "exit_code": 2,
+      "output": "STOP_CONTEXT_ISOLATION 600 matched frames; {'counts': [314, 314], 'first_difference_zero_based': 16, 'changed_aligned': 7, 'unequal_length': False, 'by_left_context': {'preference': 7}, 'sequence_sha256': ['257055d3b3f7807f74839a230a2bf9692966ad3646646a74c073aa1c016ff4a9', 'e98edec1a25e253dce2edddcdcf7ec74e0b129b118fb131843d02c683a532e67'], 'status': 'STOP_INPUT_MISMATCH'}\n"
+    }
+  ],
+  "old_gate_expected_exit": 2
+}

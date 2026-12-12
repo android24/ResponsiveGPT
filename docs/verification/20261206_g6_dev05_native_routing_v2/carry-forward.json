@@ -1,0 +1,19 @@
+{
+  "added": "src/responsivegpt/application/g6_native_routing.py",
+  "changed": [
+    "src/responsivegpt/application/g6_cloud_contract.py",
+    "src/responsivegpt/application/g6_cloud_runtime.py",
+    "src/responsivegpt/interface/g6_cloud_development.py"
+  ],
+  "cumulative_contexts": 163,
+  "cumulative_targets": 57,
+  "current_source": "8fd292ccf922bf981022afa5634afe1f6d52f50f6c4e4a461f3621c1428d4ddc",
+  "fresh_research_runs": 0,
+  "historical_fixture": {
+    "members": 1438,
+    "sha256": "e00410576caf870e04299887f11e60a9a3433a911a5b33f0ab74984c5c8139aa"
+  },
+  "original_plan_stale": true,
+  "prior_source": "140cb47f0c363de884998937469e05fdf232f6a9c4e94d2beb7e376f3e1ddd9b",
+  "unchanged_windows": 30
+}

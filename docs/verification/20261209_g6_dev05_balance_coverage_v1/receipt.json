@@ -1,0 +1,29 @@
+{
+  "assessed_at": "2026-12-09T00:24:45+08:00",
+  "criterion": "DEV-05",
+  "scope": "Existing two-unit five-arm development pilot, option A",
+  "unsigned_plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+  "source": {
+    "kind": "Operator-provided account console screenshot, available balance field visually read",
+    "basename": "20261209-002331.jpeg",
+    "sha256": "c133544dc1ba7b0d767b0b8f93b99105808f792093c50d7e2d163d3902e8294e",
+    "image_archived": false
+  },
+  "operator_attestation": "本批资金已覆盖",
+  "amounts": {
+    "displayed_usd": "188.8955",
+    "cap_usd": "185.53",
+    "surplus_usd": "3.3655",
+    "snapshot_covers_cap": true
+  },
+  "voucher_counted": false,
+  "calculation_command": "python3 -B -c 'from pathlib import Path;import hashlib,json;from decimal import Decimal as D;b=Path(\"docs/plans/20261028_execution/evidence/DEV-05.json\");ref=json.loads(b.read_bytes())[\"funding_preference_v1\"];p=Path(ref[\"path\"]).read_bytes();assert hashlib.sha256(p).hexdigest()==ref[\"sha256\"];v=json.loads(p);assert v[\"selected_option\"]==\"A\";cap=D(v[\"preferred_caps_usd\"][\"entire_pilot\"]);shown=D(\"188.8955\");assert cap==D(\"185.53\") and shown>=cap;print(json.dumps({\"displayed_usd\":str(shown),\"cap_usd\":str(cap),\"surplus_usd\":str(shown-cap),\"snapshot_covers_cap\":shown>=cap}))'",
+  "result": "PASS_OWNER_ATTESTED_SNAPSHOT_COVERS_BATCH_CAP",
+  "evidence_limit": "Point-in-time team balance and operator statement, not provider verification of reserved funds, tariff, live balance or account-enforced limits.",
+  "new_signed_grant": false,
+  "new_machine_window": null,
+  "new_cloud_requests": 0,
+  "research_slots_started": 0,
+  "dispatchable": false,
+  "dev05": "HOLD"
+}

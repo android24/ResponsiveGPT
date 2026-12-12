@@ -1,0 +1,20 @@
+test_sealed_trace_acceptance_and_tamper (tests.test_g6_presend_pair.EvidenceTests.test_sealed_trace_acceptance_and_tamper) ... ok
+test_both_roles_use_real_adapter_without_sending (tests.test_g6_presend_pair.FreshPairTests.test_both_roles_use_real_adapter_without_sending) ... ok
+test_frozen_schedule_and_fresh_denominator (tests.test_g6_presend_pair.FreshPairTests.test_frozen_schedule_and_fresh_denominator) ... ok
+test_no_inherited_receipt_or_preflight (tests.test_g6_presend_pair.FreshPairTests.test_no_inherited_receipt_or_preflight) ... ok
+test_overlap_or_new_disclosed_plan_cannot_silently_redraw (tests.test_g6_presend_pair.FreshPairTests.test_overlap_or_new_disclosed_plan_cannot_silently_redraw) ... ok
+test_previous_exposure_is_excluded_and_arms_match_templates (tests.test_g6_presend_pair.FreshPairTests.test_previous_exposure_is_excluded_and_arms_match_templates) ... ok
+test_both_roles_use_real_adapter_without_sending (tests.test_g6_presend_pair.PairTests.test_both_roles_use_real_adapter_without_sending) ... ok
+test_frozen_schedule_and_fresh_denominator (tests.test_g6_presend_pair.PairTests.test_frozen_schedule_and_fresh_denominator) ... ok
+test_no_inherited_receipt_or_preflight (tests.test_g6_presend_pair.PairTests.test_no_inherited_receipt_or_preflight) ... ok
+test_external_power_and_declared_reserve_are_both_required (tests.test_g6_power_continuation.PowerProtectionTests.test_external_power_and_declared_reserve_are_both_required) ... ok
+test_insufficient_reserve_precedes_guard_launch_and_network_preflight (tests.test_g6_power_continuation.PowerProtectionTests.test_insufficient_reserve_precedes_guard_launch_and_network_preflight) ... ok
+test_power_loss_is_detected_even_when_assertion_owner_remains_alive (tests.test_g6_power_continuation.PowerProtectionTests.test_power_loss_is_detected_even_when_assertion_owner_remains_alive) ... ok
+test_unknown_inventory_or_power_query_failure_stops_closed (tests.test_g6_power_continuation.PowerProtectionTests.test_unknown_inventory_or_power_query_failure_stops_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 2.427s
+
+OK
+{"status": "VALID_TECHNICAL_DRAFT_NO_INFERENCE", "plan_sha256": "983dec5048674ce6c3f074232e982f0619314defe878e8f80b8d451164b3a893", "slots": 2, "budgets": {"max_attempts": 1200, "max_execution_processes": 2, "max_parallel_slots": 1, "max_tokens": 4000000, "max_wall_time_s": 3600}, "admission": {"conditional_upper_usd": "37.11", "formal_N": null, "max_dispatch_usd": "40.00", "max_dispatch_usd_per_arm": "20.00", "protocol_sha256": "9c5975e207280eb557b26bc581af5f73cb9bbfe4da99432b4f81b5fa01736ac7", "rate_card_sha256": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83", "settlement_hard_limit": false}, "model_calls": 0}
+{"status": "VALID_TECHNICAL_DRAFT_NO_INFERENCE", "plan_sha256": "a5541c3c766cd69361914c8f234b4195b430956a2fb8fb8624ae14e80fabc396", "slots": 2, "budgets": {"max_attempts": 1200, "max_execution_processes": 2, "max_parallel_slots": 1, "max_tokens": 4000000, "max_wall_time_s": 3600}, "admission": {"conditional_upper_usd": "37.11", "formal_N": null, "max_dispatch_usd": "40.00", "max_dispatch_usd_per_arm": "20.00", "protocol_sha256": "00847e665f4800a81bd7d21efd64581c2cc4af2739cb6e4b77e9ba3b85a3a3a5", "rate_card_sha256": "53dbcfc9bb3f6de60d7d89df00339920b47dfacfc8fa5534e5cac37d10875c83", "settlement_hard_limit": false}, "model_calls": 0}

@@ -1,0 +1,524 @@
+{
+  "dispatchable": false,
+  "formal_N": null,
+  "model_calls": 0,
+  "new_qualified_pairs": 0,
+  "positions": [
+    {
+      "arm": "fixed_profile",
+      "binding_sha256": "2fed69214d9e6fd84621541ba8ca5939f0b4d8290a5bef6b69e5fdd715b60431",
+      "effective_method": "fixed_profile",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls.install_control"
+      ],
+      "mode": "direct",
+      "policy": "record_p1_no_persistent_write",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-01",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "full_history_direct",
+      "binding_sha256": "d7e606b68894f64bb9bf54084da8a96df6484b4747e5ac35c0938cd95dde6468",
+      "effective_method": "full_history_direct",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls.install_control"
+      ],
+      "mode": "direct",
+      "policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-01",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "transparent_update",
+      "binding_sha256": "75e28b0167427f72d99123efddb195a37a22cbc0c1a23112711b0b2d3b41d38c",
+      "effective_method": "transparent_update",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls_v2.MatchedDevelopmentRunnerV2._postwork"
+      ],
+      "mode": "direct",
+      "policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-01",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "binding_sha256": "e591141d41cad98826b3756b388e225f87a1fd71b27887f49d104c371cb6fa72",
+      "effective_method": "respond_pattern_plus_transparent",
+      "hooks": [
+        "responsivegpt.application.pattern_preference_baseline.install_pattern_policy",
+        "responsivegpt.application.g6_matched_controls_v2.MatchedDevelopmentRunnerV2._postwork"
+      ],
+      "mode": "direct",
+      "policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-01",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "full",
+      "binding_sha256": "b4d7f32315d0118aeba9fc25ecf8c997d3c062faed0b1c4de8a43d4fe8a77cf6",
+      "effective_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "hooks": [
+        "responsivegpt.application.g6_window_candidate.install"
+      ],
+      "mode": "structured",
+      "policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "public_input_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "risk_conditioned",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-01",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "fixed_profile",
+      "binding_sha256": "f5709a2dcf0bc8484eb11c922b526e120a473bb2a8fb11858cbb85c5ef005793",
+      "effective_method": "fixed_profile",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls.install_control"
+      ],
+      "mode": "direct",
+      "policy": "record_p1_no_persistent_write",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-02",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "full_history_direct",
+      "binding_sha256": "1a9ac8f061cd6eedb4d13b4e0a75d152723874f7acb2bb0a0005b9e96e35b4c7",
+      "effective_method": "full_history_direct",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls.install_control"
+      ],
+      "mode": "direct",
+      "policy": "complete_owned_history_fast_and_slow_with_transparent_writer",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-02",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "transparent_update",
+      "binding_sha256": "ce61516230c69d1056057eb414214680297d14b9810dbadab61dcc8655ca3655",
+      "effective_method": "transparent_update",
+      "hooks": [
+        "responsivegpt.application.g6_matched_controls_v2.MatchedDevelopmentRunnerV2._postwork"
+      ],
+      "mode": "direct",
+      "policy": "deterministic_preference_approval_at_shared_collection_clock",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-02",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "binding_sha256": "cdbd0cacd683d3f66c3d4aec549855daf79942a80999f17fb07cd8b4deef4a71",
+      "effective_method": "respond_pattern_plus_transparent",
+      "hooks": [
+        "responsivegpt.application.pattern_preference_baseline.install_pattern_policy",
+        "responsivegpt.application.g6_matched_controls_v2.MatchedDevelopmentRunnerV2._postwork"
+      ],
+      "mode": "direct",
+      "policy": "owned_low_risk_pattern_correction_plus_transparent_writer",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "transparent",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-02",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    },
+    {
+      "arm": "full",
+      "binding_sha256": "02b62aabc2b0bf5e0ce1f36b30abf319431b3b2a0675ffa605993aa713dd77e6",
+      "effective_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "hooks": [
+        "responsivegpt.application.g6_window_candidate.install"
+      ],
+      "mode": "structured",
+      "policy": "source_time_window_writer_on_risk_conditioned_proposal",
+      "public_input_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "role_ports": [
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "fast"
+        },
+        {
+          "adapter_sha256": "f465877e912443775e4d413105381ed6b62c30a38efbe8fc596a5ee0d336433b",
+          "chat_model": "gpt-5.2",
+          "constructor": "scripts.g6_presend_transport.PreSendCandidateModel",
+          "fallback_model": null,
+          "max_completion_tokens": 2048,
+          "max_retries": 0,
+          "model_reference_sha256": "c97dfe93a4c00d370f0a47c63740b10ea66fb5f1fd69e5ed4bb01da07293d546",
+          "policy_sha256": "e2549ed7fa3834d48b03e91d8a035bddcc83f73a55a66d0902d6128e89e16adb",
+          "role": "slow"
+        }
+      ],
+      "rule": "risk_conditioned",
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "score_schema": "g6_qualified_frozen_development_report_v2",
+      "scorer": "scripts.report_g6_frozen_preference.slot_report",
+      "study_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+      "unit": "dev05-offline-20261206-02",
+      "windows": [
+        [
+          3,
+          12
+        ],
+        [
+          42,
+          57
+        ]
+      ]
+    }
+  ],
+  "research_slots_executed": 0,
+  "schema": "g6_dev05_constructor_fixture_v1",
+  "scientific_support": "NOT_EVALUATED",
+  "status": "OFFLINE_CONSTRUCTORS_ONLY"
+}

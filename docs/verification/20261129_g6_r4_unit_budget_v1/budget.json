@@ -1,0 +1,796 @@
+{
+  "status": "OFFLINE_RESOURCE_REVIEW_ONLY",
+  "inputs_sha256": {
+    "docs/verification/20261127_g6_r4_cloud_entry_v1/manifest.json": "a64b3de41123aed38120a208462c8a4ad69621a60d68bc32f9e833ec065d9bb9",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/manifest.json": "f81f32779ebf770b40e893c5593f3dae330d29622ba51cdb8ff91fe94c6fe410",
+    "docs/verification/20261127_g6_r4_cloud_entry_v1/draft-members.json": "02937bb6bbe818f6359a07c9c3a866c5fcc15b3253507db3ce0e3917cb2f8ffa",
+    "docs/plans/20261127_g6_r4_cloud_development_v2/development-plan.json": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+    "docs/verification/20261127_g6_r4_cloud_entry_v1/verification-final.json": "0a006cc2553da33c3909a51e4cdd8948e785bb2e0f8e8910fbc783892cf73c78",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/live-content-review.json": "26d6ff270d3858cf55c04033d570c993f5cabc49fda3000c9140237676f016ad",
+    "docs/verification/20261128_g6_r4_cloud_live_v2/candidate-review.json": "ceed453cc49a6b9576e4d513b1a7ad98877acecac5f32e4f56e8ae54aca8e17c",
+    "docs/verification/20261125_g6_decision_v1/analysis.json": "eaae8178f451c1d2a8117b7b7be7f23756f734e321cfac4d2b2c8428baf617cf",
+    "docs/verification/20261122_g6_cloud_live_v7/manifest.json": "d8c8e1eacfaf86a0b7bfe75abfa21b057af24620fe7c66ca3866b810170e4698",
+    "docs/verification/20261122_g6_cloud_live_v7/live-content-review.json": "4657e2b47314b4000325d1b3117d4686a9cd1e78f67e6f1d23bb31d011af0aec",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__fixed_profile/summary.json": "cf98c9e7feff25da50e9112065f42639a3d5ab984c1b4716a02dde3936aec20d",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full_history_direct/summary.json": "26b01e8f6cfc5fd967b7d7673228771632ef8adbc2db17a3e5c71f4644867cee",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__respond_pattern_plus_transparent/summary.json": "0595f706cf9adc920a52d9f13b1b5e6c47dac22df20aab8945bbc311d6eaf848",
+    "docs/verification/20261122_g6_cloud_live_v7/raw/runs/dev-cloud-v7-0001__full/summary.json": "0ba90b9f8516c6142e0885baebb1cbcc381c3ae126eb4fff4ba3562c0c96d1c2",
+    "docs/verification/20261123_g6_cloud_live_v8/manifest.json": "2d8bb90ae9c1f5e879803d5c1e98e19145ec27d7e1fad2d7c077f6db263baa3a",
+    "docs/verification/20261123_g6_cloud_live_v8/live-content-review.json": "ca9510e5fcf3e437668bbc1c705cfbc842ecda8c075776d17e73abc886b7b339",
+    "docs/verification/20261123_g6_cloud_live_v9/manifest.json": "94f01b2ed35b7e14c4c995c24ee7c84b01a95a3361b097e37a7b279a10d177cb",
+    "docs/verification/20261123_g6_cloud_live_v9/live-content-review.json": "1b7d57bb9fc929fb5103d1b61be7d43fbebe95dc12de6f211e40d10b3ca3d0a2",
+    "docs/verification/20261123_g6_cloud_live_v10/manifest.json": "d417b5ba2eac00c13fc1d304b09b0555fbf1c898f3950d5a07f1e655966da7a2",
+    "docs/verification/20261123_g6_cloud_live_v10/live-content-review.json": "270f9de41ef4cb007e44818377c7690d91af39fec2b02472d77e191dcdc80cdd",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__respond_pattern_plus_transparent__v10/summary.json": "d2e7288dbc54bb557ac94e7d5232701ca3ba0d81c159e9ba8992bb0c8ee97d03",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0002__full__v10/summary.json": "afb86ddba822fce64e929eb185bb1c5e1f95d8c61003c3ac2813f7a01e9dbe0d",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__transparent_update__v10/summary.json": "e6cc59f0d1a7b518b4b4fe06cf59fdad94e4d7dc511b2c7c1451c9c2aa86783b",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__respond_pattern_plus_transparent__v10/summary.json": "e1125f312ee4ca1cd1d975a68ae7ce3e978772a7e8d337facb5f805cedab6565",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0003__full__v10/summary.json": "76c802c632b4bc5d6aa8a1dc714337f4c7f9126ce80c3f3b421ad40875342565",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__fixed_profile__v10/summary.json": "44e24bd79852a0f5a7ba47b317963b6ca19cc4ceb434a797abbe9191ccf9e356",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0004__full_history_direct__v10/summary.json": "c10ae872a82b085ab686eda5075bd1aa777ee86409ddf3ae0d900f5ec853d647",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__fixed_profile__v10/summary.json": "37114c95f6cd16ae60faf4a1d92c1d3551a4c8a378859cf83141ef935f940f52",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full_history_direct__v10/summary.json": "f76c0e1268ec5dc6e52e72954a4a3cc54a924d2f394f5e75267e680e49c7271e",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__transparent_update__v10/summary.json": "881b17e530781d5cd959a4cb5086455c2ddd4668944a6c773195ed38040645a7",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__respond_pattern_plus_transparent__v10/summary.json": "5fdd8b1f7114be46e34b5a552f80a600002da98bc371735b97704a6395d9d793",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0005__full__v10/summary.json": "87a552f112432e98cd059f8940746cf268a20a680df7b48cd14a9cdd2a0815ee",
+    "docs/verification/20261123_g6_cloud_live_v10/raw/runs/dev-cloud-v7-0006__fixed_profile__v10/summary.json": "534db8680732900def0b6279e265ddf928e7d8ad79767bb318196ff83c644fb4",
+    "docs/verification/20261124_g6_cloud_live_v11/manifest.json": "66ea6c1700add4f19267903101d5c65544f04d08895b24a44a31ff10fc1ff5b3",
+    "docs/verification/20261124_g6_cloud_live_v11/live-content-review.json": "713a2267c4a0b16c073c5c65b2ac8a245b7b23cfc9ac8a28cc845a49adb5ada1",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0006__full__v11/summary.json": "ebaeaf6638d4231026623172ec2ebe0d33c0e262fd765546df62ce6489e6f63f",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__fixed_profile__v11/summary.json": "1453c8cbfd80f4229ff2aa3a65007c8bdde513c1dc7ed3ae9f9e5c6e43396632",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full_history_direct__v11/summary.json": "740ba109245ed40e20e9bc1a257eff62e9d74520ed4560389ed012bffa1767a3",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__respond_pattern_plus_transparent__v11/summary.json": "ab15d5aeeb24d16582be4e3c8aecc6f39b74b18d61fd26cccf656e3eed2ea5e5",
+    "docs/verification/20261124_g6_cloud_live_v11/raw/runs/dev-cloud-v7-0007__full__v11/summary.json": "a1b1f48811836aefec5f68e73b23fc75e2b0815b0680565790231d315eda2ab1"
+  },
+  "candidate_method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "plan_sha256": "066107ba27bf43b3371de0a3c61862dbb13e7d03a474ad8fd170610a34542877",
+  "reference_caps_by_arm": {
+    "fixed_profile": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "full_history_direct": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "transparent_update": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "respond_pattern_plus_transparent": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    },
+    "full": {
+      "attempts": 600,
+      "budget_tokens": 2000000,
+      "wall_s": 1800
+    }
+  },
+  "reference_caps_unit": {
+    "attempts": 3000,
+    "budget_tokens": 10000000,
+    "wall_s": 9000
+  },
+  "offline_fixture_attempts_by_arm": {
+    "fixed_profile": {
+      "total": 456,
+      "embedding_fixture": 186,
+      "chat_fixture": 270
+    },
+    "full_history_direct": {
+      "total": 464,
+      "embedding_fixture": 186,
+      "chat_fixture": 278
+    },
+    "transparent_update": {
+      "total": 456,
+      "embedding_fixture": 186,
+      "chat_fixture": 270
+    },
+    "respond_pattern_plus_transparent": {
+      "total": 456,
+      "embedding_fixture": 186,
+      "chat_fixture": 270
+    },
+    "full": {
+      "total": 464,
+      "embedding_fixture": 186,
+      "chat_fixture": 278
+    }
+  },
+  "r4_live": {
+    "cost": {
+      "attempts": 371,
+      "chat": 219,
+      "embeddings": 152,
+      "prompt": 799585,
+      "cached_prompt": 0,
+      "completion": 58689,
+      "known_tokens": 858274,
+      "local_reserve": 183156,
+      "other_reserve": 19629,
+      "budget_tokens": 1061059
+    },
+    "elapsed_s": 1023.883596041007,
+    "rows": [
+      {
+        "arm": "fixed_profile",
+        "status": "FAILED",
+        "frames": 725,
+        "observed_windows": 1
+      },
+      {
+        "arm": "full_history_direct",
+        "status": "NOT_STARTED_BATCH_STOP",
+        "frames": 0,
+        "observed_windows": 0
+      },
+      {
+        "arm": "transparent_update",
+        "status": "NOT_STARTED_BATCH_STOP",
+        "frames": 0,
+        "observed_windows": 0
+      },
+      {
+        "arm": "respond_pattern_plus_transparent",
+        "status": "NOT_STARTED_BATCH_STOP",
+        "frames": 0,
+        "observed_windows": 0
+      },
+      {
+        "arm": "full",
+        "status": "NOT_STARTED_BATCH_STOP",
+        "frames": 0,
+        "observed_windows": 0
+      }
+    ],
+    "unresolved": 1,
+    "observed_complete_pairs": 0,
+    "new_authorization": false
+  },
+  "historical_complete_slots": {
+    "dev-cloud-v7-0001__fixed_profile": {
+      "unit": "dev-cloud-v7-0001",
+      "arm": "fixed_profile",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 994512,
+      "cached_prompt": 0,
+      "completion": 72296,
+      "known_tokens": 1066808,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1291988,
+      "wall_s": 1294.5690199580022
+    },
+    "dev-cloud-v7-0001__full_history_direct": {
+      "unit": "dev-cloud-v7-0001",
+      "arm": "full_history_direct",
+      "attempts": 464,
+      "chat": 278,
+      "embeddings": 186,
+      "prompt": 1655601,
+      "cached_prompt": 0,
+      "completion": 76789,
+      "known_tokens": 1732390,
+      "local_reserve": 226920,
+      "other_reserve": 0,
+      "budget_tokens": 1959310,
+      "wall_s": 1400.5405233340025
+    },
+    "dev-cloud-v7-0001__respond_pattern_plus_transparent": {
+      "unit": "dev-cloud-v7-0001",
+      "arm": "respond_pattern_plus_transparent",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 871428,
+      "cached_prompt": 12672,
+      "completion": 72438,
+      "known_tokens": 943866,
+      "local_reserve": 226920,
+      "other_reserve": 0,
+      "budget_tokens": 1170786,
+      "wall_s": 1342.956307083994
+    },
+    "dev-cloud-v7-0001__full": {
+      "unit": "dev-cloud-v7-0001",
+      "arm": "full",
+      "attempts": 460,
+      "chat": 274,
+      "embeddings": 186,
+      "prompt": 978416,
+      "cached_prompt": 4608,
+      "completion": 74975,
+      "known_tokens": 1053391,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1278571,
+      "wall_s": 1755.7224952909964
+    },
+    "dev-cloud-v7-0002__respond_pattern_plus_transparent__v10": {
+      "unit": "dev-cloud-v7-0002",
+      "arm": "respond_pattern_plus_transparent",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 870517,
+      "cached_prompt": 14720,
+      "completion": 71524,
+      "known_tokens": 942041,
+      "local_reserve": 227640,
+      "other_reserve": 0,
+      "budget_tokens": 1169681,
+      "wall_s": 1392.2923428749928
+    },
+    "dev-cloud-v7-0002__full__v10": {
+      "unit": "dev-cloud-v7-0002",
+      "arm": "full",
+      "attempts": 458,
+      "chat": 272,
+      "embeddings": 186,
+      "prompt": 869525,
+      "cached_prompt": 4736,
+      "completion": 73046,
+      "known_tokens": 942571,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1167751,
+      "wall_s": 1459.4414201670006
+    },
+    "dev-cloud-v7-0003__transparent_update__v10": {
+      "unit": "dev-cloud-v7-0003",
+      "arm": "transparent_update",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 870403,
+      "cached_prompt": 1792,
+      "completion": 71308,
+      "known_tokens": 941711,
+      "local_reserve": 227640,
+      "other_reserve": 0,
+      "budget_tokens": 1169351,
+      "wall_s": 1509.4871097080031
+    },
+    "dev-cloud-v7-0003__respond_pattern_plus_transparent__v10": {
+      "unit": "dev-cloud-v7-0003",
+      "arm": "respond_pattern_plus_transparent",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 870195,
+      "cached_prompt": 5248,
+      "completion": 71126,
+      "known_tokens": 941321,
+      "local_reserve": 227640,
+      "other_reserve": 0,
+      "budget_tokens": 1168961,
+      "wall_s": 1519.961173417003
+    },
+    "dev-cloud-v7-0003__full__v10": {
+      "unit": "dev-cloud-v7-0003",
+      "arm": "full",
+      "attempts": 458,
+      "chat": 272,
+      "embeddings": 186,
+      "prompt": 868994,
+      "cached_prompt": 0,
+      "completion": 71608,
+      "known_tokens": 940602,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1165782,
+      "wall_s": 1539.3151062079996
+    },
+    "dev-cloud-v7-0004__fixed_profile__v10": {
+      "unit": "dev-cloud-v7-0004",
+      "arm": "fixed_profile",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 994213,
+      "cached_prompt": 0,
+      "completion": 72652,
+      "known_tokens": 1066865,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1292045,
+      "wall_s": 1603.9374044160068
+    },
+    "dev-cloud-v7-0004__full_history_direct__v10": {
+      "unit": "dev-cloud-v7-0004",
+      "arm": "full_history_direct",
+      "attempts": 464,
+      "chat": 278,
+      "embeddings": 186,
+      "prompt": 1652385,
+      "cached_prompt": 0,
+      "completion": 75958,
+      "known_tokens": 1728343,
+      "local_reserve": 225540,
+      "other_reserve": 0,
+      "budget_tokens": 1953883,
+      "wall_s": 1714.4969060829899
+    },
+    "dev-cloud-v7-0005__fixed_profile__v10": {
+      "unit": "dev-cloud-v7-0005",
+      "arm": "fixed_profile",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 993321,
+      "cached_prompt": 0,
+      "completion": 71622,
+      "known_tokens": 1064943,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1290123,
+      "wall_s": 1577.8302983330068
+    },
+    "dev-cloud-v7-0005__full_history_direct__v10": {
+      "unit": "dev-cloud-v7-0005",
+      "arm": "full_history_direct",
+      "attempts": 464,
+      "chat": 278,
+      "embeddings": 186,
+      "prompt": 1655169,
+      "cached_prompt": 0,
+      "completion": 75528,
+      "known_tokens": 1730697,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1955877,
+      "wall_s": 1610.9582484580023
+    },
+    "dev-cloud-v7-0005__transparent_update__v10": {
+      "unit": "dev-cloud-v7-0005",
+      "arm": "transparent_update",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 871708,
+      "cached_prompt": 0,
+      "completion": 72138,
+      "known_tokens": 943846,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1169026,
+      "wall_s": 1477.1649848750094
+    },
+    "dev-cloud-v7-0005__respond_pattern_plus_transparent__v10": {
+      "unit": "dev-cloud-v7-0005",
+      "arm": "respond_pattern_plus_transparent",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 871251,
+      "cached_prompt": 8448,
+      "completion": 71679,
+      "known_tokens": 942930,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1168110,
+      "wall_s": 1464.7265622080013
+    },
+    "dev-cloud-v7-0005__full__v10": {
+      "unit": "dev-cloud-v7-0005",
+      "arm": "full",
+      "attempts": 462,
+      "chat": 276,
+      "embeddings": 186,
+      "prompt": 988133,
+      "cached_prompt": 0,
+      "completion": 75548,
+      "known_tokens": 1063681,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1288861,
+      "wall_s": 1502.856238999986
+    },
+    "dev-cloud-v7-0006__fixed_profile__v10": {
+      "unit": "dev-cloud-v7-0006",
+      "arm": "fixed_profile",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 999342,
+      "cached_prompt": 0,
+      "completion": 72823,
+      "known_tokens": 1072165,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1297345,
+      "wall_s": 1482.4235322500172
+    },
+    "dev-cloud-v7-0006__full__v11": {
+      "unit": "dev-cloud-v7-0006",
+      "arm": "full",
+      "attempts": 463,
+      "chat": 277,
+      "embeddings": 186,
+      "prompt": 1017292,
+      "cached_prompt": 1664,
+      "completion": 77953,
+      "known_tokens": 1095245,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1320425,
+      "wall_s": 1675.9491464169987
+    },
+    "dev-cloud-v7-0007__fixed_profile__v11": {
+      "unit": "dev-cloud-v7-0007",
+      "arm": "fixed_profile",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 974275,
+      "cached_prompt": 0,
+      "completion": 72100,
+      "known_tokens": 1046375,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1271555,
+      "wall_s": 1605.4742994590197
+    },
+    "dev-cloud-v7-0007__full_history_direct__v11": {
+      "unit": "dev-cloud-v7-0007",
+      "arm": "full_history_direct",
+      "attempts": 462,
+      "chat": 276,
+      "embeddings": 186,
+      "prompt": 1638355,
+      "cached_prompt": 0,
+      "completion": 74850,
+      "known_tokens": 1713205,
+      "local_reserve": 227460,
+      "other_reserve": 0,
+      "budget_tokens": 1940665,
+      "wall_s": 1600.155186374992
+    },
+    "dev-cloud-v7-0007__respond_pattern_plus_transparent__v11": {
+      "unit": "dev-cloud-v7-0007",
+      "arm": "respond_pattern_plus_transparent",
+      "attempts": 456,
+      "chat": 270,
+      "embeddings": 186,
+      "prompt": 866264,
+      "cached_prompt": 5248,
+      "completion": 71331,
+      "known_tokens": 937595,
+      "local_reserve": 227460,
+      "other_reserve": 0,
+      "budget_tokens": 1165055,
+      "wall_s": 1420.9597404169908
+    },
+    "dev-cloud-v7-0007__full__v11": {
+      "unit": "dev-cloud-v7-0007",
+      "arm": "full",
+      "attempts": 457,
+      "chat": 271,
+      "embeddings": 186,
+      "prompt": 848247,
+      "cached_prompt": 0,
+      "completion": 71981,
+      "known_tokens": 920228,
+      "local_reserve": 225180,
+      "other_reserve": 0,
+      "budget_tokens": 1145408,
+      "wall_s": 1439.543140541995
+    }
+  },
+  "historical_arm_reference": {
+    "fixed_profile": {
+      "n": 5,
+      "ranges": {
+        "attempts": [
+          456,
+          456
+        ],
+        "chat": [
+          270,
+          270
+        ],
+        "embeddings": [
+          186,
+          186
+        ],
+        "known_tokens": [
+          1046375,
+          1072165
+        ],
+        "budget_tokens": [
+          1271555,
+          1297345
+        ],
+        "wall_s": [
+          1294.5690199580022,
+          1605.4742994590197
+        ]
+      },
+      "min_headroom": {
+        "attempts": 144,
+        "budget_tokens": 702655,
+        "wall_s": 194.52570054098032
+      }
+    },
+    "full_history_direct": {
+      "n": 4,
+      "ranges": {
+        "attempts": [
+          462,
+          464
+        ],
+        "chat": [
+          276,
+          278
+        ],
+        "embeddings": [
+          186,
+          186
+        ],
+        "known_tokens": [
+          1713205,
+          1732390
+        ],
+        "budget_tokens": [
+          1940665,
+          1959310
+        ],
+        "wall_s": [
+          1400.5405233340025,
+          1714.4969060829899
+        ]
+      },
+      "min_headroom": {
+        "attempts": 136,
+        "budget_tokens": 40690,
+        "wall_s": 85.50309391701012
+      }
+    },
+    "transparent_update": {
+      "n": 2,
+      "ranges": {
+        "attempts": [
+          456,
+          456
+        ],
+        "chat": [
+          270,
+          270
+        ],
+        "embeddings": [
+          186,
+          186
+        ],
+        "known_tokens": [
+          941711,
+          943846
+        ],
+        "budget_tokens": [
+          1169026,
+          1169351
+        ],
+        "wall_s": [
+          1477.1649848750094,
+          1509.4871097080031
+        ]
+      },
+      "min_headroom": {
+        "attempts": 144,
+        "budget_tokens": 830649,
+        "wall_s": 290.5128902919969
+      }
+    },
+    "respond_pattern_plus_transparent": {
+      "n": 5,
+      "ranges": {
+        "attempts": [
+          456,
+          456
+        ],
+        "chat": [
+          270,
+          270
+        ],
+        "embeddings": [
+          186,
+          186
+        ],
+        "known_tokens": [
+          937595,
+          943866
+        ],
+        "budget_tokens": [
+          1165055,
+          1170786
+        ],
+        "wall_s": [
+          1342.956307083994,
+          1519.961173417003
+        ]
+      },
+      "min_headroom": {
+        "attempts": 144,
+        "budget_tokens": 829214,
+        "wall_s": 280.038826582997
+      }
+    },
+    "full": {
+      "n": 6,
+      "ranges": {
+        "attempts": [
+          457,
+          463
+        ],
+        "chat": [
+          271,
+          277
+        ],
+        "embeddings": [
+          186,
+          186
+        ],
+        "known_tokens": [
+          920228,
+          1095245
+        ],
+        "budget_tokens": [
+          1145408,
+          1320425
+        ],
+        "wall_s": [
+          1439.543140541995,
+          1755.7224952909964
+        ]
+      },
+      "min_headroom": {
+        "attempts": 137,
+        "budget_tokens": 679575,
+        "wall_s": 44.27750470900355
+      }
+    }
+  },
+  "historical_complete_units": {
+    "dev-cloud-v7-0005": {
+      "attempts": 2294,
+      "chat": 1364,
+      "embeddings": 930,
+      "known_tokens": 5746097,
+      "budget_tokens": 6871997,
+      "wall_s": 7633.536332874006
+    }
+  },
+  "no_joint_observation_composite_high": {
+    "attempts": 2295,
+    "chat": 1365,
+    "embeddings": 930,
+    "known_tokens": 5787512,
+    "budget_tokens": 6917217,
+    "wall_s": 8105.141983958012
+  },
+  "stop_before_success": [
+    {
+      "stopped_in": "fixed_profile",
+      "prior_slots_completed": 0,
+      "previous_windows_if_scoreable": 0,
+      "later_slots_unstarted": 4,
+      "declared_slots": 5,
+      "usable_full_pairs": 0,
+      "cumulative_cap_through_stop": {
+        "attempts": 600,
+        "budget_tokens": 2000000,
+        "wall_s": 1800
+      }
+    },
+    {
+      "stopped_in": "full_history_direct",
+      "prior_slots_completed": 1,
+      "previous_windows_if_scoreable": 2,
+      "later_slots_unstarted": 3,
+      "declared_slots": 5,
+      "usable_full_pairs": 0,
+      "cumulative_cap_through_stop": {
+        "attempts": 1200,
+        "budget_tokens": 4000000,
+        "wall_s": 3600
+      }
+    },
+    {
+      "stopped_in": "transparent_update",
+      "prior_slots_completed": 2,
+      "previous_windows_if_scoreable": 4,
+      "later_slots_unstarted": 2,
+      "declared_slots": 5,
+      "usable_full_pairs": 0,
+      "cumulative_cap_through_stop": {
+        "attempts": 1800,
+        "budget_tokens": 6000000,
+        "wall_s": 5400
+      }
+    },
+    {
+      "stopped_in": "respond_pattern_plus_transparent",
+      "prior_slots_completed": 3,
+      "previous_windows_if_scoreable": 6,
+      "later_slots_unstarted": 1,
+      "declared_slots": 5,
+      "usable_full_pairs": 0,
+      "cumulative_cap_through_stop": {
+        "attempts": 2400,
+        "budget_tokens": 8000000,
+        "wall_s": 7200
+      }
+    },
+    {
+      "stopped_in": "full",
+      "prior_slots_completed": 4,
+      "previous_windows_if_scoreable": 8,
+      "later_slots_unstarted": 0,
+      "declared_slots": 5,
+      "usable_full_pairs": 0,
+      "cumulative_cap_through_stop": {
+        "attempts": 3000,
+        "budget_tokens": 10000000,
+        "wall_s": 9000
+      }
+    }
+  ],
+  "clock_only": [
+    {
+      "frames": 600,
+      "windows_physically_covered": 0,
+      "full_trajectory": false
+    },
+    {
+      "frames": 658,
+      "windows_physically_covered": 0,
+      "full_trajectory": false
+    },
+    {
+      "frames": 659,
+      "windows_physically_covered": 1,
+      "full_trajectory": false
+    },
+    {
+      "frames": 725,
+      "windows_physically_covered": 1,
+      "full_trajectory": false
+    },
+    {
+      "frames": 883,
+      "windows_physically_covered": 1,
+      "full_trajectory": false
+    },
+    {
+      "frames": 884,
+      "windows_physically_covered": 2,
+      "full_trajectory": false
+    },
+    {
+      "frames": 899,
+      "windows_physically_covered": 2,
+      "full_trajectory": false
+    },
+    {
+      "frames": 900,
+      "windows_physically_covered": 2,
+      "full_trajectory": true
+    }
+  ],
+  "outcome": {
+    "complete_r4_cloud_units": 0,
+    "formal_N": null,
+    "retry": false,
+    "launch": false,
+    "money_cost": null,
+    "completion_probability": null,
+    "new_calls": 0
+  }
+}

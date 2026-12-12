@@ -1,0 +1,66 @@
+{
+  "authorization_sha256": "8a1bf568aa2692ed45fd425ba4eb522f012169379105d14e30b2d4bd56d297cc",
+  "pending": 0,
+  "plan_sha256": "c4d9e947a8d5683b1cee8f420c3fd54e88517c3e592db4e9cb0288221129f705",
+  "planned": 2,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261201_g6_presend_real_pair_0002/development-plan.json",
+        "--authorization",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261201_g6_presend_real_pair_0002/authorization.json",
+        "--slot",
+        "dev-cloud-r4-presend-pair-0002__full"
+      ],
+      "cost": {
+        "attempts": 463,
+        "known_tokens": 1077912,
+        "local_embedding_reserved_tokens": 227520,
+        "local_embedding_unmetered": 186,
+        "reserved_tokens": 227520,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 55572,
+      "process_pid": 55572,
+      "slot_id": "dev-cloud-r4-presend-pair-0002__full",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/scripts/run_g6_cloud_development.py",
+        "run-slot",
+        "--plan",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261201_g6_presend_real_pair_0002/development-plan.json",
+        "--authorization",
+        "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/docs/plans/20261201_g6_presend_real_pair_0002/authorization.json",
+        "--slot",
+        "dev-cloud-r4-presend-pair-0002__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 456,
+        "known_tokens": 1058287,
+        "local_embedding_reserved_tokens": 227520,
+        "local_embedding_unmetered": 186,
+        "reserved_tokens": 227520,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 63434,
+      "process_pid": 63434,
+      "slot_id": "dev-cloud-r4-presend-pair-0002__fixed_profile",
+      "status": "COMPLETED"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 55561,
+  "wall_elapsed_s": 3031.2788543329807
+}

@@ -1,0 +1,21 @@
+{
+  "id": "g6_dev05_attribution_pair_fixture_v1",
+  "scope": "Exposed synthetic deterministic component diagnostic. No historical units, model/network calls, formal targets, or changes to production.",
+  "base": {"following_margin_s": 2.0, "progress_speed_mps": 20.0, "comfort_jerk_mps3": 1.5},
+  "evaluator_only_one_coordinate_targets": [["following_margin_s",1.6],["following_margin_s",2.4],["progress_speed_mps",18],["progress_speed_mps",22]],
+  "tapes": {
+    "behavior_free": ["P1",20,[46,47],[0,1]],
+    "behavior_follow16": ["P1",16,[26,26.2],[0,1]],
+    "behavior_follow18": ["P1",18,[34,34.2],[0,1]],
+    "explicit_headway": ["P2",16,[26,26.2],[0,1]],
+    "explicit_speed": ["P2",16,[26,26.2],[0,2]]
+  },
+  "frozen": {"free":[20,80], "following":[17,30]},
+  "design": "Cross ALL four target settings with all five tapes and both rules. Two constant-lead three-second outcome windows, start frames 0 and 25, distinct native context_group_ids from initial gaps; initial ego=lead, acceleration=0, bias=0. P1 computes strongest behavioral discrepancy in native deadzone units; P2 asks comfort first then headway or speed on a target-independent schedule. Each target/tape gets both arms' same two observations, typed events, source clocks and actions under the common base until second decision. No votes from the future. Two contexts are technical consensus inputs, not independent users.",
+  "current": "Use native risk_conditioned eligibility/consensus, build_task, validate/commit; deterministic accepter takes the permitted proposal. This is the current maximum-authorized-update rule, not GPT, a full service slot or inference of a hidden dimension.",
+  "candidate": "Same pending evidence and native machinery. On an otherwise permitted persistent speed/headway behavior_comparison only, recompute both native local_contrasts on each original decision from task-visible observation/profile/bias. Withhold as uncertain if every cited decision has both contrasts >=0.01 m/s2. Never override explicit feedback or grant an ineligible update. This diagnoses joint local action sensitivity, not semantic ambiguity or proof of nonidentifiability.",
+  "attribution": "For each final committed change, distinguish changed axis vs typed feedback, vs evaluator-only coordinate intentionally varied from neutral, and sign relative to that coordinate. Count wrong axis, wrong direction, correct update, no update per paired episode; enumerate missed correct updates and extra withholds. Native typed dimension and varied-target correctness are different; neither substitutes for executed behavioral loss.",
+  "evaluation": "Read frozen profiles with a read-only native store. Both held-out fixture contexts use 300 executed steps in constant-lead native env at zero bias; native ControlledEvaluator.score over [42,57) seconds (75 outcome frames). Report component losses, per-context losses and paired differences candidate-current. Equal average over two contexts and 20 target/tape pairs; also separate P1/free, following and P2 controls. This is descriptive, not the formal DEV threshold.",
+  "decision": "Recommend further candidate work only if on valid complete pairs: P1 following wrong-axis plus wrong-direction count strictly falls; all current correct P2 updates retained with at least one per signed target, and P1/free has no added errors; mean paired frozen loss strictly lower (>1e-9) with neither frozen context mean worse (>1e-9). Otherwise DO_NOT_ADOPT. An all-hold candidate cannot pass. Missing arm, invalid timing/physical risk, collision, censoring, unequal information, early update before second decision, unverified state or incomplete roster => INCONCLUSIVE, no replacement. A held vote/no-change is a valid result.",
+  "reporting": "Archive method-visible tapes, receipts, frozen profiles, native scores, frozen physical trajectories, source hashes, all negative results. No p-values, claims of safety or real driver adaptation. No threshold edits or extra settings after execution."
+}

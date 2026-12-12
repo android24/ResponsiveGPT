@@ -1,0 +1,85 @@
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+W20261129 18:05:54.421115 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l1dcachesize'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421307 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l2cachesize'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421375 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.l3cachesize'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421434 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.sse4_2'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421490 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx1_0'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421546 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx2_0'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421608 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi1'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421670 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.bmi2'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421725 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512f'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421777 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512cd'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421826 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512dq'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421875 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512bw'. Detail: [errno 1] Operation not permitted
+W20261129 18:05:54.421926 93478464 cpu_info.cc:239] IOError: sysctlbyname failed for 'hw.optional.avx512vl'. Detail: [errno 1] Operation not permitted
+Matplotlib created a temporary cache directory at /var/folders/fh/0r80x4w571gddzfr3n4dcwk40000gn/T/matplotlib-s82z849j because the default path (/Users/gongfujun/.matplotlib) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+test_ambiguous_or_later_errors_never_replay (tests.test_g6_presend_transport.SDKBoundaryTests.test_ambiguous_or_later_errors_never_replay) ... ok
+test_dns_failure_and_missing_budget_never_dial (tests.test_g6_presend_transport.SDKBoundaryTests.test_dns_failure_and_missing_budget_never_dial) ... ok
+test_first_dial_succeeds_without_recovery (tests.test_g6_presend_transport.SDKBoundaryTests.test_first_dial_succeeds_without_recovery) ... ok
+test_late_dns_cannot_open_sockets_or_spawn_unbounded_workers (tests.test_g6_presend_transport.SDKBoundaryTests.test_late_dns_cannot_open_sockets_or_spawn_unbounded_workers) ... ok
+test_response_loss_on_reused_connection_is_not_a_dial_failure (tests.test_g6_presend_transport.SDKBoundaryTests.test_response_loss_on_reused_connection_is_not_a_dial_failure) ... ok
+test_second_acquisition_or_unowned_dial_rejected (tests.test_g6_presend_transport.SDKBoundaryTests.test_second_acquisition_or_unowned_dial_rejected) ... ok
+test_second_timeout_no_post_no_resume (tests.test_g6_presend_transport.SDKBoundaryTests.test_second_timeout_no_post_no_resume) ... ok
+test_slot_end_budget_guard_or_log_failure_prevents_second_dial (tests.test_g6_presend_transport.SDKBoundaryTests.test_slot_end_budget_guard_or_log_failure_prevents_second_dial) ... ok
+test_timeout_outside_connect_is_not_eligible (tests.test_g6_presend_transport.SDKBoundaryTests.test_timeout_outside_connect_is_not_eligible) ... ok
+test_timeout_recovers_one_post_one_reservation (tests.test_g6_presend_transport.SDKBoundaryTests.test_timeout_recovers_one_post_one_reservation) ... ok
+test_native_resolver_error_is_scoped_to_selected_sender_and_redacted (tests.test_g6_transport_observer.ConnectionObserverTests.test_native_resolver_error_is_scoped_to_selected_sender_and_redacted) ... ok
+test_unavailable_monitor_is_explicit (tests.test_g6_transport_observer.ConnectionObserverTests.test_unavailable_monitor_is_explicit) ... ok
+test_unwritable_journal_preserves_caller_control_flow (tests.test_g6_transport_observer.ConnectionObserverTests.test_unwritable_journal_preserves_caller_control_flow) ... ok
+test_machine_window_expires_before_claim (tests.test_g6_r4_unstarted.UnstartedTests.test_machine_window_expires_before_claim) ... ok
+test_only_unstarted_carry_original_inputs_and_limits (tests.test_g6_r4_unstarted.UnstartedTests.test_only_unstarted_carry_original_inputs_and_limits) ... ok
+test_reject_path_failed_slot_and_limit_changes (tests.test_g6_r4_unstarted.UnstartedTests.test_reject_path_failed_slot_and_limit_changes) ... ok
+test_reject_source_slot_with_claim (tests.test_g6_r4_unstarted.UnstartedTests.test_reject_source_slot_with_claim) ... ok
+test_only_versioned_new_path_is_released (tests.test_g6_r4_dispatch_budget.BudgetTests.test_only_versioned_new_path_is_released) ... ok
+test_open_and_final_costs_share_cap (tests.test_g6_r4_dispatch_budget.BudgetTests.test_open_and_final_costs_share_cap) ... ok
+test_authorization_even_exact_text_cannot_grant_spending (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_authorization_even_exact_text_cannot_grant_spending) ... ok
+test_changed_seed_with_updated_member_hash (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_changed_seed_with_updated_member_hash) ... ok
+test_native_offline_check_and_no_cloud_preflight (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_native_offline_check_and_no_cloud_preflight) ... ok
+test_second_unit_cannot_strip_costed_scope (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_second_unit_cannot_strip_costed_scope) ... ok
+test_slot_order_budget_caps_and_self_attestation (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_slot_order_budget_caps_and_self_attestation) ... ok
+test_usd_bound_and_real_ledger_block_before_send (tests.test_g6_r4_unit2_admission.SecondUnitTests.test_usd_bound_and_real_ledger_block_before_send) ... ok
+test_legacy_constructor_refuses_a_candidate_slot_before_creating_owned_state (tests.test_g6_window_candidate.WindowCloudDispatchTests.test_legacy_constructor_refuses_a_candidate_slot_before_creating_owned_state) ... ok
+test_relabeling_as_legacy_cannot_strip_the_method_from_candidate_slots (tests.test_g6_window_candidate.WindowCloudDispatchTests.test_relabeling_as_legacy_cannot_strip_the_method_from_candidate_slots) ... ok
+test_one_matched_sequential_unit (tests.test_g6_r4_unit_budget.TestBudget.test_one_matched_sequential_unit) ... ok
+test_prefix_is_physical_not_terminal_score (tests.test_g6_r4_unit_budget.TestBudget.test_prefix_is_physical_not_terminal_score) ... ok
+test_reservations_not_billed_twice (tests.test_g6_r4_unit_budget.TestBudget.test_reservations_not_billed_twice) ... ok
+test_censoring_keeps_unit_and_does_not_impute (tests.test_g6_mainline_calibration.TestMainlineCalibration.test_censoring_keeps_unit_and_does_not_impute) ... ok
+test_exact_boundary_via_binomial_tail (tests.test_g6_mainline_calibration.TestMainlineCalibration.test_exact_boundary_via_binomial_tail) ... ok
+test_missing_is_not_certainly_event_free (tests.test_g6_mainline_calibration.TestMainlineCalibration.test_missing_is_not_certainly_event_free) ... ok
+test_reject_silent_slot_replacement (tests.test_g6_mainline_calibration.TestMainlineCalibration.test_reject_silent_slot_replacement) ... ok
+test_actual_necessary_braking_is_not_labelled_preference_failure (tests.test_g6_development_v2.FixedWindowTests.test_actual_necessary_braking_is_not_labelled_preference_failure) ... ok
+test_all_three_independent_physical_targets_change_the_score (tests.test_g6_development_v2.FixedWindowTests.test_all_three_independent_physical_targets_change_the_score) ... ok
+test_emergency_safety_and_unqualified_preference_are_separate (tests.test_g6_development_v2.FixedWindowTests.test_emergency_safety_and_unqualified_preference_are_separate) ... ok
+test_missing_episode_or_corrupt_record_never_becomes_a_complete_case (tests.test_g6_development_v2.FixedWindowTests.test_missing_episode_or_corrupt_record_never_becomes_a_complete_case) ... ok
+test_original_window_and_physical_formula_exactly_preserved (tests.test_g6_development_v2.FixedWindowTests.test_original_window_and_physical_formula_exactly_preserved) ... ok
+test_quiet_comfort_caps_remain_an_explicit_nonidentifiability_case (tests.test_g6_development_v2.FixedWindowTests.test_quiet_comfort_caps_remain_an_explicit_nonidentifiability_case) ... ok
+test_experimental_resume_rejected_before_any_owned_file_is_touched (tests.test_g6_development_v2.MatchedTimingTests.test_experimental_resume_rejected_before_any_owned_file_is_touched) ... ok
+test_transparent_approval_waits_for_same_later_collection_boundary (tests.test_g6_development_v2.MatchedTimingTests.test_transparent_approval_waits_for_same_later_collection_boundary) ... ok
+test_unresolved_local_task_is_not_automatically_redispatched (tests.test_g6_development_v2.MatchedTimingTests.test_unresolved_local_task_is_not_automatically_redispatched) ... ok
+test_comfort_correction_recomputed_after_acceleration_direction_reverses (tests.test_g6_development_v2.PatternBaselineTests.test_comfort_correction_recomputed_after_acceleration_direction_reverses) ... ok
+test_high_risk_foreign_and_future_pattern_are_not_deployed (tests.test_g6_development_v2.PatternBaselineTests.test_high_risk_foreign_and_future_pattern_are_not_deployed) ... ok
+test_owned_low_risk_pattern_changes_actual_shared_execution_and_preserves_native (tests.test_g6_development_v2.PatternBaselineTests.test_owned_low_risk_pattern_changes_actual_shared_execution_and_preserves_native) ... ok
+test_frozen_feedback_and_proposal_writes_rejected_before_audit_mutation (tests.test_g6_staged.FreezeBoundaryTests.test_frozen_feedback_and_proposal_writes_rejected_before_audit_mutation) ... ok
+test_known_pending_response_withheld_without_a_last_learning_step (tests.test_g6_staged.FreezeBoundaryTests.test_known_pending_response_withheld_without_a_last_learning_step) ... ok
+test_same_owned_history_and_version_retained_without_new_votes (tests.test_g6_staged.FreezeBoundaryTests.test_same_owned_history_and_version_retained_without_new_votes) ... ok
+test_unknown_work_stops_before_revocation_or_any_redispatch (tests.test_g6_staged.FreezeBoundaryTests.test_unknown_work_stops_before_revocation_or_any_redispatch) ... ok
+test_numeric_spelling_and_user_alias_cannot_create_new_independence (tests.test_g6_staged.HoldoutIndependenceTests.test_numeric_spelling_and_user_alias_cannot_create_new_independence) ... ok
+test_unused_pool_is_disjoint_deterministic_and_prefix_stable (tests.test_g6_staged.HoldoutIndependenceTests.test_unused_pool_is_disjoint_deterministic_and_prefix_stable) ... ok
+test_missing_tail_retains_bounds_and_repeated_source_is_invalid (tests.test_g6_staged.PhaseMetricTests.test_missing_tail_retains_bounds_and_repeated_source_is_invalid) ... ok
+test_original_source_clock_and_episode_preserved_in_scoring (tests.test_g6_staged.PhaseMetricTests.test_original_source_clock_and_episode_preserved_in_scoring) ... ok
+test_actual_900_frames_preserve_history_and_withhold_test_feedback (tests.test_g6_staged.StagedRuntimeTests.test_actual_900_frames_preserve_history_and_withhold_test_feedback) ... ok
+test_collision_stops_without_manufacturing_an_evaluation_episode (tests.test_g6_staged.StagedRuntimeTests.test_collision_stops_without_manufacturing_an_evaluation_episode) ... ok
+test_config_drift_is_a_recorded_stop_before_the_first_frame (tests.test_g6_staged.StagedRuntimeTests.test_config_drift_is_a_recorded_stop_before_the_first_frame) ... ok
+test_staged_resume_refused_before_opening_any_prior_run (tests.test_g6_staged.StagedRuntimeTests.test_staged_resume_refused_before_opening_any_prior_run) ... ok
+test_baselines_and_features_ignore_event_annotations (tests.test_risk_input_integrity.RiskInputTests.test_baselines_and_features_ignore_event_annotations) ... ok
+test_bounded_real_adapter_audit_refuses_overwrite_and_empty_selection (tests.test_risk_input_integrity.RiskInputTests.test_bounded_real_adapter_audit_refuses_overwrite_and_empty_selection) ... ok
+test_builder_rejects_old_input_checkpoint_before_overwriting_files (tests.test_risk_input_integrity.RiskInputTests.test_builder_rejects_old_input_checkpoint_before_overwriting_files) ... ok
+test_feature_export_and_model_require_new_protocol (tests.test_risk_input_integrity.RiskInputTests.test_feature_export_and_model_require_new_protocol) ... ok
+test_full_risk_runner_routes_only_current_inputs_and_rejects_old_resume (tests.test_risk_input_integrity.RiskInputTests.test_full_risk_runner_routes_only_current_inputs_and_rejects_old_resume) ... ok
+test_retrospective_modes_are_excluded_from_current_frame_primary_rows (tests.test_risk_input_integrity.RiskInputTests.test_retrospective_modes_are_excluded_from_current_frame_primary_rows) ... ok
+test_unknown_values_are_not_retrospective_observations (tests.test_risk_input_integrity.RiskInputTests.test_unknown_values_are_not_retrospective_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 14.785s
+
+OK

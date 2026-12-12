@@ -1,0 +1,53 @@
+{
+  "test": "direct native scope/slot guard only",
+  "scope": "C1_SIMULATED_PREFERENCE_VARIABILITY_DEVELOPMENT_ONLY",
+  "raw_preference_sha256": "6c7c7ae28d1832aa6cc1d3183b7519d819070d886323b741f9d0060cb816e53d",
+  "public_inputs_sha256": "4d0b5d4f7d52d696976e699c3073fe57c8633e0b358d17a221147150475e476b",
+  "design_sha256": "43513a701e84bc8faed6349e93d24e0acc4d0d82ac6ef2cea4979b92ef5ef45e",
+  "native_guard_sha256": "5bf18b9db80909c18efef3c7a2739813b8eecc5fc4bb7f29958751e26796dba9",
+  "slots": [
+    [
+      "dev05-offline-20261206-01__fixed_profile",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-01__full_history_direct",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-01__transparent_update",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-01__full",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-02__fixed_profile",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-02__full_history_direct",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-02__transparent_update",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "DEV-05 native selection is offline only; no dispatch"
+    ],
+    [
+      "dev05-offline-20261206-02__full",
+      "DEV-05 native selection is offline only; no dispatch"
+    ]
+  ],
+  "blocked": 10,
+  "model_calls": 0,
+  "research_slots_started": 0
+}

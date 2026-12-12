@@ -1,0 +1,144 @@
+{
+  "dispatchable": false,
+  "evaluator_handoff_qualified": false,
+  "formal_N": null,
+  "model_calls": 0,
+  "new_qualified_pairs": 0,
+  "positions": [
+    {
+      "arm": "fixed_profile",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-01",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "full_history_direct",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-01",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "transparent_update",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-01",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-01",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "full",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "c14e6c531fecf022c671eef2108e00d1a69b16f68f14adcae725437d4ac05028",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-01",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "fixed_profile",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-02",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "full_history_direct",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-02",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "transparent_update",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-02",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "respond_pattern_plus_transparent",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-02",
+      "version": "g6_dev05_native_routing_v2"
+    },
+    {
+      "arm": "full",
+      "cloud_config_rejected": true,
+      "dispatchable": false,
+      "public_sha256": "6594bb085f494e12dd74cedffcc7535b716533e148cbece88b98f2f606ebd830",
+      "roles": {
+        "fast": "scripts.g6_presend_transport.PreSendCandidateModel",
+        "slow": "scripts.g6_presend_transport.PreSendCandidateModel"
+      },
+      "runner": "responsivegpt.application.g6_window_cloud_runner.WindowCloudDevelopmentRunner",
+      "unit": "dev05-offline-20261206-02",
+      "version": "g6_dev05_native_routing_v2"
+    }
+  ],
+  "research_slots": 0,
+  "source_inventory": "8fd292ccf922bf981022afa5634afe1f6d52f50f6c4e4a461f3621c1428d4ddc",
+  "spend_gate_qualified": false,
+  "status": "PASS_METHOD_ROUTING_ONLY",
+  "version": "g6_dev05_native_routing_v2"
+}

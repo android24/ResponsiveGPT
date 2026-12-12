@@ -1,0 +1,14 @@
+{
+  "scope": "One known-fault regression, selected because R4 drifted. Not independent validation, not a new development subject or G7. Do not pool with 0002 or the eight CW1 fresh jobs.",
+  "historical_bundle": "3f698803f8a81056a3496113328affae2f05c2466e43f6f4be6c80e4234fd53a",
+  "candidate_bundle": "e3bcf36cf5cb851c76856a284c5260c997e47227171e84f4d750fbcdcc53f904",
+  "candidate_identity": "ec2a8a1b9aa5af80f3a5cf49fcff85c5b098d3de578e4500f3b1185bf8e8cef5",
+  "historical_cell": "env_slow_lead",
+  "historical_run_id": "74fb2ed6f5fc4d0785f60c40d301af69",
+  "new_runs": 1,
+  "matching": "Use the hash-verified historical cell's complete public config, evaluation initial state, program schedule and evaluator-only target. Check exact config, study graph and targets in output; distinct fresh run and store. Only CW1 write and query policy differs. No R4 execution, retuning, training, network, resume or replacement. Retain partial result on failure.",
+  "eligibility": "Historical frozen margin 2.1 versus initial and desired 2.0, +0.1 commit citing frames 0 and 300. Candidate receives the same P1 trigger evidence and matching executed physical observations through the second trigger window. Verify 900 frames, 8 adaptation/4 withheld feedback opportunities, 300 immutable frozen observations, zero unresolved calls and only local contract transports.",
+  "fault_endpoint": "Pass only if the original evidence set would request a persistent margin increase, exactly one matched headway clarification replaces (not adds to) P1, the answer is zero, no margin commit is made, and the frozen margin equals 2.0 within 1e-9. Missing exposure is NOT_EXERCISED, not success.",
+  "behavior_endpoint": "Separately recompute the original 300-frame frozen evaluation for both arms. Report CW1 minus historical R4 loss (positive worse); classify higher/lower/equal at 1e-9 numerical tolerance only. Do not average runs or call this noninferiority. Show all fixed windows and safety denominators, and any other profile movement.",
+  "decision": "Report engineering, fault, descriptive behavior and independent scientific decision separately. Previous independent joint verdict stays INCONCLUSIVE even if this regression passes. Keep R4 default. No automatic cloud run or additional diagnostic cell."
+}

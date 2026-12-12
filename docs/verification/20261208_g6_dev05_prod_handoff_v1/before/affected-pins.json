@@ -1,0 +1,41 @@
+{
+  "DEV-01": {
+    "criterion_id": "DEV-01",
+    "result": "PASS",
+    "assessed_at": "2026-12-07T23:58:07+08:00",
+    "reviewed_by": "Codex isolated five-arm treatment, freeze and historical evidence review",
+    "notes": "Five distinct native treatments on the same disclosed substitute, resources and feedback clock requalified; historical matrices unchanged. Engineering only.",
+    "src/responsivegpt/application/g6_sdk_release.py": "a418e71be00937aefa4e58cd09a3aad808871a0fbcbaba1b2aa61f0d7be23551",
+    "tests/test_g6_sdk_release.py": "a5a2dd2ad271ee904c4a83a3da14ad6222bf0135f1d7bf3697a844dc2e29c7d0",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "390a8223bbac847d4bb38d7e3723f7e96ef7ba2f025b2305fbfe93dc1072c58a",
+    "src/responsivegpt/interface/g6_cloud_development.py": "73913ab239563e5d1cbe0cd7a0120963b20acdd7528093f4a65f7cfebce71727"
+  },
+  "DEV-02": {
+    "criterion_id": "DEV-02",
+    "result": "PASS",
+    "assessed_at": "2026-12-07T23:46:01+08:00",
+    "reviewed_by": "Codex matched adaptive entry and historical compatibility review",
+    "notes": "Seven disclosed plans and 114 inputs reconciled; first-draw exclusion counts remain 57/163 with zero overlap. No prospective targets or holdout accessed.",
+    "src/responsivegpt/interface/g6_cloud_development.py": "73913ab239563e5d1cbe0cd7a0120963b20acdd7528093f4a65f7cfebce71727"
+  },
+  "DEV-03": {
+    "criterion_id": "DEV-03",
+    "result": "PASS",
+    "assessed_at": "2026-12-07T23:46:01+08:00",
+    "reviewed_by": "Codex matched adaptive entry and historical compatibility review",
+    "notes": "Current scorer rechecked 15 sealed slots, 30 windows and 1800 eligible frames. Zero historical score changes; eight-slot report unchanged. No new research score.",
+    "src/responsivegpt/interface/g6_cloud_development.py": "73913ab239563e5d1cbe0cd7a0120963b20acdd7528093f4a65f7cfebce71727"
+  },
+  "DEV-05": {
+    "criterion_id": "DEV-05",
+    "result": "HOLD",
+    "assessed_at": "2026-12-08T00:03:13+08:00",
+    "reviewed_by": "Codex production pilot admission review, no dispatch",
+    "notes": "HOLD. Public five-arm qualification remains accepted; all ten ordinary research entries refused before configuration. Production release and funding not evidenced in reviewed records; registered window expired. No research runs or new pairs.",
+    "scripts/g6_dev05_shared_identity.py": "319ab85748f5564d57d745bc170c25768a834c9df9b711879d9ac43fd94eb677",
+    "src/responsivegpt/application/g6_sdk_release.py": "a418e71be00937aefa4e58cd09a3aad808871a0fbcbaba1b2aa61f0d7be23551",
+    "tests/test_g6_sdk_release.py": "a5a2dd2ad271ee904c4a83a3da14ad6222bf0135f1d7bf3697a844dc2e29c7d0",
+    "src/responsivegpt/application/g6_cloud_runtime.py": "390a8223bbac847d4bb38d7e3723f7e96ef7ba2f025b2305fbfe93dc1072c58a",
+    "src/responsivegpt/interface/g6_cloud_development.py": "73913ab239563e5d1cbe0cd7a0120963b20acdd7528093f4a65f7cfebce71727"
+  }
+}

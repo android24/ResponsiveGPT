@@ -1,0 +1,32 @@
+{
+  "id": "g6_sc1_direction_diagnostic_v1",
+  "status": "DESIGN_LOCKED_NOT_RUN",
+  "purpose": "Finite deterministic G6 diagnostic, not an efficacy trial or dispatch manifest.",
+  "parents": {
+    "docs/plans/20261203_g6_scene_compensation_v1/README.md": "9b3996e1c153991e01929a26e490c4e26f0645cfe791e1a10910096d4ea68da6",
+    "docs/plans/20261203_g6_confirm_write_v1/protocol.json": "8ca970d8b3cdc518bba9ca6a452f1091278dce82dd52e47cfa0be5248c6fdb79",
+    "docs/plans/20261028_execution/contracts/20261107_w0_v1/parameters.json": "83508729a42f6366b4047746455442973ac3acc12f322425e2ec66872711339e",
+    "docs/plans/20261028_execution/contracts/20261107_w0_v1/controller-mapping.md": "7c1ae471cf4a09553660347c59054f62bb56a08f0be7f3321c17c24ae5a3962f",
+    "docs/plans/20261028_execution/contracts/20261107_w0_v1/evaluation-clock-and-missingness.md": "287ee26a112f9a1a5e622e4771c3bfa1d1be7feefeb87d79859956c4a3929b23"
+  },
+  "scope": {"default": "R4", "backbone": "offline CW1, native P1/P2, deterministic zero-bias transport", "arms": ["A", "B", "C"], "live_models": 0, "cloud_tokens": 0, "training": false, "holdout": false},
+  "clock": {"dt_s": 0.2, "feedback_source_start": 0, "feedback_source_length": 15, "anchor": "scheduled arrival of first native P1 opportunity, not first successful activation", "score_start_relative": 0, "score_end_exclusive_relative": 15, "compensation_opportunities_per_run": 1},
+  "run_caps": {"workspaces": 12, "adapt_frames_per_run": 600, "frozen_frames_per_run": 300, "adapt_feedback_slots": 8, "frozen_score_only_slots": 4, "p2_replaces_at_most": 1, "offline_transport_attempts_per_run": 1200, "synthetic_token_cap_per_run": 3000000, "repeat": 0},
+  "public": {
+    "program_order": ["constant", "brake_recover", "pulse"],
+    "prev_accel_mps2": 0.0,
+    "profile_comfort_jerk_mps3": 1.5,
+    "contexts": [
+      {"id": "H", "coordinate": "following_margin_s", "ego_mps": 19.0, "lead_mps": 19.0, "gap_m": 37.0, "profile_headway_s": 2.0, "profile_speed_mps": 20.25},
+      {"id": "V", "coordinate": "progress_speed_mps", "ego_mps": 22.0, "lead_mps": 22.0, "gap_m": 54.0, "profile_headway_s": 2.4, "profile_speed_mps": 22.5}
+    ]
+  },
+  "scoring": {
+    "following_margin_s": {"max_step": 0.1, "dev_difference": 0.01, "unit": "s"},
+    "progress_speed_mps": {"max_step": 0.5, "dev_difference": 0.05, "unit": "m/s"},
+    "same_state_action_abs_tolerance_mps2": 1e-9,
+    "one_sided_executed_action_floor_mps2": 0.01,
+    "paired_sign_weights": [0.5, 0.5],
+    "missing": "unknown, no zero fill or survivor-only comparison"
+  }
+}

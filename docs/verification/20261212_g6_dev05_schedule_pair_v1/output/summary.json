@@ -1,0 +1,166 @@
+{
+  "status": "COMPLETE",
+  "new_opportunities": 4,
+  "uniform": false,
+  "consistent_behavior_benefit": true,
+  "mean_delta": -0.019308005102229825,
+  "by_frozen": {
+    "free": -0.03845558029384207,
+    "following": -0.000160429910617578
+  },
+  "by_start": {
+    "A": -0.019308005102229825,
+    "B": -0.019308005102229825
+  },
+  "pairs": [
+    {
+      "unit": 0,
+      "start": "A",
+      "blocked": "AABB",
+      "interleaved": "ABAB",
+      "new_second": true,
+      "versions": [
+        1,
+        3
+      ],
+      "loss_delta": {
+        "free": -0.07676840527804374,
+        "following": -0.014653166648029292
+      },
+      "delta": -0.045710785963036515
+    },
+    {
+      "unit": 0,
+      "start": "B",
+      "blocked": "BBAA",
+      "interleaved": "BABA",
+      "new_second": true,
+      "versions": [
+        1,
+        3
+      ],
+      "loss_delta": {
+        "free": -0.07676840527804374,
+        "following": -0.014653166648029292
+      },
+      "delta": -0.045710785963036515
+    },
+    {
+      "unit": 1,
+      "start": "A",
+      "blocked": "AABB",
+      "interleaved": "ABAB",
+      "new_second": false,
+      "versions": [
+        0,
+        0
+      ],
+      "loss_delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "delta": 0.0
+    },
+    {
+      "unit": 1,
+      "start": "B",
+      "blocked": "BBAA",
+      "interleaved": "BABA",
+      "new_second": false,
+      "versions": [
+        0,
+        0
+      ],
+      "loss_delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "delta": 0.0
+    },
+    {
+      "unit": 2,
+      "start": "A",
+      "blocked": "AABB",
+      "interleaved": "ABAB",
+      "new_second": false,
+      "versions": [
+        0,
+        0
+      ],
+      "loss_delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "delta": 0.0
+    },
+    {
+      "unit": 2,
+      "start": "B",
+      "blocked": "BBAA",
+      "interleaved": "BABA",
+      "new_second": false,
+      "versions": [
+        0,
+        0
+      ],
+      "loss_delta": {
+        "free": 0.0,
+        "following": 0.0
+      },
+      "delta": 0.0
+    },
+    {
+      "unit": 3,
+      "start": "A",
+      "blocked": "AABB",
+      "interleaved": "ABAB",
+      "new_second": true,
+      "versions": [
+        1,
+        3
+      ],
+      "loss_delta": {
+        "free": -0.07705391589732455,
+        "following": 0.01401144700555898
+      },
+      "delta": -0.031521234445882784
+    },
+    {
+      "unit": 3,
+      "start": "B",
+      "blocked": "BBAA",
+      "interleaved": "BABA",
+      "new_second": true,
+      "versions": [
+        1,
+        3
+      ],
+      "loss_delta": {
+        "free": -0.07705391589732455,
+        "following": 0.01401144700555898
+      },
+      "delta": -0.031521234445882784
+    }
+  ],
+  "protocol_sha256": "5e756e0016376feea19522144030b2dc03ae30ac4ed2ee38b9cf6b20002f0873",
+  "method": "60eaf1d5bfc80d70c75cdf011ed7880c10d7828e60052e15bb68a3ae6276ae9b",
+  "source_hashes": {
+    "run.py": "af86df7ad9b85166a17b631be74636cbc1d20fc6eef77e76fe27bb576bc640b8",
+    "window_writer.py": "d307ddbd9003bb43c8b66050e0b7796594ee2a90c943890914fed16ca50712b6",
+    "clock_replay.py": "f386327e7c6cea40450cbd0ff2dbd443f639965205dd52c9035332acebfbec46",
+    "replay.py": "37d3482f0b370009e5bfb5391b4b3d731bb34cabd09c07286010b19aa271f96a",
+    "preference_committer.py": "9b618b9c622f9d7a12e10a2515a54efd66f7f2828692fcfedae5da645016103f",
+    "preference_reasoning.py": "10ae5775544db8d5b3be002ec879a5936e5962b3b88a3e64faaeec80431fbe0d",
+    "execution_service.py": "483435b69cea55338db8c69a52950ed99d49c18c0af719ddeacf87b401a5f98a",
+    "longitudinal_risk.py": "bed95ba25af128e56037e507b3f706146ef3b4866e5dab8ae6d3259fccfb054d",
+    "longitudinal_env.py": "c756b03466dd04b748cc910a50429189d8e190b10c6ab258e482e158176841a7",
+    "feedback_evaluator.py": "c860547bc6a1eefa1d72f9c079ad6f49aebf6af9fc1dfe1a284e7c31ea514423",
+    "report_g6_frozen_preference.py": "c66eb0fca124e537f582cf7362f4d3a7cb838d526a0ecfb8cc4b05597d66715c",
+    "staged_preference.py": "801b091060320fcde0844589dfdea3a271966890871c02cd71f551fa38c0faab",
+    "preference_fixed_windows.py": "2f7bcc453d4ee9ceff813ae79a3c6ea28d4b5d0ba78abd3b33ff47a478eb6b5b"
+  },
+  "outputs": {
+    "frames.csv": "716e899beed2da4e93d1d6c4429a0c14587834494e9943933ff1fb1aaa490562",
+    "runs.json": "8a3577ed5865c4a9efa644d8b6685862f377ce9d87947afab8a47da4589b0b6c"
+  }
+}

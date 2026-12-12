@@ -1,0 +1,55 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/audit_g6_gap_warning.py --output runs/g6_gap_warning_v1",
+  "stdout": {
+    "abstentions": 1,
+    "actual_harms": 1,
+    "additional_feedback": 0,
+    "decisive_accuracy": 1,
+    "model_calls": 0,
+    "packets_sha256": "6cdc0bb9eb23724959fc88ebee6d4cd2c1471ca316488e570d8c92ba6deb9e97",
+    "predictions_sha256": "50455bb6160a75e2b3620b710326bc8b66dc3e044663b611e42d937f36264db3",
+    "proposals": 2,
+    "units": {
+      "0002": {
+        "actual": "higher",
+        "frozen_headway_loss_delta": 0.04366534519769505,
+        "frozen_window_deltas": [
+          0.06659417688672487,
+          0.020736513508665233
+        ],
+        "signal": "abstain"
+      },
+      "0003": {
+        "actual": "lower",
+        "frozen_headway_loss_delta": -0.039084777852268826,
+        "frozen_window_deltas": [
+          -0.05783473515396981,
+          -0.020334820550567845
+        ],
+        "signal": "lower"
+      },
+      "0007": {
+        "actual": "neutral",
+        "frozen_headway_loss_delta": 0,
+        "frozen_window_deltas": [
+          0,
+          0
+        ],
+        "signal": "no_proposal"
+      }
+    },
+    "warned_harms": 0,
+    "warnings": 0
+  },
+  "repeat_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/audit_g6_gap_warning.py --output /private/tmp/g6-gap-warning-repeat-20261129-b",
+  "digests_command": "shasum -a 256 runs/g6_gap_warning_v1/{packets,predictions,evaluation}.json /private/tmp/g6-gap-warning-repeat-20261129-b/{packets,predictions,evaluation}.json",
+  "digests": "6cdc0bb9eb23724959fc88ebee6d4cd2c1471ca316488e570d8c92ba6deb9e97  runs/g6_gap_warning_v1/packets.json\n50455bb6160a75e2b3620b710326bc8b66dc3e044663b611e42d937f36264db3  runs/g6_gap_warning_v1/predictions.json\n7205054eb40f84cdfb831455454d54dbd6d81e84912648e7bcb19afb4e488504  runs/g6_gap_warning_v1/evaluation.json\n6cdc0bb9eb23724959fc88ebee6d4cd2c1471ca316488e570d8c92ba6deb9e97  /private/tmp/g6-gap-warning-repeat-20261129-b/packets.json\n50455bb6160a75e2b3620b710326bc8b66dc3e044663b611e42d937f36264db3  /private/tmp/g6-gap-warning-repeat-20261129-b/predictions.json\n7205054eb40f84cdfb831455454d54dbd6d81e84912648e7bcb19afb4e488504  /private/tmp/g6-gap-warning-repeat-20261129-b/evaluation.json",
+  "independent_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python docs/verification/20261129_g6_gap_warning_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_gap_warning_v1",
+  "independent_result": {
+    "proposals": 2,
+    "past_windows": 6,
+    "independent_branch_steps": 180,
+    "paired_freeze_windows": 6
+  },
+  "review": "0/1 worse frozen headway outcomes received a warning; abstention is not clearance. Exposed development cases only; no policy change."
+}

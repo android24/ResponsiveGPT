@@ -1,0 +1,15 @@
+{
+  "command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_clarify_once.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_clarify_once_v1",
+  "stdout": "0002 {'overall': 'avoided_harm', 'headway': 'avoided_harm'} ASK-DQ1 -0.011039826052039459 ASK-DEFER 0.0\n0003 {'overall': 'retained', 'headway': 'retained'} ASK-DQ1 0.0 ASK-DEFER 0.0\n0007 {'overall': 'no_original_update', 'headway': 'no_original_update'} ASK-DQ1 0.0 ASK-DEFER 0.0",
+  "repeat_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python scripts/run_g6_clarify_once.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output /private/tmp/g6-cq-repeat-20261129-b",
+  "digests_command": "shasum -a 256 runs/g6_clarify_once_v1/{results.json,frames.jsonl.gz} /private/tmp/g6-cq-repeat-20261129-b/{results.json,frames.jsonl.gz}",
+  "digests": "9f3c5e24b759d0c57d46af536a984a6591c2603139ebc47911776022a4bc2300  runs/g6_clarify_once_v1/results.json\nc8fa337d390f29bebd03ab0c94e58f37069a473ce4967b2aad9a9f46ef5fe405  runs/g6_clarify_once_v1/frames.jsonl.gz\n9f3c5e24b759d0c57d46af536a984a6591c2603139ebc47911776022a4bc2300  /private/tmp/g6-cq-repeat-20261129-b/results.json\nc8fa337d390f29bebd03ab0c94e58f37069a473ce4967b2aad9a9f46ef5fe405  /private/tmp/g6-cq-repeat-20261129-b/frames.jsonl.gz",
+  "independent_command": "env PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:tests /opt/anaconda3/bin/python docs/verification/20261129_g6_clarify_once_v1/verify.py --archive '/Users/gongfujun/Documents/Obsidian Vault/Papers/202606/ResponsiveGPT' --output runs/g6_clarify_once_v1",
+  "independent_result": {
+    "physics_frames": 8100,
+    "validated_answers": 72,
+    "frozen_windows": 18,
+    "causal_candidate_ticks": 3
+  },
+  "review": "One informative clarification turned an abstention into a conflict warning. Zero incremental observed driving effect vs defer-only in all three units. Exposed development evidence only."
+}

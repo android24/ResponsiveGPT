@@ -1,0 +1,28 @@
+{
+  "scope": "Offline G6 historical development profile substitution only. No independent evidence of driving style classification or formal gate promotion.",
+  "base_commit": "0c590227c9194e7ee9d617b16a1ff56c10349e6e",
+  "files": {
+    "README.md": "17ded9d5c5c4181519558d68416f2044ebad714a25831079ee9a53c42f3e67f4",
+    "design.md": "9dd211edd5e177ab270ae4ac003cf9df4f55db7021a5c774dbcb62cea7e3e432",
+    "results.html": "d1a1fab0b874854dc9bae113f22d8aeb7a7939921fdecc2f3b0cf9cc318f1663",
+    "tests.json": "dc49ca7828d39064b627a94c856a86e2014718af17a6c17529f8062de769074c",
+    "verification.json": "77843e5e3e4189bec173c3e2d68fb0c9144986877151196b673688ff67eaf0b0",
+    "verify.py": "4c2dbd54761f6dc003ee82293804a0f1b6bacbd52e56b335dc83f4e052fcc6c5"
+  },
+  "raw": {
+    "runs/g6_profile_transfer_v1/frames.jsonl.gz": "65aa4ea236da123ed2d24f2a8dd747009ab8fbb7674198c80e6340dc9e613360",
+    "runs/g6_profile_transfer_v1/results.json": "efa7a6995cb074a3714666df0ac4e608a1bb01a2907d9f3deb0756c7153dfb7a"
+  },
+  "implementation": {
+    "scripts/run_g6_profile_transfer.py": "61aa6a1ad9f779a5ff434e9a10e3f29f53dc07e4419d8b61c5d8144cff0d4c7a",
+    "tests/test_g6_profile_transfer.py": "dfe0da829969561da3e5c6167d6b66157f5da14684d630f1c9663f7be27a7602",
+    "scripts/run_g6_planning_rollout.py": "12ba90e781940882e028adf0c20ad25a3fb0f9981477c76222b1f1c263041655",
+    "scripts/run_g6_planning_probe_batch.py": "1c116c9074c420281a41fa4e617d13ad8fc8bed7a8af906e72860b4e4b53458b",
+    "scripts/run_g6_planning_probe.py": "7d167932e1514504179740e25eec44f2b2160dbe6a6e3fba0ec02d378dd50a5d"
+  },
+  "source_tree_digest": "e53cae7c7d28388c57bba8184527cb35ac1425e0e50fe99cf920909ae096d89c",
+  "local_inputs": {
+    "docs/verification/20261129_g6_trace_review_v1/manifest.json": "79bb0af39d0398526b94b95ef21335079ff51b8824220cd26df527f98a653335",
+    "docs/verification/20261129_g6_trace_review_v1/result.json": "7968d9e8c093aa95437c8611037374f4413be6d1c833d68310b0abc47caca291"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "external_requests": 0,
+  "frozen_frames": 300,
+  "frozen_online_scores_replayed": 58,
+  "online_receipts": {
+    "episode:0": 58,
+    "episode:1": 58,
+    "episode:2": 58
+  },
+  "report_windows": [
+    "observed",
+    "observed"
+  ],
+  "research_slots": 0,
+  "run_id": "18bab2419d2b437c9c6e18aa137ed23e",
+  "score_status": "observed",
+  "slot": "dev05-offline-20261206-01__full",
+  "target_identity": "b7073bfcd894acbc67da5222b523a9d598ed9eeade11e36b372d9792b7fba12e"
+}

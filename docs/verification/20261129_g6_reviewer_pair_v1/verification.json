@@ -1,0 +1,30 @@
+{
+  "identical_reexecution": true,
+  "previous_audit_matched": true,
+  "rows": 7,
+  "attempts": 22,
+  "replies_different_only_in_summary": 22,
+  "decisions": {
+    "hold": 19,
+    "propose_persistent_update": 3
+  },
+  "positive_and_invalid_input_controls": 3,
+  "frozen_physical_frames": 3600,
+  "historical_preference_tokens": {
+    "cached_tokens": 0,
+    "completion_tokens": 14384,
+    "prompt_tokens": 54041,
+    "total_tokens": 68425
+  },
+  "historical_observed_ms": {
+    "min": 3634.335209004348,
+    "median": 4914.330187501037,
+    "max": 8553.520083005424,
+    "sum": 114172.36846101878
+  },
+  "g6_entry": "PASS",
+  "g7": [
+    "Cannot enter G7: prerequisite not PASS: G6"
+  ],
+  "fresh_cloud_calls": 0
+}

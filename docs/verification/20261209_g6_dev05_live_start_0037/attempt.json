@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-12-09T00:39:52+08:00",
+  "batch": "runs/g6_dev05_20261209_002938",
+  "accepted_preparation_grant": true,
+  "policy_sha256": "01a60300ad7c9422a7de33c1bbbdf60d222133c5e66bb69157822b75b9c8e209",
+  "book_verified": "Signed grant, policy, actual book inode, book owner and stop state matched; zero charges and enrollments.",
+  "attempt": {
+    "cmd": "env PYTHONPATH=.:src OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -B scripts/run_g6_cloud_development.py run-slot --plan runs/g6_dev05_20261209_002938/development-plan.json --authorization runs/g6_dev05_20261209_002938/authorization.json --slot dev05-offline-20261206-01__fixed_profile",
+    "code": 1,
+    "reason": "PermissionError: DEV-05 native selection is offline only; no dispatch"
+  },
+  "result": "FIRST_SLOT_REFUSED_BEFORE_CONFIG",
+  "execution_release_present": false,
+  "started_slots": 0,
+  "cloud_calls": 0,
+  "charged_usd": 0,
+  "background_job": false,
+  "matching_sha256": {
+    "runs/g6_dev05_20261209_002938/development-plan.json": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+    "runs/g6_dev05_20261209_002938/funding-grant.sig": "06b4284b0f2ba24be368583dbe0cab5a1d586f4448c8e5cf4a97d739359719ba",
+    "runs/g6_dev05_20261209_002938/dev05-money-policy.json": "01a60300ad7c9422a7de33c1bbbdf60d222133c5e66bb69157822b75b9c8e209",
+    "docs/plans/20261209_g6_dev05_window_002938_v1/grant.json": "0e309816ee0f86027d41f965f2c0a0a09babd548fbb53b4eae924689a27d1d7a",
+    "docs/plans/20261028_execution/protocol-freeze.json": "2c377c943dbffccde798e2d79aa4f8d078f49ac9844bc1c142b18dfe5e433211",
+    "src/responsivegpt/application/g6_native_routing.py": "5bf18b9db80909c18efef3c7a2739813b8eecc5fc4bb7f29958751e26796dba9",
+    "src/responsivegpt/application/g6_sdk_release.py": "850a0caf085a006db4bfa78afd9812ca57565b746f82f054e5b69ddb6fe00d2c",
+    "src/responsivegpt/interface/g6_cloud_development.py": "46aab753a0bb22dd9681493250b3d00a702d72653e909d6ea189294fe98eb220"
+  }
+}

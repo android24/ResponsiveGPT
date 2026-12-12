@@ -1,0 +1,35 @@
+{
+  "validation_status": "FAIL",
+  "registry_integrity": "FAIL",
+  "criteria_count": 49,
+  "stage_status": {
+    "G0": "PASS",
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "IN_PROGRESS",
+    "G7": "NOT_STARTED",
+    "G8": "NOT_STARTED"
+  },
+  "next_stage": "G6",
+  "formal_protocol_frozen": false,
+  "scientific_claims": {
+    "C1": "NOT_EVALUATED",
+    "C2": "NOT_EVALUATED",
+    "C3": "NOT_EVALUATED",
+    "C4": "NOT_EVALUATED",
+    "C5": "NOT_EVALUATED"
+  },
+  "errors": [
+    "DEV-01: code changed or missing src/responsivegpt/application/g6_sdk_release.py",
+    "DEV-01: code changed or missing tests/test_g6_sdk_release.py",
+    "DEV-01: code changed or missing src/responsivegpt/application/g6_cloud_runtime.py",
+    "DEV-01: code changed or missing src/responsivegpt/interface/g6_cloud_development.py",
+    "DEV-02: code changed or missing src/responsivegpt/interface/g6_cloud_development.py",
+    "DEV-03: code changed or missing src/responsivegpt/interface/g6_cloud_development.py"
+  ],
+  "gate_errors": [],
+  "scope": "Dependency and evidence integrity only; content requires substantive review"
+}

@@ -1,0 +1,32 @@
+{
+  "DEV-01": {
+    "assessed_at": "2026-12-06T17:15:10+08:00",
+    "notes": "Legacy five-arm fixture, both role constructors, historical configs and raw inventory retained. The new financial receipt has no preference or risk evaluation role. No new scientific or prospective fairness results.",
+    "prior_pins": {
+      "scripts/run_g6_cloud_development.py": "14cdb60b71cd9574134ff2a5bbdc11a2fef0bc853e4a02c56c9babb5fcd13e31",
+      "src/responsivegpt/application/g6_cloud_runner.py": "9f140c784cdc4c7e657d256550d7fa258e1818f59bb1d428fa38aa6344dc3042",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "e2d42e12849e4cc1c92d8474729141ab5e450c293fd96fc969eee665e93ba905"
+    },
+    "current_pins": {
+      "scripts/run_g6_cloud_development.py": "bdaad99d275026bbb765d427fd93aa13f864b5373b5e39ce819665ea6f4832e0",
+      "src/responsivegpt/application/g6_cloud_runner.py": "1132439995b1252f91f80355f0b434c4b9d0b385331abbf8ecdbb725735f03c2",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "d79f6523f331186c20d7163781cdaa5fcadb83996a745a56c6908f233dc90f0d"
+    },
+    "reviewed_by": "Codex scoped offline requalification after detached spend enrollment"
+  },
+  "DEV-05": {
+    "assessed_at": "2026-12-06T18:11:03+08:00",
+    "notes": "One-time signed preparation, independent authorization pin and detached slot enrollment exercised offline. 188 targeted tests passed; no production launch, no new pairs.",
+    "prior_pins": {
+      "scripts/run_g6_cloud_development.py": "14cdb60b71cd9574134ff2a5bbdc11a2fef0bc853e4a02c56c9babb5fcd13e31",
+      "src/responsivegpt/application/g6_cloud_runner.py": "9f140c784cdc4c7e657d256550d7fa258e1818f59bb1d428fa38aa6344dc3042",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "e2d42e12849e4cc1c92d8474729141ab5e450c293fd96fc969eee665e93ba905"
+    },
+    "current_pins": {
+      "scripts/run_g6_cloud_development.py": "bdaad99d275026bbb765d427fd93aa13f864b5373b5e39ce819665ea6f4832e0",
+      "src/responsivegpt/application/g6_cloud_runner.py": "1132439995b1252f91f80355f0b434c4b9d0b385331abbf8ecdbb725735f03c2",
+      "src/responsivegpt/application/g6_cloud_runtime.py": "d79f6523f331186c20d7163781cdaa5fcadb83996a745a56c6908f233dc90f0d"
+    },
+    "reviewed_by": "Codex owner preparation and native gate interoperability review"
+  }
+}

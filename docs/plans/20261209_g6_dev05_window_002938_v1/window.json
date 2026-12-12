@@ -1,0 +1,35 @@
+{
+  "assessed_at": "2026-12-09T00:33:43+08:00",
+  "criterion": "DEV-05",
+  "owner_request": "现在开始就是完全可连续时间，请马上开始",
+  "machine_window": {
+    "not_before": 1796747378,
+    "expires_at": 1796765378,
+    "start": "2026-12-09T00:29:38+08:00",
+    "end": "2026-12-09T05:29:38+08:00",
+    "zone": "Asia/Shanghai",
+    "duration_seconds": 18000,
+    "rolling": false
+  },
+  "plan_path": "/Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/runs/g6_dev05_20261209_002938/development-plan.json",
+  "plan_sha256": "8d019c46b18d233edeed586df5334aaca2c50713d81bf51b83e922c94f4f28bf",
+  "grant_path": "docs/plans/20261209_g6_dev05_window_002938_v1/grant.json",
+  "grant_sha256": "0e309816ee0f86027d41f965f2c0a0a09babd548fbb53b4eae924689a27d1d7a",
+  "purpose": "prepare_money_book_only_v1",
+  "displayed_funding_usd": "188.8955",
+  "covered_for_batch_usd": "185.53",
+  "meter_convention": "Conservative internal un-discounted scenario USD 1.75/14.00 per million input/output from existing funding proposal, no cache credit; not attested final settlement rates.",
+  "as_observed": {
+    "status": "00:29:38 to 05:29:38 Asia/Shanghai, 2026-12-09; slot/unit/batch USD 18.56/92.77/185.53\nPreparation only. Meter basis USD 1.75/14.00 per million in/out, not a settled provider tariff.\nGrant SHA-256: 0e309816ee0f86027d41f965f2c0a0a09babd548fbb53b4eae924689a27d1d7a\nPlan: /Users/gongfujun/.codex/worktrees/1441/ResponsiveGPT/runs/g6_dev05_20261209_002938/development-plan.json\nDispatch: disabled\nAWAITING_OPERATOR_SIGNATURE",
+    "refusal": "ordinary first slot refused before config\nboth invalid time boundaries refused; no slot, grant signature, ledger or release present",
+    "research_slots_started": 0,
+    "new_model_calls": 0,
+    "cloud_requests": 0,
+    "prep_signature_observed": false,
+    "execution_release_observed": false
+  },
+  "result": "WINDOW_REGISTERED_PREPARATION_ONLY",
+  "dev05": "HOLD",
+  "dispatchable": false,
+  "formal_N": null
+}

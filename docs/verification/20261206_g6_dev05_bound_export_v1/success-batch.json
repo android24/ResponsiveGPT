@@ -1,0 +1,265 @@
+{
+  "authorization_sha256": "064fe4806b2a5cd0e5362ba6eaefbb0fd614caaf503b257a7d7777e60727aa10",
+  "execution_kind": "OFFLINE_SDK_PROBE",
+  "external_requests": 0,
+  "pending": 0,
+  "plan_sha256": "0d7df7fa9399a01a5629f008d9d42a68b77e81b66f1d1048bb32ecc62da9afc8",
+  "planned": 10,
+  "research_slots": 0,
+  "runs": [
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-01__fixed_profile.sdk-probe.json",
+        "174dcb40f6817e3c3df4110b0abee00af4e128ab9ee5d7cdf33e24782c4aa67c",
+        "dev05-offline-20261206-01__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14324,
+      "process_pid": 14324,
+      "slot_id": "dev05-offline-20261206-01__fixed_profile",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-01__full_history_direct.sdk-probe.json",
+        "290b11edbf640d8a9f3a876f547d31bb34946bca8bbca5825df3cb6aef624ba3",
+        "dev05-offline-20261206-01__full_history_direct"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14330,
+      "process_pid": 14330,
+      "slot_id": "dev05-offline-20261206-01__full_history_direct",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-01__transparent_update.sdk-probe.json",
+        "ed68f7dc61b2f9278207653fa654f8a4a6c883001b29dc087467846c1cd813e2",
+        "dev05-offline-20261206-01__transparent_update"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14338,
+      "process_pid": 14338,
+      "slot_id": "dev05-offline-20261206-01__transparent_update",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-01__respond_pattern_plus_transparent.sdk-probe.json",
+        "9908c4e3b03bc2cc8eec2daa2de4b97bef93b76925d813045766447417b171bd",
+        "dev05-offline-20261206-01__respond_pattern_plus_transparent"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14344,
+      "process_pid": 14344,
+      "slot_id": "dev05-offline-20261206-01__respond_pattern_plus_transparent",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-01__full.sdk-probe.json",
+        "82311c6d77d7d3cfd905bff9073dcc3b03100d2eee06d288c321b2b6db01f5be",
+        "dev05-offline-20261206-01__full"
+      ],
+      "cost": {
+        "attempts": 463,
+        "known_tokens": 2956,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14355,
+      "process_pid": 14355,
+      "slot_id": "dev05-offline-20261206-01__full",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-02__fixed_profile.sdk-probe.json",
+        "3444c24d1f24818bdffeed560a9a53d9b4286ed9d348203706977654739d1bdc",
+        "dev05-offline-20261206-02__fixed_profile"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14382,
+      "process_pid": 14382,
+      "slot_id": "dev05-offline-20261206-02__fixed_profile",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-02__full_history_direct.sdk-probe.json",
+        "67d20db252e988fd549b9a2cbea1698fd07e6a7bcc6787fd4e73a699a7b81435",
+        "dev05-offline-20261206-02__full_history_direct"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14388,
+      "process_pid": 14388,
+      "slot_id": "dev05-offline-20261206-02__full_history_direct",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-02__transparent_update.sdk-probe.json",
+        "1245d9df3bc53554a6937ad6bcdcc73bca0d85a60efb1d60309346395b34e603",
+        "dev05-offline-20261206-02__transparent_update"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14397,
+      "process_pid": 14397,
+      "slot_id": "dev05-offline-20261206-02__transparent_update",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-02__respond_pattern_plus_transparent.sdk-probe.json",
+        "71e5bd2f93aecf1af9acfdd8a8eb445accc0a11114e6205e046052e37ba364fd",
+        "dev05-offline-20261206-02__respond_pattern_plus_transparent"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14403,
+      "process_pid": 14403,
+      "slot_id": "dev05-offline-20261206-02__respond_pattern_plus_transparent",
+      "status": "COMPLETED"
+    },
+    {
+      "command": [
+        "/opt/anaconda3/bin/python",
+        "-B",
+        "-m",
+        "tests.g6_sdk_supervisor_worker",
+        "/private/tmp/g6-bound-export.XyjBUTHC/final/test_same_owner_full_runner_sc0/dev05-offline-20261206-02__full.sdk-probe.json",
+        "075a210efc05625a15c84833aa9212a22797cab2efa9d3cf0e5e4b076706fdef",
+        "dev05-offline-20261206-02__full"
+      ],
+      "cost": {
+        "attempts": 3,
+        "known_tokens": 18,
+        "local_embedding_reserved_tokens": 0,
+        "local_embedding_unmetered": 0,
+        "reserved_tokens": 0,
+        "unknown_usage_requests": 0,
+        "unresolved_requests": 0
+      },
+      "exit_code": 0,
+      "process_group_id": 14409,
+      "process_pid": 14409,
+      "slot_id": "dev05-offline-20261206-02__full",
+      "status": "COMPLETED"
+    }
+  ],
+  "scientific_support": "NOT_EVALUATED",
+  "stop_policy": "stop_entire_batch_on_first_incomplete_invalid_unknown_host_suspend_or_budget_stop; retain all slots; no resume/retry/replacement",
+  "supervisor_pid": 14321,
+  "wall_elapsed_s": 44.17911487499987
+}
