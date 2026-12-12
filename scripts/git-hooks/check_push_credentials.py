@@ -32,6 +32,13 @@ REVIEWED_FIXTURES = {
     "tests/test_cloud_environment_flow.py": {
         "f02f198d34106206a93f8ca56f72aa5068559be555d003038dfc4c3c2541fec5",
     },
+    # Loopback SDK test with a literal non-key, archived with its source line intact.
+    **dict.fromkeys((
+        "tests/test_g6_sdk_release.py",
+        "docs/verification/20261206_g6_dev05_sdk_supervisor_v1/before/test_g6_sdk_release.py.txt",
+        "docs/verification/20261208_g6_dev05_prod_handoff_v1/before/test_g6_sdk_release.py.txt",
+        "docs/verification/20261208_g6_dev05_prod_handoff_v1/source/test_g6_sdk_release.py.txt",
+    ), frozenset({"963727a77a370506b4a27d644237b6888ea31448ab1d706543db5c3b37445c9b"})),
 }
 
 
